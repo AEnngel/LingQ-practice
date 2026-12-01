@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>오디세이 30편 — 영어 원문 + 한국어 대역</title>
+<title>오디세이 30편 — 30개 언어 원문 + 한국어 대역</title>
 <style>
   :root{
     --bg:#f7f6f2; --card:#ffffff; --ink:#1c1917; --muted:#78716c;
@@ -77,6 +77,23 @@
   .toast.show{opacity:.94}
   footer{max-width:900px;margin:10px auto 0;padding:0 14px 20px;font-size:.72rem;color:var(--muted);line-height:1.7}
   footer a{color:var(--brand)}
+  /* ---- 30개 언어 보기 (2026-12-02 추가) ---- */
+  .langrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .langrow .lbl{font-size:.78rem;font-weight:700;color:var(--muted)}
+  #langsel{max-width:100%;font-size:.85rem}
+  .lantip{font-size:.74rem;color:var(--muted)}
+  .ko-main{font-size:1rem;line-height:1.55;font-weight:600}
+  .tr{font-size:.98rem;line-height:1.55}
+  .pron{font-size:.85rem;color:#0f766e;margin-top:3px;word-break:keep-all}
+  .ph{font-size:.8rem;color:#9a3412;margin-top:2px;font-style:italic;word-break:break-word}
+  .trans{font-size:.86rem;color:#57534e;margin-top:3px}
+  .trans.en2{font-size:.9rem}
+  .sents li.cur .main{background:#fffbeb;box-shadow:0 0 0 4px #fffbeb}
+  @media (max-width:520px){
+    .langrow{gap:6px}
+    #langsel{width:100%}
+    .lantip{font-size:.72rem}
+  }
 </style>
 </head>
 <body>
@@ -130,7 +147,7 @@
   <div class="hin">
     <div class="trow">
       <h1>🏛️ 오디세이 30편</h1>
-      <span class="sub">영어 원문 + 한국어 대역 · 박정현 낭독</span>
+      <span class="sub" id="sub">영어 원문 + 한국어 대역 · 박정현 낭독</span>
     </div>
     <div class="chips" id="chips"></div>
   </div>
@@ -146,6 +163,11 @@
       </div>
       <div class="epmeta" id="progress" style="text-align:right"></div>
     </div>
+    <div class="langrow">
+      <label class="lbl" for="langsel">공부할 언어</label>
+      <select class="btn" id="langsel" aria-label="공부할 언어"></select>
+      <span class="lantip" id="lantip"></span>
+    </div>
     <div class="tools">
       <button class="btn pri" id="ytbtn">▶ 원음 듣기</button>
       <button class="btn soft" id="kobtn">한국어 보기</button>
@@ -159,7 +181,7 @@
       <button class="btn" id="donebtn">학습 완료</button>
     </div>
     <div class="frame hidden" id="frame"></div>
-    <div class="note">문단을 누르면 그 문장을 읽어 줍니다. 원음은 유튜브 영상으로 열립니다.</div>
+    <div class="note">문단을 누르면 그 문장을 읽어 줍니다. 영어는 원어민 낭독 음성, 다른 언어는 기기 음성(TTS)으로 읽고, 기기에 그 언어 음성이 없으면 가까운 음성으로 대신 읽습니다. 원음은 유튜브 영상으로 열립니다.</div>
   </section>
 
   <section class="card">
@@ -176,7 +198,7 @@
   <div style="margin-bottom:8px"><a href="../26lang-quiz/">📝 30개 언어 퀴즈</a> · <a href="../">📖 미니스토리</a> · <a href="../rmet-quiz/">🧠 감정 단어 78</a></div>
   영어 원문·낭독: <a href="https://www.youtube.com/playlist?list=PLXmgbATZVBsn0hPpSlPyY7aRg4vzPABmw" target="_blank" rel="noopener">빅정현 · 들려드리리나 "The Odyssey"</a> 재생목록.<br>
   대본: 제작자가 공개한 편별 대본(Notion)을 바탕으로 했고, 바탕 글은 Homer, <i>The Odyssey</i>, Samuel Butler 역(1900, 퍼블릭 도메인)입니다.<br>
-  한국어 대역은 학습용으로 옮긴 것이며, 원음의 권리는 원저작자에게 있습니다.
+  한국어 대역과 30개 언어 원문·한국어 발음(중국어 병음·광둥어 월병 성조 포함)은 학습용으로 옮긴 것이며, 기계번역을 바탕으로 했습니다. 원음의 권리는 원저작자에게 있습니다.
 </footer>
 
 <div class="toast" id="toast"></div>
@@ -186,20 +208,179 @@
   "use strict";
   const LS="odyssey_v1";
   const $=id=>document.getElementById(id);
-  let idx=null, cur=1, data=null, doneSet=new Set(), rate=1, showKo=true;
+
+  /* 30개 언어 — 26lang-quiz와 같은 번호·이름, TTS BCP-47 코드와 대체 음성 순서 */
+  const LANGS=[
+    {n:1,ko:"한국어",code:"ko-KR",fb:[]},
+    {n:2,ko:"영어 (영국식 RP)",code:"en-GB",fb:[]},
+    {n:3,ko:"영어 (코크니 슬랭)",code:"en-GB",fb:[]},
+    {n:4,ko:"독일어",code:"de-DE",fb:[]},
+    {n:5,ko:"프랑스어",code:"fr-FR",fb:[]},
+    {n:6,ko:"스페인어 (유럽식)",code:"es-ES",fb:[]},
+    {n:7,ko:"포르투갈어 (유럽식)",code:"pt-PT",fb:["pt-BR","es-ES"]},
+    {n:8,ko:"이탈리아어",code:"it-IT",fb:[]},
+    {n:9,ko:"라틴어",code:"la",fb:["it-IT","es-ES"]},
+    {n:10,ko:"네덜란드어",code:"nl-NL",fb:[]},
+    {n:11,ko:"스코츠어",code:"sco",fb:["en-GB"]},
+    {n:12,ko:"아일랜드어",code:"ga-IE",fb:["en-IE","en-GB"]},
+    {n:13,ko:"덴마크어",code:"da-DK",fb:[]},
+    {n:14,ko:"노르웨이어",code:"nb-NO",fb:["no-NO","da-DK"]},
+    {n:15,ko:"스웨덴어",code:"sv-SE",fb:[]},
+    {n:16,ko:"아이슬란드어",code:"is-IS",fb:["nb-NO","da-DK","en-GB"]},
+    {n:17,ko:"핀란드어",code:"fi-FI",fb:[]},
+    {n:18,ko:"헝가리어",code:"hu-HU",fb:[]},
+    {n:19,ko:"폴란드어",code:"pl-PL",fb:[]},
+    {n:20,ko:"우크라이나어",code:"uk-UA",fb:["ru-RU"]},
+    {n:21,ko:"러시아어",code:"ru-RU",fb:[]},
+    {n:22,ko:"그리스어",code:"el-GR",fb:[]},
+    {n:23,ko:"아프리칸스어",code:"af-ZA",fb:["nl-NL","en-GB"]},
+    {n:24,ko:"일본어",code:"ja-JP",fb:[]},
+    {n:25,ko:"중국어 (보통화)",code:"zh-CN",fb:[]},
+    {n:26,ko:"광둥어",code:"zh-HK",fb:["yue","zh-CN"]},
+    {n:27,ko:"스코틀랜드 게일어",code:"gd",fb:["ga-IE","en-GB"]},
+    {n:28,ko:"셰틀랜드어",code:"sco",fb:["en-GB"]},
+    {n:29,ko:"오크니어",code:"sco",fb:["en-GB"]},
+    {n:30,ko:"웨일스어",code:"cy",fb:["en-GB"]}
+  ];
+
+  let idx=null, cur=1, data=null, doneSet=new Set(), rate=1, showKo=true, curLang=2;
   let st=JSON.parse(localStorage.getItem(LS)||"{}");
   doneSet=new Set(st.done||[]);
   rate=st.rate||1; showKo=(st.showKo!==false); cur=st.cur||1;
+  if(LANGS.some(l=>l.n===st.lang)) curLang=st.lang;
 
-  function save(){ st={cur:cur,done:[...doneSet],rate:rate,showKo:showKo}; localStorage.setItem(LS,JSON.stringify(st)); }
+  function save(){ st={cur:cur,done:[...doneSet],rate:rate,showKo:showKo,lang:curLang}; localStorage.setItem(LS,JSON.stringify(st)); }
+  function meta(){ return LANGS.find(l=>l.n===curLang)||LANGS[1]; }
+
   let tmr=null;
   function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("show");
-    clearTimeout(tmr); tmr=setTimeout(()=>t.classList.remove("show"),1800); }
+    clearTimeout(tmr); tmr=setTimeout(()=>t.classList.remove("show"),2400); }
 
   function chName(no){
     const c=idx.chapters.find(c=>c.no===no); return c? c.ko : "";
   }
 
+  /* ---------------- 편별 문장 인덱스 (sents.json 키 순서 01..05,07..30,06) ---------------- */
+  let offMap=null;
+  function offs(){
+    if(offMap) return offMap;
+    offMap={};
+    if(idx&&idx.sentsOff){ for(const k in idx.sentsOff) offMap[+k]=idx.sentsOff[k]; return offMap; }
+    const byNo=new Map(idx.episodes.map(e=>[e.no,e]));
+    const order=[]; for(let n=1;n<=5;n++) order.push(n);
+    for(let n=7;n<=30;n++) order.push(n); order.push(6);
+    let i=0;
+    order.forEach(n=>{ offMap[n]=i; i+=((byNo.get(n)||{}).n||0); });
+    return offMap;
+  }
+  function epOff(no){ const m=offs(); return m[no]||0; }
+
+  /* ---------------- 언어별 번역 자료 (지연 로드 · 한 번만) ---------------- */
+  const trCache=new Map();
+  function trFor(){ return trCache.get(meta().n)||null; }
+  async function ensureTr(){
+    const m=meta();
+    if(m.n<=2) return true;
+    if(trCache.has(m.n)) return true;
+    try{
+      const r=await fetch("data/langs/l"+String(m.n).padStart(2,"0")+".json");
+      if(!r.ok) throw new Error("HTTP "+r.status);
+      const arr=await r.json();
+      if(!Array.isArray(arr)) throw new Error("형식 오류");
+      trCache.set(m.n,arr);
+      return true;
+    }catch(err){
+      toast(m.ko+" 자료를 불러오지 못했습니다 ("+err.message+")");
+      return false;
+    }
+  }
+
+  /* ---------------- 기기 음성 (TTS) ---------------- */
+  const synth=(typeof window!=="undefined"&&window.speechSynthesis)||null;
+  let voices=[];
+  function refreshVoices(){ if(!synth) return; try{ voices=synth.getVoices()||[]; }catch(e){ voices=[]; } }
+  if(synth){
+    refreshVoices();
+    try{ synth.addEventListener("voiceschanged",refreshVoices); }catch(e){ synth.onvoiceschanged=refreshVoices; }
+    let k=0; const t=setInterval(()=>{ refreshVoices(); if(voices.length||++k>=10) clearInterval(t); },400);
+  }
+  const VOICE_GOOD=["enhanced","premium","siri","natural","neural","online","google"];
+  const VOICE_BAD=["compact","eloquence","espeak","pico"];
+  function quality(name){
+    const n=String(name||"").toLowerCase(); let sc=0;
+    for(const k of VOICE_GOOD) if(n.indexOf(k)!==-1) sc+=10;
+    for(const k of VOICE_BAD) if(n.indexOf(k)!==-1) sc-=30;
+    return sc;
+  }
+  const norm=c=>String(c||"").toLowerCase().replace(/_/g,"-");
+  function pickVoice(code){
+    if(!voices.length) refreshVoices();
+    if(!voices.length) return null;
+    const cands=[code].concat(meta().fb||[]).map(norm);
+    const base=norm(code).split("-")[0];
+    if(base&&base!==norm(code)) cands.push(base);
+    let best=null, bs=-1e9;
+    for(const v of voices){
+      const vl=norm(v.lang); let rank=-1;
+      for(let i=0;i<cands.length;i++){ const c=cands[i]; if(c&&(vl===c||vl.indexOf(c+"-")===0)){ rank=i; break; } }
+      if(rank<0) continue;
+      const sc=100-rank*22+quality(v.name);
+      if(sc>bs){ bs=sc; best=v; }
+    }
+    return best;
+  }
+  /* 영어 한 글자 대명사 "I"를 "capital I"로 읽는 기기를 피한다 */
+  const SINGLE_CAP=/(^|[\s"'“‘(\[])([A-Z])(?=$|[\s"'”’)\],.;:!?…])/g;
+  const speakable=t=>t.replace(SINGLE_CAP,(m,pre,ch)=>pre+ch.toLowerCase());
+  function errMsg(err){
+    if(err==="not-allowed") return "소리가 막혀 있어요. 화면을 한 번 누른 뒤 다시 눌러 주세요.";
+    if(err==="language-unavailable"||err==="voice-unavailable") return "기기에 이 언어 음성이 없어 읽지 못했어요.";
+    if(err==="network") return "음성 데이터를 받지 못했어요. 네트워크를 확인해 주세요.";
+    return "소리가 나지 않아요. 기기 음성 설정을 확인해 주세요.";
+  }
+  let utt=null;
+  function speakText(text,done){
+    const finish=ok=>{ if(done) done(ok); };
+    if(!synth){ toast("이 브라우저는 음성 읽기를 지원하지 않아요."); finish(false); return; }
+    const m=meta(), code=m.code;
+    const t=String(text==null?"":text).replace(/\s+/g," ").trim();
+    if(!t){ finish(false); return; }
+    try{ synth.cancel(); }catch(e){}
+    const cand=[];
+    const v=pickVoice(code);
+    if(v) cand.push(v);
+    cand.push(null);
+    let i=-1;
+    function fire(){
+      const u=new SpeechSynthesisUtterance(speakable(t));
+      const vv=cand[i];
+      if(vv){ u.voice=vv; u.lang=vv.lang||code; } else { u.lang=code; }
+      u.rate=rate; u.pitch=1;
+      let settled=false, started=false;
+      utt=u;
+      const end=ok=>{ if(settled) return; settled=true; if(utt===u) utt=null; finish(ok); };
+      u.onstart=()=>{ started=true; };
+      u.onend=()=>end(true);
+      u.onerror=ev=>{
+        const err=ev&&ev.error;
+        if(err==="interrupted"||err==="canceled"){ end(false); return; }
+        if(i+1<cand.length){ i++; fire(); return; }
+        toast(errMsg(err)); end(false);
+      };
+      try{ synth.speak(u); }
+      catch(e){ if(i+1<cand.length){ i++; fire(); return; } end(false); return; }
+      setTimeout(()=>{
+        if(settled||started||utt!==u) return;
+        if(synth.speaking||synth.pending) return;
+        if(i+1<cand.length){ i++; fire(); return; }
+        toast("소리가 시작되지 않았어요. 기기 음성 설정을 확인해 주세요.");
+        end(false);
+      },1800);
+    }
+    i=0; fire();
+  }
+
+  /* ---------------- 화면 ---------------- */
   function renderChips(){
     const box=$("chips"); box.innerHTML="";
     idx.episodes.forEach(e=>{
@@ -213,61 +394,116 @@
     const on=box.querySelector(".chip.on");
     if(on) on.scrollIntoView({block:"nearest",inline:"center"});
   }
+  function buildLangSel(){
+    const sel=$("langsel"); sel.innerHTML="";
+    LANGS.forEach(l=>{
+      const o=document.createElement("option");
+      o.value=String(l.n); o.textContent=l.n+". "+l.ko;
+      sel.appendChild(o);
+    });
+    sel.value=String(curLang);
+  }
+  function toggleLabel(){
+    const m=meta();
+    const t=m.n===2?"한국어":(m.n===1?"영어":"한국어 해석");
+    $("kobtn").textContent=showKo?(t+" 숨기기"):(t+" 보기");
+    $("kobtn").classList.toggle("on",showKo);
+  }
+  function subTitle(){
+    const m=meta();
+    if(m.n===2) return "영어 원문 + 한국어 대역 · 박정현 낭독";
+    if(m.n===1) return "한국어 대역 + 영어 원문 · 박정현 낭독";
+    return m.ko+" 원문 + 한국어 발음 · 박정현 낭독";
+  }
+  function tipText(){
+    const m=meta();
+    if(m.n===2) return "원어민 낭독 음성";
+    if(m.n===1) return "한국어 음성 (ko-KR)";
+    return "한국어 발음 음역"+(m.n===25?" · 병음":(m.n===26?" · 월병(Jyutping)":""));
+  }
+
+  function markCur(i){
+    const items=[...document.querySelectorAll("#sents li")];
+    items.forEach(x=>x.classList.remove("cur"));
+    if(items[i]){ items[i].classList.add("cur"); items[i].scrollIntoView({block:"center",behavior:"smooth"}); }
+  }
 
   let player=null, curIdx=-1, queueOn=false;
   function getPlayer(){
     if(!player){
       player=new Audio(); player.preload="none";
       player.addEventListener("ended",()=>{ if(queueOn) playAt(curIdx+1); });
-      player.addEventListener("error",()=>{ if(curIdx>=0&&data) speakFallback(data.sents[curIdx].en); });
+      player.addEventListener("error",()=>{ if(curIdx>=0&&data){ const t=textFor(curIdx); speakText(t,ok=>{ if(queueOn&&ok) playAt(curIdx+1); }); } });
     }
     return player;
   }
-  function speakFallback(text){
-    if(!("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(text);
-    u.lang="en-GB"; u.rate=rate;
-    window.speechSynthesis.speak(u);
-  }
-  function markCur(i){
-    const items=[...document.querySelectorAll("#sents li")];
-    items.forEach(x=>x.classList.remove("cur"));
-    if(items[i]){ items[i].classList.add("cur"); items[i].scrollIntoView({block:"center",behavior:"smooth"}); }
+  function textFor(i){
+    const m=meta(), s=data.sents[i];
+    if(m.n===1) return s.ko;
+    if(m.n===2) return s.en;
+    const tr=trFor(), row=tr?tr[epOff(data.no)+i]:null;
+    return row?row[0]:s.en;
   }
   function playAt(i){
     if(!data) return;
     const items=[...document.querySelectorAll("#sents li")];
     if(i>=items.length){ stopAll(); return; }
     curIdx=i; markCur(i);
-    const s=data.sents[i]; const p=getPlayer();
-    if(s.a){
-      p.src="audio/"+s.a+".mp3"; p.playbackRate=rate;
-      const pr=p.play();
-      if(pr&&pr.catch) pr.catch(()=>speakFallback(s.en));
-    } else speakFallback(s.en);
+    const m=meta();
+    if(m.n===2){
+      const s=data.sents[i], p=getPlayer();
+      if(s.a){
+        p.src="audio/"+s.a+".mp3"; p.playbackRate=rate;
+        const pr=p.play();
+        if(pr&&pr.catch) pr.catch(()=>speakText(s.en,ok=>afterPlay(i,ok)));
+      } else speakText(s.en,ok=>afterPlay(i,ok));
+      return;
+    }
+    speakText(textFor(i),ok=>afterPlay(i,ok));
+  }
+  function afterPlay(i,ok){
+    if(!queueOn) return;
+    if(ok) playAt(i+1);
+    else stopAll();
   }
   function stopAll(){
     queueOn=false;
-    if(player){ player.pause(); }
-    if("speechSynthesis" in window) window.speechSynthesis.cancel();
+    if(player){ try{ player.pause(); }catch(e){} }
+    if(synth){ try{ synth.cancel(); }catch(e){} }
     $("allbtn").textContent="전체 이어듣기";
   }
 
   function render(){
+    const m=meta(), tr=trFor(), off=epOff(data.no);
     $("epno").textContent=data.title;
-    const e=idx.episodes.find(x=>x.no===data.no)||{};
     const mins=data.dur? Math.floor(data.dur/60)+":"+String(data.dur%60).padStart(2,"0") : null;
     $("epmeta").textContent=[data.books?("Books "+data.books):"", mins?("낭독 "+mins):""].filter(Boolean).join(" · ");
     $("chapter").textContent=chName(data.chapter);
+    if($("sub")) $("sub").textContent=subTitle();
+    if($("lantip")) $("lantip").textContent=tipText();
     const list=$("sents"); list.innerHTML="";
     data.sents.forEach((s,i)=>{
       const li=document.createElement("li");
       const n=document.createElement("div"); n.className="num"; n.textContent=(i+1);
       const body=document.createElement("div");
-      const en=document.createElement("div"); en.className="en"; en.textContent=s.en;
-      const ko=document.createElement("div"); ko.className="ko"+(showKo?"":" hidden"); ko.textContent=s.ko;
-      body.appendChild(en); body.appendChild(ko);
+      const main=document.createElement("div");
+      let mainText, transText, transCls, row=null;
+      if(m.n===2){ main.className="en main"; mainText=s.en; transText=s.ko; transCls="trans ko"; }
+      else if(m.n===1){ main.className="ko-main main"; mainText=s.ko; transText=s.en; transCls="trans en2"; }
+      else {
+        row=tr?tr[off+i]:null;
+        main.className="tr main"; mainText=row?row[0]:s.en;
+        transText=s.ko; transCls="trans ko";
+      }
+      main.textContent=mainText;
+      body.appendChild(main);
+      if(m.n>2){
+        if(row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.textContent=row[1]; body.appendChild(pr); }
+        if(row&&row[2]){ const ph=document.createElement("div"); ph.className="ph"; ph.textContent=row[2]; body.appendChild(ph); }
+        if(!tr){ const w=document.createElement("div"); w.className="pron"; w.textContent="이 언어 자료를 불러오지 못해 영어 원문으로 보여 줍니다."; body.appendChild(w); }
+      }
+      const sub=document.createElement("div"); sub.className=transCls+(showKo?"":" hidden"); sub.textContent=transText;
+      body.appendChild(sub);
       const pb=document.createElement("button"); pb.className="play"; pb.textContent="🔊";
       pb.setAttribute("aria-label","듣기");
       pb.onclick=(ev)=>{ ev.stopPropagation(); queueOn=false; $("allbtn").textContent="전체 이어듣기"; playAt(i); };
@@ -276,8 +512,7 @@
       li.dataset.en=s.en;
       list.appendChild(li);
     });
-    $("kobtn").classList.toggle("on",showKo);
-    $("kobtn").textContent=showKo?"한국어 숨기기":"한국어 보기";
+    toggleLabel();
     $("rate").value=String(rate);
     $("donebtn").classList.toggle("pri",doneSet.has(data.no));
     $("donebtn").textContent=doneSet.has(data.no)?"✓ 학습 완료":"학습 완료";
@@ -285,7 +520,7 @@
     $("prev").disabled=(cur<=1); $("next").disabled=(cur>=idx.episodes.length);
     $("prev").style.opacity=cur<=1?.4:1; $("next").style.opacity=cur>=idx.episodes.length?.4:1;
     $("frame").classList.add("hidden"); $("frame").innerHTML="";
-    stopAll(); curIdx=-1; player=null;
+    stopAll(); curIdx=-1;
   }
 
   async function load(n){
@@ -295,6 +530,7 @@
       const r=await fetch("data/ep"+String(n).padStart(2,"0")+".json");
       if(!r.ok) throw new Error(r.status);
       data=await r.json();
+      await ensureTr();
       render(); renderChips();
       window.scrollTo({top:0,behavior:"smooth"});
     }catch(err){
@@ -302,10 +538,16 @@
     }
   }
 
+  $("langsel").onchange=async (e)=>{
+    const n=parseInt(e.target.value,10);
+    if(!LANGS.some(l=>l.n===n)||n===curLang) return;
+    curLang=n; save(); stopAll();
+    await ensureTr();
+    if(data) render();
+  };
   $("kobtn").onclick=()=>{ showKo=!showKo; save();
-    document.querySelectorAll("#sents .ko").forEach(el=>el.classList.toggle("hidden",!showKo));
-    $("kobtn").classList.toggle("on",showKo);
-    $("kobtn").textContent=showKo?"한국어 숨기기":"한국어 보기";
+    document.querySelectorAll("#sents .trans").forEach(el=>el.classList.toggle("hidden",!showKo));
+    toggleLabel();
   };
   $("rate").onchange=(e)=>{ rate=parseFloat(e.target.value)||1; save(); if(player) player.playbackRate=rate; };
   $("donebtn").onclick=()=>{
@@ -333,8 +575,8 @@
     if(e.key==="ArrowLeft"&&cur>1) load(cur-1);
     if(e.key==="ArrowRight"&&idx&&cur<idx.episodes.length) load(cur+1);
   });
-  if("speechSynthesis" in window) window.speechSynthesis.onvoiceschanged=()=>{};
 
+  buildLangSel();
   (async function(){
     try{
       const r=await fetch("data/index.json"); idx=await r.json();
