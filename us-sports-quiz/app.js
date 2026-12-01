@@ -99,8 +99,11 @@
     var slug = ESPN_SLUG[t.id] || t.abbr.toLowerCase();
     return 'https://a.espncdn.com/i/teamlogos/' + t.lg.toLowerCase() + '/500/' + slug + '.png';
   }
+  /* 로고 뒤에 까는 흰 바탕 — CSS 배경색은 강제 다크 모드에서 어두워지므로 실제 그림으로 깐다 */
+  var WHITE_TILE = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAFUlEQVR4nGP8//8/AzbAhFV00EoAAFbUAw037MyjAAAAAElFTkSuQmCC';
   function logoHTML(t, cls) {
     return '<span class="tlogo ' + (cls || '') + '">'
+      + '<img class="tlobg" src="' + WHITE_TILE + '" alt="" aria-hidden="true" decoding="async">'
       + '<span class="badge" aria-hidden="true" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' + esc(t.abbr) + '</span>'
       + '<img class="espn" src="' + logoUrl(t) + '" alt="' + esc(t.en) + ' 로고" loading="lazy" decoding="async"'
       + ' onerror="this.style.display=\'none\'">'
