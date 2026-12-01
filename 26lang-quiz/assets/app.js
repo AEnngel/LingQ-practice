@@ -41,11 +41,100 @@ const CODE_KO = {
   'el-GR': '그리스어', 'af-ZA': '아프리칸스어', 'ja-JP': '일본어', 'zh-CN': '중국어', 'zh-HK': '광둥어',
   'yue': '광둥어', 'gd': '스코틀랜드 게일어', 'cy': '웨일스어'
 };
-/* 정확한 음성이 기기에 없을 때 차례로 시도할 코드 */
+/* 정확한 음성이 기기에 없을 때 차례로 시도할 코드
+   ga-IE·cy·gd·la·sco 처럼 안드로이드 기본 TTS 에 음성이 없는 언어가 무음으로 끝나지 않도록
+   가까운 음성으로 대신 읽는다(처음 한 번만 안내). */
 const CODE_FALLBACK = {
-  'la': ['it-IT'], 'sco': ['en-GB'], 'zh-HK': ['yue', 'zh-CN'], 'pt-PT': ['pt-BR'],
-  'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': [], 'is-IS': []
+  'la': ['it-IT', 'es-ES'], 'sco': ['en-GB'], 'zh-HK': ['yue', 'zh-CN'], 'pt-PT': ['pt-BR', 'es-ES'],
+  'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': ['en-IE', 'en-GB'], 'cy': ['en-GB'], 'gd': ['en-GB'],
+  'is-IS': ['nb-NO', 'da-DK', 'en-GB'], 'af-ZA': ['nl-NL', 'en-GB']
 };
+/* 앱에 미리 만들어 둔 음성 파일(MP3)이 있는 언어 — 폴더 이름.
+   기기에 그 언어 음성(TTS)이 없어도 audio/<폴더>/<텍스트해시>.mp3 로 소리가 난다. */
+const AUDIO_DIR = { 'ga-IE': 'ga', 'cy': 'cy' };
+
+/* 앱에 실어 둔 음성 파일 — audio/<폴더>/index.json 목록에 있는 텍스트는 MP3 로 먼저 재생한다.
+   파일 이름이 텍스트의 해시라서 같은 문장은 어느 화면에서든 같은 파일을 쓴다.
+   (해시는 lang-quiz-build/audio_gen/gen_audio.py 의 hash_text() 와 같은 FNV-1a 32비트 / UTF-8) */
+function hashText(s) {
+  const t = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+  let h = 0x811c9dc5;
+  if (typeof TextEncoder !== 'undefined') {
+    const b = new TextEncoder().encode(t);
+    for (let i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+  } else {
+    for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i) & 0xff; h = Math.imul(h, 0x01000193) >>> 0; }
+  }
+  return ('0000000' + h.toString(16)).slice(-8);
+}
+const AUDIO = (() => {
+  const man = {};                       /* code → { state: idle|load|ok|none, set } */
+  const el = (typeof Audio === 'function') ? new Audio() : null;
+  let tok = 0, curEl = null, playing = false;
+  function prefetch(code) {
+    const d = AUDIO_DIR[code];
+    if (!d || !el) return;
+    const st = man[code] || (man[code] = { state: 'idle', set: null });
+    if (st.state !== 'idle') return;
+    st.state = 'load';
+    const v = (typeof APP_V === 'string' && APP_V) ? '?v=' + APP_V : '';
+    fetch('audio/' + d + '/index.json' + v)
+      .then(r => r.ok ? r.json() : null)
+      .then(j => {
+        if (j && Array.isArray(j.h) && j.h.length) { st.set = new Set(j.h); st.state = 'ok'; }
+        else st.state = 'none';
+      })
+      .catch(() => { st.state = 'none'; });
+  }
+  const ready = code => { const st = man[code]; return !!(st && st.state === 'ok'); };
+  const has = (code, text) => {
+    const st = man[code];
+    return !!(st && st.state === 'ok' && text && st.set.has(hashText(text)));
+  };
+  function finish(t) {
+    if (t !== tok) return;
+    playing = false;
+    if (curEl) { curEl.classList.remove('playing'); curEl = null; }
+  }
+  function stop() {
+    tok++;
+    playing = false;
+    if (curEl) { curEl.classList.remove('playing'); curEl = null; }
+    if (el) { try { el.pause(); } catch (e) { } }
+  }
+  /* 이 언어에 실어 둔 음성 파일로 재생한다. 없으면 false 를 돌려주고 부른 쪽이 기기 TTS 로 넘어간다. */
+  function play(text, code, btn, onFail) {
+    const d = AUDIO_DIR[code];
+    if (!d || !el) return false;
+    const st = man[code];
+    if (!st || st.state === 'idle') { prefetch(code); return false; }
+    if (st.state !== 'ok' || !has(code, text)) return false;
+    const key = hashText(text);
+    const t = ++tok;
+    if (curEl) curEl.classList.remove('playing');
+    curEl = btn || null;
+    if (btn) btn.classList.add('playing');
+    playing = true;
+    const v = (typeof APP_V === 'string' && APP_V) ? '?v=' + APP_V : '';
+    try {
+      el.pause();
+      el.src = 'audio/' + d + '/' + key + '.mp3' + v;
+      el.playbackRate = Math.min(2, Math.max(0.5, Number(SET.rate) || 1));
+      el.onended = () => finish(t);
+      el.onerror = () => { finish(t); if (onFail) onFail(); };
+      const pr = el.play();
+      if (pr && typeof pr.catch === 'function') pr.catch(() => { if (t !== tok) return; finish(t); if (onFail) onFail(); });
+    } catch (e) { finish(t); if (onFail) onFail(); return false; }
+    return true;
+  }
+  return {
+    prefetch, play, stop, has, ready,
+    canPlay: (code, text) => has(code, text),
+    dir: code => AUDIO_DIR[code] || '',
+    count: code => { const st = man[code]; return st && st.set ? st.set.size : 0; },
+    isPlaying: btn => !!(playing && curEl && curEl === btn)
+  };
+})();
 const RATES = [0.5, 1, 1.5, 2];
 /* 언어별 기본 어순 (문장 순서 화면 상단 힌트) */
 const ORDER_HINT = {
@@ -293,54 +382,95 @@ const TTS = (() => {
     if (!supported) return;
     try { synth.cancel(); } catch (e) { }
   }
-  function stop() { release(); }
+  function stop() { AUDIO.stop(); release(); }
   /* 단독 대문자 한 글자(영어 대명사 "I" 등)를 그대로 넘기면 안드로이드 TTS가 "capital I"처럼
      읽는다. 화면 글자는 그대로 두고 발화용 문자열에서만 소문자로 바꾼다("I" → "i"). */
   const SINGLE_CAP = /(^|[\s"'“‘(\[])([A-Z])(?=$|[\s"'”’)\],.;:!?…])/g;
   const speakable = t => t.replace(SINGLE_CAP, (m, pre, ch) => pre + ch.toLowerCase());
+  /* 소리가 안 날 때 이유를 담은 안내 */
+  function errMsg(err) {
+    if (err === 'not-allowed') return '소리가 막혀 있어요. 화면을 한 번 누른 뒤 🔊 를 다시 눌러 주세요.';
+    if (err === 'language-unavailable' || err === 'voice-unavailable') return '기기에 이 언어 음성이 없어 읽지 못했어요.';
+    if (err === 'network') return '음성 데이터를 받지 못했어요. 네트워크를 확인해 주세요.';
+    return '소리가 나지 않아요. ' + BLOCKED;
+  }
+  /* 기기에 그 언어 음성이 없어 다른 언어 음성으로 대신 읽을 때 — 언어마다 한 번만 알린다 */
+  const noted = {};
+  function noteFallback(lang, voice, name) {
+    const vlang = (voice && voice.lang) || '';
+    const key = lang + '|' + vlang;
+    if (noted[key]) return;
+    noted[key] = true;
+    const want = name || CODE_KO[lang] || lang;
+    const got = CODE_KO[vlang] || CODE_KO[String(vlang).replace('_', '-')] || vlang || '기본';
+    toast(`기기에 ${want} 음성이 없어 ${got} 음성으로 대신 읽어요.`, 5200);
+  }
   function say(text, code, el, name) {
     const t = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
     if (!t) return false;
-    if (!supported) { toast(BLOCKED, 6500); return false; }
-    if (curEl && curEl === el) { stop(); return true; }   /* 듣던 버튼을 다시 누르면 정지 */
     const lang = code || 'en-GB';
-    /* 목록이 비어 있거나 이 언어 음성이 없어도 포기하지 않는다:
-       voice 없이 u.lang 만 지정해도 기기 기본 TTS 엔진이 읽어 주는 경우가 많다(안드로이드). */
+    /* 듣던 버튼을 다시 누르면 정지 */
+    if ((curEl && curEl === el) || AUDIO.isPlaying(el)) { stop(); return true; }
+    /* 앱에 만들어 둔 음성 파일이 있으면 그걸 먼저 — 기기 음성이 없는 언어(아일랜드어·웨일스어)도 소리가 난다 */
+    if (AUDIO.canPlay(lang, t)) { release(); return AUDIO.play(t, lang, el, () => speakNow(t, lang, el, name)); }
+    AUDIO.prefetch(lang);
+    return speakNow(t, lang, el, name);
+  }
+  /* 기기 TTS 로 읽는다 — 음성이 없는 언어는 가까운 음성으로, 그것도 안 되면 기본 엔진으로 한 번 더 시도 */
+  function speakNow(text, lang, el, name) {
+    if (!supported) { toast(BLOCKED, 6500); return false; }
+    const quote = speakable(text);
+    const cands = [];
     const p = pick(lang);
-    const v = p ? p.voice : null;
-    const busy = !!(curUtt || synth.speaking || synth.pending);
-    if (busy) release();   /* cancel() 직후 같은 tick의 speak()는 삼성 인터넷·크롬에서 무시되므로 이때만 잠깐 미룬다 */
-    const u = new SpeechSynthesisUtterance(speakable(t));
-    if (v) { u.voice = v; u.lang = v.lang || lang; } else { u.lang = lang; }
-    u.rate = Math.min(3, Math.max(0.3, Number(SET.rate) || 1));
-    u.pitch = 1;
-    curEl = el || null; curUtt = u;
-    if (el) el.classList.add('playing');
-    let started = false;
-    const done = () => { if (el) el.classList.remove('playing'); if (curUtt === u) { curUtt = null; curEl = null; } };
-    u.onstart = () => { started = true; };
-    u.onend = done;
-    u.onerror = ev => {
-      const err = ev && ev.error;
-      done();
-      if (err === 'interrupted' || err === 'canceled') return;   /* 우리가 끊은 것 */
-      toast(BLOCKED, 6500);
+    if (p) cands.push(p.voice);
+    cands.push(null);   /* 음성 객체 없이 u.lang 만 지정해도 기기 기본 엔진이 읽어 주는 경우가 있다 */
+    const stuck = !!(synth.speaking || synth.pending);
+    if (curUtt) release(); else if (stuck) { try { synth.cancel(); } catch (e) { } }
+    if (p && !p.exact) noteFallback(lang, p.voice, name);
+    let idx = -1, cur = null, started = false, failed = '';
+    const done = () => { if (el) el.classList.remove('playing'); if (curUtt === cur) { curUtt = null; curEl = null; } };
+    const nextTry = () => {
+      if (idx + 1 < cands.length) { setTimeout(attempt, 90); return true; }
+      return false;
     };
-    const fire = () => {
-      if (curUtt !== u) return;
-      try { synth.resume(); } catch (e) { }
-      try { synth.speak(u); } catch (e) { done(); toast(BLOCKED, 6500); return; }
-      /* 예외 없이 조용히 무시하는 기기(안드로이드 WebView) — 시작 신호가 없으면 한 번만 안내 */
-      setTimeout(() => {
-        if (started || curUtt !== u) return;
-        if (synth.speaking || synth.pending) return;
-        if (warned) return;
-        warned = true;
-        toast('소리가 시작되지 않았어요. ' + BLOCKED, 7000);
-      }, 1600);
-    };
-    /* 사용자 탭 제스처가 살아 있는 지금(클릭 핸들러 안) 바로 speak() — setTimeout 안에서 부르면 안드로이드가 무시한다 */
-    if (busy) setTimeout(fire, 40); else fire();
+    function attempt() {
+      idx++;
+      if (idx >= cands.length) { done(); toast(failed || ('소리가 나지 않아요. ' + BLOCKED), 7000); return; }
+      const voice = cands[idx];
+      const u = new SpeechSynthesisUtterance(quote);
+      if (voice) { u.voice = voice; u.lang = voice.lang || lang; } else { u.lang = lang; }
+      u.rate = Math.min(3, Math.max(0.3, Number(SET.rate) || 1));
+      u.pitch = 1;
+      cur = u; curUtt = u; curEl = el || null;
+      if (el) el.classList.add('playing');
+      started = false;
+      u.onstart = () => { started = true; };
+      u.onend = () => done();
+      u.onerror = ev => {
+        const err = ev && ev.error;
+        done();
+        if (err === 'interrupted' || err === 'canceled') return;   /* 우리가 끊은 것 */
+        failed = errMsg(err);
+        if (!nextTry()) toast(failed, 7000);
+      };
+      const fire = () => {
+        if (curUtt !== u) return;
+        try { synth.resume(); } catch (e) { }
+        try { synth.speak(u); } catch (e) { done(); if (!nextTry()) toast(BLOCKED, 6500); return; }
+        /* 시작 신호가 없으면(안드로이드 WebView·삼성 인터넷이 조용히 무시하는 경우) 다음 후보로 한 번 더 */
+        setTimeout(() => {
+          if (started || curUtt !== u) return;
+          if (synth.speaking || synth.pending) return;   /* 엔진이 말하는 중이면 그대로 둔다 */
+          if (nextTry()) return;
+          if (warned) return;
+          warned = true;
+          toast('소리가 시작되지 않았어요. ' + BLOCKED, 7000);
+        }, 1800);
+      };
+      /* 사용자 탭 제스처가 살아 있는 지금(클릭 핸들러 안) 바로 speak() — setTimeout 안에서 부르면 안드로이드가 무시한다 */
+      if (stuck && idx === 0) setTimeout(fire, 60); else fire();
+    }
+    attempt();
     return true;
   }
   return {
@@ -401,6 +531,7 @@ function spkSpan(key) {
 }
 function bindSpeak(get) {
   $$('[data-say]', app).forEach(el => {
+    try { const d0 = get(el.dataset.say); if (d0 && d0.c) AUDIO.prefetch(d0.c); } catch (e) { }
     const act = e => {
       e.preventDefault(); e.stopPropagation();
       const d = get(el.dataset.say);
@@ -444,6 +575,7 @@ function bindRate(onPick) {
 function fillVoiceLine(box, code, sample) {
   if (!box) return;
   const name = CODE_KO[code] || code;
+  AUDIO.prefetch(code);
   box.innerHTML = `<button type="button" class="btn plain sm" data-voice="1">🔊 ${esc(name)} 테스트</button>
     <button type="button" class="btn plain sm diagbtn" data-vdiag="1">🩺 소리 진단</button>
     <span class="vstat">음성 상태 확인 중…</span>`;
@@ -455,7 +587,13 @@ function fillVoiceLine(box, code, sample) {
     if (!box.isConnected || !stat.isConnected) return;
     if (!TTS.ready) { stat.textContent = '음성 목록을 불러오는 중…'; stat.className = 'vstat'; return; }
     const p = TTS.pick(code);
-    if (p) {
+    if (AUDIO.dir(code)) {
+      const n = AUDIO.count(code);
+      stat.textContent = AUDIO.ready(code)
+        ? `${name} 소리: 앱에 저장된 음성 ${n.toLocaleString()}개로 재생 (기기 음성 필요 없음)`
+        : `${name} 소리: 앱에 저장된 음성 파일로 재생 (목록 불러오는 중…)`;
+      stat.className = 'vstat ok';
+    } else if (p) {
       stat.textContent = `${name} 음성: ${p.voice.name} [${p.voice.lang}]`;
       stat.className = 'vstat ok';
     } else if (!TTS.count()) {
@@ -481,6 +619,8 @@ const VOICE_SAMPLE = {
   'nl-NL': 'Hallo. Dit is een stemtest.',
   'sco': 'Hallo. This is a voice test.',
   'ga-IE': 'Dia duit. Seo triail ghutha.',
+  'cy': 'Bore da. Dyma brawf llais.',
+  'gd': 'Halò. Seo deuchainn ghutha.',
   'da-DK': 'Hej. Dette er en stemmetest.',
   'nb-NO': 'Hei. Dette er en stemmetest.',
   'sv-SE': 'Hej. Det här är ett rösttest.',
@@ -537,6 +677,10 @@ function showVoiceDiag(code) {
   rows.push(`<div class="vrow"><span>기기 전체 목소리</span><b>${total}개</b></div>`);
   if (code) {
     const p = TTS.supported && TTS.ready ? TTS.pick(code) : null;
+    if (AUDIO.dir(code)) {
+      AUDIO.prefetch(code);
+      rows.push(`<div class="vrow"><span>앱에 저장된 음성(MP3)</span><b>${AUDIO.ready(code) ? AUDIO.count(code).toLocaleString() + '개 문장' : '목록 불러오는 중…'}</b></div>`);
+    }
     rows.push(`<div class="vrow"><span>${esc(CODE_KO[code] || code)} <em>${esc(code)}</em></span><b>${p ? esc(p.voice.name) + ' [' + esc(p.voice.lang) + ']' : '없음'}</b></div>`);
     if (p && !p.exact) rows.push(`<div class="vnote">정확히 같은 언어 목소리가 없어 가까운 목소리로 읽어요.</div>`);
     if (p && /enhanced|premium|natural|neural|siri|google/i.test(p.voice.name)) {
@@ -565,7 +709,7 @@ function showVoiceDiag(code) {
     ${rows.join('')}
     <div class="vsub">주요 언어에 잡히는 목소리</div>
     <div class="vgrid">${summary}</div>
-    <p class="vhint">로봇·효과음 성우(⚠ 표시)는 자동으로 피합니다. 목소리가 없으면 아이폰 <b>설정 › 손쉬운 사용 › 말하기 콘텐츠 › 음성</b>에서 해당 언어를 받아 주세요.</p>
+    <p class="vhint">로봇·효과음 성우(⚠ 표시)는 자동으로 피합니다. 목소리가 없으면 아이폰 <b>설정 › 손쉬운 사용 › 말하기 콘텐츠 › 음성</b>, 안드로이드는 <b>설정 › 일반 › 언어 및 입력 › 텍스트 음성 변환 › 엔진 설정</b>에서 해당 언어를 받아 주세요. 아일랜드어·웨일스어는 기기 음성 없이도 <b>앱에 저장된 음성</b>으로 읽습니다.</p>
     <div class="vfoot">
       <button type="button" class="btn" data-vsay="1">🔊 테스트 듣기</button>
       <button type="button" class="btn plain" data-vclose="1">닫기</button>
@@ -988,6 +1132,12 @@ function startQuiz(quiz) {
   TTS.stop();
   const sc = pickSayCode(quiz.items);
   if (sc) curSayCode = sc;
+  /* 이 문제들에 나오는 언어의 앱 저장 음성 목록을 미리 받아 둔다(첫 탭부터 소리가 나도록) */
+  (quiz.items || []).forEach(it => {
+    [it.say, it.sayPrompt, it.sayAnswer, it.sayExtra].forEach(d => { if (d && d.c) AUDIO.prefetch(d.c); });
+    if (it.front && it.front.say && it.front.say.c) AUDIO.prefetch(it.front.say.c);
+    if (it.back && it.back.say && it.back.say.c) AUDIO.prefetch(it.back.say.c);
+  });
   state.quiz = { title: quiz.title, mode: quiz.mode, items: quiz.items, idx: 0, answers: [], revealed: false, picked: -1, hintOpen: false };
   memoOnQuiz = true;
   renderQuiz();
@@ -1566,6 +1716,7 @@ function bindSayList(says) {
     if (!m) return;
     const d = says[Number(m[1])];
     if (!d) return;
+    if (d.c) AUDIO.prefetch(d.c);
     el.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); TTS.say(d.t, d.c, el, d.n); });
   });
 }
