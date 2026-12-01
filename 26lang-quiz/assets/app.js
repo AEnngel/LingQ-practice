@@ -13,7 +13,7 @@ const store = {
   del(k) { try { localStorage.removeItem('lq.' + k); } catch (e) { } }
 };
 
-const SET = Object.assign({ pron: true, tone: true, rate: 1, tileSound: true }, store.get('settings', {}));
+const SET = Object.assign({ pron: true, tone: true, rate: 1, tileSound: true, autoNext: true }, store.get('settings', {}));
 function saveSet() { store.set('settings', SET); }
 
 const MODE_NAME = { words: '단어', sent: '내 문장', gram: '문법 연습', verb: '동사 변화' };
@@ -1413,6 +1413,7 @@ function selfGrade(ok) {
 
 function nextQuestion() {
   const q = state.quiz;
+  if (q._auto) { clearTimeout(q._auto); q._auto = null; }
   TTS.stop();
   q.idx += 1; q.revealed = false; q.picked = -1; q.hintOpen = false;
   renderQuiz();
@@ -1603,6 +1604,7 @@ function renderOrder() {
           <div class="body"><b>${esc(it.answer)}</b>${it.pron ? `<span class="pron">${esc(it.pron)}</span>` : ''}</div>
           ${it.why ? `<div class="why">${it.why}</div>` : ''}
         </div>
+        ${o.ok && o.auto && SET.autoNext !== false ? `<div class="autonext">정답! 곧 다음 문제로 넘어가요 · <button type="button" class="lnk" data-pause="1">⏸ 여기서 멈추기</button></div>` : ''}
         <div class="qfoot"><button class="btn" data-next="1">다음 문제</button></div>
       ` : `
         <div class="qfoot">
@@ -1642,6 +1644,21 @@ function renderOrder() {
     q.answers.push(ok);
     if (ok) { if (it.key) wrongRemove(q.mode, it.key); }
     else wrongAdd(q.mode, payloadOf(it));
+    o.auto = !!(ok && SET.autoNext !== false);
+    renderOrder();
+    if (o.auto) {
+      clearTimeout(q._auto);
+      const myQ = q, myO = o;
+      q._auto = setTimeout(() => {
+        if (state.quiz !== myQ || myQ.ord !== myO || !myO.done || !myO.ok) return;
+        nextQuestion();
+      }, 1600);
+    }
+  };
+  const pz = $('[data-pause]', app);
+  if (pz) pz.onclick = () => {
+    clearTimeout(q._auto);
+    o.auto = false;
     renderOrder();
   };
   const rs = $('[data-reset]', app);
@@ -1649,7 +1666,12 @@ function renderOrder() {
   const nx = $('[data-next]', app);
   if (nx) nx.onclick = nextQuestion;
   const qt = $('[data-quit]', app);
-  if (qt) qt.onclick = () => { if (confirm('그만둘까요? 지금까지의 결과는 저장되지 않아요.')) { state.quiz = null; go(state.tab); } };
+  if (qt) qt.onclick = () => {
+    if (confirm('그만둘까요? 지금까지의 결과는 저장되지 않아요.')) {
+      if (q._auto) { clearTimeout(q._auto); q._auto = null; }
+      state.quiz = null; go(state.tab);
+    }
+  };
   bindSpeak(k => k === 'a' ? it.say : null);
   bindRate(() => { if (it.say && it.say.t) TTS.say(it.say.t, it.say.c, null, it.say.n); });
 }
@@ -2073,6 +2095,11 @@ async function renderGrammarSetup() {
         </div>
         <p class="subnote" id="gDiffNote">단어 수와 문장 구조(접속절·동사 개수·전치사구)로 나눴어요. 초급은 짧고 기본인 문장, 고급은 길거나 절이 둘 이상인 문장입니다.</p>
       </div>` : ''}
+      ${s.game === 'order' ? `<div class="switch" style="margin:2px 0 12px">
+        <span>정답이면 자동으로 다음 문제 (1.6초)</span>
+        <input type="checkbox" id="setAuto" ${SET.autoNext !== false ? 'checked' : ''}>
+      </div>
+      <p class="subnote" style="margin-top:-6px">정답을 맞히면 짧은 해설을 보여 주고 다음 문제로 넘어갑니다. 읽는 중에는 <b>⏸ 여기서 멈추기</b>로 멈출 수 있어요.</p>` : ''}
       <button class="btn" id="gStart2">${startLabel()}</button>
       <div id="gVoice" class="voiceline"></div>
       <p class="subnote">${s.game === 'order' ? '한국어 뜻을 보고 섞인 단어를 순서대로 눌러 문장을 만드세요.'
@@ -2091,6 +2118,8 @@ async function renderGrammarSetup() {
   $$('[data-view]', app).forEach(b => b.onclick = () => { s.view = b.dataset.view; renderGrammarSetup(); });
   $$('[data-game]', app).forEach(b => b.onclick = () => { s.game = b.dataset.game; renderGrammarSetup(); });
   if (!isVerb) {
+    const autoEl = $('#setAuto');
+    if (autoEl) autoEl.onchange = e => { SET.autoNext = e.target.checked; saveSet(); };
     $('#gLang2').onchange = e => { s.glang = Number(e.target.value); renderGrammarSetup(); };
     $$('#gN .chip').forEach(c => c.onclick = () => { s.gn = Number(c.dataset.n); $$('#gN .chip').forEach(x => x.classList.toggle('on', x === c)); });
     $$('#gDiff .chip').forEach(c => c.onclick = () => {
@@ -2372,6 +2401,7 @@ async function renderWordsSetup() {
       <div class="field">
         <label>차수 (보낸 묶음)</label>
         <select id="wBatch"><option value="-1">전체 차수 (${total.toLocaleString()})</option>${meta.batches.map(b => `<option value="${b.n}" ${s.batch === b.n ? 'selected' : ''}>${b.n}차 · ${b.items}개${b.src === 's' ? ' · IELTS/TOEFL 보완' : ''}</option>`).join('')}</select>
+        <p class="subnote">보낸 묶음은 <b>3차부터</b> 들어 있어요. 1·2차 기초 단어는 <b>자료실 1·2권</b>에 있고, 여기서는 아래 <b>1차·2차</b>로 나눠 학습해요.</p>
       </div>
       <div class="field">
         <label>주제 (선택)</label>
@@ -2386,11 +2416,12 @@ async function renderWordsSetup() {
         </div>
       </div>
       <div class="field ${s.mode === 'card' ? 'hidden' : ''}" id="wDirBox">
-        <label>방향</label>
+        <label>학습 차수 · 방향</label>
         <div class="chips" id="wDir">
-          <button class="chip ${s.dir === 'ko2nat' ? 'on' : ''}" data-v="ko2nat">뜻 → 원어</button>
-          <button class="chip ${s.dir === 'nat2ko' ? 'on' : ''}" data-v="nat2ko">원어 → 뜻</button>
+          <button class="chip ${s.dir === 'ko2nat' ? 'on' : ''}" data-v="ko2nat">1차 · 뜻 → 원어</button>
+          <button class="chip ${s.dir === 'nat2ko' ? 'on' : ''}" data-v="nat2ko">2차 · 원어 → 뜻</button>
         </div>
+        <p class="subnote">1차로 뜻을 보고 원어를 떠올린 뒤, 2차로 원어를 보고 뜻을 맞히면 같은 단어를 두 번 확인해요. 스페인어(유럽식)도 똑같이 나옵니다.</p>
       </div>
       <div class="field">
         <label>문제 수</label>
