@@ -101,13 +101,14 @@
   }
   function logoHTML(t, cls) {
     return '<span class="tlogo ' + (cls || '') + '">'
-      + '<span class="badge" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' + esc(t.abbr) + '</span>'
+      + '<span class="badge" aria-hidden="true" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' + esc(t.abbr) + '</span>'
       + '<img class="espn" src="' + logoUrl(t) + '" alt="' + esc(t.en) + ' 로고" loading="lazy" decoding="async"'
       + ' onerror="this.style.display=\'none\'">'
       + '</span>';
   }
 
   function cityLabel(t) { return t.st + ' ' + t.city; }
+  function citySub(t) { return t.cityEn + (t.stAb === 'DC' ? '' : ', ' + t.stAb); }
   function divLabel(t) {
     if (t.lg === 'WNBA' || !DIV[t.lg][t.div]) return CONF[t.conf].ko + ' 컨퍼런스';
     return CONF[t.conf].ko + ' · ' + DIV[t.lg][t.div][0];
@@ -210,7 +211,7 @@
       var div = (t.div !== '-' && DIV[lg][t.div]) ? DIV[lg][t.div][0] : '디비전 없음';
       return '<tr data-id="' + t.id + '">'
         + '<td>' + logoHTML(t, 'sm') + '<span class="tn">' + esc(t.ko) + '<em>' + esc(t.en) + '</em></span></td>'
-        + '<td><span class="tc-city' + (S.hide ? '' : ' shown') + '">' + esc(cityLabel(t)) + '</span><em>' + esc(t.cityEn) + ', ' + esc(t.stAb) + '</em></td>'
+        + '<td><span class="tc-city' + (S.hide ? '' : ' shown') + '">' + esc(cityLabel(t)) + '</span><em>' + esc(citySub(t)) + '</em></td>'
         + '<td>' + esc(CONF[t.conf].ko) + '<em>' + esc(div) + '</em></td>'
         + '</tr>';
     }).join('');
@@ -319,7 +320,7 @@
       type: 'city', tid: t.id, reveal: t.id, label: '도시 → 팀 이름',
       qhtml: '<b>' + esc(cityLabel(t)) + '</b> 연고 ' + esc(t.lg) + ' 팀은?',
       plain: cityLabel(t) + ' 연고 ' + t.lg + ' 팀은?',
-      sub: t.cityEn + ', ' + t.stAb + ' · ' + LG[t.lg].sub,
+      sub: citySub(t) + ' · ' + LG[t.lg].sub,
       opts: shuffle([{ t: t.ko, s: t.en, ok: true }].concat(d.map(function (x) {
         return { t: x.ko, s: x.en, ok: false };
       }))),
@@ -338,8 +339,8 @@
       qhtml: '<b>' + esc(t.ko) + '</b>의 연고 도시와 주는?',
       plain: t.ko + '의 연고 도시와 주는?',
       sub: t.en,
-      opts: shuffle([{ t: cityLabel(t), s: t.cityEn + ', ' + t.stAb, ok: true }].concat(d.map(function (x) {
-        return { t: cityLabel(x), s: x.cityEn + ', ' + x.stAb, ok: false };
+      opts: shuffle([{ t: cityLabel(t), s: citySub(t), ok: true }].concat(d.map(function (x) {
+        return { t: cityLabel(x), s: citySub(x), ok: false };
       }))),
       right: cityLabel(t), exp: explain(t)
     };
@@ -427,8 +428,8 @@
       qhtml: '이 로고의 팀은 어느 도시를 연고로 할까?',
       plain: '[로고] 이 로고의 팀 연고 도시는?',
       sub: t.lg + ' · ' + LG[t.lg].sub,
-      opts: shuffle([{ t: cityLabel(t), s: t.cityEn + ', ' + t.stAb, ok: true }].concat(d.map(function (x) {
-        return { t: cityLabel(x), s: x.cityEn + ', ' + x.stAb, ok: false };
+      opts: shuffle([{ t: cityLabel(t), s: citySub(t), ok: true }].concat(d.map(function (x) {
+        return { t: cityLabel(x), s: citySub(x), ok: false };
       }))),
       right: cityLabel(t), exp: explain(t)
     };
