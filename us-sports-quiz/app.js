@@ -35,7 +35,12 @@
     teamCity: '팀 이름을 보고 연고 도시와 주를 고릅니다. 같은 도시에 두 팀이 있는 경우(예: LA 레이커스)도 구분해 보세요.',
     division: 'NBA·NHL은 디비전(애틀랜틱·센트럴·퍼시픽 등)을, WNBA는 동부/서부 컨퍼런스를 묻습니다.',
     league: '팀이 NBA·WNBA·NHL 중 어느 리그인지 고릅니다. 보기에는 MLB(야구)도 한 개 섞여 나옵니다.',
-    mixed: '도시·팀·지구·리그 문제가 섞여 나옵니다. 실전 점검용.'
+    logo: '팀 로고만 보고 팀 이름이나 연고 도시를 맞힙니다. 공부 카드에서 로고를 먼저 익혀 보세요.',
+    mixed: '도시·팀·지구·리그·로고 문제가 섞여 나옵니다. 실전 점검용.'
+  };
+  var MODE_NAME = {
+    city: '도시 → 팀', teamCity: '팀 → 도시·주', division: '지구 맞추기',
+    league: '리그 맞추기', mixed: '종합 퀴즈', logo: '로고 퀴즈'
   };
 
   /* ---------------- 저장소 ---------------- */
@@ -82,6 +87,26 @@
   function teamsForQuiz() {
     return S.league === 'ALL' ? TEAMS.slice() : TEAMS.filter(function (t) { return t.lg === S.league; });
   }
+  /* ESPN 공식 로고 CDN — 로딩에 실패하면 아래 깔린 컬러+약어 배지가 그대로 보인다 */
+  var ESPN_SLUG = {
+    'nba-nyk': 'ny', 'nba-gsw': 'gs', 'nba-nop': 'no', 'nba-sas': 'sa', 'nba-uta': 'utah', 'nba-was': 'wsh',
+    'wnba-con': 'conn', 'wnba-nyl': 'ny', 'wnba-lva': 'lv', 'wnba-las': 'la', 'wnba-gsv': 'gs',
+    'wnba-tor': 'tor', 'wnba-pdx': 'por', 'wnba-was': 'wsh',
+    'nhl-tbl': 'tb', 'nhl-njd': 'nj', 'nhl-lak': 'la', 'nhl-sjs': 'sj', 'nhl-vgk': 'vgk',
+    'nhl-wsh': 'wsh', 'nhl-uta': 'utah'
+  };
+  function logoUrl(t) {
+    var slug = ESPN_SLUG[t.id] || t.abbr.toLowerCase();
+    return 'https://a.espncdn.com/i/teamlogos/' + t.lg.toLowerCase() + '/500/' + slug + '.png';
+  }
+  function logoHTML(t, cls) {
+    return '<span class="tlogo ' + (cls || '') + '">'
+      + '<span class="badge" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' + esc(t.abbr) + '</span>'
+      + '<img class="espn" src="' + logoUrl(t) + '" alt="' + esc(t.en) + ' 로고" loading="lazy" decoding="async"'
+      + ' onerror="this.style.display=\'none\'">'
+      + '</span>';
+  }
+
   function cityLabel(t) { return t.st + ' ' + t.city; }
   function divLabel(t) {
     if (t.lg === 'WNBA' || !DIV[t.lg][t.div]) return CONF[t.conf].ko + ' 컨퍼런스';
@@ -107,7 +132,8 @@
   function syncLeagueWrap() {
     var lw = document.getElementById('leagueWrap');
     if (!lw) return;
-    lw.hidden = (S.tab === 'wrong') || (S.tab === 'quiz' && S.q && !S.q.done);
+    /* 리그 바는 공부 화면에서만 — 퀴즈 화면에는 자기 종목 선택 칩이 있다 */
+    lw.hidden = (S.tab !== 'study');
   }
 
   function showTab(name) {
@@ -164,7 +190,7 @@
   function cardHTML(t) {
     var cls = 'tcard' + (S.mem[t.id] ? ' mem' : '') + (S.hide ? ' hide' : '');
     return '<article class="' + cls + '" data-id="' + t.id + '">'
-      + badge(t)
+      + logoHTML(t)
       + '<div class="tmain">'
       + '<div class="tname">' + esc(t.ko) + '</div>'
       + '<div class="ten">' + esc(t.en) + '</div>'
@@ -183,7 +209,7 @@
     var rows = ts.map(function (t) {
       var div = (t.div !== '-' && DIV[lg][t.div]) ? DIV[lg][t.div][0] : '디비전 없음';
       return '<tr data-id="' + t.id + '">'
-        + '<td>' + badge(t, 'sm') + '<span class="tn">' + esc(t.ko) + '<em>' + esc(t.en) + '</em></span></td>'
+        + '<td>' + logoHTML(t, 'sm') + '<span class="tn">' + esc(t.ko) + '<em>' + esc(t.en) + '</em></span></td>'
         + '<td><span class="tc-city' + (S.hide ? '' : ' shown') + '">' + esc(cityLabel(t)) + '</span><em>' + esc(t.cityEn) + ', ' + esc(t.stAb) + '</em></td>'
         + '<td>' + esc(CONF[t.conf].ko) + '<em>' + esc(div) + '</em></td>'
         + '</tr>';
@@ -290,7 +316,7 @@
     if (others.length < 3) return null;
     var d = sample(others, 3);
     return {
-      type: 'city', tid: t.id, label: '도시 → 팀 이름',
+      type: 'city', tid: t.id, reveal: t.id, label: '도시 → 팀 이름',
       qhtml: '<b>' + esc(cityLabel(t)) + '</b> 연고 ' + esc(t.lg) + ' 팀은?',
       plain: cityLabel(t) + ' 연고 ' + t.lg + ' 팀은?',
       sub: t.cityEn + ', ' + t.stAb + ' · ' + LG[t.lg].sub,
@@ -308,7 +334,7 @@
     if (others.length < 3) return null;
     var d = sample(others, 3);
     return {
-      type: 'teamCity', tid: t.id, label: '팀 → 도시·주',
+      type: 'teamCity', tid: t.id, reveal: t.id, label: '팀 → 도시·주',
       qhtml: '<b>' + esc(t.ko) + '</b>의 연고 도시와 주는?',
       plain: t.ko + '의 연고 도시와 주는?',
       sub: t.en,
@@ -326,7 +352,7 @@
     var d = sample(rest, 3);
     if (d.length < 3) return null;
     return {
-      type: 'division', tid: t.id, label: '지구(디비전) 맞추기',
+      type: 'division', tid: t.id, reveal: t.id, label: '지구(디비전) 맞추기',
       qhtml: '<b>' + esc(t.ko) + '</b>의 디비전은?',
       plain: t.ko + '의 디비전은?',
       sub: t.en + ' · ' + CONF[t.conf].ko + ' 컨퍼런스',
@@ -345,7 +371,7 @@
     var a = sample(same, 1)[0];
     var d = sample(other, 3);
     return {
-      type: 'conf', tid: t.id, label: '컨퍼런스 맞추기',
+      type: 'conf', tid: t.id, reveal: a.id, label: '컨퍼런스 맞추기',
       qhtml: '<b>' + esc(c.ko) + ' 컨퍼런스</b>에 속한 ' + esc(t.lg) + ' 팀은?',
       plain: c.ko + ' 컨퍼런스에 속한 ' + t.lg + ' 팀은?',
       sub: c.en + ' Conference',
@@ -365,11 +391,46 @@
       { t: 'MLB', s: '야구', ok: false }
     ];
     return {
-      type: 'league', tid: t.id, label: '리그 맞추기',
+      type: 'league', tid: t.id, reveal: t.id, label: '리그 맞추기',
       qhtml: '<b>' + esc(t.ko) + '</b>의 리그는?',
       plain: t.ko + '의 리그는?',
       sub: t.en,
       opts: shuffle(opts), right: t.lg, exp: explain(t)
+    };
+  }
+
+  /* 로고 문제 — 문제 화면에 로고를 크게 보여 주고 팀/도시를 맞힌다 */
+  function qLogo(t) {
+    var others = TEAMS.filter(function (x) { return x.lg === t.lg && x.id !== t.id; });
+    if (others.length < 3) return null;
+    var d = sample(others, 3);
+    return {
+      type: 'logo', tid: t.id, reveal: t.id, logoTeam: t.id, label: '로고 → 팀',
+      qhtml: '이 로고의 팀은?',
+      plain: '[로고] 이 로고의 팀은?',
+      sub: t.lg + ' · ' + LG[t.lg].sub,
+      opts: shuffle([{ t: t.ko, s: t.en, ok: true }].concat(d.map(function (x) {
+        return { t: x.ko, s: x.en, ok: false };
+      }))),
+      right: t.ko, exp: explain(t)
+    };
+  }
+
+  function qLogoCity(t) {
+    var others = TEAMS.filter(function (x) {
+      return x.lg === t.lg && x.id !== t.id && !(x.city === t.city && x.st === t.st);
+    });
+    if (others.length < 3) return null;
+    var d = sample(others, 3);
+    return {
+      type: 'logoCity', tid: t.id, reveal: t.id, logoTeam: t.id, label: '로고 → 연고 도시',
+      qhtml: '이 로고의 팀은 어느 도시를 연고로 할까?',
+      plain: '[로고] 이 로고의 팀 연고 도시는?',
+      sub: t.lg + ' · ' + LG[t.lg].sub,
+      opts: shuffle([{ t: cityLabel(t), s: t.cityEn + ', ' + t.stAb, ok: true }].concat(d.map(function (x) {
+        return { t: cityLabel(x), s: x.cityEn + ', ' + x.stAb, ok: false };
+      }))),
+      right: cityLabel(t), exp: explain(t)
     };
   }
 
@@ -379,7 +440,7 @@
     var d = sample(TEAMS.filter(function (x) { return x.lg === t.lg && x.st !== t.st; }), 3);
     if (d.length < 3) return null;
     return {
-      type: 'state', tid: t.id, label: '주 → 팀 이름',
+      type: 'state', tid: t.id, reveal: answer.id, label: '주 → 팀 이름',
       qhtml: '<b>' + esc(t.st) + '</b> 연고 ' + esc(t.lg) + ' 팀은?',
       plain: t.st + ' 연고 ' + t.lg + ' 팀은?',
       sub: t.stEn + ' · ' + t.lg,
@@ -397,6 +458,8 @@
       case 'division': return qDivision(t);
       case 'conf': return qConf(t);
       case 'league': return qLeague(t);
+      case 'logo': return qLogo(t);
+      case 'logoCity': return qLogoCity(t);
       case 'state': return qState(t);
     }
     return null;
@@ -407,7 +470,8 @@
     teamCity: ['teamCity'],
     division: ['division', 'division', 'conf'],
     league: ['league'],
-    mixed: ['city', 'teamCity', 'division', 'conf', 'league', 'state']
+    logo: ['logo', 'logo', 'logoCity'],
+    mixed: ['city', 'teamCity', 'division', 'conf', 'league', 'logo', 'logoCity', 'state']
   };
 
   function buildSet(pool, mode, n) {
@@ -438,9 +502,15 @@
   }
 
   function renderSetup() {
+    renderLeagueBar();
+    $$('#quizLeagueChips .chip').forEach(function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-lg') === S.league);
+    });
     $$('#modeChips .chip').forEach(function (b) {
       b.classList.toggle('is-on', b.getAttribute('data-mode') === S.quizMode);
     });
+    var mb = $('#modeBadge');
+    if (mb) mb.textContent = MODE_NAME[S.quizMode] || '';
     $$('#countChips .chip').forEach(function (b) {
       b.classList.toggle('is-on', +b.getAttribute('data-count') === S.quizCount);
     });
@@ -449,6 +519,12 @@
     var n = Math.min(S.quizCount, pool.length);
     $('#scopeBadge').textContent = name + ' ' + pool.length + '팀';
     $('#poolBadge').textContent = n + '문항';
+    var lh = $('#leagueHint');
+    if (lh) {
+      lh.textContent = S.league === 'ALL'
+        ? '전체 77팀(NBA 30 · WNBA 15 · NHL 32)에서 출제합니다.'
+        : LG[S.league].ko + ' ' + pool.length + '팀만 출제합니다.';
+    }
     $('#startHint').textContent = '지금 범위: ' + name + ' · ' + pool.length + '팀 · ' + n + '문항';
     var hint = MODE_HINT[S.quizMode] || '';
     if (S.quizMode === 'division' && S.league === 'WNBA') {
@@ -474,6 +550,14 @@
     var q = S.q.list[S.q.i];
     S.q.answered = false;
     $('#qType').textContent = q.label;
+    var ql = $('#qLogo');
+    if (q.logoTeam && BY_ID[q.logoTeam]) {
+      ql.hidden = false;
+      ql.innerHTML = logoHTML(BY_ID[q.logoTeam], 'xl');
+    } else {
+      ql.hidden = true;
+      ql.innerHTML = '';
+    }
     $('#qText').innerHTML = q.qhtml;
     var sub = $('#qSub');
     sub.textContent = q.sub || '';
@@ -509,7 +593,10 @@
     $('#qScore').textContent = S.q.right + ' 정답';
     var ex = $('#qExplain');
     ex.hidden = false;
-    ex.innerHTML = (ok ? '<b class="g">정답!</b> ' : '<b class="b">아쉬워요.</b> ') + esc(q.exp);
+    var rt = BY_ID[q.reveal] || BY_ID[q.tid];
+    ex.innerHTML = '<div class="exrow">' + (rt ? logoHTML(rt, 'sm') : '')
+      + '<div class="extext">' + (ok ? '<b class="g">정답!</b> ' : '<b class="b">아쉬워요.</b> ')
+      + esc(q.exp) + '</div></div>';
     var nb = $('#btnNext');
     nb.hidden = false;
     nb.textContent = (S.q.i === S.q.list.length - 1) ? '결과 보기' : '다음 문제';
@@ -609,16 +696,12 @@
     }
     box.innerHTML = list.map(function (it) {
       var d = new Date(it.last || Date.now());
-      return '<div class="wcard">' + badgeFor(it.t)
+      return '<div class="wcard">' + logoHTML(it.t, 'sm')
         + '<div class="wmain"><div class="wname">' + esc(it.t.ko) + '</div>'
         + '<div class="wmeta">' + esc(cityLabel(it.t)) + ' · ' + esc(divLabel(it.t)) + ' · ' + it.t.lg
         + ' · 마지막 ' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + '</div></div>'
         + '<span class="wcnt">' + it.n + '회</span></div>';
     }).join('');
-  }
-
-  function badgeFor(t) {
-    return '<span class="badge sm" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' + esc(t.abbr) + '</span>';
   }
 
   /* ---------------- 이벤트 묶기 ---------------- */
@@ -687,6 +770,16 @@
       if (mem) { toggleMem(mem.getAttribute('data-mem')); return; }
       var cell = e.target.closest('.tmeta, .tc-city');
       if (cell) cell.classList.toggle('shown');
+    });
+
+    $('#quizLeagueChips').addEventListener('click', function (e) {
+      var b = e.target.closest('.chip');
+      if (!b) return;
+      S.league = b.getAttribute('data-lg');
+      save('league', S.league);
+      renderLeagueBar();
+      renderStudy();
+      renderSetup();
     });
 
     $('#modeChips').addEventListener('click', function (e) {
