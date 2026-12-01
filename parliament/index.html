@@ -171,6 +171,8 @@
       return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];
     });
   }
+  /* 프랑스어 표기: 콜론·세미콜론 앞 공백이 줄 끝에 떨어지지 않도록 묶는다 */
+  function tx(s){ return esc(s).replace(/ ([;:!?»])/g, "\u00A0$1"); }
 
   /* ---------- 음성 ---------- */
   function pickVoice(){
@@ -213,8 +215,8 @@
     c.innerHTML =
       '<div class="sen-head"><span class="num">'+(s.no||"")+'</span>'
       + '<button class="say" type="button" aria-label="이 문장 듣기" title="듣기">🔊</button></div>'
-      + '<p class="fr" lang="fr">'+esc(s.fr)+'</p>'
-      + '<p class="pron"><span class="lbl">발음</span><span class="t">'+esc(s.pron)+'</span></p>'
+      + '<p class="fr" lang="fr">'+tx(s.fr)+'</p>'
+      + '<p class="pron"><span class="lbl">발음</span><span class="t">'+tx(s.pron)+'</span></p>'
       + '<p class="ko"><span class="lbl">해석</span><span class="t">'+esc(s.ko)+'</span></p>';
     c.querySelector(".say").addEventListener("click", function(ev){
       ev.stopPropagation();
@@ -364,6 +366,10 @@
   if ("speechSynthesis" in window){
     pickVoice();
     speechSynthesis.onvoiceschanged = pickVoice;
+    setTimeout(function(){
+      var vs = speechSynthesis.getVoices() || [];
+      if (vs.length && !VOICE) setStatus("이 기기에 프랑스어 음성이 없어 다른 언어 음성으로 읽힐 수 있어요. 기기 설정에서 음성 데이터를 확인해 주세요.");
+    }, 1200);
   }
   fetch("data.json", {cache:"no-cache"})
     .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
