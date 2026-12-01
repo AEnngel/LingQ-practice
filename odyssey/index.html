@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>오디세이 30편 — 영어 원문 + 한국어 대역</title>
+<style>
+  :root{
+    --bg:#f7f6f2; --card:#ffffff; --ink:#1c1917; --muted:#78716c;
+    --line:#e7e5e0; --brand:#7c2d12; --brand-soft:#fdf3ee; --gold:#b45309;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:80px;
+  }
+  a{color:inherit}
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);
+    border-bottom:1px solid var(--line);backdrop-filter:blur(8px);
+  }
+  .hin{max-width:900px;margin:0 auto;padding:9px 14px 8px}
+  .trow{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  h1{font-size:1.02rem;font-weight:800;color:var(--brand);letter-spacing:-.01em}
+  .sub{font-size:.72rem;color:var(--muted)}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;
+    padding:5px 10px;font-size:.8rem;font-weight:700;color:var(--muted);cursor:pointer;white-space:nowrap;
+  }
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip.done{border-color:#bbf7d0;background:#f0fdf4;color:#15803d}
+  .chip.on.done{background:var(--brand);color:#fff}
+  main{max-width:900px;margin:14px auto;padding:0 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+  .eptop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+  .epno{font-size:1.5rem;font-weight:900;color:var(--brand);line-height:1.1}
+  .epmeta{font-size:.78rem;color:var(--muted);margin-top:2px}
+  .chapter{font-size:.78rem;font-weight:700;color:var(--gold);margin-top:4px}
+  .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .btn{
+    border:1px solid var(--line);background:var(--card);border-radius:9px;padding:6px 10px;
+    font-size:.8rem;font-weight:700;color:var(--ink);cursor:pointer;display:inline-flex;gap:5px;align-items:center;
+  }
+  .btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+  .btn.soft{background:var(--brand-soft);border-color:#f3d9cd;color:var(--brand)}
+  .btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  select.btn{padding:6px 8px}
+  .frame{margin-top:10px}
+  .frame iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+  .sents{list-style:none}
+  .sents li{
+    display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:start;
+    padding:9px 0;border-bottom:1px dashed var(--line);cursor:pointer;
+  }
+  .sents li:last-child{border-bottom:0}
+  .num{font-size:.7rem;color:#a8a29e;padding-top:4px;text-align:right;font-variant-numeric:tabular-nums}
+  .en{font-size:.98rem;line-height:1.55}
+  .sents li.cur .en{background:#fffbeb;box-shadow:0 0 0 4px #fffbeb}
+  .ko{font-size:.86rem;color:#57534e;margin-top:3px}
+  .play{
+    border:0;background:transparent;font-size:1rem;line-height:1;cursor:pointer;opacity:.55;padding:3px;
+  }
+  .play:active{opacity:1}
+  .hidden{display:none!important}
+  .navbtns{display:flex;gap:8px;margin-top:6px}
+  .navbtns .btn{flex:1;justify-content:center;padding:10px}
+  .note{font-size:.74rem;color:var(--muted);margin-top:8px}
+  .note a{color:var(--brand)}
+  .toast{
+    position:fixed;left:50%;transform:translateX(-50%);bottom:22px;background:#1c1917;color:#fff;
+    font-size:.8rem;padding:8px 14px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s;
+    z-index:80;max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:.94}
+  footer{max-width:900px;margin:10px auto 0;padding:0 14px 20px;font-size:.72rem;color:var(--muted);line-height:1.7}
+  footer a{color:var(--brand)}
+</style>
+</head>
+<body>
+<header>
+  <div class="hin">
+    <div class="trow">
+      <h1>🏛️ 오디세이 30편</h1>
+      <span class="sub">영어 원문 + 한국어 대역 · 박정현 낭독</span>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="epcard">
+    <div class="eptop">
+      <div>
+        <div class="epno" id="epno">The Odyssey 01</div>
+        <div class="epmeta" id="epmeta"></div>
+        <div class="chapter" id="chapter"></div>
+      </div>
+      <div class="epmeta" id="progress" style="text-align:right"></div>
+    </div>
+    <div class="tools">
+      <button class="btn pri" id="ytbtn">▶ 원음 듣기</button>
+      <button class="btn soft" id="kobtn">한국어 보기</button>
+      <select class="btn" id="rate" title="읽기 속도">
+        <option value="0.75">0.75x</option>
+        <option value="0.9">0.9x</option>
+        <option value="1" selected>1x</option>
+        <option value="1.2">1.2x</option>
+      </select>
+      <button class="btn" id="allbtn">전체 이어듣기</button>
+      <button class="btn" id="donebtn">학습 완료</button>
+    </div>
+    <div class="frame hidden" id="frame"></div>
+    <div class="note">문단을 누르면 그 문장을 읽어 줍니다. 원음은 유튜브 영상으로 열립니다.</div>
+  </section>
+
+  <section class="card">
+    <ol class="sents" id="sents"></ol>
+  </section>
+
+  <div class="navbtns">
+    <button class="btn" id="prev">← 이전 편</button>
+    <button class="btn" id="next">다음 편 →</button>
+  </div>
+</main>
+
+<footer>
+  영어 원문·낭독: <a href="https://www.youtube.com/playlist?list=PLXmgbATZVBsn0hPpSlPyY7aRg4vzPABmw" target="_blank" rel="noopener">빅정현 · 들려드리리나 "The Odyssey"</a> 재생목록.<br>
+  대본: 제작자가 공개한 편별 대본(Notion)을 바탕으로 했고, 바탕 글은 Homer, <i>The Odyssey</i>, Samuel Butler 역(1900, 퍼블릭 도메인)입니다.<br>
+  한국어 대역은 학습용으로 옮긴 것이며, 원음의 권리는 원저작자에게 있습니다.
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  const LS="odyssey_v1";
+  const $=id=>document.getElementById(id);
+  let idx=null, cur=1, data=null, doneSet=new Set(), rate=1, showKo=true, queue=null;
+  let st=JSON.parse(localStorage.getItem(LS)||"{}");
+  doneSet=new Set(st.done||[]);
+  rate=st.rate||1; showKo=(st.showKo!==false); cur=st.cur||1;
+
+  function save(){ st={cur:cur,done:[...doneSet],rate:rate,showKo:showKo}; localStorage.setItem(LS,JSON.stringify(st)); }
+  let tmr=null;
+  function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(tmr); tmr=setTimeout(()=>t.classList.remove("show"),1800); }
+
+  function chName(no){
+    const c=idx.chapters.find(c=>c.no===no); return c? c.ko : "";
+  }
+
+  function renderChips(){
+    const box=$("chips"); box.innerHTML="";
+    idx.episodes.forEach(e=>{
+      const b=document.createElement("button");
+      b.className="chip"+(e.no===cur?" on":"")+(doneSet.has(e.no)?" done":"");
+      b.textContent=String(e.no).padStart(2,"0");
+      b.title=(e.books?("Books "+e.books+" · "):"")+chName(e.chapter);
+      b.onclick=()=>{ load(e.no); };
+      box.appendChild(b);
+    });
+    const on=box.querySelector(".chip.on");
+    if(on) on.scrollIntoView({block:"nearest",inline:"center"});
+  }
+
+  function speak(text,btn){
+    if(!("speechSynthesis" in window)){ toast("이 기기에서는 음성 읽기를 쓸 수 없습니다."); return; }
+    window.speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text);
+    u.lang="en-GB"; u.rate=rate; u.pitch=1;
+    const v=window.speechSynthesis.getVoices().find(v=>/en-GB/.test(v.lang))||window.speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));
+    if(v) u.voice=v;
+    if(btn) u.onstart=()=>btn.style.opacity="1", u.onend=()=>btn.style.opacity="";
+    window.speechSynthesis.speak(u);
+  }
+
+  function render(){
+    $("epno").textContent=data.title;
+    const e=idx.episodes.find(x=>x.no===data.no)||{};
+    const mins=data.dur? Math.floor(data.dur/60)+":"+String(data.dur%60).padStart(2,"0") : null;
+    $("epmeta").textContent=[data.books?("Books "+data.books):"", mins?("낭독 "+mins):""].filter(Boolean).join(" · ");
+    $("chapter").textContent=chName(data.chapter);
+    const list=$("sents"); list.innerHTML="";
+    data.sents.forEach((s,i)=>{
+      const li=document.createElement("li");
+      const n=document.createElement("div"); n.className="num"; n.textContent=(i+1);
+      const body=document.createElement("div");
+      const en=document.createElement("div"); en.className="en"; en.textContent=s.en;
+      const ko=document.createElement("div"); ko.className="ko"+(showKo?"":" hidden"); ko.textContent=s.ko;
+      body.appendChild(en); body.appendChild(ko);
+      const pb=document.createElement("button"); pb.className="play"; pb.textContent="🔊";
+      pb.setAttribute("aria-label","듣기");
+      pb.onclick=(ev)=>{ ev.stopPropagation(); speak(s.en,pb); };
+      li.appendChild(n); li.appendChild(body); li.appendChild(pb);
+      li.onclick=()=>{ list.querySelectorAll("li.cur").forEach(x=>x.classList.remove("cur")); li.classList.add("cur"); speak(s.en,pb); };
+      li.dataset.en=s.en;
+      list.appendChild(li);
+    });
+    $("kobtn").classList.toggle("on",showKo);
+    $("kobtn").textContent=showKo?"한국어 숨기기":"한국어 보기";
+    $("rate").value=String(rate);
+    $("donebtn").classList.toggle("pri",doneSet.has(data.no));
+    $("donebtn").textContent=doneSet.has(data.no)?"✓ 학습 완료":"학습 완료";
+    $("progress").textContent=data.sents.length+"문장";
+    $("prev").disabled=(cur<=1); $("next").disabled=(cur>=idx.episodes.length);
+    $("prev").style.opacity=cur<=1?.4:1; $("next").style.opacity=cur>=idx.episodes.length?.4:1;
+    $("frame").classList.add("hidden"); $("frame").innerHTML="";
+    queue=null; $("allbtn").textContent="전체 이어듣기";
+  }
+
+  async function load(n){
+    cur=n; save();
+    if(!idx) return;
+    try{
+      const r=await fetch("data/ep"+String(n).padStart(2,"0")+".json");
+      if(!r.ok) throw new Error(r.status);
+      data=await r.json();
+      render(); renderChips();
+      window.scrollTo({top:0,behavior:"smooth"});
+    }catch(err){
+      toast("자료를 불러오지 못했습니다 ("+err.message+")");
+    }
+  }
+
+  $("kobtn").onclick=()=>{ showKo=!showKo; save();
+    document.querySelectorAll("#sents .ko").forEach(el=>el.classList.toggle("hidden",!showKo));
+    $("kobtn").classList.toggle("on",showKo);
+    $("kobtn").textContent=showKo?"한국어 숨기기":"한국어 보기";
+  };
+  $("rate").onchange=(e)=>{ rate=parseFloat(e.target.value)||1; save(); };
+  $("donebtn").onclick=()=>{
+    if(doneSet.has(data.no)) doneSet.delete(data.no); else { doneSet.add(data.no); toast("이 편을 학습 완료로 표시했습니다."); }
+    save(); $("donebtn").classList.toggle("pri",doneSet.has(data.no));
+    $("donebtn").textContent=doneSet.has(data.no)?"✓ 학습 완료":"학습 완료"; renderChips();
+  };
+  $("ytbtn").onclick=()=>{
+    const f=$("frame");
+    if(!f.classList.contains("hidden")){ f.classList.add("hidden"); f.innerHTML=""; return; }
+    const e=idx.episodes.find(x=>x.no===data.no);
+    if(!e||!e.ytid){ toast("이 편의 영상 주소가 없습니다."); return; }
+    f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+e.ytid+'?rel=0" title="YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+    f.classList.remove("hidden");
+  };
+  $("allbtn").onclick=()=>{
+    if(queue){ clearTimeout(queue.timer); queue=null; window.speechSynthesis.cancel(); $("allbtn").textContent="전체 이어듣기"; return; }
+    const items=[...document.querySelectorAll("#sents li")];
+    if(!items.length) return;
+    $("allbtn").textContent="■ 멈춤";
+    let i=0;
+    const next=()=>{
+      if(i>=items.length){ $("allbtn").textContent="전체 이어듣기"; queue=null; return; }
+      const li=items[i++];
+      document.querySelectorAll("#sents li.cur").forEach(x=>x.classList.remove("cur"));
+      li.classList.add("cur");
+      li.scrollIntoView({block:"center",behavior:"smooth"});
+      const u=new SpeechSynthesisUtterance(li.dataset.en);
+      u.lang="en-GB"; u.rate=rate;
+      const v=window.speechSynthesis.getVoices().find(v=>/en-GB/.test(v.lang))||window.speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));
+      if(v) u.voice=v;
+      u.onend=()=>{ if(queue) queue.timer=setTimeout(next,350); };
+      window.speechSynthesis.speak(u);
+      queue={timer:null};
+    };
+    next();
+  };
+  $("prev").onclick=()=>{ if(cur>1) load(cur-1); };
+  $("next").onclick=()=>{ if(idx&&cur<idx.episodes.length) load(cur+1); };
+  document.addEventListener("keydown",e=>{
+    if(e.target.tagName==="SELECT") return;
+    if(e.key==="ArrowLeft"&&cur>1) load(cur-1);
+    if(e.key==="ArrowRight"&&idx&&cur<idx.episodes.length) load(cur+1);
+  });
+  if("speechSynthesis" in window) window.speechSynthesis.onvoiceschanged=()=>{};
+
+  (async function(){
+    try{
+      const r=await fetch("data/index.json"); idx=await r.json();
+    }catch(err){
+      $("epno").textContent="자료를 불러오지 못했습니다";
+      $("epmeta").textContent=String(err.message);
+      return;
+    }
+    if(!idx.episodes.some(e=>e.no===cur)) cur=1;
+    renderChips(); await load(cur);
+  })();
+})();
+</script>
+</body>
+</html>
