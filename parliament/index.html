@@ -141,6 +141,20 @@
   <a href="../odyssey/"><span class="gi">📜</span><span class="gt">오디세이</span></a>
   <a href="../parliament/" aria-current="page"><span class="gi">🏛️</span><span class="gt">의회</span></a>
 </nav>
+<script>
+(function(){
+  var n=document.querySelector('.gnav'); if(!n) return;
+  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
+  function center(){
+    var c=n.querySelector('[aria-current="page"]');
+    if(c && n.scrollWidth>n.clientWidth){ n.scrollLeft=Math.max(0, c.offsetLeft-(n.clientWidth-c.offsetWidth)/2); }
+  }
+  set(); center();
+  window.addEventListener('resize', function(){ set(); center(); });
+  window.addEventListener('orientationchange', function(){ set(); center(); });
+  if (window.visualViewport) { window.visualViewport.addEventListener('resize', set); }
+})();
+</script>
 
 <header class="hero">
   <div class="hero-in">
