@@ -164,7 +164,7 @@
       b.classList.toggle('is-on', lg === S.league);
       var sp = b.querySelector('span');
       if (!sp) return;
-      sp.textContent = lg === 'ALL' ? 'NBA+WNBA+NHL' : LG[lg].sub + ' · ' + counts[lg];
+      sp.textContent = lg === 'ALL' ? '3개 리그' : LG[lg].sub + ' · ' + counts[lg];
     });
   }
 

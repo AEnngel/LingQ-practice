@@ -135,7 +135,7 @@ html[data-theme="light"] .tab.is-on { color: #fff; }
   transition: border-color .15s, background .15s, transform .12s;
 }
 .lchip b { font-size: 13px; font-weight: 800; letter-spacing: -.01em; }
-.lchip span { font-size: 10px; color: var(--muted); font-weight: 600; }
+.lchip span { font-size: 10px; color: var(--muted); font-weight: 600; white-space: nowrap; }
 .lchip:active { transform: scale(.97); }
 .lchip.is-on { border-color: var(--accent); background: rgba(255, 154, 77, .13); }
 .lchip.is-on b { color: var(--accent); }
