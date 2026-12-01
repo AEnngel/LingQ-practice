@@ -319,11 +319,18 @@
     cur.node.classList.add("playing");
     cur.node.scrollIntoView({block:"center", behavior:"smooth"});
     setStatus("재생 중 · " + (qi+1) + " / " + queue.length);
-    speak(cur.text, function(){
+    var done = false, guard = null;
+    function next(){
+      if (done) return;
+      done = true;
+      if (guard) clearTimeout(guard);
       if (!playing) return;
       qi++;
       setTimeout(step, 320);
-    });
+    }
+    // 음성 엔진이 끝 신호를 주지 않는 경우에도 다음 문장으로 넘어가도록 안전장치
+    guard = setTimeout(next, Math.max(5000, Math.round(cur.text.length * 95 / rate) + 3000));
+    speak(cur.text, next);
   }
 
   function bind(item){
