@@ -215,7 +215,7 @@
      --------------------------------------------------------------- */
   var synth = (typeof window !== "undefined" && window.speechSynthesis) || null;
   var ttsOK = !!synth && typeof window.SpeechSynthesisUtterance === "function";
-  var voices = [], voicesReady = false, pollTimer = null;
+  var voices = [], voicesReady = false, pollTimer = null, polled = false;
   var VOICE = null, VOICE_PREF = "", lastError = "";
   var speakToken = 0;
 
@@ -287,6 +287,7 @@
         refreshVoices();
         if (voicesReady || ++n >= 12){
           if (pollTimer){ clearInterval(pollTimer); pollTimer = null; }
+          if (!voicesReady){ polled = true; refreshVoiceInfo(); }
         }
       }, 350);
       setTimeout(refreshVoices, 1200);
@@ -320,8 +321,13 @@
       return;
     }
     if (!voices.length){
-      b.className = "voiceinfo";
-      b.innerHTML = '🔉 음성 목록 확인 중… <span class="tap">🩺 진단</span>';
+      if (polled){
+        b.className = "voiceinfo warn";
+        b.innerHTML = '⚠️ 기기 목소리 목록이 비어 있어 기본 음성으로 읽어요 <span class="tap">🩺 진단</span>';
+      } else {
+        b.className = "voiceinfo";
+        b.innerHTML = '🔉 음성 목록 확인 중… <span class="tap">🩺 진단</span>';
+      }
       return;
     }
     var v = VOICE || pickVoice();
@@ -444,7 +450,7 @@
     var chosen = findPrefVoice() || pickVoice();
     var h = "";
     h += '<p class="row">음성 읽기 <b>' + (ttsOK ? "지원" : "지원 안 함") + '</b> · 기기 목소리 <b>'
-      + (voices.length ? voices.length + "개" : "목록 아직 없음") + '</b> · 프랑스어 <b>' + list.length + '개</b></p>';
+      + (voices.length ? voices.length + "개" : (polled ? "없음" : "확인 중")) + '</b> · 프랑스어 <b>' + list.length + '개</b></p>';
     h += '<p class="row">지금 쓰는 목소리: <b>' + esc(voiceLabel(chosen)) + '</b> '
       + (VOICE_PREF ? '<span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '<span style="color:#64748b">(자동)</span>') + '</p>';
     if (lastError) h += '<p class="row">최근 오류: <b style="color:#b91c1c">' + esc(lastError) + '</b></p>';
