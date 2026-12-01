@@ -106,7 +106,7 @@
       + '<img class="tlobg" src="' + WHITE_TILE + '" alt="" aria-hidden="true" decoding="async">'
       + '<span class="badge" aria-hidden="true" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' + esc(t.abbr) + '</span>'
       + '<img class="espn" src="' + logoUrl(t) + '" alt="' + esc(t.en) + ' 로고" loading="lazy" decoding="async"'
-      + ' onerror="this.style.display=\'none\'">'
+      + ' onerror="this.style.display=\'none\';var w=this.parentNode.querySelector(\'.tlobg\');if(w)w.style.display=\'none\'">'
       + '</span>';
   }
 

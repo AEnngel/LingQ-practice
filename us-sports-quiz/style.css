@@ -241,9 +241,9 @@ html[data-theme="light"] .confhead { background: linear-gradient(90deg, rgba(15,
 }
 .tlogo .tlobg {
   position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; display: block; z-index: 0; pointer-events: none;
+  object-fit: cover; display: block; z-index: 1; pointer-events: none;
 }
-.tlogo .badge { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; box-shadow: none; z-index: 1; }
+.tlogo .badge { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; box-shadow: none; z-index: 0; }
 .tlogo .espn {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: contain; padding: 4px; z-index: 2;
