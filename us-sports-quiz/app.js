@@ -104,11 +104,19 @@
   }
 
   /* ---------------- 화면 전환 ---------------- */
+  function syncLeagueWrap() {
+    var lw = document.getElementById('leagueWrap');
+    if (!lw) return;
+    lw.hidden = (S.tab === 'wrong') || (S.tab === 'quiz' && S.q && !S.q.done);
+  }
+
   function showTab(name) {
+    S.tab = name;
     ['study', 'quiz', 'wrong'].forEach(function (k) {
       var el = document.getElementById('screen-' + k);
       if (el) el.hidden = (k !== name);
     });
+    syncLeagueWrap();
     $$('.tab').forEach(function (b) {
       b.classList.toggle('is-on', b.getAttribute('data-tab') === name);
     });
@@ -454,6 +462,7 @@
   function startRound(list, label) {
     if (!list.length) return;
     S.q = { list: list, i: 0, right: 0, wrong: [], answered: false, done: false, label: label || '' };
+    syncLeagueWrap();
     $('#quizSetup').hidden = true;
     $('#quizResult').hidden = true;
     $('#quizPlay').hidden = false;
@@ -524,6 +533,7 @@
 
   function finish() {
     S.q.done = true;
+    syncLeagueWrap();
     $('#quizPlay').hidden = true;
     $('#quizResult').hidden = false;
     var total = S.q.list.length;
@@ -624,7 +634,7 @@
       save('league', S.league);
       renderLeagueBar();
       renderStudy();
-      if (S.tab === 'quiz') renderSetup();
+      renderSetup();
       if (S.q && !S.q.done) { /* 진행 중인 판은 그대로 둔다 */ }
     });
 
@@ -713,6 +723,7 @@
 
     $('#btnQuit').addEventListener('click', function () {
       S.q = null;
+      syncLeagueWrap();
       $('#quizPlay').hidden = true;
       $('#quizSetup').hidden = false;
       renderSetup();
@@ -732,6 +743,7 @@
 
     $('#btnNewSetup').addEventListener('click', function () {
       S.q = null;
+      syncLeagueWrap();
       $('#quizResult').hidden = true;
       $('#quizSetup').hidden = false;
       renderSetup();
