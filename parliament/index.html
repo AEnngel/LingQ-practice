@@ -213,7 +213,7 @@
     c.innerHTML =
       '<div class="sen-head"><span class="num">'+(s.no||"")+'</span>'
       + '<button class="say" type="button" aria-label="이 문장 듣기" title="듣기">🔊</button></div>'
-      + '<p class="fr">'+esc(s.fr)+'</p>'
+      + '<p class="fr" lang="fr">'+esc(s.fr)+'</p>'
       + '<p class="pron"><span class="lbl">발음</span><span class="t">'+esc(s.pron)+'</span></p>'
       + '<p class="ko"><span class="lbl">해석</span><span class="t">'+esc(s.ko)+'</span></p>';
     c.querySelector(".say").addEventListener("click", function(ev){
