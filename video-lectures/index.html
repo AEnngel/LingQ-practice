@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영상·강의 학습 — CS229 · X 여성인권 · 한미 정상회담</title>
+<meta name="description" content="영상·강의를 핵심 정리, 영국식 RP 발음 표현, 확인 퀴즈, 문장별 스크립트로 복습하는 학습 화면입니다.">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#fff; --ink:#0f172a; --ink2:#475569; --ink3:#64748b;
+    --line:#e2e8f0; --brand:#1b2a4a; --accent:#2563eb; --accent2:#eff6ff;
+    --green:#15803d; --green2:#f0fdf4; --red:#b91c1c; --red2:#fef2f2; --amber:#b45309;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:36px;font-size:15px}
+  a{color:inherit}
+  .wrap{max-width:920px;margin:0 auto;padding:10px 12px 0}
+  header.top{position:sticky;top:var(--gnav-h,68px);z-index:60;background:#fff;border-bottom:1px solid var(--line);
+    padding:8px 12px 7px}
+  .top-in{max-width:920px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  h1{font-size:1.02rem;font-weight:800;color:var(--brand);letter-spacing:-.02em}
+  h1 .ver{font-size:.68rem;font-weight:800;color:#fff;background:var(--accent);border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+  .top .sub{font-size:.72rem;color:var(--ink3);font-weight:700}
+  .courses{display:flex;gap:6px;overflow-x:auto;margin:10px 0 6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .courses::-webkit-scrollbar{display:none}
+  .course{flex:0 0 auto;display:flex;gap:6px;align-items:center;text-align:left;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:6px 11px;cursor:pointer;font:inherit;color:inherit;white-space:nowrap}
+  .course .ico{font-size:.95rem;line-height:1;flex:none}
+  .course b{display:block;font-size:.82rem;letter-spacing:-.01em}
+  .course > span:last-child > span{display:none}
+  .course.on{border-color:var(--accent);background:var(--accent2);box-shadow:0 1px 0 var(--accent) inset}
+  .tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;
+    font-size:.82rem;font-weight:700;color:var(--ink2);cursor:pointer}
+  .tab.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+  .card h2{font-size:1rem;letter-spacing:-.02em;margin-bottom:6px}
+  .card h3{font-size:.9rem;margin:10px 0 5px;color:var(--brand)}
+  .desc{font-size:.82rem;color:var(--ink2);margin-bottom:6px}
+  .meta{font-size:.74rem;color:var(--ink3);font-weight:600}
+  .chip{display:inline-block;font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--accent2);color:var(--accent)}
+  .chip.warn{background:#fff7ed;color:var(--amber)}
+  .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 11px;font:inherit;font-size:.82rem;
+    font-weight:700;color:var(--ink);cursor:pointer}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff!important}
+  .btn.ok{background:var(--green2);border-color:#86efac;color:var(--green)!important;font-weight:800}
+  .btn.no{background:var(--red2);border-color:#fca5a5;color:var(--red)!important}
+  .btn.sm{padding:5px 9px;font-size:.75rem}
+  .btn.on{background:var(--accent2);border-color:#bfdbfe;color:#1d4ed8}
+  .btn:disabled{opacity:.55}
+  .map{display:grid;gap:6px}
+  .mapline{display:grid;grid-template-columns:74px 1fr;gap:8px;font-size:.82rem;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .mapline:last-child{border-bottom:0}
+  .mapline b{color:var(--brand)}
+  .mapline span{display:block;color:var(--ink2);font-size:.76rem}
+  details.part{border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:#fff;overflow:hidden}
+  details.part>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+  details.part>summary::-webkit-details-marker{display:none}
+  details.part>summary b{font-size:.9rem}
+  details.part>summary .t{font-size:.72rem;color:var(--ink3);font-weight:700}
+  details.part[open]>summary{border-bottom:1px solid var(--line);background:#fbfcff}
+  .pbody{padding:10px 12px 12px}
+  .pbody p{font-size:.84rem;color:var(--ink2);margin-bottom:8px}
+  .blk{border-left:3px solid var(--accent2);padding:2px 0 2px 9px;margin:8px 0}
+  .blk b{font-size:.84rem;color:var(--brand);display:block}
+  .blk p{margin:2px 0 0;font-size:.82rem}
+  .blk .analogy{font-size:.76rem;color:#7c3aed;background:#faf5ff;border-radius:8px;padding:3px 7px;margin-top:4px;display:inline-block}
+  .word{border:1px solid var(--line);border-radius:12px;padding:9px 10px;margin-bottom:7px;background:#fff}
+  .word .en{font-weight:800;font-size:.92rem;letter-spacing:-.01em}
+  .word .pron{color:var(--green);font-weight:700;font-size:.82rem;margin-top:1px}
+  .word .mean{font-size:.82rem;color:var(--ink2);margin-top:2px}
+  .word .ex{font-size:.78rem;color:var(--ink3);margin-top:5px;border-top:1px dashed var(--line);padding-top:5px}
+  .word .ex em{display:block;font-style:normal;color:var(--ink2)}
+  .q{border:1px solid var(--line);border-radius:12px;padding:10px 11px;margin-bottom:8px;background:#fff}
+  .q .qn{font-size:.7rem;font-weight:800;color:var(--accent)}
+  .q .qt{font-size:.84rem;margin:3px 0 7px}
+  .opts{display:grid;gap:5px}
+  .opt{text-align:left;border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 9px;font:inherit;font-size:.8rem;cursor:pointer}
+  .opt.ok{background:var(--green2);border-color:#86efac;color:var(--green);font-weight:700}
+  .opt.no{background:var(--red2);border-color:#fca5a5;color:var(--red);font-weight:700}
+  .ansbox{margin-top:7px;border-radius:9px;padding:7px 9px;font-size:.8rem;background:#f8fafc;color:var(--ink2);display:none}
+  .ansbox.show{display:block}
+  .ansbox b{color:var(--brand)}
+  input[type=text]{width:100%;border:1px solid var(--line);border-radius:9px;padding:7px 9px;font:inherit;font-size:.84rem}
+  .score{font-size:.78rem;font-weight:800;color:var(--ink3)}
+  .sents{margin-top:6px}
+  .sent{border-bottom:1px solid #f1f5f9;padding:9px 2px}
+  .sent .no{font-size:.68rem;color:var(--ink3);font-weight:800}
+  .sent .en{font-size:.9rem;font-weight:600;line-height:1.5}
+  .sent .pron{font-size:.8rem;color:var(--green);font-weight:700;margin-top:2px}
+  .sent .ko{font-size:.8rem;color:var(--ink2);margin-top:2px}
+  .sent .acts{display:flex;gap:6px;margin-top:5px}
+  .quote{border-left:3px solid var(--accent);padding:3px 0 3px 10px;margin:8px 0}
+  .quote .en{font-weight:700;font-size:.86rem}
+  .quote .ko{font-size:.78rem;color:var(--ink2);margin-top:2px}
+  .redzone{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:6px 10px;
+    display:flex;gap:8px;justify-content:center;z-index:70}
+  .hide{display:none!important}
+  .note{font-size:.74rem;color:var(--ink3);margin-top:6px}
+  .badge{display:inline-block;font-size:.68rem;font-weight:800;color:#fff;background:var(--accent);border-radius:6px;padding:1px 6px}
+  @media(max-width:359px){body{font-size:14px}.course b{font-size:.86rem}}
+</style>
+<link rel="stylesheet" href="../assets/gnav.css?v=1">
+</head>
+<body>
+<nav class="gnav" aria-label="학습 도구 이동">
+  <a href="../"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
+  <a href="../26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
+  <a href="../rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
+  <a href="../us-sports-quiz/"><span class="gi">🏀</span><span class="gt">미국 스포츠</span></a>
+  <a href="../parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="./" aria-current="page"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+</nav>
+<script>
+(function(){
+  var n=document.querySelector('.gnav'); if(!n) return;
+  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
+  set(); window.addEventListener('resize', set); window.addEventListener('orientationchange', set);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', set);
+})();
+</script>
+<header class="top">
+  <div class="top-in">
+    <h1>🎬 영상·강의 <span class="ver">v1</span></h1>
+    <span class="sub" id="courseSub">CS229 · X · 한미 정상회담</span>
+  </div>
+</header>
+<main class="wrap" id="app">
+  <div class="card"><p class="desc">불러오는 중…</p></div>
+</main>
+<script src="../assets/fixnotes.js?v=2"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

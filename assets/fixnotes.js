@@ -19,6 +19,10 @@
     var p = location.pathname;
     if (/\/rmet-quiz\//.test(p)) return '감정 단어 78';
     if (/\/26lang-quiz\//.test(p)) return '26개 언어 퀴즈';
+    if (/\/video-lectures\//.test(p)) return '영상·강의';
+    if (/\/us-sports-quiz\//.test(p)) return '미국 스포츠 퀴즈';
+    if (/\/parliament\//.test(p)) return '의회 하이라이트';
+    if (/\/odyssey\//.test(p)) return '오디세이 읽기';
     return '미니스토리';
   })();
 

@@ -22,22 +22,20 @@
     line-height:1.6; padding-bottom:calc(28px + env(safe-area-inset-bottom));
   }
   a{color:var(--blue)}
-  /* 상단 이동 바 (6개 학습 도구 공통) */
-  .gnav{position:sticky;top:0;z-index:9000;display:flex;align-items:stretch;gap:4px;
-    padding:calc(5px + env(safe-area-inset-top)) 6px 5px;background:var(--navy);
+  /* 상단 이동 바 */
+  .gnav{
+    position:sticky; top:0; z-index:60; display:flex; gap:4px; justify-content:center;
+    padding:calc(5px + env(safe-area-inset-top)) 6px 5px; background:var(--navy);
     box-shadow:0 2px 8px rgba(10,18,35,.22);
-    overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
-  .gnav::-webkit-scrollbar{display:none;}
-  .gnav a{flex:0 0 auto;height:30px;display:flex;align-items:center;justify-content:center;gap:4px;
-    padding:0 8px;border-radius:8px;color:#c8d4e6;font-size:11.5px;font-weight:700;line-height:1;
-    letter-spacing:-.02em;text-decoration:none;white-space:nowrap;
-    transition:background .15s ease,color .15s ease;}
-  .gnav a:first-child{margin-left:auto;}
-  .gnav a:last-child{margin-right:auto;}
-  .gnav a .gi{flex:none;font-size:13px;line-height:1;}
-  .gnav a[aria-current="page"]{background:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.28);}
-  @media (hover:hover){.gnav a:hover:not([aria-current]){background:rgba(255,255,255,.12);color:#fff;}}
-  @media (max-width:359px){ .gnav a{font-size:10.5px;padding:0 6px} }
+  }
+  .gnav a{
+    flex:1 1 0; min-width:0; max-width:200px; height:30px; display:flex; align-items:center; justify-content:center;
+    gap:4px; padding:0 6px; border-radius:8px; color:#c8d4e6; font-size:11.5px; font-weight:700;
+    text-decoration:none; white-space:nowrap; letter-spacing:-.02em;
+  }
+  .gnav a .gi{font-size:13px}
+  .gnav a[aria-current]{background:#fff;color:#16233c}
+  @media (max-width:359px){ .gnav a{font-size:10.5px;padding:0 4px} }
   /* 헤더 */
   header.hero{
     background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 70%,#2b4372 100%);
@@ -133,28 +131,15 @@
 </style>
 </head>
 <body>
+<link rel="stylesheet" href="../assets/gnav.css?v=1">
 <nav class="gnav" aria-label="학습 도구 이동">
   <a href="../"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
   <a href="../26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
   <a href="../rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
   <a href="../us-sports-quiz/"><span class="gi">🏀</span><span class="gt">미국 스포츠</span></a>
-  <a href="../odyssey/"><span class="gi">📜</span><span class="gt">오디세이</span></a>
-  <a href="../parliament/" aria-current="page"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="../parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="../video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
 </nav>
-<script>
-(function(){
-  var n=document.querySelector('.gnav'); if(!n) return;
-  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
-  function center(){
-    var c=n.querySelector('[aria-current="page"]');
-    if(c && n.scrollWidth>n.clientWidth){ n.scrollLeft=Math.max(0, c.offsetLeft-(n.clientWidth-c.offsetWidth)/2); }
-  }
-  set(); center();
-  window.addEventListener('resize', function(){ set(); center(); });
-  window.addEventListener('orientationchange', function(){ set(); center(); });
-  if (window.visualViewport) { window.visualViewport.addEventListener('resize', set); }
-})();
-</script>
 
 <header class="hero">
   <div class="hero-in">

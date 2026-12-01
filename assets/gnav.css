@@ -1,0 +1,41 @@
+/* 상단 학습 도구 바 — 390px에서 2줄(3+3)로 깔끔하게, 메모 단추는 오른쪽 위 */
+.gnav{
+  position:sticky;top:0;z-index:9000;
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) auto;
+  align-items:stretch;
+  gap:4px;
+  padding:calc(5px + env(safe-area-inset-top)) 6px 5px;
+  background:#1b2a4a;
+  box-shadow:0 2px 8px rgba(10,18,35,.22);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+}
+.gnav a{
+  flex:none !important;
+  width:auto;
+  min-width:0;
+  max-width:none !important;
+  height:30px;
+  display:flex;align-items:center;justify-content:center;gap:4px;
+  padding:0 5px !important;
+  border-radius:8px;
+  color:#c8d4e6;
+  font-size:11px !important;
+  font-weight:700;line-height:1;
+  letter-spacing:-.03em;
+  text-decoration:none;
+  white-space:nowrap;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .15s ease,color .15s ease;
+}
+.gnav a .gi{flex:none;font-size:13px;line-height:1}
+.gnav a .gt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gnav a[aria-current="page"]{background:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.28)}
+@media (hover:hover){.gnav a:hover:not([aria-current]){background:rgba(255,255,255,.12);color:#fff}}
+.gnav .gnav-note{grid-column:4;grid-row:1;align-self:stretch;height:30px}
+/* 메모 단추가 없는 화면은 3칸씩 두 줄로 */
+.gnav:not(:has(.gnav-note)){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:359px){
+  .gnav a{font-size:10px !important;padding:0 3px !important;gap:2px}
+  .gnav a .gi{font-size:11px !important}
+}
