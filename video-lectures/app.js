@@ -80,8 +80,8 @@
   /* ---------------- 공통 UI ---------------- */
   function nav() {
     var d = course();
-    var tabs = [['summary', '📌 핵심 정리'], ['vocab', '🔤 표현 ' + (d.id === 'cs229' ? '20' : '15')], ['quiz', '✅ 확인 퀴즈']];
-    if (d.id === 'cs229') tabs.push(['script', '📜 스크립트 1,286']);
+    var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + (d.id === 'cs229' ? '20' : '15')], ['quiz', '✅ 퀴즈']];
+    if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
