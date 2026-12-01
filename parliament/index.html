@@ -76,8 +76,11 @@
   .speaker-card .o{font-size:.72rem;color:#94a3b8}
   .speaker-card .listen-big{margin-left:auto;flex:none}
   /* 도구 */
-  .tools{position:sticky;top:calc(40px + env(safe-area-inset-top));z-index:40;display:flex;gap:6px;align-items:center;
+  /* 상단 이동 바가 두 줄(3+3)이라 그 실제 높이(--navh)만큼 아래에 붙인다 */
+  .tools{position:sticky;top:var(--navh,74px);z-index:40;display:flex;gap:5px;align-items:center;flex-wrap:wrap;
     padding:8px 0 6px;background:var(--bg);box-shadow:0 8px 12px -10px rgba(15,23,42,.35);margin-bottom:2px}
+  .tools .btn{padding:8px 9px;font-size:.78rem}
+  .tools select.btn{max-width:100px}
   .btn{appearance:none;border:1px solid #d5deea;background:#fff;color:#1e293b;border-radius:10px;
     padding:8px 11px;font-size:.8rem;font-weight:800;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:5px;
     box-shadow:0 1px 2px rgba(15,23,42,.05)}
@@ -88,6 +91,33 @@
   .tools .spacer{flex:1}
   select.btn{padding-right:6px}
   .status{font-size:.72rem;color:var(--muted);margin:0 0 8px;min-height:1em}
+  /* 지금 쓰는 음성 안내 (누르면 소리 진단) */
+  .voiceinfo{appearance:none;display:flex;align-items:center;gap:5px;width:100%;text-align:left;font-family:inherit;
+    margin:0 0 10px;padding:6px 9px;border:1px dashed #dbe3ee;border-radius:9px;background:#fbfcfe;
+    font-size:.72rem;font-weight:700;color:#475569;cursor:pointer;line-height:1.45}
+  .voiceinfo b{color:#1e293b;font-weight:800}
+  .voiceinfo .tap{margin-left:auto;flex:none;color:#0055a4;font-weight:800}
+  .voiceinfo.warn{border-color:#fde68a;background:#fffbeb;color:#92400e}
+  .voiceinfo.warn b{color:#92400e}
+  /* 소리 진단 */
+  .diag{padding:13px 13px 12px;margin-bottom:12px}
+  .diag h3{margin:0 0 8px;font-size:.86rem;display:flex;align-items:center;gap:6px}
+  .diag h3 .x{margin-left:auto;appearance:none;border:1px solid #d5deea;background:#fff;color:#475569;
+    border-radius:8px;font-family:inherit;font-size:.72rem;font-weight:800;padding:4px 9px;cursor:pointer}
+  .diag .row{margin:0 0 5px;font-size:.75rem;color:#334155;line-height:1.55}
+  .diag .row b{color:#0f172a;font-weight:800}
+  .diag .hint{margin:8px 0 0;font-size:.72rem;color:#64748b;line-height:1.55}
+  .diag .vlist{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:6px}
+  .diag .vrow{appearance:none;width:100%;display:flex;align-items:center;gap:8px;padding:8px 10px;
+    border:1px solid #e2e8f0;background:#fff;border-radius:9px;font-family:inherit;font-size:.78rem;
+    text-align:left;cursor:pointer;color:#0f172a}
+  .diag .vrow .vn{font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .diag .vrow .vm{margin-left:auto;flex:none;font-size:.69rem;color:#64748b;font-weight:700}
+  .diag .vrow .vk{flex:none;width:1em;text-align:center;color:var(--teal);font-weight:800}
+  .diag .vrow.on{border-color:#93b4e6;background:#f2f7fd}
+  .diag .vrow.robot .vn{color:#b91c1c}
+  .diag .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .diag .empty{margin:9px 0 0;font-size:.75rem;color:#b45309;line-height:1.55}
   /* 문장 */
   .sen{position:relative;padding:13px 13px 12px;margin-bottom:10px;transition:box-shadow .18s,border-color .18s}
   .sen.playing{border-color:#93b4e6;box-shadow:0 0 0 3px rgba(59,110,190,.13)}
@@ -159,9 +189,10 @@
 (function(){
   "use strict";
   var app = document.getElementById("app");
-  var DATA = null, VOICE = null, rate = 1, queue = [], qi = -1, playing = false;
+  var DATA = null, rate = 1, queue = [], qi = -1, playing = false;
 
   var SPEEDS = [["0.7","느리게"],["0.85","조금 느리게"],["1","보통"],["1.15","빠르게"]];
+  var SAMPLE = "Bonjour. Ceci est un test de la voix française. Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer.";
 
   function el(tag, cls, html){
     var e = document.createElement(tag);
@@ -177,56 +208,312 @@
   /* 프랑스어 표기: 콜론·세미콜론 앞 공백이 줄 끝에 떨어지지 않도록 묶는다 */
   function tx(s){ return esc(s).replace(/ ([;:!?»])/g, "\u00A0$1"); }
 
-  /* ---------- 음성 ---------- */
-  function pickVoice(){
-    if (!("speechSynthesis" in window)) return;
-    var vs = speechSynthesis.getVoices() || [];
-    var fr = vs.filter(function(v){ return /^fr/i.test(v.lang); });
-    if (!fr.length){ VOICE = null; return; }
-    var pref = ["fr-FR","fr-CA","fr"];
-    for (var i=0;i<pref.length;i++){
-      for (var j=0;j<fr.length;j++){ if (fr[j].lang.replace("_","-") === pref[i]) { VOICE = fr[j]; return; } }
-    }
-    VOICE = fr[0];
+  /* ---------------------------------------------------------------
+     음성 — iOS Eloquence 같은 로봇 성우를 피하고 자연스러운 프랑스어
+     음성을 고른다. 재생 실패 시 다음 후보(기기 기본 음성)로 한 번 더
+     시도하고, 그래도 안 되면 이유를 화면에 알려 준다.
+     --------------------------------------------------------------- */
+  var synth = (typeof window !== "undefined" && window.speechSynthesis) || null;
+  var ttsOK = !!synth && typeof window.SpeechSynthesisUtterance === "function";
+  var voices = [], voicesReady = false, pollTimer = null;
+  var VOICE = null, VOICE_PREF = "", lastError = "";
+  var speakToken = 0;
+
+  var GOOD_WORDS = ["enhanced","premium","siri","natural","neural","online","google","microsoft",
+                    "amelie","amélie","audrey","thomas","marie","chantal","virginie"];
+  var BAD_WORDS = ["compact","eloquence","espeak","pico"];
+  /* iOS·macOS 의 옛 로봇·장난감 성우 (이름 하나로 판정) */
+  var ROBOT_NAMES = ["sandy","shelley","eddy","flo","grandma","grandpa","reed","rocko","jacques",
+    "albert","bad news","bahh","bells","boing","bubbles","cellos","good news","jester","organ",
+    "superstar","trinoids","whisper","wobble","zarvox","fred","junior","ralph","kathy","karen",
+    "eloquence","compact","espeak","pico"];
+
+  function langCode(l){ return String(l || "").toLowerCase().replace(/_/g, "-"); }
+  function nameTokens(name){
+    return String(name || "").toLowerCase().replace(/[^a-z\u00a0-\u024f]+/g, " ").trim().split(" ").filter(Boolean);
   }
-  function speak(text, onend, nTry){
-    if (!("speechSynthesis" in window)){ setStatus("이 브라우저에서는 음성 듣기를 쓸 수 없어요."); if (onend) onend(); return; }
-    nTry = nTry || 0;
-    if (!VOICE && nTry < 6){ pickVoice(); }
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = "fr-FR";
-    if (VOICE) u.voice = VOICE;
-    u.rate = rate;
-    u.onend = function(){ if (onend) onend(); };
-    u.onerror = function(){ if (onend) onend(); };
-    speechSynthesis.speak(u);
+  function isRobotName(name){
+    var t = nameTokens(name);
+    if (!t.length) return false;
+    var joined = " " + t.join(" ") + " ";
+    for (var i = 0; i < ROBOT_NAMES.length; i++){
+      var k = ROBOT_NAMES[i];
+      if (k.indexOf(" ") !== -1){ if (joined.indexOf(" " + k + " ") !== -1) return true; }
+      else if (t.indexOf(k) !== -1) return true;
+    }
+    return false;
+  }
+  function voiceQuality(v){
+    var ln = String(v.name || "").toLowerCase();
+    var lu = String(v.voiceURI || "").toLowerCase();
+    var sc = 0;
+    if (isRobotName(v.name)) sc -= 100;
+    for (var i = 0; i < GOOD_WORDS.length; i++) if (ln.indexOf(GOOD_WORDS[i]) !== -1) sc += 10;
+    for (var j = 0; j < BAD_WORDS.length; j++) if (ln.indexOf(BAD_WORDS[j]) !== -1) sc -= 30;
+    /* iOS 기본 음성의 voiceURI 에는 compact 가 붙으므로, 고품질 표시는 URI 로만 본다 */
+    if (/(enhanced|premium|neural)/.test(lu) && !/compact/.test(lu)) sc += 12;
+    return sc;
+  }
+  function frRank(v){
+    var l = langCode(v.lang);
+    if (l === "fr-fr") return 0;
+    if (l.indexOf("fr-") === 0) return 1;   /* fr-CA · fr-BE · fr-CH */
+    if (l === "fr") return 2;
+    return -1;
+  }
+  function voiceKey(v){ return String(v.voiceURI || (v.name + "|" + v.lang)); }
+  function frVoices(){
+    var out = [];
+    for (var i = 0; i < voices.length; i++) if (frRank(voices[i]) >= 0) out.push(voices[i]);
+    return out;
+  }
+  function refreshVoices(){
+    if (!ttsOK) return;
+    try { var l = synth.getVoices() || []; if (l.length) voices = l; } catch (e) {}
+    if (voices.length){
+      voicesReady = true;
+      if (pollTimer){ clearInterval(pollTimer); pollTimer = null; }
+    }
+    refreshVoiceInfo();
+  }
+  function initVoices(){
+    if (!ttsOK) return;
+    refreshVoices();
+    /* iOS Safari 는 목록이 늦게 채워지므로 onvoiceschanged + 짧은 재확인 둘 다 건다 */
+    try { synth.addEventListener("voiceschanged", refreshVoices); } catch (e) { synth.onvoiceschanged = refreshVoices; }
+    if (!voicesReady){
+      var n = 0;
+      pollTimer = setInterval(function(){
+        refreshVoices();
+        if (voicesReady || ++n >= 12){
+          if (pollTimer){ clearInterval(pollTimer); pollTimer = null; }
+        }
+      }, 350);
+      setTimeout(refreshVoices, 1200);
+    }
+  }
+  function pickVoice(){
+    if (!ttsOK) return null;
+    if (!voices.length) refreshVoices();
+    var list = frVoices();
+    if (!list.length) return null;
+    if (VOICE_PREF){
+      for (var i = 0; i < list.length; i++) if (voiceKey(list[i]) === VOICE_PREF) return list[i];
+    }
+    var best = null, bestScore = -1e9;
+    for (var j = 0; j < list.length; j++){
+      var sc = (100 - frRank(list[j]) * 28) + voiceQuality(list[j]);
+      if (sc > bestScore){ bestScore = sc; best = list[j]; }
+    }
+    /* 로봇 성우만 남았다면 굳이 지정하지 않고 기기 기본 음성으로 읽게 한다 */
+    if (bestScore <= 0) return null;
+    return best;
+  }
+  function voiceLabel(v){ return v ? (v.name + " · " + v.lang) : "기기 기본 음성"; }
+
+  function refreshVoiceInfo(){
+    var b = document.getElementById("voiceInfo");
+    if (!b) return;
+    if (!ttsOK){
+      b.className = "voiceinfo warn";
+      b.innerHTML = '⚠️ 이 브라우저는 음성 읽기를 지원하지 않아요 <span class="tap">🩺 진단</span>';
+      return;
+    }
+    if (!voices.length){
+      b.className = "voiceinfo";
+      b.innerHTML = '🔉 음성 목록 확인 중… <span class="tap">🩺 진단</span>';
+      return;
+    }
+    var v = VOICE || pickVoice();
+    var cnt = frVoices().length;
+    if (!cnt){
+      b.className = "voiceinfo warn";
+      b.innerHTML = '⚠️ 기기에 프랑스어 음성이 없어 기본 음성으로 읽어요 <span class="tap">🩺 진단</span>';
+      return;
+    }
+    b.className = "voiceinfo";
+    b.innerHTML = '🔉 <b>' + esc(v ? v.name : "기기 기본") + '</b> · '
+      + esc(v ? v.lang : "fr-FR") + (VOICE_PREF ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '')
+      + '<span class="tap">🩺 진단</span>';
+  }
+  function setStatus(t){ var e = document.getElementById("status"); if (e) e.textContent = t || ""; }
+  function errText(err){
+    if (err === "not-allowed") return "소리가 막혀 있어요. 화면을 한 번 누른 뒤 🔊를 다시 눌러 주세요.";
+    if (err === "language-unavailable" || err === "voice-unavailable") return "기기에 그 음성이 없어 읽지 못했어요. 소리 진단에서 다른 음성을 골라 보세요.";
+    if (err === "network") return "음성 데이터를 받지 못했어요. 네트워크를 확인해 주세요.";
+    if (err === "audio-busy" || err === "audio-hardware" || err === "synthesis-failed") return "기기 오디오가 잠시 바빠요. 한 번 더 눌러 주세요.";
+    if (err === "no-start") return "소리가 나지 않아요. 화면을 한 번 누른 뒤 🔊를 다시 눌러 주세요.";
+    return "소리가 나지 않아요. 화면을 한 번 누른 뒤 다시 시도해 주세요.";
+  }
+  /* 한 문장 읽기. 끝나거나 실패하면 onend 를 정확히 한 번 부른다. */
+  function speakNow(text, onend){
+    if (!ttsOK){
+      setStatus("이 브라우저에서는 음성 듣기를 쓸 수 없어요.");
+      if (onend) onend();
+      return false;
+    }
+    var t = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+    if (!t){ if (onend) onend(); return true; }
+    if (!voices.length) refreshVoices();
+
+    var myToken = ++speakToken;
+    var wasBusy = false;
+    try { wasBusy = !!(synth.speaking || synth.pending); } catch (e) {}
+    if (wasBusy){ try { synth.cancel(); } catch (e) {} }
+
+    var voice = pickVoice();
+    VOICE = voice;
+    refreshVoiceInfo();
+    /* 1순위: 골라 둔 음성, 2순위: 음성 객체 없이 언어만 지정한 기기 기본 음성 */
+    var cands = [voice, null], idx = -1, finished = false, failed = "";
+    var anyStart = false, anyEnd = false;
+
+    function finish(){
+      if (finished || myToken !== speakToken) return;
+      finished = true;
+      var ok = anyStart || anyEnd;
+      if (!ok) setStatus(errText(failed || "no-start"));
+      refreshVoiceInfo();
+      if (onend) onend(ok);
+    }
+    function attempt(){
+      if (finished || myToken !== speakToken) return;
+      idx++;
+      if (idx >= cands.length){ finish(); return; }
+      var v = cands[idx];
+      var u = new SpeechSynthesisUtterance(t);
+      if (v){ u.voice = v; u.lang = v.lang || "fr-FR"; } else { u.lang = "fr-FR"; }
+      u.rate = Math.min(2, Math.max(0.5, rate * 0.95));
+      u.pitch = 1;
+      var started = false;
+      u.onstart = function(){ started = true; anyStart = true; };
+      u.onend = function(){ anyEnd = true; finish(); };
+      u.onerror = function(ev){
+        var err = (ev && ev.error) ? String(ev.error) : "";
+        if (err === "canceled" || err === "interrupted"){ finish(); return; }  /* 우리가 끊은 것 */
+        failed = err || "synthesis-failed";
+        lastError = failed;
+        attempt();
+      };
+      try { if (synth.paused) synth.resume(); } catch (e) {}
+      try { synth.speak(u); }
+      catch (e2){ failed = "synthesis-failed"; lastError = failed; attempt(); return; }
+      /* 시작 신호도 없고 엔진이 말하지도 않으면 다음 후보로 */
+      setTimeout(function(){
+        if (started || finished || myToken !== speakToken) return;
+        if (synth.speaking || synth.pending) return;
+        attempt();
+      }, 1600);
+    }
+    /* 방금 끊은 발화가 있으면 아주 짧게 쉬었다가 — iOS·안드로이드 모두 이 편이 안정적 */
+    if (wasBusy) setTimeout(attempt, 70); else attempt();
+    return true;
   }
   function stopAll(){
     playing = false; queue = []; qi = -1;
-    if ("speechSynthesis" in window) speechSynthesis.cancel();
-    var p = document.querySelector(".sen.playing"); if (p) p.classList.remove("playing");
-    var b = document.getElementById("btnPlay"); if (b){ b.disabled = false; }
-    var s = document.getElementById("btnStop"); if (s){ s.disabled = true; }
+    speakToken++;
+    if (ttsOK){ try { synth.cancel(); } catch (e) {} }
+    var n = document.querySelectorAll(".sen.playing");
+    for (var i = 0; i < n.length; i++) n[i].classList.remove("playing");
+    setPlayBtn(false);
     setStatus("");
   }
-  function setStatus(t){ var e = document.getElementById("status"); if (e) e.textContent = t || ""; }
+
+  /* ---------- 소리 진단 ---------- */
+  function findPrefVoice(){
+    if (!VOICE_PREF) return null;
+    var list = frVoices();
+    for (var i = 0; i < list.length; i++) if (voiceKey(list[i]) === VOICE_PREF) return list[i];
+    return null;
+  }
+  function openDiag(show){
+    var d = document.getElementById("diag");
+    if (!d) return;
+    var on = (typeof show === "boolean") ? show : d.hasAttribute("hidden");
+    if (on){ buildDiag(); d.removeAttribute("hidden"); }
+    else { d.setAttribute("hidden", ""); if (playing === false) setStatus(""); }
+    var b = document.getElementById("voiceInfo");
+    if (b) b.setAttribute("aria-expanded", on ? "true" : "false");
+    var d2 = document.getElementById("btnDiag");
+    if (d2) d2.setAttribute("aria-expanded", on ? "true" : "false");
+  }
+  function buildDiag(){
+    var body = document.getElementById("diagBody");
+    if (!body) return;
+    var list = frVoices();
+    var chosen = findPrefVoice() || pickVoice();
+    var h = "";
+    h += '<p class="row">음성 읽기 <b>' + (ttsOK ? "지원" : "지원 안 함") + '</b> · 기기 목소리 <b>'
+      + (voices.length ? voices.length + "개" : "목록 아직 없음") + '</b> · 프랑스어 <b>' + list.length + '개</b></p>';
+    h += '<p class="row">지금 쓰는 목소리: <b>' + esc(voiceLabel(chosen)) + '</b> '
+      + (VOICE_PREF ? '<span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '<span style="color:#64748b">(자동)</span>') + '</p>';
+    if (lastError) h += '<p class="row">최근 오류: <b style="color:#b91c1c">' + esc(lastError) + '</b></p>';
+
+    var rows = "";
+    for (var i = 0; i < list.length; i++){
+      var v = list[i];
+      var on = chosen && voiceKey(v) === voiceKey(chosen);
+      var robot = isRobotName(v.name);
+      var hq = /(enhanced|premium|neural)/i.test(String(v.voiceURI || "") + " " + String(v.name || ""));
+      rows += '<li><button class="vrow' + (on ? " on" : "") + (robot ? " robot" : "") + '" type="button" data-i="' + i + '" data-key="' + esc(voiceKey(v)) + '">'
+        + '<span class="vn">' + esc(v.name) + (robot ? " ⚠️" : "") + '</span>'
+        + '<span class="vm">' + esc(v.lang) + (hq ? " · 고품질" : "") + '</span>'
+        + '<span class="vk">' + (on ? "✓" : "") + '</span></button></li>';
+    }
+    if (list.length) h += '<ul class="vlist">' + rows + '</ul>';
+    else h += '<p class="empty">기기에 프랑스어 음성이 하나도 없어요. 아이폰이면 <b>설정 &gt; 손쉬운 사용 &gt; 말하기 콘텐츠 &gt; 음성 &gt; 프랑스어</b>에서 음성을 내려받아 주세요.</p>';
+
+    h += '<div class="acts">'
+      + '<button class="btn" id="diagTest" type="button">🔊 테스트 읽기</button>'
+      + '<button class="btn" id="diagAuto" type="button">✨ 자동 고르기</button>'
+      + '</div>'
+      + '<p class="hint">목록에서 목소리를 누르면 그 목소리로 저장하고 바로 읽어 봅니다. ⚠️ 는 로봇·장난감 성우예요.</p>';
+    body.innerHTML = h;
+
+    var btns = body.querySelectorAll(".vrow");
+    for (var k = 0; k < btns.length; k++){
+      btns[k].addEventListener("click", function(){
+        var i2 = parseInt(this.getAttribute("data-i"), 10);
+        chooseVoice(list[i2]);
+      });
+    }
+    var t = document.getElementById("diagTest");
+    if (t) t.addEventListener("click", function(){ lastError = ""; speakNow(SAMPLE); });
+    var a = document.getElementById("diagAuto");
+    if (a) a.addEventListener("click", function(){ chooseVoice(null); });
+  }
+  function chooseVoice(v){
+    lastError = "";
+    if (!v){
+      VOICE_PREF = ""; VOICE = pickVoice();
+      try { localStorage.removeItem("parl.voice"); } catch (e) {}
+    } else {
+      VOICE_PREF = voiceKey(v); VOICE = v;
+      try { localStorage.setItem("parl.voice", VOICE_PREF); } catch (e) {}
+    }
+    refreshVoiceInfo();
+    buildDiag();
+    speakNow(SAMPLE);
+  }
 
   /* ---------- 렌더 ---------- */
-  function senCard(s, item){
-    var c = el("article","card sen");
+  function senCard(s){
+    var c = el("article", "card sen");
     c.dataset.text = s.fr || "";
     c.innerHTML =
-      '<div class="sen-head"><span class="num">'+(s.no||"")+'</span>'
+      '<div class="sen-head"><span class="num">' + (s.no || "") + '</span>'
       + '<button class="say" type="button" aria-label="이 문장 듣기" title="듣기">🔊</button></div>'
-      + '<p class="fr" lang="fr">'+tx(s.fr)+'</p>'
-      + '<p class="pron"><span class="lbl">발음</span><span class="t">'+tx(s.pron)+'</span></p>'
-      + '<p class="ko"><span class="lbl">해석</span><span class="t">'+esc(s.ko)+'</span></p>';
+      + '<p class="fr" lang="fr">' + tx(s.fr) + '</p>'
+      + '<p class="pron"><span class="lbl">발음</span><span class="t">' + tx(s.pron) + '</span></p>'
+      + '<p class="ko"><span class="lbl">해석</span><span class="t">' + esc(s.ko) + '</span></p>';
     c.querySelector(".say").addEventListener("click", function(ev){
       ev.stopPropagation();
-      stopAll(); speak(s.fr);
+      if (playing) stopAll();
+      var others = document.querySelectorAll(".sen.playing");
+      for (var i = 0; i < others.length; i++) others[i].classList.remove("playing");
       c.classList.add("playing");
-      var u = c; setTimeout(function(){ u.classList.remove("playing"); }, 300);
-    });
+      var node = c;
+      speakNow(s.fr, function(){ node.classList.remove("playing"); });    });
     c.addEventListener("click", function(){
       if (document.body.classList.contains("masked")){ c.classList.toggle("shown"); return; }
     });
@@ -240,68 +527,80 @@
       (DATA.edition.no ? DATA.edition.no + "회차 · " : "") + DATA.edition.date;
 
     // 회의 정보
-    var meta = el("section","card meta");
+    var meta = el("section", "card meta");
     meta.innerHTML =
-      '<div class="meta-top"><span class="flag">'+esc(item.flag)+'</span>'
-      + '<span class="country">'+esc(item.country)+'</span>'
-      + '<span class="dotsep">·</span><span class="chamber">'+esc(item.chamber)+' <span style="opacity:.65">'+esc(item.chamberOriginal)+'</span></span></div>'
-      + '<h2 class="topic">'+esc(item.topic)+'</h2>'
-      + '<p class="topic-orig">'+esc(item.topicOriginal)+'</p>'
-      + '<div class="result"><span>✅</span><span><b>결과</b> — '+esc(item.result)+'</span></div>'
+      '<div class="meta-top"><span class="flag">' + esc(item.flag) + '</span>'
+      + '<span class="country">' + esc(item.country) + '</span>'
+      + '<span class="dotsep">·</span><span class="chamber">' + esc(item.chamber) + ' <span style="opacity:.65">' + esc(item.chamberOriginal) + '</span></span></div>'
+      + '<h2 class="topic">' + esc(item.topic) + '</h2>'
+      + '<p class="topic-orig">' + esc(item.topicOriginal) + '</p>'
+      + '<div class="result"><span>✅</span><span><b>결과</b> — ' + esc(item.result) + '</span></div>'
       + '<div class="grid">'
-      +   '<div class="cell"><span class="k">날짜</span><span class="v">'+esc(item.dateLabel)+'</span></div>'
-      +   '<div class="cell"><span class="k">회의</span><span class="v">'+esc(item.session)+'</span></div>'
-      +   '<div class="cell"><span class="k">의장</span><span class="v">'+esc(item.president)+'</span></div>'
-      +   '<div class="cell"><span class="k">언어</span><span class="v">'+esc(item.langLabel)+'</span></div>'
+      +   '<div class="cell"><span class="k">날짜</span><span class="v">' + esc(item.dateLabel) + '</span></div>'
+      +   '<div class="cell"><span class="k">회의</span><span class="v">' + esc(item.session) + '</span></div>'
+      +   '<div class="cell"><span class="k">의장</span><span class="v">' + esc(item.president) + '</span></div>'
+      +   '<div class="cell"><span class="k">언어</span><span class="v">' + esc(item.langLabel) + '</span></div>'
       + '</div>';
     app.appendChild(meta);
 
-    var lead = el("p","lead",esc(item.lead));
+    var lead = el("p", "lead", esc(item.lead));
     app.appendChild(lead);
 
     // 발언자
-    var sp = el("section","card speaker-card");
+    var sp = el("section", "card speaker-card");
     sp.innerHTML =
-      '<div class="avatar">'+esc((item.speakerOriginal||"?").charAt(0))+'</div>'
-      + '<div><div class="n">'+esc(item.speaker)+' <span class="o">'+esc(item.speakerOriginal)+'</span></div>'
-      + '<div class="r">'+esc(item.role)+'</div></div>';
+      '<div class="avatar">' + esc((item.speakerOriginal || "?").charAt(0)) + '</div>'
+      + '<div><div class="n">' + esc(item.speaker) + ' <span class="o">' + esc(item.speakerOriginal) + '</span></div>'
+      + '<div class="r">' + esc(item.role) + '</div></div>';
     app.appendChild(sp);
 
     // 도구
-    var tools = el("div","tools");
+    var tools = el("div", "tools");
     tools.innerHTML =
       '<button class="btn primary" id="btnPlay" type="button">▶ 전체 듣기</button>'
-      + '<button class="btn warn" id="btnStop" type="button" disabled>■ 정지</button>'
       + '<select class="btn" id="speed" aria-label="재생 속도">'
-      +   SPEEDS.map(function(s){ return '<option value="'+s[0]+'"'+(s[0]==="1"?' selected':'')+'>'+s[1]+'</option>'; }).join("")
+      +   SPEEDS.map(function(s){ return '<option value="' + s[0] + '"' + (s[0] === String(rate) ? ' selected' : '') + '>' + s[1] + '</option>'; }).join("")
       + '</select>'
       + '<span class="spacer"></span>'
-      + '<button class="btn" id="btnMask" type="button" aria-pressed="false">🙈 가리기</button>';
+      + '<button class="btn" id="btnMask" type="button" aria-pressed="false">🙈 가리기</button>'
+      + '<button class="btn" id="btnDiag" type="button" aria-label="소리 진단" aria-expanded="false" title="소리 진단">🩺</button>';
     app.appendChild(tools);
-    var st = el("p","status"); st.id = "status"; app.appendChild(st);
+    var st = el("p", "status"); st.id = "status"; app.appendChild(st);
+
+    var vi = el("button", "voiceinfo");
+    vi.id = "voiceInfo"; vi.type = "button";
+    vi.innerHTML = '🔉 음성 확인 중… <span class="tap">진단</span>';
+    app.appendChild(vi);
+
+    var dg = el("section", "card diag");
+    dg.id = "diag"; dg.hidden = true;
+    dg.innerHTML = '<h3>🩺 소리 진단 <button class="x" id="diagClose" type="button">닫기</button></h3>'
+      + '<div id="diagBody"></div>';
+    app.appendChild(dg);
 
     // 문장
-    item.sentences.forEach(function(s){ app.appendChild(senCard(s, item)); });
+    item.sentences.forEach(function(s){ app.appendChild(senCard(s)); });
 
     // 보너스
     if (item.bonus && item.bonus.sentences && item.bonus.sentences.length){
       var b = item.bonus;
-      var h = el("h2","sec",esc(b.title||"명장면")+' <span class="badge">보너스</span>');
+      var h = el("h2", "sec", esc(b.title || "명장면") + ' <span class="badge">보너스</span>');
       app.appendChild(h);
-      app.appendChild(el("p","sec-note",'<b>'+esc(b.speaker)+'</b> <span style="color:#94a3b8">'+esc(b.speakerOriginal)+'</span> · '+esc(b.role)+'<br>'+esc(b.note||"")));
-      b.sentences.forEach(function(s){ app.appendChild(senCard(s, item)); });
+      app.appendChild(el("p", "sec-note", '<b>' + esc(b.speaker) + '</b> <span style="color:#94a3b8">' + esc(b.speakerOriginal) + '</span> · ' + esc(b.role) + '<br>' + esc(b.note || "")));
+      b.sentences.forEach(function(s){ app.appendChild(senCard(s)); });
     }
 
     // 출처
-    var src = el("section","card src");
+    var src = el("section", "card src");
     src.innerHTML =
       '<h3>공식 출처</h3>'
-      + '<a class="link" href="'+esc(item.videoUrl)+'" target="_blank" rel="noopener">🎬 '+esc(item.videoLabel)+'<span class="go">↗</span></a>'
-      + '<a class="link" href="'+esc(item.sourceUrl)+'" target="_blank" rel="noopener">📄 '+esc(item.sourceLabel)+'<span class="go">↗</span></a>'
+      + '<a class="link" href="' + esc(item.videoUrl) + '" target="_blank" rel="noopener">🎬 ' + esc(item.videoLabel) + '<span class="go">↗</span></a>'
+      + '<a class="link" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener">📄 ' + esc(item.sourceLabel) + '<span class="go">↗</span></a>'
       + '<p class="desc">원문은 회의록(잠정판)의 표기를 그대로 따랐습니다. 영상은 국민의회 공식 영상 포털에서 해당 회의를 고르면 이 발언부터 볼 수 있습니다.</p>';
     app.appendChild(src);
 
-    bind(item);
+    bind();
+    refreshVoiceInfo();
     if (location.hash === "#mask") toggleMask();
   }
 
@@ -312,18 +611,26 @@
   }
   function playFrom(i){
     queue = allTexts(); qi = i; playing = true;
-    document.getElementById("btnPlay").disabled = true;
-    document.getElementById("btnStop").disabled = false;
+    setPlayBtn(true);
     step();
+  }
+  /* ▶ 전체 듣기 단추가 재생 중에는 ■ 정지로 바뀐다 */
+  function setPlayBtn(on){
+    var b = document.getElementById("btnPlay");
+    if (!b) return;
+    b.textContent = on ? "■ 정지" : "▶ 전체 듣기";
+    b.className = "btn " + (on ? "warn" : "primary");
+    b.setAttribute("aria-label", on ? "재생 멈추기" : "처음부터 끝까지 듣기");
   }
   function step(){
     if (!playing) return;
     if (qi >= queue.length){ stopAll(); return; }
     var cur = queue[qi];
-    document.querySelectorAll(".sen.playing").forEach(function(n){ n.classList.remove("playing"); });
+    var olds = document.querySelectorAll(".sen.playing");
+    for (var i = 0; i < olds.length; i++) olds[i].classList.remove("playing");
     cur.node.classList.add("playing");
-    cur.node.scrollIntoView({block:"center", behavior:"smooth"});
-    setStatus("재생 중 · " + (qi+1) + " / " + queue.length);
+    try { cur.node.scrollIntoView({block:"center", behavior:"smooth"}); } catch (e) { cur.node.scrollIntoView(); }
+    setStatus("재생 중 · " + (qi + 1) + " / " + queue.length);
     var done = false, guard = null;
     function next(){
       if (done) return;
@@ -331,54 +638,68 @@
       if (guard) clearTimeout(guard);
       if (!playing) return;
       qi++;
-      setTimeout(step, 320);
+      setTimeout(step, 300);
     }
     // 음성 엔진이 끝 신호를 주지 않는 경우에도 다음 문장으로 넘어가도록 안전장치
-    guard = setTimeout(next, Math.max(5000, Math.round(cur.text.length * 95 / rate) + 3000));
-    speak(cur.text, next);
+    guard = setTimeout(next, Math.max(6000, Math.round(cur.text.length * 100 / Math.max(0.5, rate)) + 3500));
+    speakNow(cur.text, function(ok){
+      if (!ok && playing){
+        stopAll();
+        setStatus(errText("no-start") + " 🩺 소리 진단에서 목소리를 확인해 주세요.");
+        return;
+      }
+      next();
+    });
   }
 
-  function bind(item){
+  function bind(){
     document.getElementById("btnPlay").addEventListener("click", function(){
-      if ("speechSynthesis" in window) speechSynthesis.cancel();
-      pickVoice();
+      if (playing){ stopAll(); return; }
+      if (!voices.length) refreshVoices();
       playFrom(0);
     });
-    document.getElementById("btnStop").addEventListener("click", stopAll);
     document.getElementById("speed").addEventListener("change", function(e){
       rate = parseFloat(e.target.value) || 1;
       setStatus("속도 " + e.target.options[e.target.selectedIndex].text);
-      try{ localStorage.setItem("parl.rate", String(rate)); }catch(_){}
+      try { localStorage.setItem("parl.rate", String(rate)); } catch (_) {}
     });
     document.getElementById("btnMask").addEventListener("click", toggleMask);
-    try{
-      var r = localStorage.getItem("parl.rate");
-      if (r){ rate = parseFloat(r)||1; document.getElementById("speed").value = String(rate); }
-    }catch(_){}
+    document.getElementById("btnDiag").addEventListener("click", function(){ openDiag(); });
+    document.getElementById("voiceInfo").addEventListener("click", function(){ openDiag(true); });
+    document.getElementById("diagClose").addEventListener("click", function(){ openDiag(false); });
   }
   function toggleMask(){
     var on = !document.body.classList.contains("masked");
     document.body.classList.toggle("masked", on);
     document.querySelectorAll(".sen.shown").forEach(function(n){ n.classList.remove("shown"); });
     var b = document.getElementById("btnMask");
-    if (b){ b.setAttribute("aria-pressed", on ? "true":"false"); b.textContent = on ? "👁 보이기" : "🙈 가리기"; }
+    if (b){ b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "👁 보이기" : "🙈 가리기"; }
     setStatus(on ? "발음·해석을 가렸습니다. 문장을 누르면 하나씩 보여요." : "");
   }
 
-  /* ---------- 시작 ---------- */
-  if ("speechSynthesis" in window){
-    pickVoice();
-    speechSynthesis.onvoiceschanged = pickVoice;
-    setTimeout(function(){
-      var vs = speechSynthesis.getVoices() || [];
-      if (vs.length && !VOICE) setStatus("이 기기에 프랑스어 음성이 없어 다른 언어 음성으로 읽힐 수 있어요. 기기 설정에서 음성 데이터를 확인해 주세요.");
-    }, 1200);
+  /* 상단 바 실제 높이를 재서 붙는 도구 줄 위치를 맞춘다 */
+  function syncNavHeight(){
+    var n = document.querySelector(".gnav");
+    if (!n) return;
+    var h = Math.round(n.getBoundingClientRect().height);
+    if (h > 0) document.documentElement.style.setProperty("--navh", h + "px");
   }
+  syncNavHeight();
+  window.addEventListener("resize", syncNavHeight);
+  window.addEventListener("orientationchange", function(){ setTimeout(syncNavHeight, 120); });
+
+  /* ---------- 시작 ---------- */
+  try {
+    var r = localStorage.getItem("parl.rate");
+    if (r) rate = parseFloat(r) || 1;
+    VOICE_PREF = localStorage.getItem("parl.voice") || "";
+  } catch (_) {}
+  initVoices();
   fetch("data.json", {cache:"no-cache"})
-    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function(r2){ if (!r2.ok) throw new Error("HTTP " + r2.status); return r2.json(); })
     .then(function(d){ DATA = d; render(); })
     .catch(function(e){
-      app.innerHTML = '<div class="err"><b>자료를 불러오지 못했습니다.</b><br>data.json 을 확인해 주세요. ('+esc(e.message)+')</div>';
+      app.innerHTML = '<div class="err"><b>자료를 불러오지 못했습니다.</b><br>data.json 을 확인해 주세요. (' + esc(e.message) + ')</div>';
     });
 })();
 </script>
