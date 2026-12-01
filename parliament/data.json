@@ -1,0 +1,162 @@
+{
+  "site": "유럽 의회 하이라이트",
+  "subtitle": "프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 영상과 발언 원문을 문장별 발음·해석과 함께",
+  "updated": "2026-12-02",
+  "edition": {
+    "no": 1,
+    "date": "2026-12-02",
+    "label": "1회차"
+  },
+  "items": [
+    {
+      "id": "fr-20261130-pension-alimentaire",
+      "date": "2026-11-30",
+      "dateLabel": "2026년 11월 30일 (월)",
+      "country": "프랑스",
+      "flag": "🇫🇷",
+      "lang": "fr-FR",
+      "langLabel": "프랑스어",
+      "chamber": "프랑스 국민의회",
+      "chamberOriginal": "Assemblée nationale",
+      "session": "제17대 입법부 · 제80차 본회의(1차 회의)",
+      "time": "오후 3시(현지)",
+      "president": "세바스티앵 슈뉘 (Sébastien Chenu)",
+      "topic": "한부모 가정 양육비 공정성 법안, 본회의 통과",
+      "topicOriginal": "Proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement",
+      "speaker": "카롤린 야당",
+      "speakerOriginal": "Caroline Yadan",
+      "role": "법률위원회 보고자 (rapporteure de la commission des lois)",
+      "result": "본회의 채택 — « La proposition de loi est adoptée. » (T.A. n° 379)",
+      "lead": "이혼한 부모가 아이를 데리러 오지 않으면, 그 비용과 상처는 고스란히 다른 한쪽 부모와 아이에게 남습니다. 프랑스 국민의회는 11월 30일, 면접교섭권을 스스로 포기했을 때 양육비를 자동으로 올리는 장치를 법에 넣었습니다. 법안을 대표해 직접 사연을 전한 보고자의 발언입니다.",
+      "videoUrl": "https://videos.assemblee-nationale.fr/video.19783317_6b0d8bf149581.1ere-seance--equite-en-matiere-de-pension-alimentairepour-les-familles-monoparentales--renforcer--30-novembre-2026",
+      "videoLabel": "국민의회 공식 영상 — 2026년 11월 30일 1차 회의",
+      "sourceUrl": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-30-novembre-2026",
+      "sourceLabel": "국민의회 공식 회의록(잠정판)",
+      "sentences": [
+        {
+          "no": 1,
+          "fr": "Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer : les frais de garde imprévus, les repas, les activités, les vacances, mais aussi les journées de travail à réorganiser et, surtout, la déception d'un enfant qui attendait son père ou sa mère.",
+          "pron": "앙 파랑 키 느 비앙 파 셰르셰 손 앙팡, 세 퇴노트르 파랑 키 드와 투타쉬메 : 레 프레 드 가르드 앵프레뷔, 레 르파, 레자크티비테, 레 바캉스, 메 오씨 레 주르네 드 트라바이 아 레오르가니제 에, 쉬르투, 라 데쎕씨옹 됭낭팡 키 아탕데 손 페르 우 사 메르.",
+          "ko": "아이를 데리러 오지 않는 부모가 있으면, 그 모든 것을 떠안아야 하는 또 다른 부모가 있습니다. 예상하지 못한 보육료, 식사, 활동, 방학, 그리고 업무 일정을 다시 짜야 하는 일, 무엇보다 아버지나 어머니를 기다리던 아이의 실망까지요."
+        },
+        {
+          "no": 2,
+          "fr": "Cette réalité, je l'ai rencontrée pendant des années dans mon cabinet d'avocate en droit de la famille.",
+          "pron": "세트 레알리테, 주 레 랑콩트레 팡당 데 자네 당 몽 카비네 다보카트 앙 드르와 드 라 파미유.",
+          "ko": "이 현실은 제가 가정법 전문 변호사 사무실에서 수년간 마주해 온 것입니다."
+        },
+        {
+          "no": 3,
+          "fr": "J'ai reçu tant de mères désemparées, parfois même épuisées, contraintes d'assumer seules des responsabilités qui auraient dû être partagées.",
+          "pron": "제 르쉬 탕 드 메르 데장파레, 파르페 메므 에뷔이제, 콩트랭트 다쉬메 셀 드 레스퐁사빌리테 키 오레 뒤 에트르 파르타제.",
+          "ko": "저는 나누어졌어야 할 책임을 혼자 떠안은, 때로는 지쳐 버린 수많은 어머니를 만났습니다."
+        },
+        {
+          "no": 4,
+          "fr": "J'ai également accompagné des pères parfois confrontés aux mêmes difficultés.",
+          "pron": "제 에갈르망 타콩파녜 데 페르 파르페 콩프롱테 오 메므 디피퀼테.",
+          "ko": "때로는 같은 어려움에 부딪힌 아버지들도 함께했습니다."
+        },
+        {
+          "no": 5,
+          "fr": "À chacun, je devais rappeler que notre droit ne permet pas de contraindre un parent à exercer son droit de visite et d'hébergement.",
+          "pron": "아 샤쾅, 주 드베 라플레 크 노트르 드르와 느 페르메 파 드 콩트랭드르 앙 파랑 아 에그제르세 손 드르와 드 비지트 에 데베르즈망.",
+          "ko": "저는 누구에게나 우리 법이 부모에게 면접교섭권을 강제로 행사하게 할 수는 없다는 점을 일러야 했습니다."
+        },
+        {
+          "no": 6,
+          "fr": "Notre droit sanctionne le défaut de paiement d'une pension alimentaire et le refus de remettre un enfant au parent qui bénéficie d'un droit de visite et d'hébergement, mais il ne prévoit aucune sanction spécifique lorsque ce dernier renonce volontairement à exercer son droit.",
+          "pron": "노트르 드르와 상씨온 느 데포 드 페망 뒨 팡씨옹 알리망테르 에 르 르뷔 드 르메트르 앙낭팡 오 파랑 키 베네피시 됭 드르와 드 비지트 에 데베르즈망, 메 일 느 프레부아 오큔 상씨옹 스페시피크 로르크 스 데르니에 르농스 볼롱테르망 아 에그제르세 손 드르와.",
+          "ko": "우리 법은 양육비를 내지 않는 것과, 면접교섭권을 가진 부모에게 아이를 넘겨주지 않는 것은 처벌합니다. 그런데 정작 그 권리를 스스로 포기한 경우에는 아무런 제재도 두고 있지 않습니다."
+        },
+        {
+          "no": 7,
+          "fr": "Certes, il est possible de saisir à nouveau le juge pour demander une révision de la pension alimentaire, mais toujours au prix d'une procédure parfois longue, coûteuse et incertaine.",
+          "pron": "세르트, 일 레 포씨블 드 세지르 아 누보 르 쥐즈 푸르 드망데 윈 레비지옹 드 라 팡씨옹 알리망테르, 메 투주르 오 프리 뒨 프로세뒤르 파르페 롱그, 쿠퇴즈 에 앵세르텐.",
+          "ko": "물론 법원에 다시 가서 양육비 재산정을 청구할 수는 있습니다. 하지만 그때마다 길고, 비용이 들고, 결과도 불확실한 소송을 감수해야 합니다."
+        },
+        {
+          "no": 8,
+          "fr": "C'est précisément cette injustice que ma proposition de loi entend corriger.",
+          "pron": "세 프레시즈망 세트 앵쥐스티스 크 마 프로포지시옹 드 르와 앙탕 코리제.",
+          "ko": "제 법안이 바로 이 불공정을 바로잡으려는 것입니다."
+        },
+        {
+          "no": 9,
+          "fr": "La pension alimentaire est fixée en tenant compte, notamment, du temps d'accueil prévu pour chacun des parents.",
+          "pron": "라 팡씨옹 알리망테르 에 픽세 앙 트낭 콩트, 노타망, 뒤 탕 다퀴유 프레뷔 푸르 샤쾅 데 파랑.",
+          "ko": "양육비는 무엇보다 부모 각자가 아이를 맡기로 한 시간을 고려해 정해집니다."
+        },
+        {
+          "no": 10,
+          "fr": "Lorsque cette organisation n'est pas respectée, les dépenses supplémentaires restent à la charge de celui qui assume effectivement la présence de l'enfant.",
+          "pron": "로르크 세트 오르가니자시옹 네 파 레스펙테, 레 데팡스 쉬플레망테르 레스트 아 라 샤르주 드 르뤼 키 아쉬므 에펙티브망 라 프레장스 드 랑팡.",
+          "ko": "그 약속이 지켜지지 않으면, 추가로 드는 비용은 실제로 아이 곁에 있는 쪽이 고스란히 떠안게 됩니다."
+        },
+        {
+          "no": 11,
+          "fr": "Au-delà des conséquences financières, nos auditions ont révélé les effets préoccupants de ces manquements sur les enfants, contraints de renoncer à une activité, à une compétition sportive ou à un anniversaire et confrontés à un sentiment d'insécurité, parfois même d'abandon.",
+          "pron": "오 드라 데 콩세캉스 피낭시에르, 노 조디시옹 종 레벨레 레 제페 프레오퀴팡 드 세 마니망 쉬르 레 장팡, 콩트랭 드 르농세 아 윈 악티비테, 아 윈 콩페티시옹 스포르티브 우 아 탕니베르세르 에 콩프롱테 아 앵 상티망 댕세퀴리테, 파르페 메므 다방동.",
+          "ko": "재정적 결과를 넘어, 청문회는 이런 불이행이 아이들에게 남기는 우려스러운 흔적도 드러냈습니다. 활동이나 운동 경기, 생일 파티를 포기해야 하고, 불안감, 때로는 버려졌다는 느낌에 사로잡히는 것입니다."
+        },
+        {
+          "no": 12,
+          "fr": "Dans certaines situations, le non-exercice du droit de visite devient également un véritable moyen de pression sur l'autre parent.",
+          "pron": "당 세르텐 시튀아시옹, 르 논넥제르시스 뒤 드르와 드 비지트 드비앙 에갈르망 앵 베리타블 무아양 드 프레시옹 쉬르 로트르 파랑.",
+          "ko": "어떤 경우에는 면접교섭권을 행사하지 않는 일이 다른 쪽 부모를 압박하는 수단이 되기도 합니다."
+        },
+        {
+          "no": 13,
+          "fr": "Derrière chaque manquement, il y a une famille dont l'équilibre est fragilisé et, surtout, un enfant dont les besoins doivent rester notre priorité.",
+          "pron": "데리에르 샤크 마니망, 일 리아 윈 파미유 동 레퀴리브르 에 프라질리제 에, 쉬르투, 앵낭팡 동 레 브주앵 드와브 레스테 노트르 프리오리테.",
+          "ko": "불이행 하나하나의 뒤에는 균형이 흔들린 가정이 있고, 무엇보다 그 아이의 필요가 우리의 최우선에 남아야 합니다."
+        }
+      ],
+      "bonus": {
+        "title": "명장면 — 소리 없는 부재",
+        "speaker": "파스칼 르캉",
+        "speakerOriginal": "Pascal Lecamp",
+        "role": "민주당(Les Démocrates) 의원",
+        "note": "같은 토론에서 법안에 찬성표를 던진 야당 계열 의원의 연설 도입부. 짧은 문장으로 장면을 쌓아 올리는 연설이라 따라 읽기 좋습니다.",
+        "sentences": [
+          {
+            "no": 1,
+            "fr": "Il y a des absences qui ne font pas de bruit.",
+            "pron": "일 리아 데 자브상스 키 느 퐁 파 드 브뤼.",
+            "ko": "소리 없이 지나가는 부재가 있습니다."
+          },
+          {
+            "no": 2,
+            "fr": "Il y a cet enfant qui attend un samedi matin, son sac prêt, devant une fenêtre, quelqu'un qui n'arrive pas.",
+            "pron": "일 리아 세 탕팡 키 아탕 앵 삼디 마탱, 손 사크 프레, 드방 튄 프넷르, 켈캥 키 나리브 파.",
+            "ko": "토요일 아침, 가방을 미리 챙긴 채 창가에서 기다리는 아이가 있습니다. 오지 않는 누군가를요."
+          },
+          {
+            "no": 3,
+            "fr": "Il y a aussi ce parent qui annule ce qu'il avait prévu, cherche une garde d'urgence, paie les repas et les sorties.",
+            "pron": "일 리아 오씨 스 파랑 키 아뉼 스 킬라베 프레뷔, 셰르슈 윈 가르드 뒤르장스, 페 레 르파 에 레 소르티.",
+            "ko": "이미 잡아 둔 일정을 취소하고, 급히 아이를 맡길 곳을 찾고, 추가 식사와 나들이 비용을 치르는 부모도 있습니다."
+          },
+          {
+            "no": 4,
+            "fr": "Au bout du compte, il y a ces heures et ces euros que personne ne compte.",
+            "pron": "오 부 뒤 콩트, 일 리아 세 주르 에 세 제로 크 페르손 느 콩트.",
+            "ko": "결국 아무도 세어 주지 않는 시간과 돈이 남습니다."
+          },
+          {
+            "no": 5,
+            "fr": "On nous objectera que le droit de visite est un droit et non une obligation.",
+            "pron": "옹 누 조브젝트라 크 르 드르와 드 비지트 에 탕 드르와 에 논 윈 오블리가시옹.",
+            "ko": "“면접교섭은 의무가 아니라 권리다”라고 반박할 수도 있습니다."
+          },
+          {
+            "no": 6,
+            "fr": "C'est vrai, mais la liberté de ne pas venir ne devrait pas emporter celle de faire payer l'autre.",
+            "pron": "세 브레, 메 라 리베르테 드 느 파 브니르 느 드브레 파 앙포르테 셀 드 페르 페예 로트르.",
+            "ko": "맞습니다. 하지만 오지 않을 자유가, 그 값을 상대에게 물릴 자유까지 뜻해서는 안 됩니다."
+          }
+        ]
+      }
+    }
+  ]
+}
