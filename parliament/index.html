@@ -59,7 +59,18 @@
   .lang:active{transform:translateY(1px)}
   .lang .lf{font-size:.95rem;line-height:1}
   .lang[aria-selected="true"]{background:#fff;border-color:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+  .lang .lc{font-size:.64rem;font-weight:800;line-height:1.3;padding:1px 5px;border-radius:999px;background:rgba(255,255,255,.24)}
+  .lang[aria-selected="true"] .lc{background:#e2e8f0;color:#334155}
   @media (max-width:359px){ .lang{font-size:.74rem;padding:6px 9px} }
+  /* 같은 언어의 하이라이트 목록 */
+  .archive{padding:11px 12px 12px;margin-bottom:12px}
+  .archive h3{margin:0 0 8px;font-size:.78rem;font-weight:800;color:#475569;letter-spacing:-.01em}
+  .archive .hl{display:block;width:100%;text-align:left;font-family:inherit;cursor:pointer;
+    padding:8px 10px;margin-bottom:6px;border:1px solid var(--line);border-radius:9px;background:#fbfcfe;color:#1e293b}
+  .archive .hl:last-child{margin-bottom:0}
+  .archive .hl .hd{display:block;font-size:.68rem;font-weight:800;color:#64748b;letter-spacing:.02em}
+  .archive .hl .ht{display:block;font-size:.8rem;font-weight:700;line-height:1.4;margin-top:2px}
+  .archive .hl.on{border-color:var(--navy);background:#eef3fb}
   main{max-width:760px;margin:0 auto;padding:14px 12px 0}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 2px rgba(15,23,42,.04)}
   /* 회의 정보 */
@@ -574,12 +585,28 @@
     return c;
   }
 
+  /* 한 언어에 여러 편이 쌓이므로, 언어별 목록을 최신 날짜부터 돌려준다 */
+  function itemsForLang(lang){
+    var out = [];
+    if (!DATA) return out;
+    for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].lang === lang) out.push(DATA.items[i]);
+    out.sort(function(a, b){ return String(b.date || "").localeCompare(String(a.date || "")); });
+    return out;
+  }
+
   function renderLangBar(){
     var bar = document.getElementById("langbar");
     if (!bar || !DATA) return;
     bar.innerHTML = "";
+    var seen = {}, order = [];
     DATA.items.forEach(function(it){
-      var b = el("button", "lang", '<span class="lf">' + esc(it.flag) + '</span><span class="ll">' + esc(it.langLabel) + '</span>');
+      if (seen[it.lang]) return;
+      seen[it.lang] = 1; order.push(it);
+    });
+    order.forEach(function(it){
+      var cnt = itemsForLang(it.lang).length;
+      var b = el("button", "lang", '<span class="lf">' + esc(it.flag) + '</span><span class="ll">' + esc(it.langLabel) + '</span>'
+        + (cnt > 1 ? '<span class="lc" title="' + cnt + '편">' + cnt + '</span>' : ''));
       b.type = "button";
       b.setAttribute("role", "tab");
       b.dataset.lang = it.lang;
@@ -589,11 +616,13 @@
     });
   }
 
-  function selectLang(lang, skipScroll){
-    var found = null;
-    if (DATA) for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].lang === lang) found = DATA.items[i];
-    if (!found) return;
-    if (ITEM && ITEM.lang === lang){ renderLangBar(); return; }
+  function selectLang(lang, itemId, skipScroll){
+    if (typeof itemId !== "string"){ skipScroll = itemId; itemId = null; }
+    var list = itemsForLang(lang);
+    if (!list.length) return;
+    var found = list[0];
+    if (itemId) for (var j = 0; j < list.length; j++) if (list[j].id === itemId) found = list[j];
+    if (ITEM && ITEM.lang === lang && ITEM.id === found.id){ renderLangBar(); return; }
     stopAll();
     VOICE = null; lastError = "";
     ITEM = found;
@@ -611,7 +640,8 @@
     var item = ITEM;
     app.innerHTML = "";
     if (DATA.edition) document.getElementById("edition").textContent =
-      (DATA.edition.no ? DATA.edition.no + "회차 · " : "") + DATA.edition.date;
+      (DATA.edition.no ? DATA.edition.no + "회차 · " : "") + DATA.edition.date
+      + (DATA.items && DATA.items.length ? " · " + DATA.items.length + "편" : "");
 
     // 회의 정보
     var meta = el("section", "card meta");
@@ -629,6 +659,26 @@
       +   '<div class="cell"><span class="k">언어</span><span class="v">' + esc(item.langLabel) + '</span></div>'
       + '</div>';
     app.appendChild(meta);
+
+    // 같은 언어에 쌓인 하이라이트 — 지난 편도 여기서 고른다
+    var hist = itemsForLang(item.lang);
+    if (hist.length > 1){
+      var arc = el("section", "card archive");
+      arc.innerHTML = '<h3>🗂 ' + esc(item.langLabel) + ' 하이라이트 ' + hist.length + '편</h3>'
+        + hist.map(function(it){
+            return '<button class="hl' + (it.id === item.id ? " on" : "") + '" type="button" data-id="' + esc(it.id) + '">'
+              + '<span class="hd">' + esc(it.dateLabel || it.date) + '</span>'
+              + '<span class="ht">' + esc(it.topic) + '</span></button>';
+          }).join("");
+      app.appendChild(arc);
+      var hbs = arc.querySelectorAll(".hl");
+      for (var hi = 0; hi < hbs.length; hi++){
+        hbs[hi].addEventListener("click", function(){
+          var id = this.getAttribute("data-id");
+          if (id && ITEM && ITEM.id !== id) selectLang(item.lang, id);
+        });
+      }
+    }
 
     var lead = el("p", "lead", esc(item.lead));
     app.appendChild(lead);
@@ -790,9 +840,9 @@
     .then(function(d){
       DATA = d;
       var want = (location.hash || "").replace("#", "");
-      var pickIdx = 0;
-      for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].lang === want) pickIdx = i;
-      ITEM = DATA.items[pickIdx];
+      var pick = DATA.items[0];
+      if (want){ var wl = itemsForLang(want); if (wl.length) pick = wl[0]; }
+      ITEM = pick;
       LANG = ITEM.lang; LANG_LABEL = ITEM.langLabel;
       document.title = "유럽 의회 하이라이트 — " + LANG_LABEL + " 의회 연설";
       renderLangBar();

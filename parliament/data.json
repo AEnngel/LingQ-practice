@@ -3,9 +3,9 @@
   "subtitle": "영국·프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
   "updated": "2026-12-02",
   "edition": {
-    "no": 1,
+    "no": 2,
     "date": "2026-12-02",
-    "label": "1회차"
+    "label": "2회차"
   },
   "items": [
     {
@@ -728,6 +728,99 @@
           "text": "Nur so bringen wir die Prävention von Gewalt in ganz Deutschland voran.",
           "pron": "누어 조 브링엔 비어 디 프레벤치온 폰 게발트 인 간츠 도이칠란트 포어안.",
           "ko": "그렇게 해야만 독일 전역에서 폭력 예방을 앞으로 나아가게 할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "de-20261127-verkehr-sarah",
+      "date": "2026-11-27",
+      "dateLabel": "2026년 11월 27일 (금)",
+      "country": "독일",
+      "flag": "🇩🇪",
+      "lang": "de-DE",
+      "langLabel": "독일어",
+      "chamber": "독일 연방하원",
+      "chamberOriginal": "Deutscher Bundestag",
+      "session": "제21대 의회 · 제113차 본회의 (2027년 예산 심의)",
+      "time": "오전 11시대(현지)",
+      "president": "오미드 누리푸어 부의장 (Omid Nouripour)",
+      "topic": "2027년 예산 — 교통부 예산, ‘사라의 아침’",
+      "topicOriginal": "Haushaltsgesetz 2027 – Einzelplan 12: Bundesministerium für Verkehr",
+      "speaker": "빈첸츠 글라저",
+      "speakerOriginal": "Vinzenz Glaser",
+      "role": "좌파당(Die Linke) 의원 · 교통정책 대변인(철도·대중교통·자전거·보행)",
+      "result": "교통부 예산(단일계획 12) 가결 · 같은 날 예산법 최종 표결 찬성 316 · 반대 260 (가결)",
+      "lead": "2027년 예산 심의 마지막 날, 교통부 예산 토론은 숫자가 아니라 한 사람의 아침으로 시작됐습니다. 프라이부르크 외곽 이링엔에 사는 사라는 6시에 일어나 아이들을 학교에 보내고, 7시 24분 전철 정류장에 섭니다. 좌파당 교통정책 대변인 빈첸츠 글라저는 그 일상에서 예산의 의미를 다시 묻습니다.",
+      "videoUrl": "https://www.bundestag.de/mediathek/video?videoid=7668874",
+      "videoLabel": "연방하원 공식 영상 — 113차 본회의, 글라저 의원 발언",
+      "sourceUrl": "https://dserver.bundestag.de/btp/21/21113.pdf",
+      "sourceLabel": "연방하원 공식 회의록 (Plenarprotokoll 21/113, 14302면)",
+      "sentences": [
+        {
+          "no": 1,
+          "text": "Jeden Morgen steht Sarah, eine Mutter aus meinem Wahlkreis, um 6 Uhr auf.",
+          "pron": "예덴 모르겐 슈테트 자라, 아이네 무터 아우스 마이넴 발크라이스, 움 젝스 우어 아우프.",
+          "ko": "매일 아침, 제 지역구에 사는 어머니 사라는 6시에 일어납니다."
+        },
+        {
+          "no": 2,
+          "text": "Sie macht sich und ihre Kinder fertig.",
+          "pron": "지 마흐트 지히 운트 이레 킨더 페르티히.",
+          "ko": "자신과 아이들을 챙겨 밖에 나갈 준비를 합니다."
+        },
+        {
+          "no": 3,
+          "text": "Sie bringt sie zur Schule.",
+          "pron": "지 브링트 지 추어 슐레.",
+          "ko": "아이들을 학교에 데려다줍니다."
+        },
+        {
+          "no": 4,
+          "text": "Sarah wohnt in Ihringen.",
+          "pron": "자라 본트 인 이링엔.",
+          "ko": "사라는 이링엔에 삽니다."
+        },
+        {
+          "no": 5,
+          "text": "Um 07:24 Uhr steht sie an der Bahnhaltestelle; denn um 8 Uhr morgens beginnt ihre Schicht, beginnt ihr Arbeitstag an der Uniklinik in Freiburg.",
+          "pron": "움 지벤 우어 피어운트츠반치히 우어 슈테트 지 안 데어 반할테슈텔레; 덴 움 아흐트 우어 모르겐스 베긴트 이레 시히트, 베긴트 이어 아르바이츠타크 안 데어 우니클리니크 인 프라이부르크.",
+          "ko": "7시 24분이면 정류장에 나와 있습니다. 아침 8시에 프라이부르크 대학병원에서 그녀의 근무조가, 하루가 시작되기 때문입니다."
+        },
+        {
+          "no": 6,
+          "text": "Sie wohnt außerhalb der Stadt, nicht weil sie das unbedingt möchte, sondern weil das Wohnen in Freiburg so verdammt teuer ist.",
+          "pron": "지 본트 아우서할프 데어 슈타트, 니히트 바일 지 다스 운베딩트 뫼히테, 존데른 바일 다스 보넨 인 프라이부르크 조 페르담트 토이어 이스트.",
+          "ko": "도시 밖에 사는 것은 그녀가 꼭 원해서가 아니라, 프라이부르크의 집값이 정말 터무니없이 비싸기 때문입니다."
+        },
+        {
+          "no": 7,
+          "text": "Und jeden Morgen stellt sie sich dieselben Fragen: Kommt die S-Bahn? Werde ich es rechtzeitig schaffen, auf der Arbeit zu sein?",
+          "pron": "운트 예덴 모르겐 슈텔트 지 지히 디젤벤 프라겐: 콤트 디 에스반? 베르데 이히 에스 레히트차이티히 샤펜, 아우프 데어 아르바이트 추 자인?",
+          "ko": "그리고 매일 아침 스스로에게 같은 질문을 던집니다. 전철이 올까? 제시간에 출근할 수 있을까?"
+        },
+        {
+          "no": 8,
+          "text": "So wie Sarah geht es Millionen Menschen in diesem Land, egal ob auf dem Dorf oder in der Großstadt.",
+          "pron": "조 비 자라 게트 에스 밀리오넨 멘셴 인 디젬 란트, 에갈 오프 아우프 뎀 도르프 오더 인 데어 그로스슈타트.",
+          "ko": "사라처럼 사는 사람이 이 나라에 수백만 명입니다. 시골에서든 대도시에서든 마찬가지입니다."
+        },
+        {
+          "no": 9,
+          "text": "Wir alle wollen doch eines: Wir wollen bezahlbar, wir wollen verlässlich, wir wollen sicher ans Ziel kommen.",
+          "pron": "비어 알레 볼렌 도흐 아이네스: 비어 볼렌 베찰바어, 비어 볼렌 페를레슬리히, 비어 볼렌 지허 안스 칠 콤멘.",
+          "ko": "우리가 모두 바라는 것은 하나입니다. 값이 감당되고, 믿을 수 있고, 안전하게 목적지에 닿는 것입니다."
+        },
+        {
+          "no": 10,
+          "text": "Verkehrspolitik, liebe Kolleginnen und Kollegen, ist doch keine abstrakte Haushaltsdebatte.",
+          "pron": "페르케어스폴리틱, 리버 콜레긴 운트 콜레겐, 이스트 도흐 카이네 아프스트락테 하우스할츠데바테.",
+          "ko": "동료 여러분, 교통 정책은 추상적인 예산 논쟁이 아닙니다."
+        },
+        {
+          "no": 11,
+          "text": "Hinter jeder Entscheidung stehen Menschen wie Sarah, die auf eine funktionierende öffentliche Infrastruktur angewiesen sind.",
+          "pron": "힌터 예데어 엔트샤이둥 슈텐 멘셴 비 자라, 디 아우프 아이네 풍크치오니렌데 외펜틀리허 인프라슈트루크투어 안게비젠 진트.",
+          "ko": "모든 결정 뒤에는, 제대로 작동하는 공공 인프라에 기대어 사는 사라 같은 사람들이 있습니다."
         }
       ]
     }
