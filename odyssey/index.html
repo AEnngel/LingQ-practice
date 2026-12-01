@@ -139,7 +139,7 @@
   "use strict";
   const LS="odyssey_v1";
   const $=id=>document.getElementById(id);
-  let idx=null, cur=1, data=null, doneSet=new Set(), rate=1, showKo=true, queue=null;
+  let idx=null, cur=1, data=null, doneSet=new Set(), rate=1, showKo=true;
   let st=JSON.parse(localStorage.getItem(LS)||"{}");
   doneSet=new Set(st.done||[]);
   rate=st.rate||1; showKo=(st.showKo!==false); cur=st.cur||1;
@@ -167,15 +167,44 @@
     if(on) on.scrollIntoView({block:"nearest",inline:"center"});
   }
 
-  function speak(text,btn){
-    if(!("speechSynthesis" in window)){ toast("이 기기에서는 음성 읽기를 쓸 수 없습니다."); return; }
+  let player=null, curIdx=-1, queueOn=false;
+  function getPlayer(){
+    if(!player){
+      player=new Audio(); player.preload="none";
+      player.addEventListener("ended",()=>{ if(queueOn) playAt(curIdx+1); });
+      player.addEventListener("error",()=>{ if(curIdx>=0&&data) speakFallback(data.sents[curIdx].en); });
+    }
+    return player;
+  }
+  function speakFallback(text){
+    if(!("speechSynthesis" in window)) return;
     window.speechSynthesis.cancel();
     const u=new SpeechSynthesisUtterance(text);
-    u.lang="en-GB"; u.rate=rate; u.pitch=1;
-    const v=window.speechSynthesis.getVoices().find(v=>/en-GB/.test(v.lang))||window.speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));
-    if(v) u.voice=v;
-    if(btn) u.onstart=()=>btn.style.opacity="1", u.onend=()=>btn.style.opacity="";
+    u.lang="en-GB"; u.rate=rate;
     window.speechSynthesis.speak(u);
+  }
+  function markCur(i){
+    const items=[...document.querySelectorAll("#sents li")];
+    items.forEach(x=>x.classList.remove("cur"));
+    if(items[i]){ items[i].classList.add("cur"); items[i].scrollIntoView({block:"center",behavior:"smooth"}); }
+  }
+  function playAt(i){
+    if(!data) return;
+    const items=[...document.querySelectorAll("#sents li")];
+    if(i>=items.length){ stopAll(); return; }
+    curIdx=i; markCur(i);
+    const s=data.sents[i]; const p=getPlayer();
+    if(s.a){
+      p.src="audio/"+s.a+".mp3"; p.playbackRate=rate;
+      const pr=p.play();
+      if(pr&&pr.catch) pr.catch(()=>speakFallback(s.en));
+    } else speakFallback(s.en);
+  }
+  function stopAll(){
+    queueOn=false;
+    if(player){ player.pause(); }
+    if("speechSynthesis" in window) window.speechSynthesis.cancel();
+    $("allbtn").textContent="전체 이어듣기";
   }
 
   function render(){
@@ -194,9 +223,9 @@
       body.appendChild(en); body.appendChild(ko);
       const pb=document.createElement("button"); pb.className="play"; pb.textContent="🔊";
       pb.setAttribute("aria-label","듣기");
-      pb.onclick=(ev)=>{ ev.stopPropagation(); speak(s.en,pb); };
+      pb.onclick=(ev)=>{ ev.stopPropagation(); queueOn=false; $("allbtn").textContent="전체 이어듣기"; playAt(i); };
       li.appendChild(n); li.appendChild(body); li.appendChild(pb);
-      li.onclick=()=>{ list.querySelectorAll("li.cur").forEach(x=>x.classList.remove("cur")); li.classList.add("cur"); speak(s.en,pb); };
+      li.onclick=()=>{ queueOn=false; $("allbtn").textContent="전체 이어듣기"; playAt(i); };
       li.dataset.en=s.en;
       list.appendChild(li);
     });
@@ -209,7 +238,7 @@
     $("prev").disabled=(cur<=1); $("next").disabled=(cur>=idx.episodes.length);
     $("prev").style.opacity=cur<=1?.4:1; $("next").style.opacity=cur>=idx.episodes.length?.4:1;
     $("frame").classList.add("hidden"); $("frame").innerHTML="";
-    queue=null; $("allbtn").textContent="전체 이어듣기";
+    stopAll(); curIdx=-1; player=null;
   }
 
   async function load(n){
@@ -231,7 +260,7 @@
     $("kobtn").classList.toggle("on",showKo);
     $("kobtn").textContent=showKo?"한국어 숨기기":"한국어 보기";
   };
-  $("rate").onchange=(e)=>{ rate=parseFloat(e.target.value)||1; save(); };
+  $("rate").onchange=(e)=>{ rate=parseFloat(e.target.value)||1; save(); if(player) player.playbackRate=rate; };
   $("donebtn").onclick=()=>{
     if(doneSet.has(data.no)) doneSet.delete(data.no); else { doneSet.add(data.no); toast("이 편을 학습 완료로 표시했습니다."); }
     save(); $("donebtn").classList.toggle("pri",doneSet.has(data.no));
@@ -246,26 +275,9 @@
     f.classList.remove("hidden");
   };
   $("allbtn").onclick=()=>{
-    if(queue){ clearTimeout(queue.timer); queue=null; window.speechSynthesis.cancel(); $("allbtn").textContent="전체 이어듣기"; return; }
-    const items=[...document.querySelectorAll("#sents li")];
-    if(!items.length) return;
-    $("allbtn").textContent="■ 멈춤";
-    let i=0;
-    const next=()=>{
-      if(i>=items.length){ $("allbtn").textContent="전체 이어듣기"; queue=null; return; }
-      const li=items[i++];
-      document.querySelectorAll("#sents li.cur").forEach(x=>x.classList.remove("cur"));
-      li.classList.add("cur");
-      li.scrollIntoView({block:"center",behavior:"smooth"});
-      const u=new SpeechSynthesisUtterance(li.dataset.en);
-      u.lang="en-GB"; u.rate=rate;
-      const v=window.speechSynthesis.getVoices().find(v=>/en-GB/.test(v.lang))||window.speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));
-      if(v) u.voice=v;
-      u.onend=()=>{ if(queue) queue.timer=setTimeout(next,350); };
-      window.speechSynthesis.speak(u);
-      queue={timer:null};
-    };
-    next();
+    if(queueOn){ stopAll(); return; }
+    if(!data||!data.sents.length) return;
+    queueOn=true; $("allbtn").textContent="■ 멈춤"; playAt(0);
   };
   $("prev").onclick=()=>{ if(cur>1) load(cur-1); };
   $("next").onclick=()=>{ if(idx&&cur<idx.episodes.length) load(cur+1); };
