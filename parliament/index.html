@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>유럽 의회 하이라이트 — 프랑스 국민의회 · 한부모 양육비 법안</title>
-<meta name="description" content="유럽 5개국 의회의 공식 영상과 발언 원문을 문장별 한국어 발음·해석과 함께 읽는 학습 페이지. 1회차: 프랑스 국민의회 2026-11-30 본회의.">
+<title>유럽 의회 하이라이트 — 영국·프랑스·독일·스페인·이탈리아·포르투갈 의회 연설</title>
+<meta name="description" content="영국·프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 연설 원문을 문장별 한국어 발음·해석과 함께 읽는 학습 페이지. 1회차: 여섯 나라 의회 연설.">
 <meta name="theme-color" content="#1b2a4a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
 <style>
@@ -39,7 +39,7 @@
   /* 헤더 */
   header.hero{
     background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 70%,#2b4372 100%);
-    color:#eef3fb; padding:18px 16px 20px;
+    color:#eef3fb; padding:18px 16px 18px;
   }
   .hero-in{max-width:760px;margin:0 auto}
   .kicker{display:flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;letter-spacing:.14em;color:#9fb4d6;text-transform:uppercase}
@@ -48,6 +48,18 @@
   .hero p{margin:0;font-size:.86rem;color:#c7d5ea;line-height:1.55}
   .edition{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:4px 10px;border-radius:999px;
     background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-size:.74rem;font-weight:700;color:#fff}
+  /* 언어 칩 */
+  .langs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .lang{
+    appearance:none;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:5px;
+    padding:7px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.22);
+    background:rgba(255,255,255,.10);color:#e8eefb;font-size:.8rem;font-weight:800;
+    letter-spacing:-.01em;line-height:1.1;
+  }
+  .lang:active{transform:translateY(1px)}
+  .lang .lf{font-size:.95rem;line-height:1}
+  .lang[aria-selected="true"]{background:#fff;border-color:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+  @media (max-width:359px){ .lang{font-size:.74rem;padding:6px 9px} }
   main{max-width:760px;margin:0 auto;padding:14px 12px 0}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 2px rgba(15,23,42,.04)}
   /* 회의 정보 */
@@ -74,7 +86,6 @@
   .speaker-card .n{font-size:.95rem;font-weight:800;line-height:1.3}
   .speaker-card .r{font-size:.76rem;color:var(--muted);line-height:1.4}
   .speaker-card .o{font-size:.72rem;color:#94a3b8}
-  .speaker-card .listen-big{margin-left:auto;flex:none}
   /* 도구 */
   /* 상단 이동 바가 두 줄(3+3)이라 그 실제 높이(--navh)만큼 아래에 붙인다 */
   .tools{position:sticky;top:var(--navh,74px);z-index:40;display:flex;gap:5px;align-items:center;flex-wrap:wrap;
@@ -125,7 +136,7 @@
   .num{width:22px;height:22px;border-radius:50%;background:#eef2f8;color:#456;font-size:.72rem;font-weight:800;
     display:flex;align-items:center;justify-content:center;flex:none}
   .sen.playing .num{background:var(--navy);color:#fff}
-  .fr{font-size:1.04rem;line-height:1.62;letter-spacing:.002em;color:#0b1220;margin:0 0 9px;
+  .orig{font-size:1.04rem;line-height:1.62;letter-spacing:.002em;color:#0b1220;margin:0 0 9px;
     font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
   .pron,.ko{margin:0;font-size:.85rem;line-height:1.62;display:flex;gap:7px}
   .pron{color:var(--teal)}
@@ -155,7 +166,7 @@
   .err{padding:16px;border:1px solid #fecaca;background:#fff5f5;border-radius:12px;color:#991b1b;font-size:.86rem}
   @media (min-width:620px){
     h1{font-size:1.5rem}
-    .fr{font-size:1.1rem}
+    .orig{font-size:1.1rem}
     .grid{grid-template-columns:repeat(4,1fr)}
   }
 </style>
@@ -167,7 +178,7 @@
   <a href="../26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
   <a href="../rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
   <a href="../us-sports-quiz/"><span class="gi">🏀</span><span class="gt">미국 스포츠</span></a>
-  <a href="../parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="../parliament/" aria-current="page"><span class="gi">🏛️</span><span class="gt">의회</span></a>
   <a href="../video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
 </nav>
 
@@ -175,24 +186,34 @@
   <div class="hero-in">
     <div class="kicker"><span class="dot"></span>PARLIAMENT HIGHLIGHT</div>
     <h1>유럽 의회 하이라이트</h1>
-    <p>프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 영상과 발언 원문을, 문장별 한국어 발음과 해석으로 읽습니다.</p>
+    <p>영국·프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 연설 원문을, 문장별 한국어 발음과 해석으로 읽습니다.</p>
     <span class="edition" id="edition">1회차 · 2026-12-02</span>
+    <div class="langs" id="langbar" role="tablist" aria-label="언어 선택"></div>
   </div>
 </header>
 
 <main id="app"><p class="status">불러오는 중…</p></main>
 <footer>
-  <p>원문은 각 의회가 공개한 공식 영상·회의록에서 그대로 옮겼습니다. 한국어 발음은 실제 발음에 가깝게 적은 참고 표기이며, 한국어 해석은 학습을 위한 의역입니다.</p>
+  <p>원문은 각 의회가 공개한 공식 회의록·연설에서 그대로 옮겼습니다(박수·소란 같은 기록 표시는 뺐습니다). 한국어 발음은 실제 발음에 가깝게 적은 참고 표기이며, 한국어 해석은 학습을 위한 의역입니다.</p>
 </footer>
 
 <script>
 (function(){
   "use strict";
   var app = document.getElementById("app");
-  var DATA = null, rate = 1, queue = [], qi = -1, playing = false;
+  var DATA = null, ITEM = null, rate = 1, queue = [], qi = -1, playing = false;
+  var LANG = "fr-FR", LANG_LABEL = "프랑스어";
 
   var SPEEDS = [["0.7","느리게"],["0.85","조금 느리게"],["1","보통"],["1.15","빠르게"]];
-  var SAMPLE = "Bonjour. Ceci est un test de la voix française. Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer.";
+  /* 언어별 테스트 문장 — 소리 진단의 ‘테스트 읽기’에 쓴다 */
+  var SAMPLES = {
+    "fr-FR": "Bonjour. Ceci est un test de la voix française. Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer.",
+    "en-GB": "This is a test of the British English voice. We must choose the course we steer through them.",
+    "es-ES": "Esta es una prueba de la voz española. Hoy tenemos la oportunidad de escuchar a muchos y respetar a todos.",
+    "it-IT": "Questa è una prova della voce italiana. La scuola è l'unica istituzione che incontra ogni giorno tutto il Paese.",
+    "pt-PT": "Esta é uma prova da voz portuguesa. Estas são as nossas prioridades.",
+    "de-DE": "Dies ist ein Test der deutschen Stimme. Jede dritte Frau hat in ihrem Leben Gewalt erlebt."
+  };
 
   function el(tag, cls, html){
     var e = document.createElement(tag);
@@ -205,22 +226,32 @@
       return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];
     });
   }
-  /* 프랑스어 표기: 콜론·세미콜론 앞 공백이 줄 끝에 떨어지지 않도록 묶는다 */
-  function tx(s){ return esc(s).replace(/ ([;:!?»])/g, "\u00A0$1"); }
+  /* 프랑스어만: 콜론·세미콜론 앞 공백이 줄 끝에 떨어지지 않도록 묶는다 */
+  function tx(s, lang){
+    var h = esc(s);
+    if (lang && lang.indexOf("fr") === 0) h = h.replace(/ ([;:!?»])/g, "\u00A0$1");
+    return h;
+  }
 
   /* ---------------------------------------------------------------
-     음성 — iOS Eloquence 같은 로봇 성우를 피하고 자연스러운 프랑스어
-     음성을 고른다. 재생 실패 시 다음 후보(기기 기본 음성)로 한 번 더
-     시도하고, 그래도 안 되면 이유를 화면에 알려 준다.
+     음성 — iOS Eloquence 같은 로봇 성우를 피하고 선택한 언어의
+     자연스러운 음성을 고른다. 재생 실패 시 다음 후보(기기 기본 음성)로
+     한 번 더 시도하고, 그래도 안 되면 이유를 화면에 알려 준다.
      --------------------------------------------------------------- */
   var synth = (typeof window !== "undefined" && window.speechSynthesis) || null;
   var ttsOK = !!synth && typeof window.SpeechSynthesisUtterance === "function";
   var voices = [], voicesReady = false, pollTimer = null, polled = false;
-  var VOICE = null, VOICE_PREF = "", lastError = "";
+  var VOICE = null, lastError = "";
+  var VOICE_PREFS = {};          /* { "fr-FR": voiceURI, ... } */
   var speakToken = 0;
 
   var GOOD_WORDS = ["enhanced","premium","siri","natural","neural","online","google","microsoft",
-                    "amelie","amélie","audrey","thomas","marie","chantal","virginie"];
+    /* fr */ "amelie","amélie","audrey","thomas","marie","chantal","virginie",
+    /* en */ "daniel","kate","serena","arthur","martha","oliver","stephanie","graham","libby","sonia","ryan","murray",
+    /* es */ "monica","mónica","paulina","jorge","diego","elena","lucia","lucía","pablo","marisol","helena",
+    /* it */ "alice","luca","elsa","isabella","giorgio","gina",
+    /* pt */ "joana","catarina","filipa","inês","ines","tiago","luciana","fernanda","soraia",
+    /* de */ "anna","petra","markus","yannick","viktor","katja","michael","vicki"];
   var BAD_WORDS = ["compact","eloquence","espeak","pico"];
   /* iOS·macOS 의 옛 로봇·장난감 성우 (이름 하나로 판정) */
   var ROBOT_NAMES = ["sandy","shelley","eddy","flo","grandma","grandpa","reed","rocko","jacques",
@@ -229,6 +260,17 @@
     "eloquence","compact","espeak","pico"];
 
   function langCode(l){ return String(l || "").toLowerCase().replace(/_/g, "-"); }
+  /* 현재 언어와의 가까움: 같은 지역 0, 같은 언어 1, 언어만 표기 2, 그 밖 -1 */
+  function langRank(v){
+    var l = langCode(v.lang);
+    var want = langCode(LANG);
+    if (!l) return -1;
+    if (l === want) return 0;
+    var base = want.split("-")[0];
+    if (l.split("-")[0] !== base) return -1;
+    if (l === base) return 2;
+    return 1;
+  }
   function nameTokens(name){
     return String(name || "").toLowerCase().replace(/[^a-z\u00a0-\u024f]+/g, " ").trim().split(" ").filter(Boolean);
   }
@@ -254,17 +296,10 @@
     if (/(enhanced|premium|neural)/.test(lu) && !/compact/.test(lu)) sc += 12;
     return sc;
   }
-  function frRank(v){
-    var l = langCode(v.lang);
-    if (l === "fr-fr") return 0;
-    if (l.indexOf("fr-") === 0) return 1;   /* fr-CA · fr-BE · fr-CH */
-    if (l === "fr") return 2;
-    return -1;
-  }
   function voiceKey(v){ return String(v.voiceURI || (v.name + "|" + v.lang)); }
-  function frVoices(){
+  function langVoices(){
     var out = [];
-    for (var i = 0; i < voices.length; i++) if (frRank(voices[i]) >= 0) out.push(voices[i]);
+    for (var i = 0; i < voices.length; i++) if (langRank(voices[i]) >= 0) out.push(voices[i]);
     return out;
   }
   function refreshVoices(){
@@ -296,14 +331,15 @@
   function pickVoice(){
     if (!ttsOK) return null;
     if (!voices.length) refreshVoices();
-    var list = frVoices();
+    var list = langVoices();
     if (!list.length) return null;
-    if (VOICE_PREF){
-      for (var i = 0; i < list.length; i++) if (voiceKey(list[i]) === VOICE_PREF) return list[i];
+    var pref = VOICE_PREFS[LANG];
+    if (pref){
+      for (var i = 0; i < list.length; i++) if (voiceKey(list[i]) === pref) return list[i];
     }
     var best = null, bestScore = -1e9;
     for (var j = 0; j < list.length; j++){
-      var sc = (100 - frRank(list[j]) * 28) + voiceQuality(list[j]);
+      var sc = (100 - langRank(list[j]) * 28) + voiceQuality(list[j]);
       if (sc > bestScore){ bestScore = sc; best = list[j]; }
     }
     /* 로봇 성우만 남았다면 굳이 지정하지 않고 기기 기본 음성으로 읽게 한다 */
@@ -331,15 +367,15 @@
       return;
     }
     var v = VOICE || pickVoice();
-    var cnt = frVoices().length;
+    var cnt = langVoices().length;
     if (!cnt){
       b.className = "voiceinfo warn";
-      b.innerHTML = '⚠️ 기기에 프랑스어 음성이 없어 기본 음성으로 읽어요 <span class="tap">🩺 진단</span>';
+      b.innerHTML = '⚠️ 기기에 ' + esc(LANG_LABEL) + ' 음성이 없어 기본 음성으로 읽어요 <span class="tap">🩺 진단</span>';
       return;
     }
     b.className = "voiceinfo";
     b.innerHTML = '🔉 <b>' + esc(v ? v.name : "기기 기본") + '</b> · '
-      + esc(v ? v.lang : "fr-FR") + (VOICE_PREF ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '')
+      + esc(v ? v.lang : LANG) + (VOICE_PREFS[LANG] ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '')
       + '<span class="tap">🩺 진단</span>';
   }
   function setStatus(t){ var e = document.getElementById("status"); if (e) e.textContent = t || ""; }
@@ -363,6 +399,7 @@
     if (!voices.length) refreshVoices();
 
     var myToken = ++speakToken;
+    var myLang = LANG;
     var wasBusy = false;
     try { wasBusy = !!(synth.speaking || synth.pending); } catch (e) {}
     if (wasBusy){ try { synth.cancel(); } catch (e) {} }
@@ -388,7 +425,7 @@
       if (idx >= cands.length){ finish(); return; }
       var v = cands[idx];
       var u = new SpeechSynthesisUtterance(t);
-      if (v){ u.voice = v; u.lang = v.lang || "fr-FR"; } else { u.lang = "fr-FR"; }
+      if (v){ u.voice = v; u.lang = v.lang || myLang; } else { u.lang = myLang; }
       u.rate = Math.min(2, Math.max(0.5, rate * 0.95));
       u.pitch = 1;
       var started = false;
@@ -427,9 +464,10 @@
 
   /* ---------- 소리 진단 ---------- */
   function findPrefVoice(){
-    if (!VOICE_PREF) return null;
-    var list = frVoices();
-    for (var i = 0; i < list.length; i++) if (voiceKey(list[i]) === VOICE_PREF) return list[i];
+    var pref = VOICE_PREFS[LANG];
+    if (!pref) return null;
+    var list = langVoices();
+    for (var i = 0; i < list.length; i++) if (voiceKey(list[i]) === pref) return list[i];
     return null;
   }
   function openDiag(show){
@@ -446,13 +484,14 @@
   function buildDiag(){
     var body = document.getElementById("diagBody");
     if (!body) return;
-    var list = frVoices();
+    var list = langVoices();
     var chosen = findPrefVoice() || pickVoice();
     var h = "";
     h += '<p class="row">음성 읽기 <b>' + (ttsOK ? "지원" : "지원 안 함") + '</b> · 기기 목소리 <b>'
-      + (voices.length ? voices.length + "개" : (polled ? "없음" : "확인 중")) + '</b> · 프랑스어 <b>' + list.length + '개</b></p>';
+      + (voices.length ? voices.length + "개" : (polled ? "없음" : "확인 중")) + '</b> · '
+      + esc(LANG_LABEL) + ' <b>' + list.length + '개</b> (' + esc(LANG) + ')</p>';
     h += '<p class="row">지금 쓰는 목소리: <b>' + esc(voiceLabel(chosen)) + '</b> '
-      + (VOICE_PREF ? '<span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '<span style="color:#64748b">(자동)</span>') + '</p>';
+      + (VOICE_PREFS[LANG] ? '<span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '<span style="color:#64748b">(자동)</span>') + '</p>';
     if (lastError) h += '<p class="row">최근 오류: <b style="color:#b91c1c">' + esc(lastError) + '</b></p>';
 
     var rows = "";
@@ -467,13 +506,13 @@
         + '<span class="vk">' + (on ? "✓" : "") + '</span></button></li>';
     }
     if (list.length) h += '<ul class="vlist">' + rows + '</ul>';
-    else h += '<p class="empty">기기에 프랑스어 음성이 하나도 없어요. 아이폰이면 <b>설정 &gt; 손쉬운 사용 &gt; 말하기 콘텐츠 &gt; 음성 &gt; 프랑스어</b>에서 음성을 내려받아 주세요.</p>';
+    else h += '<p class="empty">기기에 ' + esc(LANG_LABEL) + ' 음성이 하나도 없어요. 아이폰이면 <b>설정 &gt; 손쉬운 사용 &gt; 말하기 콘텐츠 &gt; 음성 &gt; ' + esc(LANG_LABEL) + '</b>에서 음성을 내려받아 주세요. 안드로이드면 <b>설정 &gt; 언어 및 입력 &gt; 텍스트 음성 변환</b>에서 확인할 수 있어요.</p>';
 
     h += '<div class="acts">'
       + '<button class="btn" id="diagTest" type="button">🔊 테스트 읽기</button>'
       + '<button class="btn" id="diagAuto" type="button">✨ 자동 고르기</button>'
       + '</div>'
-      + '<p class="hint">목록에서 목소리를 누르면 그 목소리로 저장하고 바로 읽어 봅니다. ⚠️ 는 로봇·장난감 성우예요.</p>';
+      + '<p class="hint">목록에서 목소리를 누르면 그 목소리로 저장하고 바로 읽어 봅니다. ⚠️ 는 로봇·장난감 성우예요. 목소리는 언어마다 따로 기억합니다.</p>';
     body.innerHTML = h;
 
     var btns = body.querySelectorAll(".vrow");
@@ -484,33 +523,38 @@
       });
     }
     var t = document.getElementById("diagTest");
-    if (t) t.addEventListener("click", function(){ lastError = ""; speakNow(SAMPLE); });
+    if (t) t.addEventListener("click", function(){ lastError = ""; speakNow(SAMPLES[LANG] || SAMPLES["fr-FR"]); });
     var a = document.getElementById("diagAuto");
     if (a) a.addEventListener("click", function(){ chooseVoice(null); });
   }
   function chooseVoice(v){
     lastError = "";
     if (!v){
-      VOICE_PREF = ""; VOICE = pickVoice();
-      try { localStorage.removeItem("parl.voice"); } catch (e) {}
+      delete VOICE_PREFS[LANG];
+      VOICE = pickVoice();
     } else {
-      VOICE_PREF = voiceKey(v); VOICE = v;
-      try { localStorage.setItem("parl.voice", VOICE_PREF); } catch (e) {}
+      VOICE_PREFS[LANG] = voiceKey(v);
+      VOICE = v;
     }
+    savePrefs();
     refreshVoiceInfo();
     buildDiag();
-    speakNow(SAMPLE);
+    speakNow(SAMPLES[LANG] || SAMPLES["fr-FR"]);
+  }
+  function savePrefs(){
+    try { localStorage.setItem("parl.voices", JSON.stringify(VOICE_PREFS)); } catch (e) {}
   }
 
   /* ---------- 렌더 ---------- */
-  function senCard(s){
+  function senCard(s, lang){
+    var text = s.text || s.fr || "";
     var c = el("article", "card sen");
-    c.dataset.text = s.fr || "";
+    c.dataset.text = text;
     c.innerHTML =
       '<div class="sen-head"><span class="num">' + (s.no || "") + '</span>'
       + '<button class="say" type="button" aria-label="이 문장 듣기" title="듣기">🔊</button></div>'
-      + '<p class="fr" lang="fr">' + tx(s.fr) + '</p>'
-      + '<p class="pron"><span class="lbl">발음</span><span class="t">' + tx(s.pron) + '</span></p>'
+      + '<p class="orig" lang="' + esc(lang) + '">' + tx(text, lang) + '</p>'
+      + '<p class="pron"><span class="lbl">발음</span><span class="t">' + esc(s.pron) + '</span></p>'
       + '<p class="ko"><span class="lbl">해석</span><span class="t">' + esc(s.ko) + '</span></p>';
     c.querySelector(".say").addEventListener("click", function(ev){
       ev.stopPropagation();
@@ -519,15 +563,49 @@
       for (var i = 0; i < others.length; i++) others[i].classList.remove("playing");
       c.classList.add("playing");
       var node = c;
-      speakNow(s.fr, function(){ node.classList.remove("playing"); });    });
+      speakNow(text, function(){ node.classList.remove("playing"); });
+    });
     c.addEventListener("click", function(){
       if (document.body.classList.contains("masked")){ c.classList.toggle("shown"); return; }
     });
     return c;
   }
 
+  function renderLangBar(){
+    var bar = document.getElementById("langbar");
+    if (!bar || !DATA) return;
+    bar.innerHTML = "";
+    DATA.items.forEach(function(it){
+      var b = el("button", "lang", '<span class="lf">' + esc(it.flag) + '</span><span class="ll">' + esc(it.langLabel) + '</span>');
+      b.type = "button";
+      b.setAttribute("role", "tab");
+      b.dataset.lang = it.lang;
+      b.setAttribute("aria-selected", it.lang === LANG ? "true" : "false");
+      b.addEventListener("click", function(){ selectLang(it.lang); });
+      bar.appendChild(b);
+    });
+  }
+
+  function selectLang(lang, skipScroll){
+    var found = null;
+    if (DATA) for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].lang === lang) found = DATA.items[i];
+    if (!found) return;
+    if (ITEM && ITEM.lang === lang){ renderLangBar(); return; }
+    stopAll();
+    VOICE = null; lastError = "";
+    ITEM = found;
+    LANG = ITEM.lang;
+    LANG_LABEL = ITEM.langLabel;
+    try { history.replaceState(null, "", "#" + LANG); } catch (e) {}
+    document.title = "유럽 의회 하이라이트 — " + LANG_LABEL + " 의회 연설";
+    renderLangBar();
+    render();
+    if (!skipScroll){ try { window.scrollTo({top: 0, behavior: "auto"}); } catch (e) { window.scrollTo(0, 0); } }
+    setStatus(LANG_LABEL + " 음성으로 읽습니다.");
+  }
+
   function render(){
-    var item = DATA.items[0];
+    var item = ITEM;
     app.innerHTML = "";
     if (DATA.edition) document.getElementById("edition").textContent =
       (DATA.edition.no ? DATA.edition.no + "회차 · " : "") + DATA.edition.date;
@@ -540,7 +618,7 @@
       + '<span class="dotsep">·</span><span class="chamber">' + esc(item.chamber) + ' <span style="opacity:.65">' + esc(item.chamberOriginal) + '</span></span></div>'
       + '<h2 class="topic">' + esc(item.topic) + '</h2>'
       + '<p class="topic-orig">' + esc(item.topicOriginal) + '</p>'
-      + '<div class="result"><span>✅</span><span><b>결과</b> — ' + esc(item.result) + '</span></div>'
+      + (item.result ? '<div class="result"><span>✅</span><span><b>결과</b> — ' + esc(item.result) + '</span></div>' : '')
       + '<div class="grid">'
       +   '<div class="cell"><span class="k">날짜</span><span class="v">' + esc(item.dateLabel) + '</span></div>'
       +   '<div class="cell"><span class="k">회의</span><span class="v">' + esc(item.session) + '</span></div>'
@@ -585,24 +663,23 @@
     app.appendChild(dg);
 
     // 문장
-    item.sentences.forEach(function(s){ app.appendChild(senCard(s)); });
+    item.sentences.forEach(function(s){ app.appendChild(senCard(s, item.lang)); });
 
     // 보너스
     if (item.bonus && item.bonus.sentences && item.bonus.sentences.length){
       var b = item.bonus;
-      var h = el("h2", "sec", esc(b.title || "명장면") + ' <span class="badge">보너스</span>');
-      app.appendChild(h);
+      app.appendChild(el("h2", "sec", esc(b.title || "명장면") + ' <span class="badge">보너스</span>'));
       app.appendChild(el("p", "sec-note", '<b>' + esc(b.speaker) + '</b> <span style="color:#94a3b8">' + esc(b.speakerOriginal) + '</span> · ' + esc(b.role) + '<br>' + esc(b.note || "")));
-      b.sentences.forEach(function(s){ app.appendChild(senCard(s)); });
+      b.sentences.forEach(function(s){ app.appendChild(senCard(s, item.lang)); });
     }
 
     // 출처
     var src = el("section", "card src");
-    src.innerHTML =
-      '<h3>공식 출처</h3>'
-      + '<a class="link" href="' + esc(item.videoUrl) + '" target="_blank" rel="noopener">🎬 ' + esc(item.videoLabel) + '<span class="go">↗</span></a>'
-      + '<a class="link" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener">📄 ' + esc(item.sourceLabel) + '<span class="go">↗</span></a>'
-      + '<p class="desc">원문은 회의록(잠정판)의 표기를 그대로 따랐습니다. 영상은 국민의회 공식 영상 포털에서 해당 회의를 고르면 이 발언부터 볼 수 있습니다.</p>';
+    var links = "";
+    if (item.videoUrl) links += '<a class="link" href="' + esc(item.videoUrl) + '" target="_blank" rel="noopener">🎬 ' + esc(item.videoLabel) + '<span class="go">↗</span></a>';
+    if (item.sourceUrl) links += '<a class="link" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener">📄 ' + esc(item.sourceLabel) + '<span class="go">↗</span></a>';
+    src.innerHTML = '<h3>공식 출처</h3>' + links
+      + '<p class="desc">원문은 해당 의회가 공개한 공식 회의록·속기록의 표기를 그대로 따랐습니다. 연설 전체 중 학습용으로 한 대목을 이어서 옮겼고, 박수·소란 같은 기록 표시는 뺐습니다.</p>';
     app.appendChild(src);
 
     bind();
@@ -698,12 +775,27 @@
   try {
     var r = localStorage.getItem("parl.rate");
     if (r) rate = parseFloat(r) || 1;
-    VOICE_PREF = localStorage.getItem("parl.voice") || "";
-  } catch (_) {}
+    var saved = localStorage.getItem("parl.voices");
+    if (saved) VOICE_PREFS = JSON.parse(saved) || {};
+    /* 예전 판(프랑스어만 있던 때)의 저장값 옮기기 */
+    var old = localStorage.getItem("parl.voice");
+    if (old && !VOICE_PREFS["fr-FR"]) { VOICE_PREFS["fr-FR"] = old; }
+  } catch (_) { VOICE_PREFS = {}; }
   initVoices();
   fetch("data.json", {cache:"no-cache"})
     .then(function(r2){ if (!r2.ok) throw new Error("HTTP " + r2.status); return r2.json(); })
-    .then(function(d){ DATA = d; render(); })
+    .then(function(d){
+      DATA = d;
+      var want = (location.hash || "").replace("#", "");
+      var pickIdx = 0;
+      for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].lang === want) pickIdx = i;
+      ITEM = DATA.items[pickIdx];
+      LANG = ITEM.lang; LANG_LABEL = ITEM.langLabel;
+      document.title = "유럽 의회 하이라이트 — " + LANG_LABEL + " 의회 연설";
+      renderLangBar();
+      render();
+      refreshVoiceInfo();
+    })
     .catch(function(e){
       app.innerHTML = '<div class="err"><b>자료를 불러오지 못했습니다.</b><br>data.json 을 확인해 주세요. (' + esc(e.message) + ')</div>';
     });
