@@ -374,8 +374,11 @@
       return;
     }
     b.className = "voiceinfo";
+    var otherRegion = v && langRank(v) > 0;
     b.innerHTML = '🔉 <b>' + esc(v ? v.name : "기기 기본") + '</b> · '
-      + esc(v ? v.lang : LANG) + (VOICE_PREFS[LANG] ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '')
+      + esc(v ? v.lang : LANG)
+      + (otherRegion ? ' <span style="color:#b45309;font-weight:800">(다른 지역 음성)</span>' : '')
+      + (VOICE_PREFS[LANG] ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '')
       + '<span class="tap">🩺 진단</span>';
   }
   function setStatus(t){ var e = document.getElementById("status"); if (e) e.textContent = t || ""; }
@@ -512,7 +515,7 @@
       + '<button class="btn" id="diagTest" type="button">🔊 테스트 읽기</button>'
       + '<button class="btn" id="diagAuto" type="button">✨ 자동 고르기</button>'
       + '</div>'
-      + '<p class="hint">목록에서 목소리를 누르면 그 목소리로 저장하고 바로 읽어 봅니다. ⚠️ 는 로봇·장난감 성우예요. 목소리는 언어마다 따로 기억합니다.</p>';
+      + '<p class="hint">목록에서 목소리를 누르면 그 목소리로 저장하고 바로 읽어 봅니다. ⚠️ 는 로봇·장난감 성우예요. 목소리는 언어마다 따로 기억합니다. 이 언어의 현지 음성(예: ' + esc(LANG) + ')이 없으면 같은 언어의 다른 지역 음성으로 읽습니다.</p>';
     body.innerHTML = h;
 
     var btns = body.querySelectorAll(".vrow");
