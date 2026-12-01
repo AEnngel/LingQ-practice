@@ -241,6 +241,9 @@ html[data-theme="light"] .confhead { background: linear-gradient(90deg, rgba(15,
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: contain; padding: 3px; background: #fff;
 }
+html[data-theme="light"] .tlogo {
+  box-shadow: 0 2px 7px rgba(15, 32, 64, .12), inset 0 0 0 1px rgba(15, 23, 42, .10);
+}
 .tlogo.sm { width: 28px; height: 28px; border-radius: 9px; }
 .tlogo.sm .espn { padding: 2px; }
 .tlogo.xl { width: 124px; height: 124px; border-radius: 26px; box-shadow: 0 8px 22px rgba(0, 0, 0, .3); }
