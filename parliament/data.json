@@ -1,828 +1,1563 @@
 {
-  "site": "유럽 의회 하이라이트",
-  "subtitle": "영국·프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
-  "updated": "2026-12-02",
-  "edition": {
-    "no": 2,
-    "date": "2026-12-02",
-    "label": "2회차"
-  },
-  "items": [
+ "site": "세계 의회 하이라이트",
+ "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
+ "updated": "2026-12-02",
+ "edition": {
+  "no": 1,
+  "date": "2026-12-02",
+  "label": "1회차"
+ },
+ "items": [
+  {
+   "id": "gb-20261028-budget-statement",
+   "date": "2026-10-28",
+   "dateLabel": "2026년 10월 28일 (수)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국식)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 추계 예산안 발표",
+   "time": "오후 12시 32분(현지)",
+   "president": "누스라트 가니 부의장 (Nusrat Ghani)",
+   "topic": "2026년 추계 예산 — 세계 경제의 폭풍을 지나갈 항로",
+   "topicOriginal": "Financial Statement and Budget Report (Autumn Budget 2026)",
+   "speaker": "존 힐리",
+   "speakerOriginal": "John Healey",
+   "role": "재무장관 (Chancellor of the Exchequer)",
+   "result": "예산안 발표 · 이후 사흘간 예산 결의안 토론",
+   "lead": "새 정부의 첫 예산안을 들고 나온 재무장관은 숫자보다 먼저 ‘폭풍’을 이야기했습니다. 무역 분쟁, 우크라이나 전쟁 5년째, 중동의 전쟁이 영국의 장바구니와 대출 금리를 밀어올렸다는 것입니다. “바란다고 사라지지 않는다”는 한 문장으로 그는 지출과 세금이라는 선택을 설명합니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-10-28/debates/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC/FinancialStatementAndBudgetReport",
+   "sourceLabel": "영국 의회 공식 회의록(Hansard) — Financial Statement and Budget Report",
+   "sentences": [
     {
-      "id": "fr-20261130-pension-alimentaire",
-      "date": "2026-11-30",
-      "dateLabel": "2026년 11월 30일 (월)",
-      "country": "프랑스",
-      "flag": "🇫🇷",
-      "lang": "fr-FR",
-      "langLabel": "프랑스어",
-      "chamber": "프랑스 국민의회",
-      "chamberOriginal": "Assemblée nationale",
-      "session": "제17대 입법부 · 제80차 본회의(1차 회의)",
-      "time": "오후 3시(현지)",
-      "president": "세바스티앵 슈뉘 (Sébastien Chenu)",
-      "topic": "한부모 가정 양육비 공정성 법안, 본회의 통과",
-      "topicOriginal": "Proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement",
-      "speaker": "카롤린 야당",
-      "speakerOriginal": "Caroline Yadan",
-      "role": "법률위원회 보고자 (rapporteure de la commission des lois)",
-      "result": "본회의 채택 · « La proposition de loi est adoptée. » (T.A. n° 379)",
-      "lead": "이혼한 부모가 아이를 데리러 오지 않으면, 그 비용과 상처는 고스란히 다른 한쪽 부모와 아이에게 남습니다. 프랑스 국민의회는 11월 30일, 면접교섭권을 스스로 포기했을 때 양육비를 자동으로 올리는 장치를 법에 넣었습니다. 법안을 대표해 직접 사연을 전한 보고자의 발언입니다.",
-      "videoUrl": "https://videos.assemblee-nationale.fr/video.19783317_6b0d8bf149581.1ere-seance--equite-en-matiere-de-pension-alimentairepour-les-familles-monoparentales--renforcer--30-novembre-2026",
-      "videoLabel": "국민의회 공식 영상 — 2026년 11월 30일 1차 회의",
-      "sourceUrl": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-30-novembre-2026",
-      "sourceLabel": "국민의회 공식 회의록(잠정판)",
-      "sentences": [
-        {
-          "no": 1,
-          "fr": "Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer : les frais de garde imprévus, les repas, les activités, les vacances, mais aussi les journées de travail à réorganiser et, surtout, la déception d'un enfant qui attendait son père ou sa mère.",
-          "pron": "앙 파랑 키 느 비앙 파 셰르셰 손 앙팡, 세 퇴노트르 파랑 키 드와 투타쉬메 : 레 프레 드 가르드 앵프레뷔, 레 르파, 레자크티비테, 레 바캉스, 메 오씨 레 주르네 드 트라바이 아 레오르가니제 에, 쉬르투, 라 데쎕씨옹 됭낭팡 키 아탕데 손 페르 우 사 메르.",
-          "ko": "아이를 데리러 오지 않는 부모가 있으면, 그 모든 것을 떠안아야 하는 또 다른 부모가 있습니다. 예상하지 못한 보육료, 식사, 활동, 방학, 그리고 업무 일정을 다시 짜야 하는 일, 무엇보다 아버지나 어머니를 기다리던 아이의 실망까지요."
-        },
-        {
-          "no": 2,
-          "fr": "Cette réalité, je l'ai rencontrée pendant des années dans mon cabinet d'avocate en droit de la famille.",
-          "pron": "세트 레알리테, 주 레 랑콩트레 팡당 데 자네 당 몽 카비네 다보카트 앙 드르와 드 라 파미유.",
-          "ko": "이 현실은 제가 가정법 전문 변호사 사무실에서 수년간 마주해 온 것입니다."
-        },
-        {
-          "no": 3,
-          "fr": "J'ai reçu tant de mères désemparées, parfois même épuisées, contraintes d'assumer seules des responsabilités qui auraient dû être partagées.",
-          "pron": "제 르쉬 탕 드 메르 데장파레, 파르페 메므 에퓌이제, 콩트랭트 다쉬메 셀 드 레스퐁사빌리테 키 오레 뒤 에트르 파르타제.",
-          "ko": "저는 나누어졌어야 할 책임을 혼자 떠안은, 때로는 지쳐 버린 수많은 어머니를 만났습니다."
-        },
-        {
-          "no": 4,
-          "fr": "J'ai également accompagné des pères parfois confrontés aux mêmes difficultés.",
-          "pron": "제 에갈르망 아콩파녜 데 페르 파르페 콩프롱테 오 메므 디피퀼테.",
-          "ko": "때로는 같은 어려움에 부딪힌 아버지들도 함께했습니다."
-        },
-        {
-          "no": 5,
-          "fr": "À chacun, je devais rappeler que notre droit ne permet pas de contraindre un parent à exercer son droit de visite et d'hébergement.",
-          "pron": "아 샤쾅, 주 드베 라플레 크 노트르 드르와 느 페르메 파 드 콩트랭드르 앙 파랑 아 에그제르세 손 드르와 드 비지트 에 데베르즈망.",
-          "ko": "저는 누구에게나 우리 법이 부모에게 면접교섭권을 강제로 행사하게 할 수는 없다는 점을 일러야 했습니다."
-        },
-        {
-          "no": 6,
-          "fr": "Notre droit sanctionne le défaut de paiement d'une pension alimentaire et le refus de remettre un enfant au parent qui bénéficie d'un droit de visite et d'hébergement, mais il ne prévoit aucune sanction spécifique lorsque ce dernier renonce volontairement à exercer son droit.",
-          "pron": "노트르 드르와 상씨온 느 데포 드 페망 뒨 팡씨옹 알리망테르 에 르 르뷔 드 르메트르 앙낭팡 오 파랑 키 베네피시 됭 드르와 드 비지트 에 데베르즈망, 메 일 느 프레부아 오큔 상씨옹 스페시피크 로르크 스 데르니에 르농스 볼롱테르망 아 에그제르세 손 드르와.",
-          "ko": "우리 법은 양육비를 내지 않는 것과, 면접교섭권을 가진 부모에게 아이를 넘겨주지 않는 것은 처벌합니다. 그런데 정작 그 권리를 스스로 포기한 경우에는 아무런 제재도 두고 있지 않습니다."
-        },
-        {
-          "no": 7,
-          "fr": "Certes, il est possible de saisir à nouveau le juge pour demander une révision de la pension alimentaire, mais toujours au prix d'une procédure parfois longue, coûteuse et incertaine.",
-          "pron": "세르트, 일 레 포씨블 드 세지르 아 누보 르 쥐즈 푸르 드망데 윈 레비지옹 드 라 팡씨옹 알리망테르, 메 투주르 오 프리 뒨 프로세뒤르 파르페 롱그, 쿠퇴즈 에 앵세르텐.",
-          "ko": "물론 법원에 다시 가서 양육비 재산정을 청구할 수는 있습니다. 하지만 그때마다 길고, 비용이 들고, 결과도 불확실한 소송을 감수해야 합니다."
-        },
-        {
-          "no": 8,
-          "fr": "C'est précisément cette injustice que ma proposition de loi entend corriger.",
-          "pron": "세 프레시즈망 세트 앵쥐스티스 크 마 프로포지시옹 드 르와 앙탕 코리제.",
-          "ko": "제 법안이 바로 이 불공정을 바로잡으려는 것입니다."
-        },
-        {
-          "no": 9,
-          "fr": "La pension alimentaire est fixée en tenant compte, notamment, du temps d'accueil prévu pour chacun des parents.",
-          "pron": "라 팡씨옹 알리망테르 에 픽세 앙 트낭 콩트, 노타망, 뒤 탕 다퀴유 프레뷔 푸르 샤쾅 데 파랑.",
-          "ko": "양육비는 무엇보다 부모 각자가 아이를 맡기로 한 시간을 고려해 정해집니다."
-        },
-        {
-          "no": 10,
-          "fr": "Lorsque cette organisation n'est pas respectée, les dépenses supplémentaires restent à la charge de celui qui assume effectivement la présence de l'enfant.",
-          "pron": "로르크 세트 오르가니자시옹 네 파 레스펙테, 레 데팡스 쉬플레망테르 레스트 아 라 샤르주 드 르뤼 키 아쉬므 에펙티브망 라 프레장스 드 랑팡.",
-          "ko": "그 약속이 지켜지지 않으면, 추가로 드는 비용은 실제로 아이 곁에 있는 쪽이 고스란히 떠안게 됩니다."
-        },
-        {
-          "no": 11,
-          "fr": "Au-delà des conséquences financières, nos auditions ont révélé les effets préoccupants de ces manquements sur les enfants, contraints de renoncer à une activité, à une compétition sportive ou à un anniversaire et confrontés à un sentiment d'insécurité, parfois même d'abandon.",
-          "pron": "오 드라 데 콩세캉스 피낭시에르, 노 조디시옹 종 레벨레 레 제페 프레오퀴팡 드 세 마니망 쉬르 레 장팡, 콩트랭 드 르농세 아 윈 악티비테, 아 윈 콩페티시옹 스포르티브 우 아 탕니베르세르 에 콩프롱테 아 앵 상티망 댕세퀴리테, 파르페 메므 다방동.",
-          "ko": "재정적 결과를 넘어, 청문회는 이런 불이행이 아이들에게 남기는 우려스러운 흔적도 드러냈습니다. 활동이나 운동 경기, 생일 파티를 포기해야 하고, 불안감, 때로는 버려졌다는 느낌에 사로잡히는 것입니다."
-        },
-        {
-          "no": 12,
-          "fr": "Dans certaines situations, le non-exercice du droit de visite devient également un véritable moyen de pression sur l'autre parent.",
-          "pron": "당 세르텐 시튀아시옹, 르 논넥제르시스 뒤 드르와 드 비지트 드비앙 에갈르망 앵 베리타블 무아양 드 프레시옹 쉬르 로트르 파랑.",
-          "ko": "어떤 경우에는 면접교섭권을 행사하지 않는 일이 다른 쪽 부모를 압박하는 수단이 되기도 합니다."
-        },
-        {
-          "no": 13,
-          "fr": "Derrière chaque manquement, il y a une famille dont l'équilibre est fragilisé et, surtout, un enfant dont les besoins doivent rester notre priorité.",
-          "pron": "데리에르 샤크 마니망, 일 리아 윈 파미유 동 레퀴리브르 에 프라질리제 에, 쉬르투, 앵낭팡 동 레 브주앵 드와브 레스테 노트르 프리오리테.",
-          "ko": "불이행 하나하나의 뒤에는 균형이 흔들린 가정이 있고, 무엇보다 그 아이의 필요가 우리의 최우선에 남아야 합니다."
-        }
-      ],
-      "bonus": {
-        "title": "명장면 — 소리 없는 부재",
-        "speaker": "파스칼 르캉",
-        "speakerOriginal": "Pascal Lecamp",
-        "role": "민주당(Les Démocrates) 의원",
-        "note": "같은 토론에서 법안에 찬성표를 던진 야당 계열 의원의 연설 도입부. 짧은 문장으로 장면을 쌓아 올리는 연설이라 따라 읽기 좋습니다.",
-        "sentences": [
-          {
-            "no": 1,
-            "fr": "Il y a des absences qui ne font pas de bruit.",
-            "pron": "일 리아 데 자브상스 키 느 퐁 파 드 브뤼.",
-            "ko": "소리 없이 지나가는 부재가 있습니다."
-          },
-          {
-            "no": 2,
-            "fr": "Il y a cet enfant qui attend un samedi matin, son sac prêt, devant une fenêtre, quelqu'un qui n'arrive pas.",
-            "pron": "일 리아 세 탕팡 키 아탕 앵 삼디 마탱, 손 사크 프레, 드방 튄 프넷르, 켈캥 키 나리브 파.",
-            "ko": "토요일 아침, 가방을 미리 챙긴 채 창가에서 기다리는 아이가 있습니다. 오지 않는 누군가를요."
-          },
-          {
-            "no": 3,
-            "fr": "Il y a aussi ce parent qui annule ce qu'il avait prévu, cherche une garde d'urgence, paie les repas et les sorties.",
-            "pron": "일 리아 오씨 스 파랑 키 아뉼 스 킬라베 프레뷔, 셰르슈 윈 가르드 뒤르장스, 페 레 르파 에 레 소르티.",
-            "ko": "이미 잡아 둔 일정을 취소하고, 급히 아이를 맡길 곳을 찾고, 추가 식사와 나들이 비용을 치르는 부모도 있습니다."
-          },
-          {
-            "no": 4,
-            "fr": "Au bout du compte, il y a ces heures et ces euros que personne ne compte.",
-            "pron": "오 부 뒤 콩트, 일 리아 세 주르 에 세 제로 크 페르손 느 콩트.",
-            "ko": "결국 아무도 세어 주지 않는 시간과 돈이 남습니다."
-          },
-          {
-            "no": 5,
-            "fr": "On nous objectera que le droit de visite est un droit et non une obligation.",
-            "pron": "옹 누 조브젝트라 크 르 드르와 드 비지트 에 탕 드르와 에 논 윈 오블리가시옹.",
-            "ko": "“면접교섭은 의무가 아니라 권리다”라고 반박할 수도 있습니다."
-          },
-          {
-            "no": 6,
-            "fr": "C'est vrai, mais la liberté de ne pas venir ne devrait pas emporter celle de faire payer l'autre.",
-            "pron": "세 브레, 메 라 리베르테 드 느 파 브니르 느 드브레 파 앙포르테 셀 드 페르 페예 로트르.",
-            "ko": "맞습니다. 하지만 오지 않을 자유가, 그 값을 상대에게 물릴 자유까지 뜻해서는 안 됩니다."
-          }
-        ]
-      }
+     "no": 1,
+     "text": "Analysts like to speak of economic headwinds, but what we face today are global economic storms, with trade tensions acting as a drag on global growth and Putin’s illegal invasion of Ukraine approaching now the end of its fifth year.",
+     "pron": "애널리스트스 라익 투 스피크 어브 이코노믹 헤드윈즈, 벗 워트 위 페이스 투데이 아 글로벌 이코노믹 스톰즈, 위드 트레이드 텐션즈 액팅 애즈 어 드래그 온 글로벌 그로쓰 앤드 푸틴즈 일리걸 인베이전 어브 유크레인 어프로칭 나우 디 엔드 어브 잇츠 피프스 이어.",
+     "ko": "분석가들은 ‘경제적 역풍’을 이야기하지만, 우리가 오늘 맞닥뜨린 것은 세계 경제의 폭풍입니다. 무역 긴장이 세계 성장을 짓누르고 있고, 푸틴의 우크라이나 불법 침공은 이제 5년째 끝자락에 다가오고 있습니다."
     },
     {
-      "id": "gb-20261028-budget-statement",
-      "date": "2026-10-28",
-      "dateLabel": "2026년 10월 28일 (수)",
-      "country": "영국",
-      "flag": "🇬🇧",
-      "lang": "en-GB",
-      "langLabel": "영어",
-      "chamber": "영국 하원",
-      "chamberOriginal": "House of Commons",
-      "session": "제59대 의회 · 2026년 추계 예산안 발표",
-      "time": "오후 12시 32분(현지)",
-      "president": "누스라트 가니 부의장 (Nusrat Ghani)",
-      "topic": "2026년 추계 예산 — 세계 경제의 폭풍을 지나갈 항로",
-      "topicOriginal": "Financial Statement and Budget Report (Autumn Budget 2026)",
-      "speaker": "존 힐리",
-      "speakerOriginal": "John Healey",
-      "role": "재무장관 (Chancellor of the Exchequer)",
-      "result": "예산안 발표 · 이후 사흘간 예산 결의안 토론",
-      "lead": "새 정부의 첫 예산안을 들고 나온 재무장관은 숫자보다 먼저 ‘폭풍’을 이야기했습니다. 무역 분쟁, 우크라이나 전쟁 5년째, 중동의 전쟁이 영국의 장바구니와 대출 금리를 밀어올렸다는 것입니다. “바란다고 사라지지 않는다”는 한 문장으로 그는 지출과 세금이라는 선택을 설명합니다.",
-      "videoUrl": "",
-      "videoLabel": "",
-      "sourceUrl": "https://hansard.parliament.uk/commons/2026-10-28/debates/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC/FinancialStatementAndBudgetReport",
-      "sourceLabel": "영국 의회 공식 회의록(Hansard) — Financial Statement and Budget Report",
-      "sentences": [
-        {
-          "no": 1,
-          "text": "Analysts like to speak of economic headwinds, but what we face today are global economic storms, with trade tensions acting as a drag on global growth and Putin’s illegal invasion of Ukraine approaching now the end of its fifth year.",
-          "pron": "애널리스트스 라익 투 스피크 어브 이코노믹 헤드윈즈, 벗 워트 위 페이스 투데이 아 글로벌 이코노믹 스톰즈, 위드 트레이드 텐션즈 액팅 애즈 어 드래그 온 글로벌 그로쓰 앤드 푸틴즈 일리걸 인베이전 어브 유크레인 어프로칭 나우 디 엔드 어브 잇츠 피프스 이어.",
-          "ko": "분석가들은 ‘경제적 역풍’을 이야기하지만, 우리가 오늘 맞닥뜨린 것은 세계 경제의 폭풍입니다. 무역 긴장이 세계 성장을 짓누르고 있고, 푸틴의 우크라이나 불법 침공은 이제 5년째 끝자락에 다가오고 있습니다."
-        },
-        {
-          "no": 2,
-          "text": "The OBR sets out that the war in the middle east is a key driver affecting its forecasts today.",
-          "pron": "디 오 비 아 세츠 아웃 댓 더 워 인 더 미들 이스트 이즈 어 키 드라이버 어펙팅 잇츠 포캐스트 투데이.",
-          "ko": "예산책임청(OBR)은 중동의 전쟁이 오늘의 전망에 영향을 주는 핵심 요인이라고 밝힙니다."
-        },
-        {
-          "no": 3,
-          "text": "The Government continue to work with our allies to end the conflict and restore shipping through the strait of Hormuz.",
-          "pron": "더 가번먼트 컨티뉴 투 워크 위드 아워 앨라이즈 투 엔드 더 컨플릭트 앤드 리스토어 십핑 쓰루 더 스트레이트 어브 호르무즈.",
-          "ko": "정부는 동맹국들과 함께 분쟁을 끝내고 호르무즈 해협의 선박 통항을 회복하기 위해 계속 노력하고 있습니다."
-        },
-        {
-          "no": 4,
-          "text": "We did not want this war, and we rejected the calls from the Leader of the Opposition to jump two-footed into it.",
-          "pron": "위 디드 낫 원트 디스 워, 앤드 위 리젝티드 더 콜즈 프롬 더 리더 어브 디 오퍼지션 투 점프 투풋티드 인투 잇.",
-          "ko": "우리는 이 전쟁을 원하지 않았고, 야당 대표가 두 발로 뛰어들라고 요구한 것도 거부했습니다."
-        },
-        {
-          "no": 5,
-          "text": "It is a war that has driven up costs on British families and on British businesses.",
-          "pron": "잇 이즈 어 워 댓 해즈 드리븐 업 코스츠 온 브리티시 패밀리즈 앤드 온 브리티시 비즈니시즈.",
-          "ko": "이 전쟁은 영국 가정과 영국 기업의 비용을 끌어올렸습니다."
-        },
-        {
-          "no": 6,
-          "text": "Inflation, which was due to fall earlier this year to the 2% target, has now risen, driven by higher oil and gas prices.",
-          "pron": "인플레이션, 위치 워즈 듀 투 폴 얼리어 디스 이어 투 더 투 퍼센트 타깃, 해즈 나우 리즌, 드리븐 바이 하이어 오일 앤드 개스 프라이시즈.",
-          "ko": "올해 초 2퍼센트 목표까지 떨어질 예정이던 물가상승률은, 유가와 가스 가격 상승에 밀려 오히려 올랐습니다."
-        },
-        {
-          "no": 7,
-          "text": "Oil is up from around $70 a barrel to well over $100 and gas prices have nearly tripled since February.",
-          "pron": "오일 이즈 업 프롬 어라운드 세븐티 달러 어 배럴 투 웰 오버 원 헌드러드 달러 앤드 개스 프라이시즈 해브 니얼리 트리플드 신스 페브루어리.",
-          "ko": "유가는 배럴당 70달러 안팎에서 100달러를 훌쩍 넘겼고, 가스 가격은 2월 이후 거의 세 배가 됐습니다."
-        },
-        {
-          "no": 8,
-          "text": "For families, that means higher prices at the pump, higher energy bills and higher mortgages.",
-          "pron": "포 패밀리즈, 댓 민즈 하이어 프라이시즈 앳 더 펌프, 하이어 에너지 빌즈 앤드 하이어 모기지즈.",
-          "ko": "가정에는 주유소 가격, 에너지 요금, 주택담보대출 상환이 모두 올랐다는 뜻입니다."
-        },
-        {
-          "no": 9,
-          "text": "For businesses, it means higher running costs and more expensive business loans.",
-          "pron": "포 비즈니시즈, 잇 민즈 하이어 러닝 코스츠 앤드 모어 익스펜시브 비즈니스 론즈.",
-          "ko": "기업에는 운영비가 오르고 대출 비용이 비싸졌다는 뜻입니다."
-        },
-        {
-          "no": 10,
-          "text": "The impact is felt in the public finances, too.",
-          "pron": "디 임팩트 이즈 펠트 인 더 퍼블릭 파이낸시즈, 투.",
-          "ko": "그 여파는 공공재정에서도 느껴집니다."
-        },
-        {
-          "no": 11,
-          "text": "Driven by the conflict in the middle east, Government borrowing costs across the G7 are reaching highs not seen for decades.",
-          "pron": "드리븐 바이 더 컨플릭트 인 더 미들 이스트, 가번먼트 보로잉 코스츠 어크로스 더 지 세븐 아 리칭 하이즈 낫 신 포 데케이즈.",
-          "ko": "중동 분쟁의 영향으로 G7 각국의 정부 차입 비용은 수십 년 만에 최고 수준에 이르고 있습니다."
-        },
-        {
-          "no": 12,
-          "text": "In today’s forecast, the OBR predicts that we will spend £14 billion more on debt interest this year.",
-          "pron": "인 투데이즈 포캐스트, 디 오 비 아 프리딕츠 댓 위 윌 스펜드 포틴 빌리언 파운즈 모어 온 뎃 인트러스트 디스 이어.",
-          "ko": "오늘 전망에 따르면, 예산책임청은 올해 이자 비용으로 140억 파운드를 더 쓰게 될 것이라고 예측합니다."
-        },
-        {
-          "no": 13,
-          "text": "Those are the storms we face.",
-          "pron": "도즈 아 더 스톰즈 위 페이스.",
-          "ko": "이것이 우리가 마주한 폭풍입니다."
-        },
-        {
-          "no": 14,
-          "text": "We cannot wish them away.",
-          "pron": "위 캐낫 위시 뎀 어웨이.",
-          "ko": "바란다고 해서 사라지지 않습니다."
-        },
-        {
-          "no": 15,
-          "text": "We must choose the course we steer through them.",
-          "pron": "위 머스트 추즈 더 코스 위 스티어 쓰루 뎀.",
-          "ko": "우리는 이 폭풍을 지나갈 항로를 선택해야 합니다."
-        }
-      ]
+     "no": 2,
+     "text": "The OBR sets out that the war in the middle east is a key driver affecting its forecasts today.",
+     "pron": "디 오 비 아 세츠 아웃 댓 더 워 인 더 미들 이스트 이즈 어 키 드라이버 어펙팅 잇츠 포캐스트 투데이.",
+     "ko": "예산책임청(OBR)은 중동의 전쟁이 오늘의 전망에 영향을 주는 핵심 요인이라고 밝힙니다."
     },
     {
-      "id": "es-20261002-vivienda-rdl26",
-      "date": "2026-10-02",
-      "dateLabel": "2026년 10월 2일 (금)",
-      "country": "스페인",
-      "flag": "🇪🇸",
-      "lang": "es-ES",
-      "langLabel": "스페인어",
-      "chamber": "스페인 하원",
-      "chamberOriginal": "Congreso de los Diputados",
-      "session": "제15대 의회 · 제203차 본회의",
-      "time": "오전 11시 1분(현지)",
-      "president": "프란시나 아르멩골 (Francina Armengol)",
-      "topic": "주택의 사회적 기능 보호·저렴 주택 공급 확대 긴급법령",
-      "topicOriginal": "Real Decreto Ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible",
-      "speaker": "로드리게스 가르시아",
-      "speakerOriginal": "Rodríguez García",
-      "role": "주택·도시 아젠다 장관 (ministra de Vivienda y Agenda Urbana)",
-      "result": "부결 · 찬성 172 · 반대 178",
-      "lead": "마리카르멘의 강제 퇴거가 스페인 사회를 깨운 뒤, 정부는 임대료와 퇴거를 다루는 긴급법령을 냈습니다. 장관은 표결을 앞두고 ‘많은 말을 듣고, 모두를 존중하고, 책임 있게 결정한다’는 옛 동료의 문장으로 연설을 열었습니다. 결과는 172 대 178, 여섯 표 차 부결이었습니다.",
-      "videoUrl": "",
-      "videoLabel": "",
-      "sourceUrl": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF",
-      "sourceLabel": "스페인 하원 공식 회의록(Diario de Sesiones, núm. 210)",
-      "sentences": [
-        {
-          "no": 1,
-          "text": "Gracias, señora presidenta.",
-          "pron": "그라시아스, 세뇨라 프레시덴타.",
-          "ko": "감사합니다, 의장님."
-        },
-        {
-          "no": 2,
-          "text": "Señor presidente del Gobierno, colegas del Consejo de Ministros, señores diputados y señoras diputadas, decía Alfredo Pérez Rubalcaba que gobernar en democracia exige escuchar a muchos, respetar a todos y, finalmente, decidir con responsabilidad.",
-          "pron": "세뇨르 프레시덴테 델 고비에르노, 콜레가스 델 콘세호 데 미니스트로스, 세뇨레스 디푸타도스 이 세뇨라스 디푸타다스, 데시아 알프레도 페레스 루발카바 케 고베르나르 엔 데모크라시아 엑시헤 에스쿠차르 아 무초스, 레스페타르 아 토도스 이, 피날멘테, 데시디르 콘 레스폰사빌리다드.",
-          "ko": "총리님, 국무회의 동료 장관님들, 의원 여러분. 알프레도 페레스 루발카바는 민주주의에서 통치한다는 것은 많은 사람의 말을 듣고, 모든 사람을 존중하고, 마지막으로 책임 있게 결정하는 일이라고 말했습니다."
-        },
-        {
-          "no": 3,
-          "text": "Esto es lo que ha hecho el Gobierno durante toda la redacción de este Real Decreto Ley 26/2026 y es también lo que espera de esta Cámara.",
-          "pron": "에스토 에스 로 케 아 에초 엘 고비에르노 두란테 토다 라 레다크시온 데 에스테 레알 데크레토 레이 베인티세이스 도스밀 베인티세이스 이 에스 탐비엔 로 케 에스페라 데 에스타 카마라.",
-          "ko": "이것이 정부가 이 제26/2026호 긴급법령을 작성하는 내내 해 온 일이며, 이 의회에도 바라는 일입니다."
-        },
-        {
-          "no": 4,
-          "text": "Señorías, hoy tenemos la oportunidad de decirle a Maricarmen que su lucha ha servido para que ninguna otra persona sufra lo que ella ha tenido que sufrir.",
-          "pron": "세뇨리아스, 오이 테네모스 라 오포르투니다드 데 데시르레 아 마리카르멘 케 수 루차 아 세르비도 파라 케 닝구나 오트라 페르소나 수프라 로 케 에야 아 테니도 케 수프리르.",
-          "ko": "의원 여러분, 오늘 우리는 마리카르멘에게 그녀의 싸움이 헛되지 않았다고 말할 수 있습니다. 그녀가 겪은 일을 다른 누구도 겪지 않게 하려고요."
-        },
-        {
-          "no": 5,
-          "text": "Tenemos la oportunidad de dar un alivio automático a todas las personas que pasan la noche en vela temiendo la siguiente subida del alquiler.",
-          "pron": "테네모스 라 오포르투니다드 데 다르 운 알리비오 아우토마티코 아 토다스 라스 페르소나스 케 파산 라 노체 엔 벨라 테미엔도 라 시기엔테 수비다 델 알킬레르.",
-          "ko": "다음 월세 인상이 두려워 밤을 새우는 모든 사람에게 자동으로 숨통을 틔워 줄 기회입니다."
-        },
-        {
-          "no": 6,
-          "text": "Tenemos la oportunidad de dar esperanza a todos los jóvenes y a todas las personas trabajadoras que quieren comprarse una casa, pero que no han podido ahorrar porque no tenían suficiente para la entrada y están secuestrados en el mercado del alquiler.",
-          "pron": "테네모스 라 오포르투니다드 데 다르 에스페란사 아 토도스 로스 호베네스 이 아 토다스 라스 페르소나스 트라바하도라스 케 키에렌 콤프라르세 우나 카사, 페로 케 노 안 포디도 아오라르 포르케 노 테니안 수피시엔테 파라 라 엔트라다 이 에스탄 세쿠에스트라도스 엔 엘 메르카도 델 알킬레르.",
-          "ko": "집을 사고 싶지만 보증금을 모으지 못해 임대 시장에 갇힌 젊은이와 노동자 모두에게 희망을 주는 기회입니다."
-        },
-        {
-          "no": 7,
-          "text": "En definitiva, señorías, hoy tenemos la oportunidad de poner pies en pared respecto a la especulación, la que roba nuestras vidas, la que roba nuestras ciudades.",
-          "pron": "엔 데피니티바, 세뇨리아스, 오이 테네모스 라 오포르투니다드 데 포네르 피에스 엔 파레드 레스펙토 아 라 에스페쿨라시온, 라 케 로바 누에스트라스 비다스, 라 케 로바 누에스트라스 시우다데스.",
-          "ko": "결국 의원 여러분, 오늘 우리는 투기에 맞서 단호히 맞설 기회를 가졌습니다. 우리의 삶을, 우리의 도시를 빼앗아 가는 투기에 말입니다."
-        },
-        {
-          "no": 8,
-          "text": "Como les decía, escuchar a muchos, respetar a todos y decidir con responsabilidad.",
-          "pron": "코모 레스 데시아, 에스쿠차르 아 무초스, 레스페타르 아 토도스 이 데시디르 콘 레스폰사빌리다드.",
-          "ko": "제가 말씀드렸듯, 많은 사람의 말을 듣고, 모든 사람을 존중하고, 책임 있게 결정하는 것입니다."
-        },
-        {
-          "no": 9,
-          "text": "Escuchar a muchos es lo que hemos hecho con esta norma, que es fruto del trabajo de muchos meses, con días intensos de muchas negociaciones con los grupos parlamentarios que han querido formar parte de las soluciones.",
-          "pron": "에스쿠차르 아 무초스 에스 로 케 에모스 에초 콘 에스타 노르마, 케 에스 프루토 델 트라바호 데 무초스 메세스, 콘 디아스 인텐소스 데 무차스 네고시아시오네스 콘 로스 그루포스 파를라멘타리오스 케 안 케리도 포르마르 파르테 데 라스 솔루시오네스.",
-          "ko": "많은 사람의 말을 들은 결과가 이 법령입니다. 수개월의 작업, 해결책의 일부가 되고자 한 원내 교섭단체들과의 치열한 협상의 결실입니다."
-        },
-        {
-          "no": 10,
-          "text": "Quiero agradecer, política y personalmente, la generosidad que durante todo este tiempo han mostrado los grupos parlamentarios que nos han ayudado con este contenido, con este texto, con esta norma.",
-          "pron": "키에로 아그라데세르, 폴리티카 이 페르소날멘테, 라 헤네로시다드 케 두란테 토도 에스테 티엠포 안 모스트라도 로스 그루포스 파를라멘타리오스 케 노스 안 아유다도 콘 에스테 콘테니도, 콘 에스테 텍스토, 콘 에스타 노르마.",
-          "ko": "이 내용과 이 조문, 이 법령을 두고 우리를 도와준 원내 교섭단체들이 그동안 보여 준 관대함에, 정치적으로 그리고 개인적으로 감사드립니다."
-        },
-        {
-          "no": 11,
-          "text": "Quiero lamentar la incomparecencia del Partido Popular, que ni en este ni en ningún otro asunto que tiene que ver con el derecho a la vivienda ha estado al lado de la gente a lo largo de toda la legislatura.",
-          "pron": "키에로 라멘타르 라 인콤파레센시아 델 파르티도 포풀라르, 케 니 엔 에스테 니 엔 닝군 오트로 아순토 케 티에네 케 베르 콘 엘 데레초 아 라 비비엔다 아 에스타도 알 라도 데 라 헨테 아 로 라르고 데 토다 라 레히슬라투라.",
-          "ko": "국민당이 이 안건에서도, 주거권과 관련된 그 어떤 안건에서도 이번 임기 내내 국민 곁에 있지 않았다는 점을 유감으로 말씀드립니다."
-        }
-      ]
+     "no": 3,
+     "text": "The Government continue to work with our allies to end the conflict and restore shipping through the strait of Hormuz.",
+     "pron": "더 가번먼트 컨티뉴 투 워크 위드 아워 앨라이즈 투 엔드 더 컨플릭트 앤드 리스토어 십핑 쓰루 더 스트레이트 어브 호르무즈.",
+     "ko": "정부는 동맹국들과 함께 분쟁을 끝내고 호르무즈 해협의 선박 통항을 회복하기 위해 계속 노력하고 있습니다."
     },
     {
-      "id": "it-20261124-scuola-dl170",
-      "date": "2026-11-24",
-      "dateLabel": "2026년 11월 24일 (화)",
-      "country": "이탈리아",
-      "flag": "🇮🇹",
-      "lang": "it-IT",
-      "langLabel": "이탈리아어",
-      "chamber": "이탈리아 하원",
-      "chamberOriginal": "Camera dei Deputati",
-      "session": "제19대 입법부 · 제751차 본회의",
-      "time": "오전 11시 31분(현지)",
-      "president": "안나 아스카니 부의장 (Anna Ascani)",
-      "topic": "개학과 PNRR 마무리를 위한 긴급법령 전환 법안 — 학교의 세 가지 조건",
-      "topicOriginal": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170 (A.C. 3189)",
-      "speaker": "조반나 미엘레",
-      "speakerOriginal": "Giovanna Miele",
-      "role": "문화위원회 보고자 (Relatrice, VII Commissione)",
-      "result": "본회의 심의 · 11월 26일 속개·표결",
-      "lead": "개학 준비와 PNRR 사업 마감을 다루는 긴급법령. 보고자는 조문 설명보다 먼저 헌법 제3조를 꺼냅니다. “교실은 공화국이 장애물을 걷어내는 곳”이라는 문장으로, 법안이 다루는 세 가지 조건을 세웁니다.",
-      "videoUrl": "",
-      "videoLabel": "",
-      "sourceUrl": "https://www.camera.it/leg19/410?idSeduta=0751&tipo=stenografico",
-      "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 751)",
-      "sentences": [
-        {
-          "no": 1,
-          "text": "Il provvedimento si compone di cinque capi e di 20 articoli.",
-          "pron": "일 프로베디멘토 시 콤포네 디 친퀘 카피 에 디 벤티 아르티콜리.",
-          "ko": "이 법안은 다섯 개 장, 스무 개 조문으로 이루어져 있습니다."
-        },
-        {
-          "no": 2,
-          "text": "Prima di illustrarli, vorrei però dire che questo decreto, articolo per articolo, risponde a un disegno unitario.",
-          "pron": "프리마 디 일루스트라를리, 보레이 페로 디레 케 퀘스토 데크레토, 아르티콜로 페르 아르티콜로, 리스폰데 아 운 디세뇨 우니타리오.",
-          "ko": "조문을 하나하나 설명드리기 전에, 이 법령이 조문마다 하나의 통일된 설계에 답하고 있다는 점을 먼저 말씀드리고 싶습니다."
-        },
-        {
-          "no": 3,
-          "text": "La scuola è l’unica istituzione che incontra ogni giorno tutto il Paese.",
-          "pron": "라 스쿠올라 에 루니카 이스티투치오네 케 인콘트라 오니 조르노 투토 일 파에세.",
-          "ko": "학교는 매일 온 나라를 만나는 유일한 제도입니다."
-        },
-        {
-          "no": 4,
-          "text": "Ogni bambino, qualunque sia la sua famiglia, la sua lingua e la sua condizione, passa da un’aula, che – è l’articolo 3 della Costituzione nella sua forma più concreta – è il luogo in cui la Repubblica rimuove gli ostacoli che limitano il pieno sviluppo della persona ed è anche, insieme, il luogo in cui si formano le competenze di cui il Paese ha bisogno per crescere.",
-          "pron": "오니 밤비노, 쿠알룬케 시아 라 수아 파밀리아, 라 수아 링구아 에 라 수아 콘디치오네, 파사 다 운아울라, 케 – 에 라르티콜로 트레 델라 코스티투치오네 넬라 수아 포르마 피우 콘크레타 – 에 일 루오고 인 쿠이 라 레푸블리카 리무오베 리 오스타콜리 케 리미타노 일 피에노 스빌루포 델라 페르소나 에드 에 안케, 인시에메, 일 루오고 인 쿠이 시 포르마노 레 콤페텐세 디 쿠이 일 파에세 아 비소뇨 페르 크레셰레.",
-          "ko": "모든 아이는 가정과 언어와 처지가 어떻든 교실을 거칩니다. 그 교실은 헌법 제3조가 가장 구체적인 모습으로 실현된 곳, 곧 공화국이 인격의 온전한 발달을 가로막는 장애물을 걷어내는 곳이며, 동시에 나라가 성장하는 데 필요한 역량이 형성되는 곳입니다."
-        },
-        {
-          "no": 5,
-          "text": "Affinché la scuola svolga questa funzione, servono tre condizioni.",
-          "pron": "아핀케 라 스쿠올라 스볼가 퀘스타 푼치오네, 세르보노 트레 콘디치오니.",
-          "ko": "학교가 이 기능을 다하려면 세 가지 조건이 필요합니다."
-        },
-        {
-          "no": 6,
-          "text": "La prima è che l’anno scolastico parta in modo ordinato, con il personale al suo posto e gli strumenti disponibili.",
-          "pron": "라 프리마 에 케 란노 스콜라스티코 파르타 인 모도 오르디나토, 콘 일 페르소날레 알 수오 포스토 에 리 스트루멘티 디스포니빌리.",
-          "ko": "첫째는 학년도가 질서 있게 시작되는 것, 곧 교직원이 제자리에 있고 도구가 준비되어 있는 것입니다."
-        },
-        {
-          "no": 7,
-          "text": "La seconda è che il sistema sia capace di accogliere chi parte svantaggiato: lo studente con disabilità, il ragazzo che non parla ancora l’italiano, la famiglia che fatica con le spese.",
-          "pron": "라 세콘다 에 케 일 시스테마 시아 카파체 디 아콜리에레 키 파르테 스반타자토: 로 스투덴테 콘 디사빌리타, 일 라가초 케 논 파를라 안코라 리탈리아노, 라 파밀리아 케 파티카 콘 레 스페세.",
-          "ko": "둘째는 불리한 출발을 한 사람을 받아들일 수 있는 제도입니다. 장애 학생, 아직 이탈리아어를 하지 못하는 아이, 학비에 허덕이는 가정 말입니다."
-        },
-        {
-          "no": 8,
-          "text": "La terza è che chi insegna sia all’altezza del tempo che viviamo: il digitale, il lavoro che cambia, la ricerca.",
-          "pron": "라 테르차 에 케 키 인세냐 시아 알알테차 델 템포 케 비비아모: 일 디지탈레, 일 라보로 케 캄비아, 라 리체르카.",
-          "ko": "셋째는 가르치는 사람이 우리가 사는 시대에 걸맞은 사람이 되는 것입니다. 디지털, 변하는 노동, 연구 말입니다."
-        },
-        {
-          "no": 9,
-          "text": "Il decreto interviene esattamente su queste tre condizioni, in parte con misure urgenti legate all’avvio dell’anno e alla chiusura dei progetti del PNRR, che hanno scadenze non rinviabili, in parte con scelte di sistema che il Senato ha ulteriormente arricchito.",
-          "pron": "일 데크레토 인테르비에네 에사타멘테 수 퀘스테 트레 콘디치오니, 인 파르테 콘 미수레 우르젠티 레가테 알라비오 델란노 에 알라 키우수라 데이 프로제티 델 피 엔 에레 에레, 케 안노 스카덴세 논 린비아빌리, 인 파르테 콘 스첼테 디 시스테마 케 일 세나토 아 울테리오르멘테 아리키토.",
-          "ko": "이 법령은 바로 이 세 조건에 개입합니다. 일부는 학년도 시작과 PNRR 사업 마무리에 걸린, 미룰 수 없는 기한의 긴급 조치로, 일부는 상원이 더 보강한 제도적 선택으로 말입니다."
-        },
-        {
-          "no": 10,
-          "text": "Il filo conduttore è uno: una scuola che funziona, che include e che prepara al futuro, tenendo conto del presente.",
-          "pron": "일 필로 콘두토레 에 우노: 우나 스쿠올라 케 푼치오나, 케 인클루데 에 케 프레파라 알 푸투로, 테넨도 콘토 델 프레젠테.",
-          "ko": "관통하는 하나의 실마리는 이것입니다. 작동하고, 포용하고, 현재를 고려하면서 미래를 준비하는 학교."
-        },
-        {
-          "no": 11,
-          "text": "Il primo banco di prova di una scuola inclusiva è come tratta gli studenti con disabilità.",
-          "pron": "일 프리모 방코 디 프로바 디 우나 스쿠올라 인클루시바 에 코메 트라타 리 스투덴티 콘 디사빌리타.",
-          "ko": "포용하는 학교의 첫 시험대는 장애 학생을 어떻게 대하는가입니다."
-        },
-        {
-          "no": 12,
-          "text": "Lo strumento cardine è il Piano educativo individualizzato, il PEI, che stabilisce obiettivi, supporti e ore di sostegno per ciascun alunno.",
-          "pron": "로 스트루멘토 카르디네 에 일 피아노 에두카티보 인디비두알리차토, 일 페이, 케 스타빌리셰 오베티비, 수포르티 에 오레 디 소스테뇨 페르 차스쿤 알룬노.",
-          "ko": "핵심 도구는 개별 교육 계획, 즉 PEI입니다. 학생마다 목표와 지원, 지원 교사 시간을 정합니다."
-        },
-        {
-          "no": 13,
-          "text": "Il problema noto a chiunque conosca la scuola è che troppo spesso il Piano arriva tardi perché il gruppo di lavoro non riesce a riunirsi in tempo, e un PEI tardivo significa settimane, a volte mesi, senza un progetto educativo definito.",
-          "pron": "일 프로블레마 노토 아 키운케 코노스카 라 스쿠올라 에 케 트로포 스페소 일 피아노 아리바 타르디 페르케 일 그루포 디 라보로 논 리에스체 아 리우니르시 인 템포, 에 운 페이 타르디보 시니피카 세티마네, 아 볼테 메시, 센사 운 프로제토 에두카티보 데피니토.",
-          "ko": "학교를 아는 사람이라면 누구나 아는 문제는, 계획이 너무 자주 늦게 나온다는 것입니다. 작업반이 제때 모이지 못하기 때문입니다. PEI가 늦다는 것은 몇 주, 때로는 몇 달 동안 확정된 교육 계획 없이 지낸다는 뜻입니다."
-        }
-      ]
+     "no": 4,
+     "text": "We did not want this war, and we rejected the calls from the Leader of the Opposition to jump two-footed into it.",
+     "pron": "위 디드 낫 원트 디스 워, 앤드 위 리젝티드 더 콜즈 프롬 더 리더 어브 디 오퍼지션 투 점프 투풋티드 인투 잇.",
+     "ko": "우리는 이 전쟁을 원하지 않았고, 야당 대표가 두 발로 뛰어들라고 요구한 것도 거부했습니다."
     },
     {
-      "id": "pt-20261118-orcamento2027",
-      "date": "2026-11-18",
-      "dateLabel": "2026년 11월 18일 (수)",
-      "country": "포르투갈",
-      "flag": "🇵🇹",
-      "lang": "pt-PT",
-      "langLabel": "포르투갈어",
-      "chamber": "포르투갈 공화국 의회",
-      "chamberOriginal": "Assembleia da República",
-      "session": "제17대 입법부 · 제2차 입법회기 본회의",
-      "time": "오전 9시 59분(현지)",
-      "president": "조제 페드루 코레이아 드 아기아르 브랑쿠 (José Pedro Correia de Aguiar-Branco)",
-      "topic": "2027년 국가예산안 — 세부 심의",
-      "topicOriginal": "Proposta de Lei n.º 110/XVII/2.ª (GOV) — Orçamento do Estado para 2027",
-      "speaker": "에우리쿠 브릴리안테 디아스",
-      "speakerOriginal": "Eurico Brilhante Dias",
-      "role": "사회당(PS) 의원",
-      "result": "세부 심의 단계 · 본회의 표결 전",
-      "lead": "2027년 예산안을 놓고 야당 사회당이 ‘긍정의 정치’를 말합니다. 생활비와 연료, 식료품 바구니가 우선순위라는 설명 끝에, 정부를 향한 반대와 별개로 나라를 잠정 예산으로 몰지 않겠다는 책임론이 이어집니다.",
-      "videoUrl": "",
-      "videoLabel": "",
-      "sourceUrl": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=5E6siEuWzqPgwstbD9ths9PxBU5LluCCg6B0pK5wxrXedhjVcUO8F930tYd%252fLtzWUjTtSe%252bq%252bWwTNImY1VDvtaW67iMVlvXO%252bFJuM8Zotz1sKF1dI2cgBqM5BRJbpyyJNpmTLFurFIXhkTTqbQ6jw%252foTypTHl8FC%252fTEdXPOcVjXLuynuhFmO5QdO6a1K2Gr9L26eIU27tDiRow0N3WuOvAEtyW%252fH1rrUljrc2EqpNFg7ycDrDC1Trxgp%252f4X1Ppo7SyEWhVYK0%252bxzFznqUK%252bqSBbrkXK6uiGjzWdkd4XbktZ3yqe%252fhdARZHBLaWs4qgCqaeQLnxSulGqgmS5eBjjud7G2d9GRWjjPqPvfk%252fWmYy0%253d&fich=DAR-I-017.pdf&Inline=true",
-      "sourceLabel": "포르투갈 의회 공식 관보(Diário da Assembleia da República, I Série n.º 17, 2026-11-19)",
-      "sentences": [
-        {
-          "no": 1,
-          "text": "As prioridades do Grupo Parlamentar do Partido Socialista para este Orçamento do Estado são prioridades claras.",
-          "pron": "아스 프리오리다드스 두 그루푸 파를라멘타르 두 파르티두 수시아리스타 파라 에스테 오르사멘투 두 에스타두 상 프리오리다드스 클라라스.",
-          "ko": "이번 국가예산에 대한 사회당 원내 교섭단체의 우선순위는 분명합니다."
-        },
-        {
-          "no": 2,
-          "text": "O custo de vida, os combustíveis e o cabaz alimentar são as prioridades centrais das propostas de alteração do Grupo Parlamentar do Partido Socialista.",
-          "pron": "우 쿠스투 드 비다, 우스 콤부스티베이스 이 우 카바스 알리멘타르 상 아스 프리오리다드스 센트라이스 다스 프로포스타스 드 알테라상 두 그루푸 파를라멘타르 두 파르티두 수시아리스타.",
-          "ko": "생활비, 연료, 식료품 바구니가 사회당 원내 교섭단체 수정안의 핵심 우선순위입니다."
-        },
-        {
-          "no": 3,
-          "text": "Durante o ano de 2026, bem sabemos que as oposições não podem aqui apresentar propostas que reduzam receita ou que aumentem despesa.",
-          "pron": "두란테 우 아누 드 두밀 빈티 이 세이스, 벵 사베무스 케 아스 오포지소이스 낭 포뎅 아키 아프레젠타르 프로포스타스 케 헤두장 헤세이타 오 케 아우멘텡 데스페자.",
-          "ko": "2026년 한 해 동안 야당은 여기서 세수를 줄이거나 지출을 늘리는 제안을 낼 수 없다는 점을 잘 알고 있습니다."
-        },
-        {
-          "no": 4,
-          "text": "Não fingimos que o Parlamento pode diminuir receita e aumentar despesa, mas no momento em que este Parlamento discute o Orçamento do Estado de 2027, estamos aqui a cumprir a nossa palavra.",
-          "pron": "낭 핀지무스 케 우 파를라멘투 포데 디미누이르 헤세이타 이 아우멘타르 데스페자, 마스 누 무멘투 엥 케 에스테 파를라멘투 디스쿠테 우 오르사멘투 두 에스타두 드 두밀 빈티 이 빈티 세테, 이스타무스 아키 아 쿰프리르 아 노사 파라브라.",
-          "ko": "의회가 세수를 줄이면서 지출을 늘릴 수 있다고 속이지 않습니다. 다만 이 의회가 2027년 예산을 논의하는 지금, 우리는 약속을 지키고 있는 것입니다."
-        },
-        {
-          "no": 5,
-          "text": "Se as propostas do Partido Socialista forem aprovadas, no dia 1 de janeiro, os portugueses vão pagar menos nos combustíveis e vão pagar menos no cabaz alimentar.",
-          "pron": "스 아스 프로포스타스 두 파르티두 수시아리스타 포렝 아프로바다스, 누 디아 프리메이루 드 자네이루, 우스 포르투게제스 방 파가르 메누스 누스 콤부스티베이스 이 방 파가르 메누스 누 카바스 알리멘타르.",
-          "ko": "사회당 제안이 통과되면 1월 1일부터 포르투갈 국민은 연료와 식료품 바구니에 덜 내게 됩니다."
-        },
-        {
-          "no": 6,
-          "text": "É central que todos percebam.",
-          "pron": "에 센트랄 케 토두스 페르세방.",
-          "ko": "모두가 분명히 알아야 할 핵심입니다."
-        },
-        {
-          "no": 7,
-          "text": "O acesso à saúde e o aumento do número de médicos, em particular médicos no Serviço Nacional de Saúde.",
-          "pron": "우 아세수 아 사우데 이 우 아우멘투 두 누메루 드 메디쿠스, 엥 파르티쿨라르 메디쿠스 누 세르비수 나시오날 드 사우데.",
-          "ko": "의료 접근성과 의사 수 확대, 특히 국민보건서비스(SNS) 소속 의사 확대입니다."
-        },
-        {
-          "no": 8,
-          "text": "A concretização, a verdadeira concretização da ajuda às populações, aos municípios e às empresas que foram fustigadas pelas tempestades, em particular pela tempestade Kristin.",
-          "pron": "아 콩크레티자상, 아 베르다데이라 콩크레티자상 다 아주다 아스 포풀라소이스, 아우스 무니시피우스 이 아스 엠프레자스 케 포랑 푸스티가다스 펠라스 텡페스타데스, 엥 파르티쿨라르 펠라 텡페스타드 크리스틴.",
-          "ko": "폭풍, 특히 크리스틴 폭풍으로 피해를 입은 주민과 지방자치단체, 기업에 대한 지원을 실제로 실행하는 것입니다."
-        },
-        {
-          "no": 9,
-          "text": "Também a concretização de muitos dos projetos do Plano de Recuperação e Resiliência, dos centros de saúde, dos lares de idosos, dos centros de dia que pelo País ficaram por concretizar e que o Partido Socialista exigiu como condição para aprovar, para viabilizar este Orçamento.",
-          "pron": "탐벵 아 콩크레티자상 드 무이투스 두스 프로제투스 두 플라누 드 헤쿠페라상 이 헤질리엔시아, 두스 센트루스 드 사우데, 두스 라레스 드 이도주스, 두스 센트루스 드 디아 케 펠루 파이스 피카랑 포르 콩크레티자르 이 케 우 파르티두 수시아리스타 에지지우 코무 콘디상 파라 아프로바르, 파라 비아빌리자르 에스테 오르사멘투.",
-          "ko": "회복·회복력 계획(PRR)의 여러 사업, 보건소, 노인 요양원, 주간보호센터 가운데 나라 곳곳에서 실행되지 못한 것들을 실제로 완성하는 일도 마찬가지입니다. 사회당은 이 예산을 통과시키고 살려내기 위한 조건으로 그것을 요구했습니다."
-        },
-        {
-          "no": 10,
-          "text": "Estas são as nossas prioridades.",
-          "pron": "에스타스 상 아스 노사스 프리오리다드스.",
-          "ko": "이것이 우리의 우선순위입니다."
-        },
-        {
-          "no": 11,
-          "text": "É fazer política pela positiva.",
-          "pron": "에 파제르 폴리티카 펠라 포지티바.",
-          "ko": "긍정적으로 정치하는 것입니다."
-        },
-        {
-          "no": 12,
-          "text": "É fazer política para resolver problemas.",
-          "pron": "에 파제르 폴리티카 파라 헤조우베르 프로블레마스.",
-          "ko": "문제를 해결하려고 정치하는 것입니다."
-        },
-        {
-          "no": 13,
-          "text": "É fazer política para que cada português e cada portuguesa sinta que conta, como contamos todos, em Portugal.",
-          "pron": "에 파제르 폴리티카 파라 케 카다 포르투게스 이 카다 포르투게자 신타 케 콘타, 코무 콘타무스 토두스, 엥 포르투갈.",
-          "ko": "포르투갈의 남녀 한 사람 한 사람이, 우리 모두가 그렇듯, 자기 목소리가 중요하다고 느끼게 하려고 정치하는 것입니다."
-        },
-        {
-          "no": 14,
-          "text": "O Partido Socialista apresenta as suas propostas, mas sempre com a responsabilidade de quem foi Governo e será Governo.",
-          "pron": "우 파르티두 수시아리스타 아프레젠타 아스 수아스 프로포스타스, 마스 셈프리 콩 아 헤스폰사빌리다데 드 케엥 포이 고베르누 이 세라 고베르누.",
-          "ko": "사회당은 제안을 내지만, 정부를 했고 다시 정부를 할 사람으로서의 책임을 늘 지고 있습니다."
-        },
-        {
-          "no": 15,
-          "text": "Com a responsabilidade de quem sabe que hoje discutimos uma proposta de Orçamento do Estado que é apresentada e votada num momento particularmente difícil, um momento em que o mundo vive uma crise energética, em que duas guerras estão a condicionar fortemente os preços dos bens essenciais.",
-          "pron": "콩 아 헤스폰사빌리다데 드 케엥 사베 케 오지 디스쿠티무스 우마 프로포스타 드 오르사멘투 두 에스타두 케 에 아프레젠타다 이 보타다 눙 무멘투 파르티쿨라르멘테 디피실, 웅 무멘투 엥 케 우 문두 비베 우마 크리즈 에네르제티카, 엥 케 두아스 게라스 이스탕 아 콘디시오나르 포르테멘테 우스 프레수스 두스 벵스 에센시아이스.",
-          "ko": "오늘 우리가 다루는 예산안이 특히 어려운 시기에, 세계가 에너지 위기를 겪고 두 전쟁이 필수품 가격을 크게 흔드는 시기에 제출되고 표결된다는 것을 아는 사람의 책임으로 말입니다."
-        },
-        {
-          "no": 16,
-          "text": "O País percebe que nenhum partido responsável pode deixar o País a viver em duodécimos a partir de janeiro de 2027.",
-          "pron": "우 파이스 페르세비 케 녕중 파르티두 헤스폰사벨 포데 데이자르 우 파이스 아 비베르 엥 두오데시무스 아 파르티르 드 자네이루 드 두밀 빈티 이 빈티 세테.",
-          "ko": "나라도 압니다. 책임 있는 정당이라면 2027년 1월부터 나라를 잠정 예산(12분의 1 예산)으로 굴리게 두지 않는다는 것을."
-        },
-        {
-          "no": 17,
-          "text": "É isso que se exige à política e aos políticos, a responsabilidade de nunca faltar ao País, mesmo quando, substantivamente, discordamos de muitas opções deste Governo.",
-          "pron": "에 이수 케 스 에지제 아 폴리티카 이 아우스 폴리티쿠스, 아 헤스폰사빌리다데 드 눙카 팔타르 아우 파이스, 메즈무 쿠앙두, 숩스탄티바멘테, 디스코르다무스 드 무이타스 오포소이스 데스테 고베르누.",
-          "ko": "정치와 정치인에게 요구되는 것은 이것입니다. 내용상 이 정부의 많은 선택에 동의하지 않더라도, 나라에 결코 허물이 되지 않을 책임입니다."
-        }
-      ]
+     "no": 5,
+     "text": "It is a war that has driven up costs on British families and on British businesses.",
+     "pron": "잇 이즈 어 워 댓 해즈 드리븐 업 코스츠 온 브리티시 패밀리즈 앤드 온 브리티시 비즈니시즈.",
+     "ko": "이 전쟁은 영국 가정과 영국 기업의 비용을 끌어올렸습니다."
     },
     {
-      "id": "de-20261111-orangeday",
-      "date": "2026-11-11",
-      "dateLabel": "2026년 11월 11일 (수)",
-      "country": "독일",
-      "flag": "🇩🇪",
-      "lang": "de-DE",
-      "langLabel": "독일어",
-      "chamber": "독일 연방하원",
-      "chamberOriginal": "Deutscher Bundestag",
-      "session": "제21대 의회 · 제107차 본회의",
-      "time": "오후(현지)",
-      "president": "안드레아 린트홀츠 부의장 (Andrea Lindholz)",
-      "topic": "오렌지 데이 — 여성을 지키고 폭력을 멈추다",
-      "topicOriginal": "Vereinbarte Debatte: Orange Day – Frauen schützen, Gewalt stoppen",
-      "speaker": "카린 프리엔",
-      "speakerOriginal": "Karin Prien",
-      "role": "연방교육·가족·고령자·여성·청소년부 장관",
-      "result": "합의 토론 · 표결 없음",
-      "lead": "11월 25일 ‘여성에 대한 폭력 철폐의 날’을 앞두고 열린 합의 토론. 여성부 장관은 “여성 세 명 중 한 명”이라는 숫자로 시작해, 예방과 쉼터, 그리고 처음 생기는 법적 청구권을 차례로 설명합니다.",
-      "videoUrl": "",
-      "videoLabel": "",
-      "sourceUrl": "https://dserver.bundestag.de/btp/21/21107.pdf",
-      "sourceLabel": "독일 연방하원 공식 회의록(Plenarprotokoll 21/107)",
-      "sentences": [
-        {
-          "no": 1,
-          "text": "Frau Präsidentin! Meine sehr geehrten Damen und Herren Abgeordnete! Erst einmal darf ich mich herzlich bedanken, dass diese Debatte hier heute stattfindet.",
-          "pron": "프라우 프레지덴틴! 마이네 제어 게에어텐 다멘 운트 헤렌 아프게오르드네테! 에어스트 아인말 다르프 이히 미히 헤어칠리히 베단켄, 다스 디제 데바테 히어 호이테 슈타트핀데트.",
-          "ko": "의장님! 존경하는 의원 여러분! 먼저 이 토론이 오늘 이 자리에서 열리게 된 것에 진심으로 감사드립니다."
-        },
-        {
-          "no": 2,
-          "text": "Denn das ist tatsächlich ein Thema von außerordentlich großer gesellschaftlicher Relevanz.",
-          "pron": "덴 다스 이스트 타트제츨리히 아인 테마 폰 아우서오르덴틀리히 그로서 게젤샤프틀리허 렐레반츠.",
-          "ko": "이 주제는 정말로 사회적으로 대단히 큰 중요성을 지닌 주제입니다."
-        },
-        {
-          "no": 3,
-          "text": "Jede dritte Frau hat in ihrem Leben schon einmal psychische, sexuelle oder physische Gewalt durch einen Partner oder Ex-Partner erlebt.",
-          "pron": "예데 드리테 프라우 하트 인 이렘 레벤 숀 아인말 프쉬히셰, 제크수엘레 오더 퓌지셰 게발트 두르히 아이넨 파르트너 오더 엑스파르트너 에어렙트.",
-          "ko": "여성 세 명 중 한 명은 살면서 파트너나 전 파트너에게서 정신적·성적·신체적 폭력을 겪은 적이 있습니다."
-        },
-        {
-          "no": 4,
-          "text": "Eine von drei!",
-          "pron": "아이네 폰 드라이!",
-          "ko": "세 명 중 한 명입니다!"
-        },
-        {
-          "no": 5,
-          "text": "Es kann die Frau neben Ihnen sein, Ihre Nachbarin, Ihre Kollegin, Freundin, Partnerin.",
-          "pron": "에스 칸 디 프라우 네벤 이넨 자인, 이레 나흐바린, 이레 콜레긴, 프로인딘, 파르트너린.",
-          "ko": "여러분 옆자리의 여성일 수 있습니다. 이웃, 동료, 친구, 연인일 수 있습니다."
-        },
-        {
-          "no": 6,
-          "text": "Das eigene Zuhause als sicheren Ort empfinden, ohne Angst vor dem eigenen Partner, im Netz die eigene Meinung sagen, ohne herabgewürdigt und bedroht zu werden, das alles ist für Frauen heute, im Jahr 2026, leider nicht selbstverständlich.",
-          "pron": "다스 아이게네 추하우제 알스 지헤렌 오어트 엠핀덴, 오네 앙스트 포어 뎀 아이게넨 파르트너, 임 네츠 디 아이게네 마이눙 자겐, 오네 헤라프게뷔르디히트 운트 베드로트 추 베어덴, 다스 알레스 이스트 퓌어 프라우엔 호이테, 임 야어 츠바이타우젠트 제크순트베크, 라이더 니히트 젤프스트페어슈텐틀리히.",
-          "ko": "집을 안전한 곳으로 느끼고, 파트너가 두렵지 않게 살고, 온라인에서 깎아내림이나 협박 없이 자기 의견을 말하는 일. 2026년 오늘 여성에게 이 모든 것은 안타깝게도 당연한 일이 아닙니다."
-        },
-        {
-          "no": 7,
-          "text": "Darum begehen wir den Orange Day – eigentlich am 25. November; Sie haben es ausgeführt, Frau Präsidentin –, weil Gewalt gegen Frauen nach wie vor überall stattfindet: in ihrem Zuhause, auf der Straße, am Arbeitsplatz und zunehmend leider auch im Netz.",
-          "pron": "다룸 베게엔 비어 덴 오렌지 데이 – 아이겐틀리히 암 퓐푼트츠비히슈테 노벰버; 지 하벤 에스 아우스게퓌어트, 프라우 프레지덴틴 –, 바일 게발트 게겐 프라우엔 나흐 비 포어 위어 우버알 슈타트핀데트: 인 이렘 추하우제, 아우프 데어 슈트라세, 암 아르바이츠플라츠 운트 추네멘트 라이더 아우히 임 네츠.",
-          "ko": "그래서 우리가 오렌지 데이를 지킵니다. 원래는 11월 25일인데, 의장님도 말씀하셨듯 오늘 여기서 지키는 것입니다. 여성에 대한 폭력이 여전히 어디에서나 벌어지고 있기 때문입니다. 집에서, 거리에서, 직장에서, 안타깝게도 점점 더 온라인에서도요."
-        },
-        {
-          "no": 8,
-          "text": "Verantwortlich für die Gewalt sind ausschließlich die Täter.",
-          "pron": "페어안트보어틀리히 퓌어 디 게발트 진트 아우스슐리스리히 디 테터.",
-          "ko": "폭력에 책임이 있는 것은 오로지 가해자입니다."
-        },
-        {
-          "no": 9,
-          "text": "Aber wir tragen die Verantwortung, alles dafür zu tun, dass Frauen wirksam vor Gewalt geschützt werden.",
-          "pron": "아버 비어 트라겐 디 페어안트보어퉁, 알레스 다퓌어 추 툰, 다스 프라우엔 비르크잠 포어 게발트 게쉬츠트 베어덴.",
-          "ko": "하지만 여성이 실질적으로 폭력에서 보호받도록 모든 일을 할 책임은 우리에게 있습니다."
-        },
-        {
-          "no": 10,
-          "text": "Das ist oftmals lebenswichtig.",
-          "pron": "다스 이스트 오프트말스 레벤스비히티히.",
-          "ko": "이것은 때로 생사를 가르는 일입니다."
-        },
-        {
-          "no": 11,
-          "text": "Ehrlicherweise ist der beste Schutz vor Gewalt, genau diese Gewalt zu verhindern.",
-          "pron": "에어리허바이제 이스트 데어 베스테 슈츠 포어 게발트, 게나우 디제 게발트 추 페어힌던.",
-          "ko": "솔직히 말하면 폭력에 대한 최선의 보호는 그 폭력이 일어나지 않게 하는 것입니다."
-        },
-        {
-          "no": 12,
-          "text": "Mein Ministerium setzt daher einen Schwerpunkt auf Prävention.",
-          "pron": "마인 미니스테리움 제츨 다헤어 아이넨 슈베어푼크트 아우프 프레벤치온.",
-          "ko": "그래서 제 부처는 예방에 중점을 두고 있습니다."
-        },
-        {
-          "no": 13,
-          "text": "Wir setzen früh an, und wir denken alle Bereiche mit.",
-          "pron": "비어 젠첸 프뤼 안, 운트 비어 덴켄 알레 베라이헤 밋.",
-          "ko": "이른 시점부터 시작하고, 모든 영역을 함께 생각합니다."
-        },
-        {
-          "no": 14,
-          "text": "Wir erarbeiten zurzeit ein Maßnahmenpaket für Bildung und Schule, für Täterarbeit, für den Sozialraum und gegen digitale Gewalt.",
-          "pron": "비어 에어아르바이텐 추어차이트 아인 마스나멘파켓 퓌어 빌둥 운트 슐레, 퓌어 테터아르바이트, 퓌어 덴 초지알라움 운트 게겐 디지탈레 게발트.",
-          "ko": "지금 교육과 학교, 가해자 교화, 지역사회, 디지털 폭력 대응을 아우르는 대책 패키지를 만들고 있습니다."
-        },
-        {
-          "no": 15,
-          "text": "Kern des Pakets ist die Förderung von Modellprojekten, um neue Ansätze zur Prävention zu erproben.",
-          "pron": "케언 데스 파켓스 이스트 디 푀어데룽 폰 모델프로예크텐, 움 노이에 안제체 추어 프레벤치온 추 에어프로벤.",
-          "ko": "패키지의 핵심은 예방의 새로운 접근을 시험할 모범 사업을 지원하는 것입니다."
-        },
-        {
-          "no": 16,
-          "text": "Daneben brauchen wir einen Schulterschluss aller staatlichen Ebenen – Bund, Länder und Kommunen!",
-          "pron": "다네벤 브라우헨 비어 아이넨 슐터슐루스 알레어 슈타틀리헨 에벤 – 분트, 렌더 운트 코무넨!",
-          "ko": "그와 함께 연방·주·지방자치단체, 모든 국가 단계가 손을 맞잡아야 합니다!"
-        },
-        {
-          "no": 17,
-          "text": "Nur so bringen wir die Prävention von Gewalt in ganz Deutschland voran.",
-          "pron": "누어 조 브링엔 비어 디 프레벤치온 폰 게발트 인 간츠 도이칠란트 포어안.",
-          "ko": "그렇게 해야만 독일 전역에서 폭력 예방을 앞으로 나아가게 할 수 있습니다."
-        }
-      ]
+     "no": 6,
+     "text": "Inflation, which was due to fall earlier this year to the 2% target, has now risen, driven by higher oil and gas prices.",
+     "pron": "인플레이션, 위치 워즈 듀 투 폴 얼리어 디스 이어 투 더 투 퍼센트 타깃, 해즈 나우 리즌, 드리븐 바이 하이어 오일 앤드 개스 프라이시즈.",
+     "ko": "올해 초 2퍼센트 목표까지 떨어질 예정이던 물가상승률은, 유가와 가스 가격 상승에 밀려 오히려 올랐습니다."
     },
     {
-      "id": "de-20261127-verkehr-sarah",
-      "date": "2026-11-27",
-      "dateLabel": "2026년 11월 27일 (금)",
-      "country": "독일",
-      "flag": "🇩🇪",
-      "lang": "de-DE",
-      "langLabel": "독일어",
-      "chamber": "독일 연방하원",
-      "chamberOriginal": "Deutscher Bundestag",
-      "session": "제21대 의회 · 제113차 본회의 (2027년 예산 심의)",
-      "time": "오전 11시대(현지)",
-      "president": "오미드 누리푸어 부의장 (Omid Nouripour)",
-      "topic": "2027년 예산 — 교통부 예산, ‘사라의 아침’",
-      "topicOriginal": "Haushaltsgesetz 2027 – Einzelplan 12: Bundesministerium für Verkehr",
-      "speaker": "빈첸츠 글라저",
-      "speakerOriginal": "Vinzenz Glaser",
-      "role": "좌파당(Die Linke) 의원 · 교통정책 대변인(철도·대중교통·자전거·보행)",
-      "result": "교통부 예산(단일계획 12) 가결 · 같은 날 예산법 최종 표결 찬성 316 · 반대 260 (가결)",
-      "lead": "2027년 예산 심의 마지막 날, 교통부 예산 토론은 숫자가 아니라 한 사람의 아침으로 시작됐습니다. 프라이부르크 외곽 이링엔에 사는 사라는 6시에 일어나 아이들을 학교에 보내고, 7시 24분 전철 정류장에 섭니다. 좌파당 교통정책 대변인 빈첸츠 글라저는 그 일상에서 예산의 의미를 다시 묻습니다.",
-      "videoUrl": "https://www.bundestag.de/mediathek/video?videoid=7668874",
-      "videoLabel": "연방하원 공식 영상 — 113차 본회의, 글라저 의원 발언",
-      "sourceUrl": "https://dserver.bundestag.de/btp/21/21113.pdf",
-      "sourceLabel": "연방하원 공식 회의록 (Plenarprotokoll 21/113, 14302면)",
-      "sentences": [
-        {
-          "no": 1,
-          "text": "Jeden Morgen steht Sarah, eine Mutter aus meinem Wahlkreis, um 6 Uhr auf.",
-          "pron": "예덴 모르겐 슈테트 자라, 아이네 무터 아우스 마이넴 발크라이스, 움 젝스 우어 아우프.",
-          "ko": "매일 아침, 제 지역구에 사는 어머니 사라는 6시에 일어납니다."
-        },
-        {
-          "no": 2,
-          "text": "Sie macht sich und ihre Kinder fertig.",
-          "pron": "지 마흐트 지히 운트 이레 킨더 페르티히.",
-          "ko": "자신과 아이들을 챙겨 밖에 나갈 준비를 합니다."
-        },
-        {
-          "no": 3,
-          "text": "Sie bringt sie zur Schule.",
-          "pron": "지 브링트 지 추어 슐레.",
-          "ko": "아이들을 학교에 데려다줍니다."
-        },
-        {
-          "no": 4,
-          "text": "Sarah wohnt in Ihringen.",
-          "pron": "자라 본트 인 이링엔.",
-          "ko": "사라는 이링엔에 삽니다."
-        },
-        {
-          "no": 5,
-          "text": "Um 07:24 Uhr steht sie an der Bahnhaltestelle; denn um 8 Uhr morgens beginnt ihre Schicht, beginnt ihr Arbeitstag an der Uniklinik in Freiburg.",
-          "pron": "움 지벤 우어 피어운트츠반치히 우어 슈테트 지 안 데어 반할테슈텔레; 덴 움 아흐트 우어 모르겐스 베긴트 이레 시히트, 베긴트 이어 아르바이츠타크 안 데어 우니클리니크 인 프라이부르크.",
-          "ko": "7시 24분이면 정류장에 나와 있습니다. 아침 8시에 프라이부르크 대학병원에서 그녀의 근무조가, 하루가 시작되기 때문입니다."
-        },
-        {
-          "no": 6,
-          "text": "Sie wohnt außerhalb der Stadt, nicht weil sie das unbedingt möchte, sondern weil das Wohnen in Freiburg so verdammt teuer ist.",
-          "pron": "지 본트 아우서할프 데어 슈타트, 니히트 바일 지 다스 운베딩트 뫼히테, 존데른 바일 다스 보넨 인 프라이부르크 조 페르담트 토이어 이스트.",
-          "ko": "도시 밖에 사는 것은 그녀가 꼭 원해서가 아니라, 프라이부르크의 집값이 정말 터무니없이 비싸기 때문입니다."
-        },
-        {
-          "no": 7,
-          "text": "Und jeden Morgen stellt sie sich dieselben Fragen: Kommt die S-Bahn? Werde ich es rechtzeitig schaffen, auf der Arbeit zu sein?",
-          "pron": "운트 예덴 모르겐 슈텔트 지 지히 디젤벤 프라겐: 콤트 디 에스반? 베르데 이히 에스 레히트차이티히 샤펜, 아우프 데어 아르바이트 추 자인?",
-          "ko": "그리고 매일 아침 스스로에게 같은 질문을 던집니다. 전철이 올까? 제시간에 출근할 수 있을까?"
-        },
-        {
-          "no": 8,
-          "text": "So wie Sarah geht es Millionen Menschen in diesem Land, egal ob auf dem Dorf oder in der Großstadt.",
-          "pron": "조 비 자라 게트 에스 밀리오넨 멘셴 인 디젬 란트, 에갈 오프 아우프 뎀 도르프 오더 인 데어 그로스슈타트.",
-          "ko": "사라처럼 사는 사람이 이 나라에 수백만 명입니다. 시골에서든 대도시에서든 마찬가지입니다."
-        },
-        {
-          "no": 9,
-          "text": "Wir alle wollen doch eines: Wir wollen bezahlbar, wir wollen verlässlich, wir wollen sicher ans Ziel kommen.",
-          "pron": "비어 알레 볼렌 도흐 아이네스: 비어 볼렌 베찰바어, 비어 볼렌 페를레슬리히, 비어 볼렌 지허 안스 칠 콤멘.",
-          "ko": "우리가 모두 바라는 것은 하나입니다. 값이 감당되고, 믿을 수 있고, 안전하게 목적지에 닿는 것입니다."
-        },
-        {
-          "no": 10,
-          "text": "Verkehrspolitik, liebe Kolleginnen und Kollegen, ist doch keine abstrakte Haushaltsdebatte.",
-          "pron": "페르케어스폴리틱, 리버 콜레긴 운트 콜레겐, 이스트 도흐 카이네 아프스트락테 하우스할츠데바테.",
-          "ko": "동료 여러분, 교통 정책은 추상적인 예산 논쟁이 아닙니다."
-        },
-        {
-          "no": 11,
-          "text": "Hinter jeder Entscheidung stehen Menschen wie Sarah, die auf eine funktionierende öffentliche Infrastruktur angewiesen sind.",
-          "pron": "힌터 예데어 엔트샤이둥 슈텐 멘셴 비 자라, 디 아우프 아이네 풍크치오니렌데 외펜틀리허 인프라슈트루크투어 안게비젠 진트.",
-          "ko": "모든 결정 뒤에는, 제대로 작동하는 공공 인프라에 기대어 사는 사라 같은 사람들이 있습니다."
-        }
-      ]
+     "no": 7,
+     "text": "Oil is up from around $70 a barrel to well over $100 and gas prices have nearly tripled since February.",
+     "pron": "오일 이즈 업 프롬 어라운드 세븐티 달러 어 배럴 투 웰 오버 원 헌드러드 달러 앤드 개스 프라이시즈 해브 니얼리 트리플드 신스 페브루어리.",
+     "ko": "유가는 배럴당 70달러 안팎에서 100달러를 훌쩍 넘겼고, 가스 가격은 2월 이후 거의 세 배가 됐습니다."
+    },
+    {
+     "no": 8,
+     "text": "For families, that means higher prices at the pump, higher energy bills and higher mortgages.",
+     "pron": "포 패밀리즈, 댓 민즈 하이어 프라이시즈 앳 더 펌프, 하이어 에너지 빌즈 앤드 하이어 모기지즈.",
+     "ko": "가정에는 주유소 가격, 에너지 요금, 주택담보대출 상환이 모두 올랐다는 뜻입니다."
+    },
+    {
+     "no": 9,
+     "text": "For businesses, it means higher running costs and more expensive business loans.",
+     "pron": "포 비즈니시즈, 잇 민즈 하이어 러닝 코스츠 앤드 모어 익스펜시브 비즈니스 론즈.",
+     "ko": "기업에는 운영비가 오르고 대출 비용이 비싸졌다는 뜻입니다."
+    },
+    {
+     "no": 10,
+     "text": "The impact is felt in the public finances, too.",
+     "pron": "디 임팩트 이즈 펠트 인 더 퍼블릭 파이낸시즈, 투.",
+     "ko": "그 여파는 공공재정에서도 느껴집니다."
+    },
+    {
+     "no": 11,
+     "text": "Driven by the conflict in the middle east, Government borrowing costs across the G7 are reaching highs not seen for decades.",
+     "pron": "드리븐 바이 더 컨플릭트 인 더 미들 이스트, 가번먼트 보로잉 코스츠 어크로스 더 지 세븐 아 리칭 하이즈 낫 신 포 데케이즈.",
+     "ko": "중동 분쟁의 영향으로 G7 각국의 정부 차입 비용은 수십 년 만에 최고 수준에 이르고 있습니다."
+    },
+    {
+     "no": 12,
+     "text": "In today’s forecast, the OBR predicts that we will spend £14 billion more on debt interest this year.",
+     "pron": "인 투데이즈 포캐스트, 디 오 비 아 프리딕츠 댓 위 윌 스펜드 포틴 빌리언 파운즈 모어 온 뎃 인트러스트 디스 이어.",
+     "ko": "오늘 전망에 따르면, 예산책임청은 올해 이자 비용으로 140억 파운드를 더 쓰게 될 것이라고 예측합니다."
+    },
+    {
+     "no": 13,
+     "text": "Those are the storms we face.",
+     "pron": "도즈 아 더 스톰즈 위 페이스.",
+     "ko": "이것이 우리가 마주한 폭풍입니다."
+    },
+    {
+     "no": 14,
+     "text": "We cannot wish them away.",
+     "pron": "위 캐낫 위시 뎀 어웨이.",
+     "ko": "바란다고 해서 사라지지 않습니다."
+    },
+    {
+     "no": 15,
+     "text": "We must choose the course we steer through them.",
+     "pron": "위 머스트 추즈 더 코스 위 스티어 쓰루 뎀.",
+     "ko": "우리는 이 폭풍을 지나갈 항로를 선택해야 합니다."
     }
-  ]
+   ]
+  },
+  {
+   "id": "us-20261130-farm-bill",
+   "date": "2026-11-30",
+   "dateLabel": "2026년 11월 30일 (월)",
+   "country": "미국",
+   "flag": "🇺🇸",
+   "lang": "en-US",
+   "langLabel": "영어 (미국식)",
+   "chamber": "미 연방 상원",
+   "chamberOriginal": "United States Senate",
+   "session": "제119대 의회 · 본회의 (Congressional Record 172권 180호)",
+   "time": "오후(현지)",
+   "president": "상원 의장석 (Madam President)",
+   "topic": "농업법(Farm Bill) — 4년을 기다린 농민에게 확실성을",
+   "topicOriginal": "FARM BILL — Congressional Record, Vol. 172, No. 180 (Senate), pp. S5857–S5858",
+   "speaker": "존 부즈먼",
+   "speakerOriginal": "John Boozman",
+   "role": "공화당 상원의원 (아칸소)",
+   "result": "본회의 발언 · 표결 전",
+   "lead": "2018년 농업법이 마지막이었습니다. 그 뒤 농촌은 비용 상승과 불확실성에 시달렸고, 아칸소는 파산법 제12장 농가 파산에서 미국 1위가 됐습니다. 상원 농업위원회 위원장인 연설자는 “숫자가 맞아떨어지지 않는다”는 농민들의 말을 그대로 옮기며, 식량 공급이 곧 국가 안보라고 말합니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgS5857.htm",
+   "sourceLabel": "미 의회 공식 속기록(Congressional Record) — 상원, 172권 180호",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Madam President, I rise today in support of America's hard-working farmers, ranchers, and producers, who have been waiting 4 years for an updated farm bill.",
+     "pron": "매덤 프레지던트, 아이 라이즈 투데이 인 서포트 어브 어메리카스 하드워킹 파머스, 랜처스, 앤드 프러듀서스, 후 해브 빈 웨이팅 포 이어스 포 언 업데이티드 파암 빌.",
+     "ko": "의장님, 저는 오늘 미국의 열심히 일하는 농민과 목장주, 생산자들을 지지하기 위해 이 자리에 섰습니다. 그들은 새 농업법을 4년째 기다리고 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Congress urgently needs to deliver on our responsibility to support them by passing this legislation this year.",
+     "pron": "캉그레스 어전틀리 니즈 투 딜리버 온 아워 리스판서빌리티 투 서포트 뎀 바이 패싱 디스 레지슬레이션 디스 이어.",
+     "ko": "의회는 올해 이 법안을 통과시켜 그들을 뒷받침해야 할 책임을 다해야 합니다."
+    },
+    {
+     "no": 3,
+     "text": "I am committed to getting it done and getting a bill to the President's desk.",
+     "pron": "아이 앰 커미티드 투 게팅 잇 던 앤드 게팅 어 빌 투 더 프레지던츠 데스크.",
+     "ko": "저는 이 일을 끝내고 법안을 대통령 책상까지 올리는 데 최선을 다하겠습니다."
+    },
+    {
+     "no": 4,
+     "text": "Since the last farm bill was signed into law in 2018, farm country has faced challenge after challenge, including rising costs and increased uncertainty.",
+     "pron": "신스 더 라스트 파암 빌 워즈 사인드 인투 로 인 투 싸우전드 앤드 에이틴, 파암 컨트리 해즈 페이스트 챌린지 애프터 챌린지, 인클루딩 라이징 코스츠 앤드 인크리스드 언서튼티.",
+     "ko": "2018년 마지막 농업법이 서명된 뒤, 농촌은 비용 상승과 커진 불확실성 등 거듭된 시련을 겪었습니다."
+    },
+    {
+     "no": 5,
+     "text": "I have described it as a generational crisis on more than one occasion because the situation is truly dire.",
+     "pron": "아이 해브 디스크라이브드 잇 애즈 어 제너레이셔널 크라이시스 온 모어 댄 원 어케이전 비코즈 더 시추에이션 이즈 트룰리 다이어.",
+     "ko": "저는 이 상황을 한 번 이상 ‘세대적 위기’라고 표현했습니다. 정말로 심각하기 때문입니다."
+    },
+    {
+     "no": 6,
+     "text": "It is no more apparent than in my home State of Arkansas, which leads the Nation in chapter 12 farm bankruptcies.",
+     "pron": "잇 이즈 노 모어 어패런트 댄 인 마이 홈 스테이트 어브 아칸소, 위치 리즈 더 네이션 인 챕터 트웰브 파암 뱅크럽시즈.",
+     "ko": "제 고향인 아칸소주보다 이 점이 뚜렷한 곳은 없습니다. 이 주는 미국에서 파산법 제12장 농가 파산이 가장 많은 곳입니다."
+    },
+    {
+     "no": 7,
+     "text": "The sad reality is these are often farm families with a long legacy of growing our Nation's food and fiber.",
+     "pron": "더 새드 리얼리티 이즈 디즈 아 오프튼 파암 패밀리즈 위드 어 롱 레거시 어브 그로잉 아워 네이션스 푸드 앤드 파이버.",
+     "ko": "안타깝게도 이들은 대개 오랜 세월 우리나라의 식량과 섬유 원료를 길러 온 농가입니다."
+    },
+    {
+     "no": 8,
+     "text": "But for many, the financial outlook is no longer sustainable.",
+     "pron": "벗 포 매니, 더 파이낸셜 아웃룩 이즈 노 롱거 서스테이너블.",
+     "ko": "그러나 많은 이들에게 재정 전망은 더 이상 버틸 수 없는 수준입니다."
+    },
+    {
+     "no": 9,
+     "text": "The numbers just don't pencil out.",
+     "pron": "더 넘버스 저스트 돈트 펜슬 아웃.",
+     "ko": "숫자가 도저히 맞아떨어지지 않습니다."
+    },
+    {
+     "no": 10,
+     "text": "As they look ahead to another growing season, they are facing the difficult reality that continuing to operate at a loss is not an option.",
+     "pron": "애즈 데이 룩 어헤드 투 어나더 그로잉 시즌, 데이 아 페이싱 더 디피컬트 리얼리티 댓 컨티뉴잉 투 아퍼레이트 앳 어 로스 이즈 낫 언 옵션.",
+     "ko": "다음 재배 철을 바라보면서 그들은, 손실을 안고 계속 농사를 짓는 일은 선택지가 아니라는 어려운 현실과 마주하고 있습니다."
+    },
+    {
+     "no": 11,
+     "text": "This is more than an agricultural issue.",
+     "pron": "디스 이즈 모어 댄 언 애그리컬처럴 이슈.",
+     "ko": "이것은 단순한 농업 문제가 아닙니다."
+    },
+    {
+     "no": 12,
+     "text": "It is a matter of national security.",
+     "pron": "잇 이즈 어 매터 어브 내셔널 시큐리티.",
+     "ko": "국가 안보의 문제입니다."
+    },
+    {
+     "no": 13,
+     "text": "A nation that cannot produce enough food to feed its people is a nation vulnerable to supply chain disruptions, global instability, and dependence on foreign production.",
+     "pron": "어 네이션 댓 캐낫 프러듀스 이너프 푸드 투 피드 잇츠 피플 이즈 어 네이션 벌너러블 투 서플라이 체인 디스럽션스, 글로벌 인스터빌리티, 앤드 디펜던스 온 포린 프러덕션.",
+     "ko": "국민을 먹일 만큼 식량을 생산하지 못하는 나라는 공급망 교란과 세계적 불안, 외국 생산에 대한 의존에 취약한 나라입니다."
+    },
+    {
+     "no": 14,
+     "text": "Protecting our domestic food supply means ensuring that American farmers, ranchers, and producers have the resources and support they need to stay in business.",
+     "pron": "프러텍팅 아워 도메스틱 푸드 서플라이 민즈 인슈어링 댓 어메리칸 파머스, 랜처스, 앤드 프러듀서스 해브 더 리소시즈 앤드 서포트 데이 니드 투 스테이 인 비즈니스.",
+     "ko": "국내 식량 공급을 지키는 일은 미국의 농민과 목장주, 생산자가 사업을 이어 갈 자원과 지원을 갖추게 하는 것을 뜻합니다."
+    }
+   ]
+  },
+  {
+   "id": "ca-20261130-bill-c227",
+   "date": "2026-11-30",
+   "dateLabel": "2026년 11월 30일 (월)",
+   "country": "캐나다",
+   "flag": "🇨🇦",
+   "lang": "en-CA",
+   "langLabel": "영어 (캐나다식)",
+   "chamber": "캐나다 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제45대 의회 · 제1회기 · 제175차 회의",
+   "time": "오전 11시 5분(현지)",
+   "president": "하원 의장석 (Madam Speaker)",
+   "topic": "청년 주거 전략법안(Bill C-227) 3차 낭독 — 주거는 세 정부의 공동 책임",
+   "topicOriginal": "Bill C-227, An Act respecting a national strategy on housing for young Canadians — third reading",
+   "speaker": "브레이든 클라크",
+   "speakerOriginal": "Braedon Clark",
+   "role": "자유당 의원 (Sackville—Bedford—Preston)",
+   "result": "3차 낭독 토론 · 이후 표결",
+   "lead": "월요일 아침 첫 안건은 17~34세 청년을 위한 국가 주거 전략을 만들라는 법안이었습니다. 연설자는 임대료와 집값이 내려가고 있다는 지표를 먼저 꺼낸 뒤, 노숙은 경제 문제이자 의료 문제이고 무엇보다 도덕의 문제라고 말합니다. 밖에서 잠드는 6만 5천 명, 그 안에는 아이들도 있습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-175/hansard",
+   "sourceLabel": "캐나다 하원 공식 회의록(Debates No. 175, 2026-11-30)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "There is a lot of positive momentum on the housing front.",
+     "pron": "데어 이즈 어 랏 어브 파지티브 모멘텀 온 더 하우징 프런트.",
+     "ko": "주거 분야에는 긍정적인 흐름이 많이 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Of course, that does not mean the job is done, far from it.",
+     "pron": "어브 코스, 댓 더즈 낫 민 더 잡 이즈 던, 파 프롬 잇.",
+     "ko": "물론 일이 끝났다는 뜻은 아닙니다. 아주 멀었습니다."
+    },
+    {
+     "no": 3,
+     "text": "Our government certainly recognizes that, and we see it in the efforts we are making in the recently introduced 2026 budget.",
+     "pron": "아워 가번먼트 서튼리 레커그나이즈즈 댓, 앤드 위 시 잇 인 디 에퍼츠 위 아 메이킹 인 더 리슨틀리 인트러듀스트 투 싸우전드 트웬티 식스 버짓.",
+     "ko": "우리 정부도 그것을 분명히 인식하고 있고, 최근 발표한 2026년 예산의 노력에서도 그것이 드러납니다."
+    },
+    {
+     "no": 4,
+     "text": "I would focus on the fact that we are investing about $45 billion in housing over the next 11 years, and that is across a range of programs and efforts, most notably the commitment to end homelessness, which is a scourge in our country.",
+     "pron": "아이 우드 포커스 온 더 팩트 댓 위 아 인베스팅 어바웃 포티 파이브 빌리언 달러스 인 하우징 오버 더 넥스트 일레븐 이어스, 앤드 댓 이즈 어크로스 어 레인지 어브 프로그램스 앤드 에퍼츠, 모스트 노터블리 더 커미트먼트 투 엔드 홈리스니스, 위치 이즈 어 스커지 인 아워 컨트리.",
+     "ko": "저는 우리가 앞으로 11년 동안 주거에 약 450억 달러를 투자한다는 점에 주목하고 싶습니다. 여러 사업과 노력에 걸친 규모이며, 특히 이 나라의 골칫거리인 노숙을 끝내겠다는 약속이 담겨 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "It is an economic problem.",
+     "pron": "잇 이즈 언 이코노믹 프라블럼.",
+     "ko": "경제 문제입니다."
+    },
+    {
+     "no": 6,
+     "text": "It is a health care problem.",
+     "pron": "잇 이즈 어 헬스 케어 프라블럼.",
+     "ko": "의료 문제입니다."
+    },
+    {
+     "no": 7,
+     "text": "It is a housing problem, of course, but more than anything, it is a moral problem that 65,000 of our fellow citizens and human beings in this country often go to sleep every night outside in the elements.",
+     "pron": "잇 이즈 어 하우징 프라블럼, 어브 코스, 벗 모어 댄 애니씽, 잇 이즈 어 모럴 프라블럼 댓 식스티 파이브 싸우전드 어브 아워 펠로 시티즌스 앤드 휴먼 비잉즈 인 디스 컨트리 오프튼 고 투 슬립 에브리 나이트 아웃사이드 인 디 엘리먼츠.",
+     "ko": "주거 문제이기도 하지만, 무엇보다 이 나라의 동료 시민 6만 5천 명이 밤마다 야외에서 잠드는 것은 도덕의 문제입니다."
+    },
+    {
+     "no": 8,
+     "text": "Recently, I was at an announcement in Halifax with the Parliamentary Secretary to the Prime Minister, my friend and colleague the member for Kings—Hants.",
+     "pron": "리슨틀리, 아이 워즈 앳 언 어나운스먼트 인 핼리팩스 위드 더 팔러멘터리 세크러터리 투 더 프라임 미니스터, 마이 프렌드 앤드 콜리그 더 멤버 포 킹스 핸츠.",
+     "ko": "최근에는 핼리팩스에서, 총리 의회비서관이자 제 친구이자 동료인 킹스-핸츠 지역구 의원과 함께 발표회에 참석했습니다."
+    },
+    {
+     "no": 9,
+     "text": "It was so encouraging to hear from so many non-profit housing providers in Halifax and elsewhere in Nova Scotia.",
+     "pron": "잇 워즈 쏘 인커리징 투 히어 프롬 쏘 매니 난프러핏 하우징 프로바이더스 인 핼리팩스 앤드 엘스웨어 인 노바 스코샤.",
+     "ko": "핼리팩스와 노바스코샤 곳곳의 많은 비영리 주택 공급자들 이야기를 들을 수 있어 무척 고무적이었습니다."
+    },
+    {
+     "no": 10,
+     "text": "I think of Adsum House and Phoenix Youth, whose representatives were also attending the event at Saint Mary's University that I mentioned at the outset of my speech.",
+     "pron": "아이 씽크 어브 애드섬 하우스 앤드 피닉스 유스, 후즈 레프리젠터티브스 워 올쏘 어텐딩 디 이벤트 앳 세인트 메어리스 유니버시티 댓 아이 멘션드 앳 디 아웃셋 어브 마이 스피치.",
+     "ko": "연설 처음에 말씀드린 세인트메리스 대학교 행사에 대표들이 함께한 애드섬 하우스와 피닉스 유스가 떠오릅니다."
+    },
+    {
+     "no": 11,
+     "text": "They absolutely, positively want to partner and co-operate with the federal government, municipalities and provinces to ensure housing for every Canadian, particularly young Canadians.",
+     "pron": "데이 앱솔루틀리, 파지티블리 원트 투 파트너 앤드 코우아퍼레이트 위드 더 페더럴 가번먼트, 뮤니시팰리티즈 앤드 프로빈시즈 투 인슈어 하우징 포 에브리 커네이디언, 파티큘럴리 영 커네이디언스.",
+     "ko": "이들은 모든 캐나다인, 특히 청년에게 주거를 보장하기 위해 연방정부와 지방자치단체, 주정부와 반드시 협력하고 싶어 합니다."
+    },
+    {
+     "no": 12,
+     "text": "One of the most sobering aspects of homelessness is to appreciate and understand that there are thousands of children in Canada who do not have a place to live.",
+     "pron": "원 어브 더 모스트 소버링 애스펙츠 어브 홈리스니스 이즈 투 어프리시에이트 앤드 언더스탠드 댓 데어 아 싸우전즈 어브 칠드런 인 캐나다 후 두 낫 해브 어 플레이스 투 리브.",
+     "ko": "노숙에서 가장 마음이 무거운 부분은, 캐나다에 살 곳이 없는 아이들이 수천 명이나 된다는 사실을 알고 이해하는 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "I have two young children in elementary school, and the disruption to a child's daily life, their health and their mental health if they do not have a safe and stable place to live is truly a terrifying prospect.",
+     "pron": "아이 해브 투 영 칠드런 인 엘리멘터리 스쿨, 앤드 더 디스럽션 투 어 차일즈 데일리 라이프, 데어 헬스 앤드 데어 멘털 헬스 이프 데이 두 낫 해브 어 세이프 앤드 스테이블 플레이스 투 리브 이즈 트룰리 어 테러파잉 프라스펙트.",
+     "ko": "저는 초등학교에 다니는 두 아이를 두고 있습니다. 안전하고 안정된 살 곳이 없을 때 아이의 일상과 건강, 정신 건강이 흔들린다는 것은 정말 끔찍한 일입니다."
+    }
+   ]
+  },
+  {
+   "id": "au-20261125-solomon-treaty",
+   "date": "2026-11-25",
+   "dateLabel": "2026년 11월 25일 (수)",
+   "country": "호주",
+   "flag": "🇦🇺",
+   "lang": "en-AU",
+   "langLabel": "영어 (호주식)",
+   "chamber": "호주 총리 — 의회 기자회견",
+   "chamberOriginal": "Parliament House, Canberra",
+   "session": "호주–솔로몬제도 조약 서명 공동 기자회견",
+   "time": "현지 시간",
+   "president": "—",
+   "topic": "호주–솔로몬제도 조약 — ‘태평양 가족’의 새 장",
+   "topicOriginal": "Australia–Solomon Islands Treaty signing — press conference at Parliament House",
+   "speaker": "앤서니 앨버니지",
+   "speakerOriginal": "Anthony Albanese",
+   "role": "호주 총리",
+   "result": "조약 서명 · 발효 수순",
+   "lead": "캔버라의 추운 날을 농담으로 시작해, 연설자는 곧 태평양의 문법으로 넘어갑니다. 호주의 미래는 이웃의 미래와 곧바로 이어져 있고, 이웃이 강해지면 지역도 강해진다는 것입니다. 조약은 안보와 노동, 이동의 문을 함께 엽니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-58",
+   "sourceLabel": "호주 총리실 공식 전문(pm.gov.au) — 2026-11-25",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "It's my absolute pleasure to welcome my friend, Prime Minister Wale, back to Australia for what is our fifth meeting this year.",
+     "pron": "잇츠 마이 앱솔루트 플레저 투 웰컴 마이 프렌드, 프라임 미니스터 웨일, 백 투 오스트레일리아 포 왓 이즈 아워 피프스 미팅 디스 이어.",
+     "ko": "올해 다섯 번째 만남을 위해 친구인 웨일 총리를 다시 호주로 맞이하게 되어 정말 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "Prime Minister, when we last stood here together, it was a cold and rainy Canberra day.",
+     "pron": "프라임 미니스터, 웬 위 라스트 스투드 히어 투게더, 잇 워즈 어 콜드 앤드 레이니 캔버라 데이.",
+     "ko": "총리님, 우리가 마지막으로 이 자리에 함께 섰던 날은 춥고 비가 오는 캔버라였습니다."
+    },
+    {
+     "no": 3,
+     "text": "I remember you saying the man who brings a bit of drizzle is your best friend.",
+     "pron": "아이 리멤버 유 세잉 더 맨 후 브링즈 어 빗 어브 드리즐 이즈 유어 베스트 프렌드.",
+     "ko": "이슬비를 조금 몰고 오는 사람이 가장 친한 친구라고 하신 말씀이 기억납니다."
+    },
+    {
+     "no": 4,
+     "text": "Prime Minister, you've brought much more than that today.",
+     "pron": "프라임 미니스터, 유브 브로트 머치 모어 댄 댓 투데이.",
+     "ko": "총리님, 오늘은 그보다 훨씬 많은 것을 가져오셨습니다."
+    },
+    {
+     "no": 5,
+     "text": "What you've brought, together with 17 members of your cabinet, is a determination and an ambition to take the relationship between our two great nations to a new level.",
+     "pron": "왓 유브 브로트, 투게더 위드 세븐틴 멤버스 어브 유어 캐비닛, 이즈 어 디터미네이션 앤드 언 앰비션 투 테이크 더 릴레이션십 비트윈 아워 투 그레이트 네이션즈 투 어 뉴 레벨.",
+     "ko": "총리님이 17명의 각료와 함께 가져오신 것은, 두 위대한 나라의 관계를 새로운 단계로 끌어올리려는 결단과 포부입니다."
+    },
+    {
+     "no": 6,
+     "text": "Today we are delivering on a shared ambition as we sign the historic Australia-Solomon Islands Treaty.",
+     "pron": "투데이 위 아 딜리버링 온 어 셰어드 앰비션 애즈 위 사인 더 히스토릭 오스트레일리아 솔로먼 아일랜즈 트리티.",
+     "ko": "오늘 우리는 역사적인 호주-솔로몬제도 조약에 서명하며 공동의 목표를 실현합니다."
+    },
+    {
+     "no": 7,
+     "text": "This Treaty is a new chapter in our partnership to strengthen our shared prosperity and our security.",
+     "pron": "디스 트리티 이즈 어 뉴 챕터 인 아워 파트너십 투 스트렝쓴 아워 셰어드 프로그레스퍼리티 앤드 아워 시큐리티.",
+     "ko": "이 조약은 공동의 번영과 안보를 강화하기 위한 동반자 관계의 새 장입니다."
+    },
+    {
+     "no": 8,
+     "text": "Two sovereign nations coming together to advance the interests of both of our nations, but also the interests of our region.",
+     "pron": "투 소버린 네이션즈 커밍 투게더 투 어드밴스 디 인터레스츠 어브 보쓰 어브 아워 네이션즈, 벗 올쏘 디 인터레스츠 어브 아워 리전.",
+     "ko": "두 주권 국가가 양국의 이익, 나아가 우리 지역의 이익을 위해 함께하고 있습니다."
+    },
+    {
+     "no": 9,
+     "text": "And why do we do that?",
+     "pron": "앤드 와이 두 위 두 댓?",
+     "ko": "왜 그럴까요?"
+    },
+    {
+     "no": 10,
+     "text": "Because we are both members of the Pacific family.",
+     "pron": "비코즈 위 아 보쓰 멤버스 어브 더 퍼시픽 패밀리.",
+     "ko": "우리 둘 다 태평양 가족의 일원이기 때문입니다."
+    },
+    {
+     "no": 11,
+     "text": "Australia's future is directly tied to the future of our neighbours.",
+     "pron": "오스트레일리아스 퓨처 이즈 다이렉틀리 타이드 투 더 퓨처 어브 아워 네이버스.",
+     "ko": "호주의 미래는 이웃 나라들의 미래와 곧바로 이어져 있습니다."
+    },
+    {
+     "no": 12,
+     "text": "And when our neighbours are stronger, our region is stronger.",
+     "pron": "앤드 웬 아워 네이버스 아 스트롱거, 아워 리전 이즈 스트롱거.",
+     "ko": "이웃이 더 강해지면 우리 지역도 더 강해집니다."
+    },
+    {
+     "no": 13,
+     "text": "Backing our Pacific neighbours is an investment in Australia's own security and our own prosperity.",
+     "pron": "배킹 아워 퍼시픽 네이버스 이즈 언 인베스트먼트 인 오스트레일리아스 오운 시큐리티 앤드 아워 오운 프로그레스퍼리티.",
+     "ko": "태평양 이웃을 뒷받침하는 것은 호주 자신의 안보와 번영에 대한 투자입니다."
+    },
+    {
+     "no": 14,
+     "text": "This Treaty will strengthen our security partnership.",
+     "pron": "디스 트리티 윌 스트렝쓴 아워 시큐리티 파트너십.",
+     "ko": "이 조약은 우리의 안보 동반자 관계를 강화할 것입니다."
+    }
+   ]
+  },
+  {
+   "id": "nz-20260923-adjournment",
+   "date": "2026-09-23",
+   "dateLabel": "2026년 9월 23일 (수)",
+   "country": "뉴질랜드",
+   "flag": "🇳🇿",
+   "lang": "en-NZ",
+   "langLabel": "영어 (뉴질랜드식)",
+   "chamber": "뉴질랜드 하원",
+   "chamberOriginal": "House of Representatives",
+   "session": "제54대 의회 · 마지막 회의일 휴회 토론",
+   "time": "오후 3시 58분(현지)",
+   "president": "하원 의장 (Mr Speaker)",
+   "topic": "휴회 토론 — 세 가지 이야기로 본 3년",
+   "topicOriginal": "Sittings of the House — Adjournment Debate (Hansard, Volume 797)",
+   "speaker": "크리스 힙킨스",
+   "speakerOriginal": "Chris Hipkins",
+   "role": "야당 대표 (Labour 대표)",
+   "result": "휴회 토론 · 표결 없음",
+   "lead": "의회 마지막 날의 휴회 토론은 보통 웃으며 끝납니다. 야당 대표는 총리의 유머가 “뜻밖에” 나왔다고 받아친 뒤, 세 사람의 이야기를 꺼냅니다. 주차장에서 만난 응급실 간호사가 그 첫 번째입니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.nz/hansard-transcript/2026-09-23/customs-and-excise-border-security-amendment-bill?sId=1467a674494ebe71d0530aa780d4bf43",
+   "sourceLabel": "뉴질랜드 의회 공식 Hansard — 2026년 9월 23일 (Volume 797)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Traditionally, a Prime Minister's speech in the adjournment debate is light-hearted and contains some humour.",
+     "pron": "트러디셔널리, 어 프라임 미니스터스 스피치 인 디 어저언먼트 디베이트 이즈 라이트하티드 앤드 컨테인즈 썸 휴머.",
+     "ko": "전통적으로 휴회 토론에서 총리의 연설은 가볍고 유머가 섞여 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "I was worried when Christopher Luxon got started, but then he decided to talk about the Government's track record, and the humour arrived unexpectedly!",
+     "pron": "아이 워즈 워리드 웬 크리스토퍼 럭슨 갓 스타티드, 벗 덴 히 디사이디드 투 톡 어바웃 더 가번먼츠 트랙 레코드, 앤드 더 휴머 어라이브드 언익스펙티들리!",
+     "ko": "크리스토퍼 럭슨이 시작할 때는 걱정했는데, 그가 정부의 실적을 이야기하기로 하자 웃음이 뜻밖에 찾아왔습니다!"
+    },
+    {
+     "no": 3,
+     "text": "Three years ago, I said that if Christopher Luxon went into Government with David Seymour and Winston Peters, they would run circles around him.",
+     "pron": "쓰리 이어스 어고, 아이 세드 댓 이프 크리스토퍼 럭슨 웬트 인투 가번먼트 위드 데이비드 시모어 앤드 윈스턴 피터스, 데이 우드 런 서클즈 어라운드 힘.",
+     "ko": "3년 전 저는, 크리스토퍼 럭슨이 데이비드 시모어, 윈스턴 피터스와 정부를 꾸리면 그들이 그를 빙빙 돌릴 것이라고 했습니다."
+    },
+    {
+     "no": 4,
+     "text": "Well, it's just as well they work in a round building, because they've run the carpet threadbare.",
+     "pron": "웰, 잇츠 저스트 애즈 웰 데이 워크 인 어 라운드 빌딩, 비코즈 데이브 런 더 카핏 쓰레드베어.",
+     "ko": "뭐, 그들이 둥근 건물에서 일하는 게 다행입니다. 카펫이 닳아 없어질 만큼 뛰어다녔으니까요."
+    },
+    {
+     "no": 5,
+     "text": "I also said Christopher Luxon would have to get better at answering questions.",
+     "pron": "아이 올쏘 세드 크리스토퍼 럭슨 우드 해브 투 겟 베터 앳 앤서링 퀘스천스.",
+     "ko": "저는 또 럭슨이 질문에 답하는 솜씨를 늘려야 할 것이라고 했습니다."
+    },
+    {
+     "no": 6,
+     "text": "On both of those predictions, I think I was right; on both of those predictions, we have seen no discernible improvement under this Government.",
+     "pron": "온 보쓰 어브 도즈 프리딕션스, 아이 씽크 아이 워즈 라이트; 온 보쓰 어브 도즈 프리딕션스, 위 해브 신 노 디서너블 임프루브먼트 언더 디스 가번먼트.",
+     "ko": "두 예측 모두 제가 맞았다고 생각합니다. 두 예측 모두, 이 정부 아래서 눈에 띄는 개선은 없었습니다."
+    },
+    {
+     "no": 7,
+     "text": "They promised to fix the cost of living.",
+     "pron": "데이 프라미스드 투 픽스 더 코스트 어브 리빙.",
+     "ko": "그들은 생활비 문제를 해결하겠다고 약속했습니다."
+    },
+    {
+     "no": 8,
+     "text": "They have made everything worse for New Zealanders.",
+     "pron": "데이 해브 메이드 에브리씽 워스 포 뉴질랜더스.",
+     "ko": "그들은 뉴질랜드인들에게 모든 것을 더 나쁘게 만들었습니다."
+    },
+    {
+     "no": 9,
+     "text": "This is a Government that's had the wrong priorities, that's been out of touch with New Zealanders, and now they are out of time as well.",
+     "pron": "디스 이즈 어 가번먼트 댓츠 해드 더 롱 프라이오리티즈, 댓츠 빈 아웃 어브 터치 위드 뉴질랜더스, 앤드 나우 데이 아 아웃 어브 타임 애즈 웰.",
+     "ko": "우선순위를 잘못 둔 정부, 뉴질랜드인과 동떨어진 정부, 이제는 시간도 다 된 정부입니다."
+    },
+    {
+     "no": 10,
+     "text": "This is a Government that has been focused on their own jobs, not the jobs of New Zealanders.",
+     "pron": "디스 이즈 어 가번먼트 댓 해즈 빈 포커스드 온 데어 오운 잡스, 낫 더 잡스 어브 뉴질랜더스.",
+     "ko": "이 정부는 뉴질랜드인들의 일자리가 아니라 자기 자리에만 신경 써 왔습니다."
+    },
+    {
+     "no": 11,
+     "text": "I want to share three stories in this adjournment debate speech which illustrate the real track record and the real New Zealand of this Government.",
+     "pron": "아이 원트 투 셰어 쓰리 스토리즈 인 디스 어저언먼트 디베이트 스피치 위치 일러스트레이트 더 리얼 트랙 레코드 앤드 더 리얼 뉴질랜드 어브 디스 가번먼트.",
+     "ko": "이 휴회 토론 연설에서 이 정부의 실제 실적과 실제 뉴질랜드의 모습을 보여 주는 세 가지 이야기를 전하고 싶습니다."
+    },
+    {
+     "no": 12,
+     "text": "The first is from Tauranga.",
+     "pron": "더 퍼스트 이즈 프롬 타우랑가.",
+     "ko": "첫 번째는 타우랑가에서 있었던 일입니다."
+    },
+    {
+     "no": 13,
+     "text": "An emergency department nurse came up to speak to me in a car park, and she said, “Mr Hipkins, I saw you on TV, and I wanted to say you were wrong, because you said that our emergency department was often in crisis, and you got that wrong. We are always in crisis under this Government.”",
+     "pron": "언 이머전시 디파트먼트 너스 케임 업 투 스피크 투 미 인 어 카 파크, 앤드 시 세드, 미스터 힙킨스, 아이 소 유 온 티비, 앤드 아이 원티드 투 세이 유 워 롱, 비코즈 유 세드 댓 아워 이머전시 디파트먼트 워즈 오프튼 인 크라이시스, 앤드 유 갓 댓 롱. 위 아 올웨이즈 인 크라이시스 언더 디스 가번먼트.",
+     "ko": "주차장에서 응급실 간호사가 다가와 말을 걸었습니다. “힙킨스 의원님, TV에서 보셨죠. 잘못 말씀하셨어요. 우리 응급실이 자주 위기라고 하셨는데, 그건 틀렸어요. 이 정부 아래서 우리는 늘 위기입니다.”"
+    }
+   ]
+  },
+  {
+   "id": "ie-20261126-drugs-report",
+   "date": "2026-11-26",
+   "dateLabel": "2026년 11월 26일 (목)",
+   "country": "아일랜드",
+   "flag": "🇮🇪",
+   "lang": "en-IE",
+   "langLabel": "영어 (아일랜드식)",
+   "chamber": "아일랜드 하원",
+   "chamberOriginal": "Dáil Éireann",
+   "session": "제34대 달 · 마약 사용 공동위원회 보고서 채택 동의",
+   "time": "저녁(현지)",
+   "president": "달 의장석 (Ceann Comhairle)",
+   "topic": "마약 사용 공동위원회 최종보고서 — 161개 권고",
+   "topicOriginal": "Report of the Joint Committee on Drugs Use: Motion",
+   "speaker": "게리 개넌",
+   "speakerOriginal": "Gary Gannon",
+   "role": "사회민주당 의원 · 공동위원회 위원장",
+   "result": "동의안 제출 · 토론",
+   "lead": "161개 권고, 수십 년의 근거, 그리고 위원회 앞에 직접 나온 사람들. 위원장은 자기 이야기부터 꺼냅니다. 15년 전 지역 마약 대책 태스크포스의 지역사회 위원으로 정치를 시작했다는 것. 그리고 증인들에게 먼저 고개를 숙입니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-11-26/debate/mul@/main.xml",
+   "sourceLabel": "아일랜드 의회 공식 기록(Dáil Éireann, 2026-11-26)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I thank the Minister of State, Deputy Murnane O'Connor, for joining us.",
+     "pron": "아이 땡크 더 미니스터 어브 스테이트, 데퓨티 머넌 오코너, 포 조이닝 어스.",
+     "ko": "이 자리에 함께해 주신 머넌 오코너 국무장관님께 감사드립니다."
+    },
+    {
+     "no": 2,
+     "text": "I thank every single person who contributed to the two Joint Committees on Drugs Use in recent years and the Citizens' Assembly on Drugs Use, and every single campaigner who has got us to the point we are at today.",
+     "pron": "아이 땡크 에브리 싱글 퍼슨 후 컨트리뷰티드 투 더 투 조인트 커미티즈 온 드러그스 유스 인 리슨트 이어스 앤드 더 시티즌스 어셈블리 온 드러그스 유스, 앤드 에브리 싱글 캠페이너 후 해즈 갓 어스 투 더 포인트 위 아 앳 투데이.",
+     "ko": "최근 몇 년간 두 차례 마약 사용 공동위원회와 마약 사용 시민회의에 기여한 모든 분, 그리고 오늘 이 자리까지 오게 한 모든 활동가께 감사드립니다."
+    },
+    {
+     "no": 3,
+     "text": "This is the culmination of many years of hard work and many voices.",
+     "pron": "디스 이즈 더 컬미네이션 어브 매니 이어스 어브 하드 워크 앤드 매니 보이시즈.",
+     "ko": "이는 여러 해의 노력과 수많은 목소리가 모인 결실입니다."
+    },
+    {
+     "no": 4,
+     "text": "This report contains 161 recommendations.",
+     "pron": "디스 리포트 컨테인즈 원 헌드레드 식스티 원 레커멘데이션스.",
+     "ko": "이 보고서에는 161개의 권고가 담겨 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "It is the culmination of decades of hard work by people who have trusted in the evidence, often in the face of enormous political resistance.",
+     "pron": "잇 이즈 더 컬미네이션 어브 디케이즈 어브 하드 워크 바이 피플 후 해브 트러스티드 인 디 에비던스, 오프튼 인 더 페이스 어브 이노머스 폴리티컬 리지스턴스.",
+     "ko": "근거를 신뢰해 온 사람들이, 때로는 엄청난 정치적 저항 속에서 수십 년간 쌓아 온 결실입니다."
+    },
+    {
+     "no": 6,
+     "text": "I do not take the responsibility that was afforded to me in chairing this committee lightly.",
+     "pron": "아이 두 낫 테이크 더 리스판서빌리티 댓 워즈 어포디드 투 미 인 체어링 디스 커미티 라이트리.",
+     "ko": "이 위원회의 위원장을 맡으며 제게 주어진 책임을 가볍게 여기지 않습니다."
+    },
+    {
+     "no": 7,
+     "text": "It was a genuine privilege to work so closely with people from all parties and none.",
+     "pron": "잇 워즈 어 제뉴인 프리빌리지 투 워크 쏘 클로즐리 위드 피플 프롬 올 파티즈 앤드 넌.",
+     "ko": "모든 정당과 무소속의 사람들과 이렇게 가까이 일한 것은 진심으로 영광이었습니다."
+    },
+    {
+     "no": 8,
+     "text": "My first experience in politics, nearly 15 years ago, was as a community member of my local drugs task force.",
+     "pron": "마이 퍼스트 익스피리언스 인 폴리틱스, 니얼리 피프틴 이어스 어고, 워즈 애즈 어 커뮤니티 멤버 어브 마이 로컬 드러그스 태스크 포스.",
+     "ko": "거의 15년 전 제 첫 정치 경험은 지역 마약 대책 태스크포스의 지역사회 위원이었습니다."
+    },
+    {
+     "no": 9,
+     "text": "While chairing the committee and doing the work, I remember Fergus McCabe, the great inner city activist, was with me very often.",
+     "pron": "와일 체어링 더 커미티 앤드 두잉 더 워크, 아이 리멤버 퍼거스 맥케이브, 더 그레이트 이너 시티 액티비스트, 워즈 위드 미 베리 오프튼.",
+     "ko": "위원회를 이끌며 일하는 동안, 도심 지역의 위대한 활동가였던 퍼거스 맥케이브가 자주 함께 했던 일이 기억납니다."
+    },
+    {
+     "no": 10,
+     "text": "I applaud the witnesses, the families and every single person who had the bravery to come before the committee and speak about some incredibly difficult experiences in their lives.",
+     "pron": "아이 어플로드 더 위트니시즈, 더 패밀리즈 앤드 에브리 싱글 퍼슨 후 해드 더 브레이버리 투 컴 비포 더 커미티 앤드 스피크 어바웃 썸 인크레더블리 디피컬트 익스피리언시즈 인 데어 리브즈.",
+     "ko": "위원회 앞에 나와 삶의 매우 힘든 경험을 말해 준 용기를 지닌 증인들과 가족들, 모든 분께 박수를 보냅니다."
+    },
+    {
+     "no": 11,
+     "text": "It can be a terrifying prospect to sit in front of a room full of politicians, knowing that what you are saying is being broadcast publicly, and every single one of the witnesses not only did themselves proud but did their communities proud.",
+     "pron": "잇 캔 비 어 테러파잉 프라스펙트 투 싯 인 프런트 어브 어 룸 풀 어브 폴리티션스, 노잉 댓 왓 유 아 세잉 이즈 비잉 브로드캐스트 퍼블리클리, 앤드 에브리 싱글 원 어브 더 위트니시즈 낫 온리 디드 뎀셀브즈 프라우드 벗 디드 데어 커뮤니티즈 프라우드.",
+     "ko": "말하는 내용이 공개 방송된다는 것을 알면서 정치인으로 가득한 방 앞에 앉는 것은 무서운 일입니다. 그런데 증인들은 한 사람도 빠짐없이 자신과 공동체의 자랑이 되었습니다."
+    },
+    {
+     "no": 12,
+     "text": "Hopefully, their contribution will lead to a better Ireland some day.",
+     "pron": "호프풀리, 데어 컨트리뷰션 윌 리드 투 어 베터 아일랜드 썸 데이.",
+     "ko": "그들의 기여가 언젠가 더 나은 아일랜드로 이어지기를 바랍니다."
+    }
+   ]
+  },
+  {
+   "id": "scot-20261126-world-aids-day",
+   "date": "2026-11-26",
+   "dateLabel": "2026년 11월 26일 (목)",
+   "country": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (스코틀랜드)",
+   "chamber": "스코틀랜드 의회",
+   "chamberOriginal": "Scottish Parliament",
+   "session": "제7대 의회 · 세계 에이즈의 날 토론",
+   "time": "오후 2시 48분(현지)",
+   "president": "케네스 깁슨 의장 (Kenneth Gibson)",
+   "topic": "세계 에이즈의 날 2026 — 기억과 진전, 그리고 남은 일",
+   "topicOriginal": "World AIDS Day 2026 — motion S7M-02216",
+   "speaker": "앨리슨 슐리스",
+   "speakerOriginal": "Alison Thewliss",
+   "role": "지역사회돌봄 장관",
+   "result": "토론 · 정부 수정안 수용",
+   "lead": "글래스고 트램웨이에 영국 에이즈 추모 퀼트가 처음으로 전체 펼쳐졌습니다. 장관은 가장 강렬했던 조각을 말합니다. 낙인이 사라질 때까지 이름을 감춰 둔 조각들. 의학은 빠르게 나아갔지만 낙인은 그렇게 빨리 사라지지 않았습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.parliament.scot/chamber-and-committees/official-report/search-what-was-said-in-parliament/meeting-of-parliament-26-11-2026?meeting=20366",
+   "sourceLabel": "스코틀랜드 의회 공식 회의록(Official Report, 2026-11-26)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I am pleased to open this debate to mark world AIDS day 2026, which falls on 1 December.",
+     "pron": "아이 앰 플리즈드 투 오픈 디스 디베이트 투 마크 월드 에이즈 데이 투 싸우전드 트웬티 식스, 위치 폴즈 온 퍼스트 디셈버.",
+     "ko": "12월 1일에 맞는 세계 에이즈의 날 2026을 기념하는 이 토론을 시작하게 되어 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "I am particularly proud to speak to the Scottish Government motion in my name, and I note that we will accept the amendments.",
+     "pron": "아이 앰 파티큘럴리 프라우드 투 스피크 투 더 스코티시 가번먼트 모션 인 마이 네임, 앤드 아이 노트 댓 위 윌 억셉트 디 어멘드먼트스.",
+     "ko": "제 이름으로 올린 스코틀랜드 정부 동의안을 설명하게 되어 특히 자랑스럽고, 수정안들을 받아들이겠다는 점도 말씀드립니다."
+    },
+    {
+     "no": 3,
+     "text": "World AIDS day offers a moment of remembrance and a reminder of what sustained action can achieve.",
+     "pron": "월드 에이즈 데이 오퍼스 어 모먼트 어브 리멤브런스 앤드 어 리마인더 어브 왓 서스테인드 액션 캔 어치브.",
+     "ko": "세계 에이즈의 날은 기억의 시간이자, 꾸준한 행동이 무엇을 이룰 수 있는지 일깨워 주는 날입니다."
+    },
+    {
+     "no": 4,
+     "text": "In my remarks, I will focus on three things: remembrance; recognising the progress that we have made; and our shared determination for the work ahead.",
+     "pron": "인 마이 리마크스, 아이 윌 포커스 온 쓰리 씽즈: 리멤브런스; 레커그나이징 더 프로그레스 댓 위 해브 메이드; 앤드 아워 셰어드 디터미네이션 포 더 워크 어헤드.",
+     "ko": "제 발언에서는 세 가지에 초점을 맞추겠습니다. 기억, 우리가 이룬 진전을 인정하는 일, 그리고 앞으로의 일에 대한 공동의 결단입니다."
+    },
+    {
+     "no": 5,
+     "text": "World AIDS day is first and foremost a time to remember.",
+     "pron": "월드 에이즈 데이 이즈 퍼스트 앤드 포모스트 어 타임 투 리멤버.",
+     "ko": "세계 에이즈의 날은 무엇보다 기억하는 시간입니다."
+    },
+    {
+     "no": 6,
+     "text": "We remember those who have lost their lives to HIV and AIDS in Scotland and around the world, and we offer our deepest sympathies to those who loved and miss them.",
+     "pron": "위 리멤버 도즈 후 해브 로스트 데어 리브즈 투 에이치아이브이 앤드 에이즈 인 스코틀랜드 앤드 어라운드 더 월드, 앤드 위 오퍼 아워 디피스트 심퍼시즈 투 도즈 후 러브드 앤드 미스 뎀.",
+     "ko": "스코틀랜드와 전 세계에서 HIV와 에이즈로 목숨을 잃은 사람들을 기억하고, 그들을 사랑하고 그리워하는 이들에게 깊은 위로를 전합니다."
+    },
+    {
+     "no": 7,
+     "text": "Recently, I had the privilege of visiting the United Kingdom AIDS memorial quilt at Tramway in Glasgow, where it was displayed in full in Scotland for the first time.",
+     "pron": "리슨틀리, 아이 해드 더 프리빌리지 어브 비지팅 더 유나이티드 킹덤 에이즈 메모리얼 퀼트 앳 트램웨이 인 글래스고, 웨어 잇 워즈 디스플레이드 인 풀 인 스코틀랜드 포 더 퍼스트 타임.",
+     "ko": "최근 글래스고 트램웨이에서 열린 영국 에이즈 추모 퀼트 전시를 찾을 영광을 얻었습니다. 스코틀랜드에서 처음으로 전체가 펼쳐진 전시였습니다."
+    },
+    {
+     "no": 8,
+     "text": "Each of the quilt's panels tells the story of a person's life and the people who loved and remember them.",
+     "pron": "이치 어브 더 퀼츠 패널스 텔즈 더 스토리 어브 어 퍼슨스 라이프 앤드 더 피플 후 러브드 앤드 리멤버 뎀.",
+     "ko": "퀼트의 각 조각은 한 사람의 삶과, 그를 사랑하고 기억하는 사람들의 이야기를 들려줍니다."
+    },
+    {
+     "no": 9,
+     "text": "The quilt is both a powerful memorial and a reminder of the activism that demanded recognition, dignity and action at a time of profound loss and stigma.",
+     "pron": "더 퀼트 이즈 보쓰 어 파워풀 메모리얼 앤드 어 리마인더 어브 디 액티비즘 댓 디맨디드 레커그니션, 디그니티 앤드 액션 앳 어 타임 어브 프러파운드 로스 앤드 스티그마.",
+     "ko": "이 퀼트는 강력한 추모물이자, 깊은 상실과 낙인이 있던 시기에 인정과 존엄, 행동을 요구했던 활동가들의 투쟁을 되새기게 합니다."
+    },
+    {
+     "no": 10,
+     "text": "For me, the most powerful panels are those on which people's names remain hidden until such time as stigma has gone.",
+     "pron": "포 미, 더 모스트 파워풀 패널스 아 도즈 온 위치 피플스 네임즈 리메인 히든 언틸 서치 타임 애즈 스티그마 해즈 곤.",
+     "ko": "저에게 가장 강렬한 조각은 낙인이 사라질 때까지 이름을 감춰 둔 조각들입니다."
+    },
+    {
+     "no": 11,
+     "text": "They remind us all that there is still much more to do.",
+     "pron": "데이 리마인드 어스 올 댓 데어 이즈 스틸 머치 모어 투 두.",
+     "ko": "그 조각들은 아직 할 일이 훨씬 많다는 것을 모두에게 일깨워 줍니다."
+    },
+    {
+     "no": 12,
+     "text": "Today, we also recognise the extraordinary contributions of activists, people with lived or living experience, community groups, clinicians, researchers and others who, over decades, have transformed our response to HIV.",
+     "pron": "투데이, 위 올쏘 레커그나이즈 디 익스트러오디너리 컨트리뷰션스 어브 액티비스트스, 피플 위드 리브드 오어 리빙 익스피리언스, 커뮤니티 그룹스, 클리니션스, 리서처스 앤드 아더스 후, 오버 디케이즈, 해브 트랜스폼드 아워 리스판스 투 에이치아이브이.",
+     "ko": "오늘 우리는 활동가들과 HIV를 겪었거나 겪고 있는 사람들, 지역 단체, 임상의, 연구자 등 수십 년에 걸쳐 우리의 HIV 대응을 바꾼 이들의 특별한 기여도 기립니다."
+    }
+   ]
+  },
+  {
+   "id": "wales-20261124-devolution",
+   "date": "2026-11-24",
+   "dateLabel": "2026년 11월 24일 (화)",
+   "country": "웨일스",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (웨일스)",
+   "chamber": "웨일스 의회",
+   "chamberOriginal": "Senedd Cymru",
+   "session": "제6대 의회 · 본회의 (추가 권한 이양 발표)",
+   "time": "오후 3시 48분(현지)",
+   "president": "휴 이란카-데이비스 의장 (Huw Irranca-Davies, Llywydd)",
+   "topic": "웨일스 추가 권한 이양 — 총리의 서한과 ‘예스 포 웨일스’",
+   "topicOriginal": "Statement by the First Minister: Further Devolution to Wales",
+   "speaker": "린 압 이오르베르스",
+   "speakerOriginal": "Rhun ap Iorwerth",
+   "role": "웨일스 자치정부 수반 (First Minister)",
+   "result": "발표 · 총리 답변 대기",
+   "lead": "29년 전 웨일스는 자기 의회를 갖는 데 ‘예스’라고 답했습니다. 자치정부 수반은 그 결정을 겸손과 진실함으로 이어야 한다고 말한 뒤, 지난 금요일 총리에게서 온 서한이 세 가지 모두에 미치지 못했다고 밝힙니다. 근거는 이미 수년에 걸쳐 쌓여 있습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://record.senedd.wales/Plenary/16426",
+   "sourceLabel": "웨일스 의회 공식 회의록(The Record, Plenary 24/11/2026)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Twenty-nine years ago, Wales said 'yes' to a Parliament of its own.",
+     "pron": "트웬티 나인 이어스 어고, 웨일즈 세드 예스 투 어 팔러먼트 어브 잇츠 오운.",
+     "ko": "29년 전 웨일스는 자신의 의회를 갖는 데 ‘예스’라고 답했습니다."
+    },
+    {
+     "no": 2,
+     "text": "This represented the most consequential decision in our nation's modern history and one that has resulted in all of us here today having the privilege of representing the people of Wales.",
+     "pron": "디스 레프리젠티드 더 모스트 컨시퀀셜 디시전 인 아워 네이션스 모던 히스토리 앤드 원 댓 해즈 리절티드 인 올 어브 어스 히어 투데이 해빙 더 프리빌리지 어브 레프리젠팅 더 피플 어브 웨일즈.",
+     "ko": "이는 우리나라 현대사에서 가장 중대한 결정이었고, 오늘 이 자리에 있는 우리 모두가 웨일스 사람들을 대표할 특권을 갖게 된 계기입니다."
+    },
+    {
+     "no": 3,
+     "text": "We should strive to do so with humility and sincerity.",
+     "pron": "위 슈드 스트라이브 투 두 쏘 위드 휴밀리티 앤드 신세러티.",
+     "ko": "우리는 그 일을 겸손과 진실함으로 해내야 합니다."
+    },
+    {
+     "no": 4,
+     "text": "Trust in politics relies on us all following through on the promises we've made, to be honest with people when we fail and to take decisions for the right reasons.",
+     "pron": "트러스트 인 폴리틱스 릴라이즈 온 어스 올 팔로잉 쓰루 온 더 프라미시즈 위브 메이드, 투 비 어니스트 위드 피플 웬 위 페일 앤드 투 테이크 디시전스 포 더 라이트 리즌스.",
+     "ko": "정치에 대한 신뢰는 우리 모두가 한 약속을 끝까지 지키고, 실패했을 때 국민에게 솔직하며, 옳은 이유로 결정을 내리는 데 달려 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "It is a matter of deep regret that the letter I received from the Prime Minister last Friday in response to my calls for further devolution to Wales falls short on all three counts.",
+     "pron": "잇 이즈 어 매터 어브 딥 리그렛 댓 더 레터 아이 리시브드 프롬 더 프라임 미니스터 라스트 프라이데이 인 리스판스 투 마이 콜즈 포 퍼더 데벌루션 투 웨일즈 폴즈 쇼트 온 올 쓰리 카운츠.",
+     "ko": "지난 금요일 총리에게서 받은 서한이, 웨일스에 더 많은 권한을 이양해 달라는 제 요청에 대한 답으로서 세 가지 모두에 미치지 못한 것은 매우 유감스럽습니다."
+    },
+    {
+     "no": 6,
+     "text": "Llywydd, there was a new feeling to my early conversations with the Prime Minister, Andy Burnham—a feeling that, at last, the new tenant of No. 10 Downing Street understood the value of devolution and shared my desire to see decisions being made closer to the people and the communities that they affect.",
+     "pron": "러위드, 데어 워즈 어 뉴 필링 투 마이 얼리 컨버세이션스 위드 더 프라임 미니스터, 앤디 번햄, 어 필링 댓, 앳 라스트, 더 뉴 테넌트 어브 넘버 텐 다우닝 스트리트 언더스투드 더 밸류 어브 데벌루션 앤드 셰어드 마이 디자이어 투 시 디시전스 비잉 메이드 클로저 투 더 피플 앤드 더 커뮤니티즈 댓 데이 어펙트.",
+     "ko": "의장님, 앤디 번햄 총리와 처음 나눈 대화에는 새로운 느낌이 있었습니다. 마침내 다우닝가 10번지의 새 주인이 권한 이양의 가치를 이해하고, 결정이 국민과 그 영향을 받는 공동체에 더 가까운 곳에서 이루어지기를 바라는 제 바람과 같은 뜻을 가졌다는 느낌이었습니다."
+    },
+    {
+     "no": 7,
+     "text": "'The days of Whitehall fighting the devolution of power into the regions and nations are over, for good.'",
+     "pron": "더 데이즈 어브 화이트홀 파이팅 더 데벌루션 어브 파워 인투 더 리전스 앤드 네이션스 아 오버, 포 굿.",
+     "ko": "“화이트홀이 지역과 국가로의 권한 이양에 맞서는 시대는 완전히 끝났다.”"
+    },
+    {
+     "no": 8,
+     "text": "Those were Andy Burnham's words at the end of June.",
+     "pron": "도즈 워 앤디 번햄스 워즈 앳 디 엔드 어브 준.",
+     "ko": "6월 말 앤디 번햄의 말이었습니다."
+    },
+    {
+     "no": 9,
+     "text": "But five months later, the letter—with his signature at the bottom—completely contradicts that statement.",
+     "pron": "벗 파이브 먼쓰스 레이터, 더 레터, 위드 히즈 시그너처 앳 더 보텀, 컴플리틀리 컨트라딕츠 댓 스테이트먼트.",
+     "ko": "그러나 다섯 달 뒤, 맨 아래에 그의 서명이 찍힌 그 서한은 그 발언과 완전히 모순됩니다."
+    },
+    {
+     "no": 10,
+     "text": "Not only does this Government have a clear mandate to make the case for further devolution, but a substantial body of evidence exists, developed over a period of years, independently or cross party, to support the case that this is the right thing to do.",
+     "pron": "낫 온리 더즈 디스 가번먼트 해브 어 클리어 맨데이트 투 메이크 더 케이스 포 퍼더 데벌루션, 벗 어 서브스탠셜 바디 어브 에비던스 이그지스츠, 디벨럽트 오버 어 피리어드 어브 이어스, 인디펜던틀리 오어 크로스 파티, 투 서포트 더 케이스 댓 디스 이즈 더 라이트 씽 투 두.",
+     "ko": "이 정부는 추가 이양을 주장할 분명한 민주적 위임을 받았을 뿐 아니라, 이것이 옳은 일이라는 주장을 뒷받침하는 상당한 근거가 수년에 걸쳐 독립적으로 또는 초당적으로 쌓여 있습니다."
+    },
+    {
+     "no": 11,
+     "text": "The Independent Commission on the Constitutional Future of Wales examined Wales's constitutional arrangements in depth.",
+     "pron": "디 인디펜던트 커미션 온 더 컨스티튜셔널 퓨처 어브 웨일즈 이그재민드 웨일즈스 컨스티튜셔널 어레인지먼츠 인 뎁쓰.",
+     "ko": "웨일스 헌정 미래 독립위원회는 웨일스의 헌정 체계를 깊이 검토했습니다."
+    },
+    {
+     "no": 12,
+     "text": "The Commission on Justice in Wales, chaired by Lord Thomas, the former Lord Chief Justice no less, examined justice in Wales.",
+     "pron": "더 커미션 온 저스티스 인 웨일즈, 체어드 바이 로드 토머스, 더 포머 로드 치프 저스티스 노 레스, 이그재민드 저스티스 인 웨일즈.",
+     "ko": "전직 대법원장이기도 한 토머스 경이 이끈 웨일스 사법위원회는 웨일스의 사법 문제를 검토했습니다."
+    },
+    {
+     "no": 13,
+     "text": "More recently, work led by former chief constable Carl Foulkes considered the practical issues associated with devolving policing.",
+     "pron": "모어 리슨틀리, 워크 레드 바이 포머 치프 컨스터블 칼 폴크스 컨시더드 더 프랙티컬 이슈즈 어소시에이티드 위드 디벌빙 폴리싱.",
+     "ko": "더 최근에는 전 경찰청장 칼 폴크스가 이끈 작업이 치안 권한 이양과 관련된 실무적 쟁점을 다뤘습니다."
+    }
+   ]
+  },
+  {
+   "id": "fr-20261130-pension-alimentaire",
+   "date": "2026-11-30",
+   "dateLabel": "2026년 11월 30일 (월)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 입법부 · 제80차 본회의(1차 회의)",
+   "time": "오후 3시(현지)",
+   "president": "세바스티앵 슈뉘 (Sébastien Chenu)",
+   "topic": "한부모 가정 양육비 공정성 법안, 본회의 통과",
+   "topicOriginal": "Proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement",
+   "speaker": "카롤린 야당",
+   "speakerOriginal": "Caroline Yadan",
+   "role": "법률위원회 보고자 (rapporteure de la commission des lois)",
+   "result": "본회의 채택 · « La proposition de loi est adoptée. » (T.A. n° 379)",
+   "lead": "이혼한 부모가 아이를 데리러 오지 않으면, 그 비용과 상처는 고스란히 다른 한쪽 부모와 아이에게 남습니다. 프랑스 국민의회는 11월 30일, 면접교섭권을 스스로 포기했을 때 양육비를 자동으로 올리는 장치를 법에 넣었습니다. 법안을 대표해 직접 사연을 전한 보고자의 발언입니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19783317_6b0d8bf149581.1ere-seance--equite-en-matiere-de-pension-alimentairepour-les-familles-monoparentales--renforcer--30-novembre-2026",
+   "videoLabel": "국민의회 공식 영상 — 2026년 11월 30일 1차 회의",
+   "sourceUrl": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-30-novembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(잠정판)",
+   "sentences": [
+    {
+     "no": 1,
+     "fr": "Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer : les frais de garde imprévus, les repas, les activités, les vacances, mais aussi les journées de travail à réorganiser et, surtout, la déception d'un enfant qui attendait son père ou sa mère.",
+     "pron": "앙 파랑 키 느 비앙 파 셰르셰 손 앙팡, 세 퇴노트르 파랑 키 드와 투타쉬메 : 레 프레 드 가르드 앵프레뷔, 레 르파, 레자크티비테, 레 바캉스, 메 오씨 레 주르네 드 트라바이 아 레오르가니제 에, 쉬르투, 라 데쎕씨옹 됭낭팡 키 아탕데 손 페르 우 사 메르.",
+     "ko": "아이를 데리러 오지 않는 부모가 있으면, 그 모든 것을 떠안아야 하는 또 다른 부모가 있습니다. 예상하지 못한 보육료, 식사, 활동, 방학, 그리고 업무 일정을 다시 짜야 하는 일, 무엇보다 아버지나 어머니를 기다리던 아이의 실망까지요."
+    },
+    {
+     "no": 2,
+     "fr": "Cette réalité, je l'ai rencontrée pendant des années dans mon cabinet d'avocate en droit de la famille.",
+     "pron": "세트 레알리테, 주 레 랑콩트레 팡당 데 자네 당 몽 카비네 다보카트 앙 드르와 드 라 파미유.",
+     "ko": "이 현실은 제가 가정법 전문 변호사 사무실에서 수년간 마주해 온 것입니다."
+    },
+    {
+     "no": 3,
+     "fr": "J'ai reçu tant de mères désemparées, parfois même épuisées, contraintes d'assumer seules des responsabilités qui auraient dû être partagées.",
+     "pron": "제 르쉬 탕 드 메르 데장파레, 파르페 메므 에퓌이제, 콩트랭트 다쉬메 셀 드 레스퐁사빌리테 키 오레 뒤 에트르 파르타제.",
+     "ko": "저는 나누어졌어야 할 책임을 혼자 떠안은, 때로는 지쳐 버린 수많은 어머니를 만났습니다."
+    },
+    {
+     "no": 4,
+     "fr": "J'ai également accompagné des pères parfois confrontés aux mêmes difficultés.",
+     "pron": "제 에갈르망 아콩파녜 데 페르 파르페 콩프롱테 오 메므 디피퀼테.",
+     "ko": "때로는 같은 어려움에 부딪힌 아버지들도 함께했습니다."
+    },
+    {
+     "no": 5,
+     "fr": "À chacun, je devais rappeler que notre droit ne permet pas de contraindre un parent à exercer son droit de visite et d'hébergement.",
+     "pron": "아 샤쾅, 주 드베 라플레 크 노트르 드르와 느 페르메 파 드 콩트랭드르 앙 파랑 아 에그제르세 손 드르와 드 비지트 에 데베르즈망.",
+     "ko": "저는 누구에게나 우리 법이 부모에게 면접교섭권을 강제로 행사하게 할 수는 없다는 점을 일러야 했습니다."
+    },
+    {
+     "no": 6,
+     "fr": "Notre droit sanctionne le défaut de paiement d'une pension alimentaire et le refus de remettre un enfant au parent qui bénéficie d'un droit de visite et d'hébergement, mais il ne prévoit aucune sanction spécifique lorsque ce dernier renonce volontairement à exercer son droit.",
+     "pron": "노트르 드르와 상씨온 느 데포 드 페망 뒨 팡씨옹 알리망테르 에 르 르뷔 드 르메트르 앙낭팡 오 파랑 키 베네피시 됭 드르와 드 비지트 에 데베르즈망, 메 일 느 프레부아 오큔 상씨옹 스페시피크 로르크 스 데르니에 르농스 볼롱테르망 아 에그제르세 손 드르와.",
+     "ko": "우리 법은 양육비를 내지 않는 것과, 면접교섭권을 가진 부모에게 아이를 넘겨주지 않는 것은 처벌합니다. 그런데 정작 그 권리를 스스로 포기한 경우에는 아무런 제재도 두고 있지 않습니다."
+    },
+    {
+     "no": 7,
+     "fr": "Certes, il est possible de saisir à nouveau le juge pour demander une révision de la pension alimentaire, mais toujours au prix d'une procédure parfois longue, coûteuse et incertaine.",
+     "pron": "세르트, 일 레 포씨블 드 세지르 아 누보 르 쥐즈 푸르 드망데 윈 레비지옹 드 라 팡씨옹 알리망테르, 메 투주르 오 프리 뒨 프로세뒤르 파르페 롱그, 쿠퇴즈 에 앵세르텐.",
+     "ko": "물론 법원에 다시 가서 양육비 재산정을 청구할 수는 있습니다. 하지만 그때마다 길고, 비용이 들고, 결과도 불확실한 소송을 감수해야 합니다."
+    },
+    {
+     "no": 8,
+     "fr": "C'est précisément cette injustice que ma proposition de loi entend corriger.",
+     "pron": "세 프레시즈망 세트 앵쥐스티스 크 마 프로포지시옹 드 르와 앙탕 코리제.",
+     "ko": "제 법안이 바로 이 불공정을 바로잡으려는 것입니다."
+    },
+    {
+     "no": 9,
+     "fr": "La pension alimentaire est fixée en tenant compte, notamment, du temps d'accueil prévu pour chacun des parents.",
+     "pron": "라 팡씨옹 알리망테르 에 픽세 앙 트낭 콩트, 노타망, 뒤 탕 다퀴유 프레뷔 푸르 샤쾅 데 파랑.",
+     "ko": "양육비는 무엇보다 부모 각자가 아이를 맡기로 한 시간을 고려해 정해집니다."
+    },
+    {
+     "no": 10,
+     "fr": "Lorsque cette organisation n'est pas respectée, les dépenses supplémentaires restent à la charge de celui qui assume effectivement la présence de l'enfant.",
+     "pron": "로르크 세트 오르가니자시옹 네 파 레스펙테, 레 데팡스 쉬플레망테르 레스트 아 라 샤르주 드 르뤼 키 아쉬므 에펙티브망 라 프레장스 드 랑팡.",
+     "ko": "그 약속이 지켜지지 않으면, 추가로 드는 비용은 실제로 아이 곁에 있는 쪽이 고스란히 떠안게 됩니다."
+    },
+    {
+     "no": 11,
+     "fr": "Au-delà des conséquences financières, nos auditions ont révélé les effets préoccupants de ces manquements sur les enfants, contraints de renoncer à une activité, à une compétition sportive ou à un anniversaire et confrontés à un sentiment d'insécurité, parfois même d'abandon.",
+     "pron": "오 드라 데 콩세캉스 피낭시에르, 노 조디시옹 종 레벨레 레 제페 프레오퀴팡 드 세 마니망 쉬르 레 장팡, 콩트랭 드 르농세 아 윈 악티비테, 아 윈 콩페티시옹 스포르티브 우 아 탕니베르세르 에 콩프롱테 아 앵 상티망 댕세퀴리테, 파르페 메므 다방동.",
+     "ko": "재정적 결과를 넘어, 청문회는 이런 불이행이 아이들에게 남기는 우려스러운 흔적도 드러냈습니다. 활동이나 운동 경기, 생일 파티를 포기해야 하고, 불안감, 때로는 버려졌다는 느낌에 사로잡히는 것입니다."
+    },
+    {
+     "no": 12,
+     "fr": "Dans certaines situations, le non-exercice du droit de visite devient également un véritable moyen de pression sur l'autre parent.",
+     "pron": "당 세르텐 시튀아시옹, 르 논넥제르시스 뒤 드르와 드 비지트 드비앙 에갈르망 앵 베리타블 무아양 드 프레시옹 쉬르 로트르 파랑.",
+     "ko": "어떤 경우에는 면접교섭권을 행사하지 않는 일이 다른 쪽 부모를 압박하는 수단이 되기도 합니다."
+    },
+    {
+     "no": 13,
+     "fr": "Derrière chaque manquement, il y a une famille dont l'équilibre est fragilisé et, surtout, un enfant dont les besoins doivent rester notre priorité.",
+     "pron": "데리에르 샤크 마니망, 일 리아 윈 파미유 동 레퀴리브르 에 프라질리제 에, 쉬르투, 앵낭팡 동 레 브주앵 드와브 레스테 노트르 프리오리테.",
+     "ko": "불이행 하나하나의 뒤에는 균형이 흔들린 가정이 있고, 무엇보다 그 아이의 필요가 우리의 최우선에 남아야 합니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — 소리 없는 부재",
+    "speaker": "파스칼 르캉",
+    "speakerOriginal": "Pascal Lecamp",
+    "role": "민주당(Les Démocrates) 의원",
+    "note": "같은 토론에서 법안에 찬성표를 던진 야당 계열 의원의 연설 도입부. 짧은 문장으로 장면을 쌓아 올리는 연설이라 따라 읽기 좋습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "fr": "Il y a des absences qui ne font pas de bruit.",
+      "pron": "일 리아 데 자브상스 키 느 퐁 파 드 브뤼.",
+      "ko": "소리 없이 지나가는 부재가 있습니다."
+     },
+     {
+      "no": 2,
+      "fr": "Il y a cet enfant qui attend un samedi matin, son sac prêt, devant une fenêtre, quelqu'un qui n'arrive pas.",
+      "pron": "일 리아 세 탕팡 키 아탕 앵 삼디 마탱, 손 사크 프레, 드방 튄 프넷르, 켈캥 키 나리브 파.",
+      "ko": "토요일 아침, 가방을 미리 챙긴 채 창가에서 기다리는 아이가 있습니다. 오지 않는 누군가를요."
+     },
+     {
+      "no": 3,
+      "fr": "Il y a aussi ce parent qui annule ce qu'il avait prévu, cherche une garde d'urgence, paie les repas et les sorties.",
+      "pron": "일 리아 오씨 스 파랑 키 아뉼 스 킬라베 프레뷔, 셰르슈 윈 가르드 뒤르장스, 페 레 르파 에 레 소르티.",
+      "ko": "이미 잡아 둔 일정을 취소하고, 급히 아이를 맡길 곳을 찾고, 추가 식사와 나들이 비용을 치르는 부모도 있습니다."
+     },
+     {
+      "no": 4,
+      "fr": "Au bout du compte, il y a ces heures et ces euros que personne ne compte.",
+      "pron": "오 부 뒤 콩트, 일 리아 세 주르 에 세 제로 크 페르손 느 콩트.",
+      "ko": "결국 아무도 세어 주지 않는 시간과 돈이 남습니다."
+     },
+     {
+      "no": 5,
+      "fr": "On nous objectera que le droit de visite est un droit et non une obligation.",
+      "pron": "옹 누 조브젝트라 크 르 드르와 드 비지트 에 탕 드르와 에 논 윈 오블리가시옹.",
+      "ko": "“면접교섭은 의무가 아니라 권리다”라고 반박할 수도 있습니다."
+     },
+     {
+      "no": 6,
+      "fr": "C'est vrai, mais la liberté de ne pas venir ne devrait pas emporter celle de faire payer l'autre.",
+      "pron": "세 브레, 메 라 리베르테 드 느 파 브니르 느 드브레 파 앙포르테 셀 드 페르 페예 로트르.",
+      "ko": "맞습니다. 하지만 오지 않을 자유가, 그 값을 상대에게 물릴 자유까지 뜻해서는 안 됩니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-20261002-vivienda-rdl26",
+   "date": "2026-10-02",
+   "dateLabel": "2026년 10월 2일 (금)",
+   "country": "스페인",
+   "flag": "🇪🇸",
+   "lang": "es-ES",
+   "langLabel": "스페인어",
+   "chamber": "스페인 하원",
+   "chamberOriginal": "Congreso de los Diputados",
+   "session": "제15대 의회 · 제203차 본회의",
+   "time": "오전 11시 1분(현지)",
+   "president": "프란시나 아르멩골 (Francina Armengol)",
+   "topic": "주택의 사회적 기능 보호·저렴 주택 공급 확대 긴급법령",
+   "topicOriginal": "Real Decreto Ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible",
+   "speaker": "로드리게스 가르시아",
+   "speakerOriginal": "Rodríguez García",
+   "role": "주택·도시 아젠다 장관 (ministra de Vivienda y Agenda Urbana)",
+   "result": "부결 · 찬성 172 · 반대 178",
+   "lead": "마리카르멘의 강제 퇴거가 스페인 사회를 깨운 뒤, 정부는 임대료와 퇴거를 다루는 긴급법령을 냈습니다. 장관은 표결을 앞두고 ‘많은 말을 듣고, 모두를 존중하고, 책임 있게 결정한다’는 옛 동료의 문장으로 연설을 열었습니다. 결과는 172 대 178, 여섯 표 차 부결이었습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF",
+   "sourceLabel": "스페인 하원 공식 회의록(Diario de Sesiones, núm. 210)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Gracias, señora presidenta.",
+     "pron": "그라시아스, 세뇨라 프레시덴타.",
+     "ko": "감사합니다, 의장님."
+    },
+    {
+     "no": 2,
+     "text": "Señor presidente del Gobierno, colegas del Consejo de Ministros, señores diputados y señoras diputadas, decía Alfredo Pérez Rubalcaba que gobernar en democracia exige escuchar a muchos, respetar a todos y, finalmente, decidir con responsabilidad.",
+     "pron": "세뇨르 프레시덴테 델 고비에르노, 콜레가스 델 콘세호 데 미니스트로스, 세뇨레스 디푸타도스 이 세뇨라스 디푸타다스, 데시아 알프레도 페레스 루발카바 케 고베르나르 엔 데모크라시아 엑시헤 에스쿠차르 아 무초스, 레스페타르 아 토도스 이, 피날멘테, 데시디르 콘 레스폰사빌리다드.",
+     "ko": "총리님, 국무회의 동료 장관님들, 의원 여러분. 알프레도 페레스 루발카바는 민주주의에서 통치한다는 것은 많은 사람의 말을 듣고, 모든 사람을 존중하고, 마지막으로 책임 있게 결정하는 일이라고 말했습니다."
+    },
+    {
+     "no": 3,
+     "text": "Esto es lo que ha hecho el Gobierno durante toda la redacción de este Real Decreto Ley 26/2026 y es también lo que espera de esta Cámara.",
+     "pron": "에스토 에스 로 케 아 에초 엘 고비에르노 두란테 토다 라 레다크시온 데 에스테 레알 데크레토 레이 베인티세이스 도스밀 베인티세이스 이 에스 탐비엔 로 케 에스페라 데 에스타 카마라.",
+     "ko": "이것이 정부가 이 제26/2026호 긴급법령을 작성하는 내내 해 온 일이며, 이 의회에도 바라는 일입니다."
+    },
+    {
+     "no": 4,
+     "text": "Señorías, hoy tenemos la oportunidad de decirle a Maricarmen que su lucha ha servido para que ninguna otra persona sufra lo que ella ha tenido que sufrir.",
+     "pron": "세뇨리아스, 오이 테네모스 라 오포르투니다드 데 데시르레 아 마리카르멘 케 수 루차 아 세르비도 파라 케 닝구나 오트라 페르소나 수프라 로 케 에야 아 테니도 케 수프리르.",
+     "ko": "의원 여러분, 오늘 우리는 마리카르멘에게 그녀의 싸움이 헛되지 않았다고 말할 수 있습니다. 그녀가 겪은 일을 다른 누구도 겪지 않게 하려고요."
+    },
+    {
+     "no": 5,
+     "text": "Tenemos la oportunidad de dar un alivio automático a todas las personas que pasan la noche en vela temiendo la siguiente subida del alquiler.",
+     "pron": "테네모스 라 오포르투니다드 데 다르 운 알리비오 아우토마티코 아 토다스 라스 페르소나스 케 파산 라 노체 엔 벨라 테미엔도 라 시기엔테 수비다 델 알킬레르.",
+     "ko": "다음 월세 인상이 두려워 밤을 새우는 모든 사람에게 자동으로 숨통을 틔워 줄 기회입니다."
+    },
+    {
+     "no": 6,
+     "text": "Tenemos la oportunidad de dar esperanza a todos los jóvenes y a todas las personas trabajadoras que quieren comprarse una casa, pero que no han podido ahorrar porque no tenían suficiente para la entrada y están secuestrados en el mercado del alquiler.",
+     "pron": "테네모스 라 오포르투니다드 데 다르 에스페란사 아 토도스 로스 호베네스 이 아 토다스 라스 페르소나스 트라바하도라스 케 키에렌 콤프라르세 우나 카사, 페로 케 노 안 포디도 아오라르 포르케 노 테니안 수피시엔테 파라 라 엔트라다 이 에스탄 세쿠에스트라도스 엔 엘 메르카도 델 알킬레르.",
+     "ko": "집을 사고 싶지만 보증금을 모으지 못해 임대 시장에 갇힌 젊은이와 노동자 모두에게 희망을 주는 기회입니다."
+    },
+    {
+     "no": 7,
+     "text": "En definitiva, señorías, hoy tenemos la oportunidad de poner pies en pared respecto a la especulación, la que roba nuestras vidas, la que roba nuestras ciudades.",
+     "pron": "엔 데피니티바, 세뇨리아스, 오이 테네모스 라 오포르투니다드 데 포네르 피에스 엔 파레드 레스펙토 아 라 에스페쿨라시온, 라 케 로바 누에스트라스 비다스, 라 케 로바 누에스트라스 시우다데스.",
+     "ko": "결국 의원 여러분, 오늘 우리는 투기에 맞서 단호히 맞설 기회를 가졌습니다. 우리의 삶을, 우리의 도시를 빼앗아 가는 투기에 말입니다."
+    },
+    {
+     "no": 8,
+     "text": "Como les decía, escuchar a muchos, respetar a todos y decidir con responsabilidad.",
+     "pron": "코모 레스 데시아, 에스쿠차르 아 무초스, 레스페타르 아 토도스 이 데시디르 콘 레스폰사빌리다드.",
+     "ko": "제가 말씀드렸듯, 많은 사람의 말을 듣고, 모든 사람을 존중하고, 책임 있게 결정하는 것입니다."
+    },
+    {
+     "no": 9,
+     "text": "Escuchar a muchos es lo que hemos hecho con esta norma, que es fruto del trabajo de muchos meses, con días intensos de muchas negociaciones con los grupos parlamentarios que han querido formar parte de las soluciones.",
+     "pron": "에스쿠차르 아 무초스 에스 로 케 에모스 에초 콘 에스타 노르마, 케 에스 프루토 델 트라바호 데 무초스 메세스, 콘 디아스 인텐소스 데 무차스 네고시아시오네스 콘 로스 그루포스 파를라멘타리오스 케 안 케리도 포르마르 파르테 데 라스 솔루시오네스.",
+     "ko": "많은 사람의 말을 들은 결과가 이 법령입니다. 수개월의 작업, 해결책의 일부가 되고자 한 원내 교섭단체들과의 치열한 협상의 결실입니다."
+    },
+    {
+     "no": 10,
+     "text": "Quiero agradecer, política y personalmente, la generosidad que durante todo este tiempo han mostrado los grupos parlamentarios que nos han ayudado con este contenido, con este texto, con esta norma.",
+     "pron": "키에로 아그라데세르, 폴리티카 이 페르소날멘테, 라 헤네로시다드 케 두란테 토도 에스테 티엠포 안 모스트라도 로스 그루포스 파를라멘타리오스 케 노스 안 아유다도 콘 에스테 콘테니도, 콘 에스테 텍스토, 콘 에스타 노르마.",
+     "ko": "이 내용과 이 조문, 이 법령을 두고 우리를 도와준 원내 교섭단체들이 그동안 보여 준 관대함에, 정치적으로 그리고 개인적으로 감사드립니다."
+    },
+    {
+     "no": 11,
+     "text": "Quiero lamentar la incomparecencia del Partido Popular, que ni en este ni en ningún otro asunto que tiene que ver con el derecho a la vivienda ha estado al lado de la gente a lo largo de toda la legislatura.",
+     "pron": "키에로 라멘타르 라 인콤파레센시아 델 파르티도 포풀라르, 케 니 엔 에스테 니 엔 닝군 오트로 아순토 케 티에네 케 베르 콘 엘 데레초 아 라 비비엔다 아 에스타도 알 라도 데 라 헨테 아 로 라르고 데 토다 라 레히슬라투라.",
+     "ko": "국민당이 이 안건에서도, 주거권과 관련된 그 어떤 안건에서도 이번 임기 내내 국민 곁에 있지 않았다는 점을 유감으로 말씀드립니다."
+    }
+   ]
+  },
+  {
+   "id": "it-20261124-scuola-dl170",
+   "date": "2026-11-24",
+   "dateLabel": "2026년 11월 24일 (화)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei Deputati",
+   "session": "제19대 입법부 · 제751차 본회의",
+   "time": "오전 11시 31분(현지)",
+   "president": "안나 아스카니 부의장 (Anna Ascani)",
+   "topic": "개학과 PNRR 마무리를 위한 긴급법령 전환 법안 — 학교의 세 가지 조건",
+   "topicOriginal": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170 (A.C. 3189)",
+   "speaker": "조반나 미엘레",
+   "speakerOriginal": "Giovanna Miele",
+   "role": "문화위원회 보고자 (Relatrice, VII Commissione)",
+   "result": "본회의 심의 · 11월 26일 속개·표결",
+   "lead": "개학 준비와 PNRR 사업 마감을 다루는 긴급법령. 보고자는 조문 설명보다 먼저 헌법 제3조를 꺼냅니다. “교실은 공화국이 장애물을 걷어내는 곳”이라는 문장으로, 법안이 다루는 세 가지 조건을 세웁니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.camera.it/leg19/410?idSeduta=0751&tipo=stenografico",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 751)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Il provvedimento si compone di cinque capi e di 20 articoli.",
+     "pron": "일 프로베디멘토 시 콤포네 디 친퀘 카피 에 디 벤티 아르티콜리.",
+     "ko": "이 법안은 다섯 개 장, 스무 개 조문으로 이루어져 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Prima di illustrarli, vorrei però dire che questo decreto, articolo per articolo, risponde a un disegno unitario.",
+     "pron": "프리마 디 일루스트라를리, 보레이 페로 디레 케 퀘스토 데크레토, 아르티콜로 페르 아르티콜로, 리스폰데 아 운 디세뇨 우니타리오.",
+     "ko": "조문을 하나하나 설명드리기 전에, 이 법령이 조문마다 하나의 통일된 설계에 답하고 있다는 점을 먼저 말씀드리고 싶습니다."
+    },
+    {
+     "no": 3,
+     "text": "La scuola è l’unica istituzione che incontra ogni giorno tutto il Paese.",
+     "pron": "라 스쿠올라 에 루니카 이스티투치오네 케 인콘트라 오니 조르노 투토 일 파에세.",
+     "ko": "학교는 매일 온 나라를 만나는 유일한 제도입니다."
+    },
+    {
+     "no": 4,
+     "text": "Ogni bambino, qualunque sia la sua famiglia, la sua lingua e la sua condizione, passa da un’aula, che – è l’articolo 3 della Costituzione nella sua forma più concreta – è il luogo in cui la Repubblica rimuove gli ostacoli che limitano il pieno sviluppo della persona ed è anche, insieme, il luogo in cui si formano le competenze di cui il Paese ha bisogno per crescere.",
+     "pron": "오니 밤비노, 쿠알룬케 시아 라 수아 파밀리아, 라 수아 링구아 에 라 수아 콘디치오네, 파사 다 운아울라, 케 – 에 라르티콜로 트레 델라 코스티투치오네 넬라 수아 포르마 피우 콘크레타 – 에 일 루오고 인 쿠이 라 레푸블리카 리무오베 리 오스타콜리 케 리미타노 일 피에노 스빌루포 델라 페르소나 에드 에 안케, 인시에메, 일 루오고 인 쿠이 시 포르마노 레 콤페텐세 디 쿠이 일 파에세 아 비소뇨 페르 크레셰레.",
+     "ko": "모든 아이는 가정과 언어와 처지가 어떻든 교실을 거칩니다. 그 교실은 헌법 제3조가 가장 구체적인 모습으로 실현된 곳, 곧 공화국이 인격의 온전한 발달을 가로막는 장애물을 걷어내는 곳이며, 동시에 나라가 성장하는 데 필요한 역량이 형성되는 곳입니다."
+    },
+    {
+     "no": 5,
+     "text": "Affinché la scuola svolga questa funzione, servono tre condizioni.",
+     "pron": "아핀케 라 스쿠올라 스볼가 퀘스타 푼치오네, 세르보노 트레 콘디치오니.",
+     "ko": "학교가 이 기능을 다하려면 세 가지 조건이 필요합니다."
+    },
+    {
+     "no": 6,
+     "text": "La prima è che l’anno scolastico parta in modo ordinato, con il personale al suo posto e gli strumenti disponibili.",
+     "pron": "라 프리마 에 케 란노 스콜라스티코 파르타 인 모도 오르디나토, 콘 일 페르소날레 알 수오 포스토 에 리 스트루멘티 디스포니빌리.",
+     "ko": "첫째는 학년도가 질서 있게 시작되는 것, 곧 교직원이 제자리에 있고 도구가 준비되어 있는 것입니다."
+    },
+    {
+     "no": 7,
+     "text": "La seconda è che il sistema sia capace di accogliere chi parte svantaggiato: lo studente con disabilità, il ragazzo che non parla ancora l’italiano, la famiglia che fatica con le spese.",
+     "pron": "라 세콘다 에 케 일 시스테마 시아 카파체 디 아콜리에레 키 파르테 스반타자토: 로 스투덴테 콘 디사빌리타, 일 라가초 케 논 파를라 안코라 리탈리아노, 라 파밀리아 케 파티카 콘 레 스페세.",
+     "ko": "둘째는 불리한 출발을 한 사람을 받아들일 수 있는 제도입니다. 장애 학생, 아직 이탈리아어를 하지 못하는 아이, 학비에 허덕이는 가정 말입니다."
+    },
+    {
+     "no": 8,
+     "text": "La terza è che chi insegna sia all’altezza del tempo che viviamo: il digitale, il lavoro che cambia, la ricerca.",
+     "pron": "라 테르차 에 케 키 인세냐 시아 알알테차 델 템포 케 비비아모: 일 디지탈레, 일 라보로 케 캄비아, 라 리체르카.",
+     "ko": "셋째는 가르치는 사람이 우리가 사는 시대에 걸맞은 사람이 되는 것입니다. 디지털, 변하는 노동, 연구 말입니다."
+    },
+    {
+     "no": 9,
+     "text": "Il decreto interviene esattamente su queste tre condizioni, in parte con misure urgenti legate all’avvio dell’anno e alla chiusura dei progetti del PNRR, che hanno scadenze non rinviabili, in parte con scelte di sistema che il Senato ha ulteriormente arricchito.",
+     "pron": "일 데크레토 인테르비에네 에사타멘테 수 퀘스테 트레 콘디치오니, 인 파르테 콘 미수레 우르젠티 레가테 알라비오 델란노 에 알라 키우수라 데이 프로제티 델 피 엔 에레 에레, 케 안노 스카덴세 논 린비아빌리, 인 파르테 콘 스첼테 디 시스테마 케 일 세나토 아 울테리오르멘테 아리키토.",
+     "ko": "이 법령은 바로 이 세 조건에 개입합니다. 일부는 학년도 시작과 PNRR 사업 마무리에 걸린, 미룰 수 없는 기한의 긴급 조치로, 일부는 상원이 더 보강한 제도적 선택으로 말입니다."
+    },
+    {
+     "no": 10,
+     "text": "Il filo conduttore è uno: una scuola che funziona, che include e che prepara al futuro, tenendo conto del presente.",
+     "pron": "일 필로 콘두토레 에 우노: 우나 스쿠올라 케 푼치오나, 케 인클루데 에 케 프레파라 알 푸투로, 테넨도 콘토 델 프레젠테.",
+     "ko": "관통하는 하나의 실마리는 이것입니다. 작동하고, 포용하고, 현재를 고려하면서 미래를 준비하는 학교."
+    },
+    {
+     "no": 11,
+     "text": "Il primo banco di prova di una scuola inclusiva è come tratta gli studenti con disabilità.",
+     "pron": "일 프리모 방코 디 프로바 디 우나 스쿠올라 인클루시바 에 코메 트라타 리 스투덴티 콘 디사빌리타.",
+     "ko": "포용하는 학교의 첫 시험대는 장애 학생을 어떻게 대하는가입니다."
+    },
+    {
+     "no": 12,
+     "text": "Lo strumento cardine è il Piano educativo individualizzato, il PEI, che stabilisce obiettivi, supporti e ore di sostegno per ciascun alunno.",
+     "pron": "로 스트루멘토 카르디네 에 일 피아노 에두카티보 인디비두알리차토, 일 페이, 케 스타빌리셰 오베티비, 수포르티 에 오레 디 소스테뇨 페르 차스쿤 알룬노.",
+     "ko": "핵심 도구는 개별 교육 계획, 즉 PEI입니다. 학생마다 목표와 지원, 지원 교사 시간을 정합니다."
+    },
+    {
+     "no": 13,
+     "text": "Il problema noto a chiunque conosca la scuola è che troppo spesso il Piano arriva tardi perché il gruppo di lavoro non riesce a riunirsi in tempo, e un PEI tardivo significa settimane, a volte mesi, senza un progetto educativo definito.",
+     "pron": "일 프로블레마 노토 아 키운케 코노스카 라 스쿠올라 에 케 트로포 스페소 일 피아노 아리바 타르디 페르케 일 그루포 디 라보로 논 리에스체 아 리우니르시 인 템포, 에 운 페이 타르디보 시니피카 세티마네, 아 볼테 메시, 센사 운 프로제토 에두카티보 데피니토.",
+     "ko": "학교를 아는 사람이라면 누구나 아는 문제는, 계획이 너무 자주 늦게 나온다는 것입니다. 작업반이 제때 모이지 못하기 때문입니다. PEI가 늦다는 것은 몇 주, 때로는 몇 달 동안 확정된 교육 계획 없이 지낸다는 뜻입니다."
+    }
+   ]
+  },
+  {
+   "id": "pt-20261118-orcamento2027",
+   "date": "2026-11-18",
+   "dateLabel": "2026년 11월 18일 (수)",
+   "country": "포르투갈",
+   "flag": "🇵🇹",
+   "lang": "pt-PT",
+   "langLabel": "포르투갈어",
+   "chamber": "포르투갈 공화국 의회",
+   "chamberOriginal": "Assembleia da República",
+   "session": "제17대 입법부 · 제2차 입법회기 본회의",
+   "time": "오전 9시 59분(현지)",
+   "president": "조제 페드루 코레이아 드 아기아르 브랑쿠 (José Pedro Correia de Aguiar-Branco)",
+   "topic": "2027년 국가예산안 — 세부 심의",
+   "topicOriginal": "Proposta de Lei n.º 110/XVII/2.ª (GOV) — Orçamento do Estado para 2027",
+   "speaker": "에우리쿠 브릴리안테 디아스",
+   "speakerOriginal": "Eurico Brilhante Dias",
+   "role": "사회당(PS) 의원",
+   "result": "세부 심의 단계 · 본회의 표결 전",
+   "lead": "2027년 예산안을 놓고 야당 사회당이 ‘긍정의 정치’를 말합니다. 생활비와 연료, 식료품 바구니가 우선순위라는 설명 끝에, 정부를 향한 반대와 별개로 나라를 잠정 예산으로 몰지 않겠다는 책임론이 이어집니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=5E6siEuWzqPgwstbD9ths9PxBU5LluCCg6B0pK5wxrXedhjVcUO8F930tYd%252fLtzWUjTtSe%252bq%252bWwTNImY1VDvtaW67iMVlvXO%252bFJuM8Zotz1sKF1dI2cgBqM5BRJbpyyJNpmTLFurFIXhkTTqbQ6jw%252foTypTHl8FC%252fTEdXPOcVjXLuynuhFmO5QdO6a1K2Gr9L26eIU27tDiRow0N3WuOvAEtyW%252fH1rrUljrc2EqpNFg7ycDrDC1Trxgp%252f4X1Ppo7SyEWhVYK0%252bxzFznqUK%252bqSBbrkXK6uiGjzWdkd4XbktZ3yqe%252fhdARZHBLaWs4qgCqaeQLnxSulGqgmS5eBjjud7G2d9GRWjjPqPvfk%252fWmYy0%253d&fich=DAR-I-017.pdf&Inline=true",
+   "sourceLabel": "포르투갈 의회 공식 관보(Diário da Assembleia da República, I Série n.º 17, 2026-11-19)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "As prioridades do Grupo Parlamentar do Partido Socialista para este Orçamento do Estado são prioridades claras.",
+     "pron": "아스 프리오리다드스 두 그루푸 파를라멘타르 두 파르티두 수시아리스타 파라 에스테 오르사멘투 두 에스타두 상 프리오리다드스 클라라스.",
+     "ko": "이번 국가예산에 대한 사회당 원내 교섭단체의 우선순위는 분명합니다."
+    },
+    {
+     "no": 2,
+     "text": "O custo de vida, os combustíveis e o cabaz alimentar são as prioridades centrais das propostas de alteração do Grupo Parlamentar do Partido Socialista.",
+     "pron": "우 쿠스투 드 비다, 우스 콤부스티베이스 이 우 카바스 알리멘타르 상 아스 프리오리다드스 센트라이스 다스 프로포스타스 드 알테라상 두 그루푸 파를라멘타르 두 파르티두 수시아리스타.",
+     "ko": "생활비, 연료, 식료품 바구니가 사회당 원내 교섭단체 수정안의 핵심 우선순위입니다."
+    },
+    {
+     "no": 3,
+     "text": "Durante o ano de 2026, bem sabemos que as oposições não podem aqui apresentar propostas que reduzam receita ou que aumentem despesa.",
+     "pron": "두란테 우 아누 드 두밀 빈티 이 세이스, 벵 사베무스 케 아스 오포지소이스 낭 포뎅 아키 아프레젠타르 프로포스타스 케 헤두장 헤세이타 오 케 아우멘텡 데스페자.",
+     "ko": "2026년 한 해 동안 야당은 여기서 세수를 줄이거나 지출을 늘리는 제안을 낼 수 없다는 점을 잘 알고 있습니다."
+    },
+    {
+     "no": 4,
+     "text": "Não fingimos que o Parlamento pode diminuir receita e aumentar despesa, mas no momento em que este Parlamento discute o Orçamento do Estado de 2027, estamos aqui a cumprir a nossa palavra.",
+     "pron": "낭 핀지무스 케 우 파를라멘투 포데 디미누이르 헤세이타 이 아우멘타르 데스페자, 마스 누 무멘투 엥 케 에스테 파를라멘투 디스쿠테 우 오르사멘투 두 에스타두 드 두밀 빈티 이 빈티 세테, 이스타무스 아키 아 쿰프리르 아 노사 파라브라.",
+     "ko": "의회가 세수를 줄이면서 지출을 늘릴 수 있다고 속이지 않습니다. 다만 이 의회가 2027년 예산을 논의하는 지금, 우리는 약속을 지키고 있는 것입니다."
+    },
+    {
+     "no": 5,
+     "text": "Se as propostas do Partido Socialista forem aprovadas, no dia 1 de janeiro, os portugueses vão pagar menos nos combustíveis e vão pagar menos no cabaz alimentar.",
+     "pron": "스 아스 프로포스타스 두 파르티두 수시아리스타 포렝 아프로바다스, 누 디아 프리메이루 드 자네이루, 우스 포르투게제스 방 파가르 메누스 누스 콤부스티베이스 이 방 파가르 메누스 누 카바스 알리멘타르.",
+     "ko": "사회당 제안이 통과되면 1월 1일부터 포르투갈 국민은 연료와 식료품 바구니에 덜 내게 됩니다."
+    },
+    {
+     "no": 6,
+     "text": "É central que todos percebam.",
+     "pron": "에 센트랄 케 토두스 페르세방.",
+     "ko": "모두가 분명히 알아야 할 핵심입니다."
+    },
+    {
+     "no": 7,
+     "text": "O acesso à saúde e o aumento do número de médicos, em particular médicos no Serviço Nacional de Saúde.",
+     "pron": "우 아세수 아 사우데 이 우 아우멘투 두 누메루 드 메디쿠스, 엥 파르티쿨라르 메디쿠스 누 세르비수 나시오날 드 사우데.",
+     "ko": "의료 접근성과 의사 수 확대, 특히 국민보건서비스(SNS) 소속 의사 확대입니다."
+    },
+    {
+     "no": 8,
+     "text": "A concretização, a verdadeira concretização da ajuda às populações, aos municípios e às empresas que foram fustigadas pelas tempestades, em particular pela tempestade Kristin.",
+     "pron": "아 콩크레티자상, 아 베르다데이라 콩크레티자상 다 아주다 아스 포풀라소이스, 아우스 무니시피우스 이 아스 엠프레자스 케 포랑 푸스티가다스 펠라스 텡페스타데스, 엥 파르티쿨라르 펠라 텡페스타드 크리스틴.",
+     "ko": "폭풍, 특히 크리스틴 폭풍으로 피해를 입은 주민과 지방자치단체, 기업에 대한 지원을 실제로 실행하는 것입니다."
+    },
+    {
+     "no": 9,
+     "text": "Também a concretização de muitos dos projetos do Plano de Recuperação e Resiliência, dos centros de saúde, dos lares de idosos, dos centros de dia que pelo País ficaram por concretizar e que o Partido Socialista exigiu como condição para aprovar, para viabilizar este Orçamento.",
+     "pron": "탐벵 아 콩크레티자상 드 무이투스 두스 프로제투스 두 플라누 드 헤쿠페라상 이 헤질리엔시아, 두스 센트루스 드 사우데, 두스 라레스 드 이도주스, 두스 센트루스 드 디아 케 펠루 파이스 피카랑 포르 콩크레티자르 이 케 우 파르티두 수시아리스타 에지지우 코무 콘디상 파라 아프로바르, 파라 비아빌리자르 에스테 오르사멘투.",
+     "ko": "회복·회복력 계획(PRR)의 여러 사업, 보건소, 노인 요양원, 주간보호센터 가운데 나라 곳곳에서 실행되지 못한 것들을 실제로 완성하는 일도 마찬가지입니다. 사회당은 이 예산을 통과시키고 살려내기 위한 조건으로 그것을 요구했습니다."
+    },
+    {
+     "no": 10,
+     "text": "Estas são as nossas prioridades.",
+     "pron": "에스타스 상 아스 노사스 프리오리다드스.",
+     "ko": "이것이 우리의 우선순위입니다."
+    },
+    {
+     "no": 11,
+     "text": "É fazer política pela positiva.",
+     "pron": "에 파제르 폴리티카 펠라 포지티바.",
+     "ko": "긍정적으로 정치하는 것입니다."
+    },
+    {
+     "no": 12,
+     "text": "É fazer política para resolver problemas.",
+     "pron": "에 파제르 폴리티카 파라 헤조우베르 프로블레마스.",
+     "ko": "문제를 해결하려고 정치하는 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "É fazer política para que cada português e cada portuguesa sinta que conta, como contamos todos, em Portugal.",
+     "pron": "에 파제르 폴리티카 파라 케 카다 포르투게스 이 카다 포르투게자 신타 케 콘타, 코무 콘타무스 토두스, 엥 포르투갈.",
+     "ko": "포르투갈의 남녀 한 사람 한 사람이, 우리 모두가 그렇듯, 자기 목소리가 중요하다고 느끼게 하려고 정치하는 것입니다."
+    },
+    {
+     "no": 14,
+     "text": "O Partido Socialista apresenta as suas propostas, mas sempre com a responsabilidade de quem foi Governo e será Governo.",
+     "pron": "우 파르티두 수시아리스타 아프레젠타 아스 수아스 프로포스타스, 마스 셈프리 콩 아 헤스폰사빌리다데 드 케엥 포이 고베르누 이 세라 고베르누.",
+     "ko": "사회당은 제안을 내지만, 정부를 했고 다시 정부를 할 사람으로서의 책임을 늘 지고 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "Com a responsabilidade de quem sabe que hoje discutimos uma proposta de Orçamento do Estado que é apresentada e votada num momento particularmente difícil, um momento em que o mundo vive uma crise energética, em que duas guerras estão a condicionar fortemente os preços dos bens essenciais.",
+     "pron": "콩 아 헤스폰사빌리다데 드 케엥 사베 케 오지 디스쿠티무스 우마 프로포스타 드 오르사멘투 두 에스타두 케 에 아프레젠타다 이 보타다 눙 무멘투 파르티쿨라르멘테 디피실, 웅 무멘투 엥 케 우 문두 비베 우마 크리즈 에네르제티카, 엥 케 두아스 게라스 이스탕 아 콘디시오나르 포르테멘테 우스 프레수스 두스 벵스 에센시아이스.",
+     "ko": "오늘 우리가 다루는 예산안이 특히 어려운 시기에, 세계가 에너지 위기를 겪고 두 전쟁이 필수품 가격을 크게 흔드는 시기에 제출되고 표결된다는 것을 아는 사람의 책임으로 말입니다."
+    },
+    {
+     "no": 16,
+     "text": "O País percebe que nenhum partido responsável pode deixar o País a viver em duodécimos a partir de janeiro de 2027.",
+     "pron": "우 파이스 페르세비 케 녕중 파르티두 헤스폰사벨 포데 데이자르 우 파이스 아 비베르 엥 두오데시무스 아 파르티르 드 자네이루 드 두밀 빈티 이 빈티 세테.",
+     "ko": "나라도 압니다. 책임 있는 정당이라면 2027년 1월부터 나라를 잠정 예산(12분의 1 예산)으로 굴리게 두지 않는다는 것을."
+    },
+    {
+     "no": 17,
+     "text": "É isso que se exige à política e aos políticos, a responsabilidade de nunca faltar ao País, mesmo quando, substantivamente, discordamos de muitas opções deste Governo.",
+     "pron": "에 이수 케 스 에지제 아 폴리티카 이 아우스 폴리티쿠스, 아 헤스폰사빌리다데 드 눙카 팔타르 아우 파이스, 메즈무 쿠앙두, 숩스탄티바멘테, 디스코르다무스 드 무이타스 오포소이스 데스테 고베르누.",
+     "ko": "정치와 정치인에게 요구되는 것은 이것입니다. 내용상 이 정부의 많은 선택에 동의하지 않더라도, 나라에 결코 허물이 되지 않을 책임입니다."
+    }
+   ]
+  },
+  {
+   "id": "de-20261111-orangeday",
+   "date": "2026-11-11",
+   "dateLabel": "2026년 11월 11일 (수)",
+   "country": "독일",
+   "flag": "🇩🇪",
+   "lang": "de-DE",
+   "langLabel": "독일어",
+   "chamber": "독일 연방하원",
+   "chamberOriginal": "Deutscher Bundestag",
+   "session": "제21대 의회 · 제107차 본회의",
+   "time": "오후(현지)",
+   "president": "안드레아 린트홀츠 부의장 (Andrea Lindholz)",
+   "topic": "오렌지 데이 — 여성을 지키고 폭력을 멈추다",
+   "topicOriginal": "Vereinbarte Debatte: Orange Day – Frauen schützen, Gewalt stoppen",
+   "speaker": "카린 프리엔",
+   "speakerOriginal": "Karin Prien",
+   "role": "연방교육·가족·고령자·여성·청소년부 장관",
+   "result": "합의 토론 · 표결 없음",
+   "lead": "11월 25일 ‘여성에 대한 폭력 철폐의 날’을 앞두고 열린 합의 토론. 여성부 장관은 “여성 세 명 중 한 명”이라는 숫자로 시작해, 예방과 쉼터, 그리고 처음 생기는 법적 청구권을 차례로 설명합니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://dserver.bundestag.de/btp/21/21107.pdf",
+   "sourceLabel": "독일 연방하원 공식 회의록(Plenarprotokoll 21/107)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Frau Präsidentin! Meine sehr geehrten Damen und Herren Abgeordnete! Erst einmal darf ich mich herzlich bedanken, dass diese Debatte hier heute stattfindet.",
+     "pron": "프라우 프레지덴틴! 마이네 제어 게에어텐 다멘 운트 헤렌 아프게오르드네테! 에어스트 아인말 다르프 이히 미히 헤어칠리히 베단켄, 다스 디제 데바테 히어 호이테 슈타트핀데트.",
+     "ko": "의장님! 존경하는 의원 여러분! 먼저 이 토론이 오늘 이 자리에서 열리게 된 것에 진심으로 감사드립니다."
+    },
+    {
+     "no": 2,
+     "text": "Denn das ist tatsächlich ein Thema von außerordentlich großer gesellschaftlicher Relevanz.",
+     "pron": "덴 다스 이스트 타트제츨리히 아인 테마 폰 아우서오르덴틀리히 그로서 게젤샤프틀리허 렐레반츠.",
+     "ko": "이 주제는 정말로 사회적으로 대단히 큰 중요성을 지닌 주제입니다."
+    },
+    {
+     "no": 3,
+     "text": "Jede dritte Frau hat in ihrem Leben schon einmal psychische, sexuelle oder physische Gewalt durch einen Partner oder Ex-Partner erlebt.",
+     "pron": "예데 드리테 프라우 하트 인 이렘 레벤 숀 아인말 프쉬히셰, 제크수엘레 오더 퓌지셰 게발트 두르히 아이넨 파르트너 오더 엑스파르트너 에어렙트.",
+     "ko": "여성 세 명 중 한 명은 살면서 파트너나 전 파트너에게서 정신적·성적·신체적 폭력을 겪은 적이 있습니다."
+    },
+    {
+     "no": 4,
+     "text": "Eine von drei!",
+     "pron": "아이네 폰 드라이!",
+     "ko": "세 명 중 한 명입니다!"
+    },
+    {
+     "no": 5,
+     "text": "Es kann die Frau neben Ihnen sein, Ihre Nachbarin, Ihre Kollegin, Freundin, Partnerin.",
+     "pron": "에스 칸 디 프라우 네벤 이넨 자인, 이레 나흐바린, 이레 콜레긴, 프로인딘, 파르트너린.",
+     "ko": "여러분 옆자리의 여성일 수 있습니다. 이웃, 동료, 친구, 연인일 수 있습니다."
+    },
+    {
+     "no": 6,
+     "text": "Das eigene Zuhause als sicheren Ort empfinden, ohne Angst vor dem eigenen Partner, im Netz die eigene Meinung sagen, ohne herabgewürdigt und bedroht zu werden, das alles ist für Frauen heute, im Jahr 2026, leider nicht selbstverständlich.",
+     "pron": "다스 아이게네 추하우제 알스 지헤렌 오어트 엠핀덴, 오네 앙스트 포어 뎀 아이게넨 파르트너, 임 네츠 디 아이게네 마이눙 자겐, 오네 헤라프게뷔르디히트 운트 베드로트 추 베어덴, 다스 알레스 이스트 퓌어 프라우엔 호이테, 임 야어 츠바이타우젠트 제크순트베크, 라이더 니히트 젤프스트페어슈텐틀리히.",
+     "ko": "집을 안전한 곳으로 느끼고, 파트너가 두렵지 않게 살고, 온라인에서 깎아내림이나 협박 없이 자기 의견을 말하는 일. 2026년 오늘 여성에게 이 모든 것은 안타깝게도 당연한 일이 아닙니다."
+    },
+    {
+     "no": 7,
+     "text": "Darum begehen wir den Orange Day – eigentlich am 25. November; Sie haben es ausgeführt, Frau Präsidentin –, weil Gewalt gegen Frauen nach wie vor überall stattfindet: in ihrem Zuhause, auf der Straße, am Arbeitsplatz und zunehmend leider auch im Netz.",
+     "pron": "다룸 베게엔 비어 덴 오렌지 데이 – 아이겐틀리히 암 퓐푼트츠비히슈테 노벰버; 지 하벤 에스 아우스게퓌어트, 프라우 프레지덴틴 –, 바일 게발트 게겐 프라우엔 나흐 비 포어 위어 우버알 슈타트핀데트: 인 이렘 추하우제, 아우프 데어 슈트라세, 암 아르바이츠플라츠 운트 추네멘트 라이더 아우히 임 네츠.",
+     "ko": "그래서 우리가 오렌지 데이를 지킵니다. 원래는 11월 25일인데, 의장님도 말씀하셨듯 오늘 여기서 지키는 것입니다. 여성에 대한 폭력이 여전히 어디에서나 벌어지고 있기 때문입니다. 집에서, 거리에서, 직장에서, 안타깝게도 점점 더 온라인에서도요."
+    },
+    {
+     "no": 8,
+     "text": "Verantwortlich für die Gewalt sind ausschließlich die Täter.",
+     "pron": "페어안트보어틀리히 퓌어 디 게발트 진트 아우스슐리스리히 디 테터.",
+     "ko": "폭력에 책임이 있는 것은 오로지 가해자입니다."
+    },
+    {
+     "no": 9,
+     "text": "Aber wir tragen die Verantwortung, alles dafür zu tun, dass Frauen wirksam vor Gewalt geschützt werden.",
+     "pron": "아버 비어 트라겐 디 페어안트보어퉁, 알레스 다퓌어 추 툰, 다스 프라우엔 비르크잠 포어 게발트 게쉬츠트 베어덴.",
+     "ko": "하지만 여성이 실질적으로 폭력에서 보호받도록 모든 일을 할 책임은 우리에게 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Das ist oftmals lebenswichtig.",
+     "pron": "다스 이스트 오프트말스 레벤스비히티히.",
+     "ko": "이것은 때로 생사를 가르는 일입니다."
+    },
+    {
+     "no": 11,
+     "text": "Ehrlicherweise ist der beste Schutz vor Gewalt, genau diese Gewalt zu verhindern.",
+     "pron": "에어리허바이제 이스트 데어 베스테 슈츠 포어 게발트, 게나우 디제 게발트 추 페어힌던.",
+     "ko": "솔직히 말하면 폭력에 대한 최선의 보호는 그 폭력이 일어나지 않게 하는 것입니다."
+    },
+    {
+     "no": 12,
+     "text": "Mein Ministerium setzt daher einen Schwerpunkt auf Prävention.",
+     "pron": "마인 미니스테리움 제츨 다헤어 아이넨 슈베어푼크트 아우프 프레벤치온.",
+     "ko": "그래서 제 부처는 예방에 중점을 두고 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "Wir setzen früh an, und wir denken alle Bereiche mit.",
+     "pron": "비어 젠첸 프뤼 안, 운트 비어 덴켄 알레 베라이헤 밋.",
+     "ko": "이른 시점부터 시작하고, 모든 영역을 함께 생각합니다."
+    },
+    {
+     "no": 14,
+     "text": "Wir erarbeiten zurzeit ein Maßnahmenpaket für Bildung und Schule, für Täterarbeit, für den Sozialraum und gegen digitale Gewalt.",
+     "pron": "비어 에어아르바이텐 추어차이트 아인 마스나멘파켓 퓌어 빌둥 운트 슐레, 퓌어 테터아르바이트, 퓌어 덴 초지알라움 운트 게겐 디지탈레 게발트.",
+     "ko": "지금 교육과 학교, 가해자 교화, 지역사회, 디지털 폭력 대응을 아우르는 대책 패키지를 만들고 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "Kern des Pakets ist die Förderung von Modellprojekten, um neue Ansätze zur Prävention zu erproben.",
+     "pron": "케언 데스 파켓스 이스트 디 푀어데룽 폰 모델프로예크텐, 움 노이에 안제체 추어 프레벤치온 추 에어프로벤.",
+     "ko": "패키지의 핵심은 예방의 새로운 접근을 시험할 모범 사업을 지원하는 것입니다."
+    },
+    {
+     "no": 16,
+     "text": "Daneben brauchen wir einen Schulterschluss aller staatlichen Ebenen – Bund, Länder und Kommunen!",
+     "pron": "다네벤 브라우헨 비어 아이넨 슐터슐루스 알레어 슈타틀리헨 에벤 – 분트, 렌더 운트 코무넨!",
+     "ko": "그와 함께 연방·주·지방자치단체, 모든 국가 단계가 손을 맞잡아야 합니다!"
+    },
+    {
+     "no": 17,
+     "text": "Nur so bringen wir die Prävention von Gewalt in ganz Deutschland voran.",
+     "pron": "누어 조 브링엔 비어 디 프레벤치온 폰 게발트 인 간츠 도이칠란트 포어안.",
+     "ko": "그렇게 해야만 독일 전역에서 폭력 예방을 앞으로 나아가게 할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "de-20261127-verkehr-sarah",
+   "date": "2026-11-27",
+   "dateLabel": "2026년 11월 27일 (금)",
+   "country": "독일",
+   "flag": "🇩🇪",
+   "lang": "de-DE",
+   "langLabel": "독일어",
+   "chamber": "독일 연방하원",
+   "chamberOriginal": "Deutscher Bundestag",
+   "session": "제21대 의회 · 제113차 본회의 (2027년 예산 심의)",
+   "time": "오전 11시대(현지)",
+   "president": "오미드 누리푸어 부의장 (Omid Nouripour)",
+   "topic": "2027년 예산 — 교통부 예산, ‘사라의 아침’",
+   "topicOriginal": "Haushaltsgesetz 2027 – Einzelplan 12: Bundesministerium für Verkehr",
+   "speaker": "빈첸츠 글라저",
+   "speakerOriginal": "Vinzenz Glaser",
+   "role": "좌파당(Die Linke) 의원 · 교통정책 대변인(철도·대중교통·자전거·보행)",
+   "result": "교통부 예산(단일계획 12) 가결 · 같은 날 예산법 최종 표결 찬성 316 · 반대 260 (가결)",
+   "lead": "2027년 예산 심의 마지막 날, 교통부 예산 토론은 숫자가 아니라 한 사람의 아침으로 시작됐습니다. 프라이부르크 외곽 이링엔에 사는 사라는 6시에 일어나 아이들을 학교에 보내고, 7시 24분 전철 정류장에 섭니다. 좌파당 교통정책 대변인 빈첸츠 글라저는 그 일상에서 예산의 의미를 다시 묻습니다.",
+   "videoUrl": "https://www.bundestag.de/mediathek/video?videoid=7668874",
+   "videoLabel": "연방하원 공식 영상 — 113차 본회의, 글라저 의원 발언",
+   "sourceUrl": "https://dserver.bundestag.de/btp/21/21113.pdf",
+   "sourceLabel": "연방하원 공식 회의록 (Plenarprotokoll 21/113, 14302면)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Jeden Morgen steht Sarah, eine Mutter aus meinem Wahlkreis, um 6 Uhr auf.",
+     "pron": "예덴 모르겐 슈테트 자라, 아이네 무터 아우스 마이넴 발크라이스, 움 젝스 우어 아우프.",
+     "ko": "매일 아침, 제 지역구에 사는 어머니 사라는 6시에 일어납니다."
+    },
+    {
+     "no": 2,
+     "text": "Sie macht sich und ihre Kinder fertig.",
+     "pron": "지 마흐트 지히 운트 이레 킨더 페르티히.",
+     "ko": "자신과 아이들을 챙겨 밖에 나갈 준비를 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Sie bringt sie zur Schule.",
+     "pron": "지 브링트 지 추어 슐레.",
+     "ko": "아이들을 학교에 데려다줍니다."
+    },
+    {
+     "no": 4,
+     "text": "Sarah wohnt in Ihringen.",
+     "pron": "자라 본트 인 이링엔.",
+     "ko": "사라는 이링엔에 삽니다."
+    },
+    {
+     "no": 5,
+     "text": "Um 07:24 Uhr steht sie an der Bahnhaltestelle; denn um 8 Uhr morgens beginnt ihre Schicht, beginnt ihr Arbeitstag an der Uniklinik in Freiburg.",
+     "pron": "움 지벤 우어 피어운트츠반치히 우어 슈테트 지 안 데어 반할테슈텔레; 덴 움 아흐트 우어 모르겐스 베긴트 이레 시히트, 베긴트 이어 아르바이츠타크 안 데어 우니클리니크 인 프라이부르크.",
+     "ko": "7시 24분이면 정류장에 나와 있습니다. 아침 8시에 프라이부르크 대학병원에서 그녀의 근무조가, 하루가 시작되기 때문입니다."
+    },
+    {
+     "no": 6,
+     "text": "Sie wohnt außerhalb der Stadt, nicht weil sie das unbedingt möchte, sondern weil das Wohnen in Freiburg so verdammt teuer ist.",
+     "pron": "지 본트 아우서할프 데어 슈타트, 니히트 바일 지 다스 운베딩트 뫼히테, 존데른 바일 다스 보넨 인 프라이부르크 조 페르담트 토이어 이스트.",
+     "ko": "도시 밖에 사는 것은 그녀가 꼭 원해서가 아니라, 프라이부르크의 집값이 정말 터무니없이 비싸기 때문입니다."
+    },
+    {
+     "no": 7,
+     "text": "Und jeden Morgen stellt sie sich dieselben Fragen: Kommt die S-Bahn? Werde ich es rechtzeitig schaffen, auf der Arbeit zu sein?",
+     "pron": "운트 예덴 모르겐 슈텔트 지 지히 디젤벤 프라겐: 콤트 디 에스반? 베르데 이히 에스 레히트차이티히 샤펜, 아우프 데어 아르바이트 추 자인?",
+     "ko": "그리고 매일 아침 스스로에게 같은 질문을 던집니다. 전철이 올까? 제시간에 출근할 수 있을까?"
+    },
+    {
+     "no": 8,
+     "text": "So wie Sarah geht es Millionen Menschen in diesem Land, egal ob auf dem Dorf oder in der Großstadt.",
+     "pron": "조 비 자라 게트 에스 밀리오넨 멘셴 인 디젬 란트, 에갈 오프 아우프 뎀 도르프 오더 인 데어 그로스슈타트.",
+     "ko": "사라처럼 사는 사람이 이 나라에 수백만 명입니다. 시골에서든 대도시에서든 마찬가지입니다."
+    },
+    {
+     "no": 9,
+     "text": "Wir alle wollen doch eines: Wir wollen bezahlbar, wir wollen verlässlich, wir wollen sicher ans Ziel kommen.",
+     "pron": "비어 알레 볼렌 도흐 아이네스: 비어 볼렌 베찰바어, 비어 볼렌 페를레슬리히, 비어 볼렌 지허 안스 칠 콤멘.",
+     "ko": "우리가 모두 바라는 것은 하나입니다. 값이 감당되고, 믿을 수 있고, 안전하게 목적지에 닿는 것입니다."
+    },
+    {
+     "no": 10,
+     "text": "Verkehrspolitik, liebe Kolleginnen und Kollegen, ist doch keine abstrakte Haushaltsdebatte.",
+     "pron": "페르케어스폴리틱, 리버 콜레긴 운트 콜레겐, 이스트 도흐 카이네 아프스트락테 하우스할츠데바테.",
+     "ko": "동료 여러분, 교통 정책은 추상적인 예산 논쟁이 아닙니다."
+    },
+    {
+     "no": 11,
+     "text": "Hinter jeder Entscheidung stehen Menschen wie Sarah, die auf eine funktionierende öffentliche Infrastruktur angewiesen sind.",
+     "pron": "힌터 예데어 엔트샤이둥 슈텐 멘셴 비 자라, 디 아우프 아이네 풍크치오니렌데 외펜틀리허 인프라슈트루크투어 안게비젠 진트.",
+     "ko": "모든 결정 뒤에는, 제대로 작동하는 공공 인프라에 기대어 사는 사라 같은 사람들이 있습니다."
+    }
+   ]
+  }
+ ]
 }

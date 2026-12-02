@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>유럽 의회 하이라이트 — 영국·프랑스·독일·스페인·이탈리아·포르투갈 의회 연설</title>
-<meta name="description" content="영국·프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 연설 원문을 문장별 한국어 발음·해석과 함께 읽는 학습 페이지. 1회차: 여섯 나라 의회 연설.">
+<title>세계 의회 하이라이트 — 영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 의회 연설</title>
+<meta name="description" content="영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일, 13곳 의회·정부의 공식 연설 원문을 문장별 한국어 발음·해석과 함께 읽는 학습 페이지.">
 <meta name="theme-color" content="#1b2a4a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
 <style>
@@ -49,19 +49,20 @@
   .edition{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:4px 10px;border-radius:999px;
     background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-size:.74rem;font-weight:700;color:#fff}
   /* 언어 칩 */
-  .langs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .langs{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
   .lang{
-    appearance:none;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:5px;
-    padding:7px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.22);
-    background:rgba(255,255,255,.10);color:#e8eefb;font-size:.8rem;font-weight:800;
-    letter-spacing:-.01em;line-height:1.1;
+    appearance:none;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px;
+    padding:5px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.22);
+    background:rgba(255,255,255,.10);color:#e8eefb;font-size:.74rem;font-weight:800;
+    letter-spacing:-.01em;line-height:1.15;max-width:100%;
   }
   .lang:active{transform:translateY(1px)}
-  .lang .lf{font-size:.95rem;line-height:1}
+  .lang .lf{font-size:.82rem;line-height:1;flex:none}
+  .lang .ll{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .lang[aria-selected="true"]{background:#fff;border-color:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.18)}
-  .lang .lc{font-size:.64rem;font-weight:800;line-height:1.3;padding:1px 5px;border-radius:999px;background:rgba(255,255,255,.24)}
+  .lang .lc{font-size:.62rem;font-weight:800;line-height:1.3;padding:1px 5px;border-radius:999px;background:rgba(255,255,255,.24);flex:none}
   .lang[aria-selected="true"] .lc{background:#e2e8f0;color:#334155}
-  @media (max-width:359px){ .lang{font-size:.74rem;padding:6px 9px} }
+  @media (max-width:359px){ .lang{font-size:.68rem;padding:4px 7px;gap:3px} .lang .lf{font-size:.76rem} }
   /* 같은 언어의 하이라이트 목록 */
   .archive{padding:11px 12px 12px;margin-bottom:12px}
   .archive h3{margin:0 0 8px;font-size:.78rem;font-weight:800;color:#475569;letter-spacing:-.01em}
@@ -196,10 +197,10 @@
 <header class="hero">
   <div class="hero-in">
     <div class="kicker"><span class="dot"></span>PARLIAMENT HIGHLIGHT</div>
-    <h1>유럽 의회 하이라이트</h1>
-    <p>영국·프랑스·독일·스페인·이탈리아·포르투갈 의회의 공식 연설 원문을, 문장별 한국어 발음과 해석으로 읽습니다.</p>
+    <h1>세계 의회 하이라이트</h1>
+    <p>영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 — 13곳 의회·정부의 공식 연설 원문을, 문장별 한국어 발음과 해석으로 읽습니다.</p>
     <span class="edition" id="edition">1회차 · 2026-12-02</span>
-    <div class="langs" id="langbar" role="tablist" aria-label="언어 선택"></div>
+    <div class="langs" id="langbar" role="tablist" aria-label="지역 선택"></div>
   </div>
 </header>
 
@@ -213,13 +214,18 @@
   "use strict";
   var app = document.getElementById("app");
   var DATA = null, ITEM = null, rate = 1, queue = [], qi = -1, playing = false;
-  var LANG = "fr-FR", LANG_LABEL = "프랑스어";
+  var LANG = "en-GB", LANG_LABEL = "영어 (영국식)", PLACE = "";
 
   var SPEEDS = [["0.7","느리게"],["0.85","조금 느리게"],["1","보통"],["1.15","빠르게"]];
   /* 언어별 테스트 문장 — 소리 진단의 ‘테스트 읽기’에 쓴다 */
   var SAMPLES = {
     "fr-FR": "Bonjour. Ceci est un test de la voix française. Un parent qui ne vient pas chercher son enfant, c'est un autre parent qui doit tout assumer.",
     "en-GB": "This is a test of the British English voice. We must choose the course we steer through them.",
+    "en-US": "This is a test of the American English voice. Congress urgently needs to deliver on our responsibility.",
+    "en-CA": "This is a test of the Canadian English voice. There is a lot of positive momentum on the housing front.",
+    "en-AU": "This is a test of the Australian English voice. Australia's future is directly tied to the future of our neighbours.",
+    "en-NZ": "This is a test of the New Zealand English voice. The first is from Tauranga.",
+    "en-IE": "This is a test of the Irish English voice. This is the culmination of many years of hard work.",
     "es-ES": "Esta es una prueba de la voz española. Hoy tenemos la oportunidad de escuchar a muchos y respetar a todos.",
     "it-IT": "Questa è una prova della voce italiana. La scuola è l'unica istituzione che incontra ogni giorno tutto il Paese.",
     "pt-PT": "Esta é uma prova da voz portuguesa. Estas são as nossas prioridades.",
@@ -585,11 +591,12 @@
     return c;
   }
 
-  /* 한 언어에 여러 편이 쌓이므로, 언어별 목록을 최신 날짜부터 돌려준다 */
-  function itemsForLang(lang){
+  /* 한 지역(의회)에 여러 편이 쌓이므로, 지역별 목록을 최신 날짜부터 돌려준다.
+     스코틀랜드·웨일스처럼 TTS 언어(en-GB)가 겹쳐도 지역으로 나뉜다. */
+  function itemsForPlace(place){
     var out = [];
     if (!DATA) return out;
-    for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].lang === lang) out.push(DATA.items[i]);
+    for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].country === place) out.push(DATA.items[i]);
     out.sort(function(a, b){ return String(b.date || "").localeCompare(String(a.date || "")); });
     return out;
   }
@@ -600,36 +607,38 @@
     bar.innerHTML = "";
     var seen = {}, order = [];
     DATA.items.forEach(function(it){
-      if (seen[it.lang]) return;
-      seen[it.lang] = 1; order.push(it);
+      if (seen[it.country]) return;
+      seen[it.country] = 1; order.push(it);
     });
     order.forEach(function(it){
-      var cnt = itemsForLang(it.lang).length;
-      var b = el("button", "lang", '<span class="lf">' + esc(it.flag) + '</span><span class="ll">' + esc(it.langLabel) + '</span>'
+      var cnt = itemsForPlace(it.country).length;
+      var b = el("button", "lang", '<span class="lf">' + esc(it.flag) + '</span><span class="ll">' + esc(it.country) + '</span>'
         + (cnt > 1 ? '<span class="lc" title="' + cnt + '편">' + cnt + '</span>' : ''));
       b.type = "button";
       b.setAttribute("role", "tab");
-      b.dataset.lang = it.lang;
-      b.setAttribute("aria-selected", it.lang === LANG ? "true" : "false");
-      b.addEventListener("click", function(){ selectLang(it.lang); });
+      b.dataset.place = it.country;
+      b.setAttribute("title", it.country + " · " + it.langLabel);
+      b.setAttribute("aria-selected", it.country === PLACE ? "true" : "false");
+      b.addEventListener("click", function(){ selectLang(it.country); });
       bar.appendChild(b);
     });
   }
 
-  function selectLang(lang, itemId, skipScroll){
+  function selectLang(place, itemId, skipScroll){
     if (typeof itemId !== "string"){ skipScroll = itemId; itemId = null; }
-    var list = itemsForLang(lang);
+    var list = itemsForPlace(place);
     if (!list.length) return;
     var found = list[0];
     if (itemId) for (var j = 0; j < list.length; j++) if (list[j].id === itemId) found = list[j];
-    if (ITEM && ITEM.lang === lang && ITEM.id === found.id){ renderLangBar(); return; }
+    if (ITEM && ITEM.id === found.id){ renderLangBar(); return; }
     stopAll();
     VOICE = null; lastError = "";
     ITEM = found;
+    PLACE = ITEM.country;
     LANG = ITEM.lang;
     LANG_LABEL = ITEM.langLabel;
-    try { history.replaceState(null, "", "#" + LANG); } catch (e) {}
-    document.title = "유럽 의회 하이라이트 — " + LANG_LABEL + " 의회 연설";
+    try { history.replaceState(null, "", "#" + ITEM.id); } catch (e) {}
+    document.title = "세계 의회 하이라이트 — " + ITEM.country + " 의회 연설";
     renderLangBar();
     render();
     if (!skipScroll){ try { window.scrollTo({top: 0, behavior: "auto"}); } catch (e) { window.scrollTo(0, 0); } }
@@ -661,10 +670,10 @@
     app.appendChild(meta);
 
     // 같은 언어에 쌓인 하이라이트 — 지난 편도 여기서 고른다
-    var hist = itemsForLang(item.lang);
+    var hist = itemsForPlace(item.country);
     if (hist.length > 1){
       var arc = el("section", "card archive");
-      arc.innerHTML = '<h3>🗂 ' + esc(item.langLabel) + ' 하이라이트 ' + hist.length + '편</h3>'
+      arc.innerHTML = '<h3>🗂 ' + esc(item.country) + ' 하이라이트 ' + hist.length + '편</h3>'
         + hist.map(function(it){
             return '<button class="hl' + (it.id === item.id ? " on" : "") + '" type="button" data-id="' + esc(it.id) + '">'
               + '<span class="hd">' + esc(it.dateLabel || it.date) + '</span>'
@@ -675,7 +684,7 @@
       for (var hi = 0; hi < hbs.length; hi++){
         hbs[hi].addEventListener("click", function(){
           var id = this.getAttribute("data-id");
-          if (id && ITEM && ITEM.id !== id) selectLang(item.lang, id);
+          if (id && ITEM && ITEM.id !== id) selectLang(item.country, id);
         });
       }
     }
@@ -840,11 +849,23 @@
     .then(function(d){
       DATA = d;
       var want = (location.hash || "").replace("#", "");
+      try { want = decodeURIComponent(want); } catch (e) {}
       var pick = DATA.items[0];
-      if (want){ var wl = itemsForLang(want); if (wl.length) pick = wl[0]; }
+      /* 해시: 편 id(#us-…) → 지역 이름(#미국) → 예전 언어 코드(#en-GB) 순으로 찾는다 */
+      if (want){
+        var byId = null;
+        for (var wi = 0; wi < DATA.items.length; wi++) if (DATA.items[wi].id === want) byId = DATA.items[wi];
+        if (byId) pick = byId;
+        else {
+          var wl = itemsForPlace(want);
+          if (!wl.length){ for (var wk = 0; wk < DATA.items.length; wk++) if (DATA.items[wk].lang === want) { wl = [DATA.items[wk]]; break; } }
+          if (wl.length) pick = wl[0];
+        }
+      }
       ITEM = pick;
+      PLACE = ITEM.country;
       LANG = ITEM.lang; LANG_LABEL = ITEM.langLabel;
-      document.title = "유럽 의회 하이라이트 — " + LANG_LABEL + " 의회 연설";
+      document.title = "세계 의회 하이라이트 — " + ITEM.country + " 의회 연설";
       renderLangBar();
       render();
       refreshVoiceInfo();
