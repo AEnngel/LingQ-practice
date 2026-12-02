@@ -1,11 +1,11 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "edition": {
-  "no": 1,
-  "date": "2026-12-02",
-  "label": "1회차"
+  "no": 2,
+  "date": "2026-12-03",
+  "label": "2회차"
  },
  "items": [
   {
@@ -1556,6 +1556,105 @@
      "text": "Hinter jeder Entscheidung stehen Menschen wie Sarah, die auf eine funktionierende öffentliche Infrastruktur angewiesen sind.",
      "pron": "힌터 예데어 엔트샤이둥 슈텐 멘셴 비 자라, 디 아우프 아이네 풍크치오니렌데 외펜틀리허 인프라슈트루크투어 안게비젠 진트.",
      "ko": "모든 결정 뒤에는, 제대로 작동하는 공공 인프라에 기대어 사는 사라 같은 사람들이 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "it-20261202-ilva-voto-finale",
+   "date": "2026-12-02",
+   "dateLabel": "2026년 12월 2일 (수)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei Deputati",
+   "session": "제19대 입법부 · 제756차 본회의 (ex-Ilva 긴급법령 전환 법안)",
+   "time": "오후 늦게(현지) · 본회의 09:35–19:10",
+   "president": "조르조 물레 부의장 (Giorgio Mulè)",
+   "topic": "ex-Ilva 긴급법령 전환 — 표결 앞에서, ‘정치의 부재’를 말하다",
+   "topicOriginal": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio (A.C. 3199)",
+   "speaker": "알베르토 판돌포",
+   "speakerOriginal": "Alberto Pandolfo",
+   "role": "민주당(PD) 하원의원 · 리구리아 선출, 하원 생산활동위원회 당 간사",
+   "result": "본회의 가결 — 찬성 129 · 반대 39 · 기권 44 (출석 212). 수정안이 있어 다시 상원으로",
+   "lead": "타란토의 고로가 꺼진 뒤 정부가 다시 꺼내든 ex-Ilva 노동자·협력업체 지원 법령. 표결을 앞두고 민주당의 판돌포는 법령 하나의 운명이 아니라 이탈리아 철강의 운명이 걸린 자리라고 말합니다. 이 사건이 판결 하나로 시작된 것처럼 이야기되지만, 그가 보기에 판결이 나온 것은 정치가 결정하지 못했기 때문입니다. “국가가 실현해야 할 노동권은 건강하고 안전한 노동에 대한 권리”라는 대법원의 문장을 인용한 뒤, 그는 노동자에 대한 책임으로 기권하겠다고 밝힙니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33099",
+   "videoLabel": "하원 공식 영상 — 756차 본회의(2026-12-02), ‘Approvato decreto lavoratori ex Ilva’",
+   "sourceUrl": "https://www.camera.it/leg19/410?idSeduta=0756&tipo=stenografico",
+   "sourceLabel": "하원 공식 속기록(Resoconto stenografico, seduta n. 756) — 판돌포 의원 표결 선언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Colleghe e colleghi, signora Sottosegretario Bergamotto, chiunque abbia un po' di buon senso arriva a questo voto con una grande preoccupazione, ma non per il destino di un decreto, bensì per il destino della siderurgia italiana, che da troppo tempo aspetta risposte che non arrivano.",
+     "pron": "콜레게 에 콜레기, 시뇨라 소토세그레타리오 베르가모토, 키운케 아비아 운 포 디 부온 센소 아리바 아 퀘스토 보토 콘 우나 그란데 프레오쿠파치오네, 마 논 페르 일 데스티노 디 운 데크레토, 벤시 페르 일 데스티노 델라 시데루르지아 이탈리아나, 케 다 트롭포 템포 아스페타 리스포스테 케 논 아리바노.",
+     "ko": "동료 의원 여러분, 베르가모토 차관님. 조금이라도 상식이 있는 사람이라면 큰 걱정을 안고 이 표결에 임합니다. 법령 하나의 운명이 아니라, 너무 오래 답을 기다려 온 이탈리아 철강 산업의 운명 때문입니다."
+    },
+    {
+     "no": 2,
+     "text": "Un altro decreto sull'ex Ilva e, dopo quattro anni e mezzo di Governo, non si può più parlare come se si fosse arrivati a Palazzo Chigi un mese fa, come abbiamo sentito fare in questi giorni, come abbiamo sentito fare in queste ore.",
+     "pron": "운 알트로 데크레토 술렉스 일바 에, 도포 콰트로 안니 에 메초 디 고베르노, 논 시 포 피우 파를라레 코메 세 시 포세 아리바티 아 팔라초 키지 운 메세 파, 코메 아비아모 센티토 파레 인 퀘스티 조르니, 코메 아비아모 센티토 파레 인 퀘스테 오레.",
+     "ko": "ex-Ilva에 관한 또 하나의 법령입니다. 정부 출범 4년 반이 지난 지금, 한 달 전에야 총리실에 도착한 것처럼 말할 수는 없습니다. 요 며칠, 바로 몇 시간 전에도 그런 말을 들었습니다."
+    },
+    {
+     "no": 3,
+     "text": "Se siamo arrivati a questo punto, qualcuno dovrà assumersene la responsabilità.",
+     "pron": "세 시아모 아리바티 아 퀘스토 푼토, 쿠알쿠노 도브라 아수메르세네 라 레스폰사빌리타.",
+     "ko": "여기까지 왔다면, 누군가는 그 책임을 져야 합니다."
+    },
+    {
+     "no": 4,
+     "text": "In questi giorni, abbiamo sentito raccontare la vicenda dell'ex Ilva come se fosse cominciata con una sentenza, ma non è così.",
+     "pron": "인 퀘스티 조르니, 아비아모 센티토 라콘타레 라 비첸다 델렉스 일바 코메 세 포세 코민치아타 콘 우나 센텐차, 마 논 에 코시.",
+     "ko": "요 며칠 우리는 ex-Ilva 사건이 마치 판결 하나로 시작된 것처럼 이야기되는 것을 들었습니다. 하지만 그렇지 않습니다."
+    },
+    {
+     "no": 5,
+     "text": "Chi la racconta in questo modo dimentica le scelte sulla siderurgia e dimentica, soprattutto, gli investimenti mai fatti negli stabilimenti di Taranto, di Genova, di Racconigi, di Novi Ligure, in tutti quei luoghi dove la siderurgia dovrebbe prendere campo.",
+     "pron": "키 라 라콘타 인 퀘스토 모도 디멘티카 레 셸테 술라 시데루르지아 에 디멘티카, 소프라투토, 리 인베스티멘티 마이 파티 넬리 스타빌리멘티 디 타란토, 디 제노바, 디 라코니지, 디 노비 리구레, 인 투티 퀘이 루오기 도베 라 시데루르지아 도브레베 프렌데레 캄포.",
+     "ko": "그렇게 말하는 사람은 철강 산업에 대한 선택들을 잊고 있습니다. 무엇보다 타란토, 제노바, 라코니지, 노비리구레 공장에 단 한 번도 하지 않은 투자를 잊고 있습니다. 철강이 뿌리내려야 할 바로 그곳들입니다."
+    },
+    {
+     "no": 6,
+     "text": "Oggi è facile prendersela con la magistratura, ma se i giudici continuano a intervenire, è perché certa politica non ha saputo decidere, non ha saputo risanare, in particolare riguardo allo stabilimento di Taranto, e altresì non ha saputo garantire delle condizioni di vita dignitose ai suoi cittadini.",
+     "pron": "오지 에 파칠레 프렌데르셀라 콘 라 마지스트라투라, 마 세 이 주디치 콘티누아노 아 인테르베니레, 에 페르케 체르타 폴리티카 논 하 사푸토 데치데레, 논 하 사푸토 리자나레, 인 파르티콜라레 리구아르도 알로 스타빌리멘토 디 타란토, 에 알트레시 논 하 사푸토 간탄티레 델레 콘디치오니 디 비타 디뇨조세 아이 수오이 치타디니.",
+     "ko": "오늘 사법부를 탓하기는 쉽습니다. 그러나 판사들이 계속 개입하는 것은, 어떤 정치가 결정하지 못했고 특히 타란토 공장을 정상 궤도에 올리지 못했으며, 시민들에게 인간다운 삶의 조건을 보장하지 못했기 때문입니다."
+    },
+    {
+     "no": 7,
+     "text": "C'è stato l'intervento della magistratura, appunto, ed è mancato l'intervento della politica.",
+     "pron": "체 스타토 린테르벤토 델라 마지스트라투라, 아푼토, 에드 에 만카토 린테르벤토 델라 폴리티카.",
+     "ko": "사법부의 개입은 있었습니다. 그리고 정치의 개입이 없었습니다."
+    },
+    {
+     "no": 8,
+     "text": "Le Sezioni Unite, il 29 ottobre, hanno scritto che il diritto al lavoro che lo Stato deve promuovere è un diritto a un lavoro salubre e sicuro.",
+     "pron": "레 세치오니 우니테, 일 벤티노베 오토브레, 안노 스크리토 케 일 디리토 알 라보로 케 로 스타토 데베 프로무오베레 에 운 디리토 아 운 라보로 살루브레 에 시쿠로.",
+     "ko": "지난 10월 29일, 대법원 전원합의부는 국가가 실현해야 할 노동권이란 건강하고 안전한 노동에 대한 권리라고 적었습니다."
+    },
+    {
+     "no": 9,
+     "text": "È un richiamo, di fatto, alle responsabilità di chi governa e la crisi non riguarda più solo Taranto, Presidente.",
+     "pron": "에 운 리키아모, 디 파토, 알레 레스폰사빌리타 디 키 고베르나 에 라 크리지 논 리구아르다 피우 솔로 타란토, 프레시덴테.",
+     "ko": "이것은 실질적으로 통치하는 이들의 책임을 일깨우는 말입니다. 그리고 이 위기는 이제 타란토만의 문제가 아닙니다, 의장님."
+    },
+    {
+     "no": 10,
+     "text": "Il presidente di Federacciai Tonino Gozzi, che ho sentito richiamare più volte in quest'Aula, ha lanciato l'allarme: le acciaierie italiane si stanno fermando, stanno fermando gli impianti, perché non riescono a sostenere il costo dell'energia, che è l'allarme che ci danno tutte le principali imprese energivore del Paese.",
+     "pron": "일 프레시덴테 디 페데라차이 토니노 고치, 케 오 센티토 리키아마레 피우 볼테 인 퀘스타울라, 하 란차토 랄라르메: 레 아차이에리에 이탈리아네 시 스탄노 페르만도, 스탄노 페르만도 리 임피안티, 페르케 논 리에스코노 아 소스테네레 일 코스토 델레네르지아, 케 에 랄라르메 케 치 다노 투테 레 프린치팔리 임프레제 에네르기보레 델 파에제.",
+     "ko": "이 본회의에서 여러 번 언급된 철강연맹(Federacciai) 회장 토니노 고치가 경고했습니다. 이탈리아 제철소들이, 공장들이 멈추고 있습니다. 에너지 비용을 감당하지 못해서입니다. 나라의 주요 에너지 다소비 기업들이 모두 보내는 경고입니다."
+    },
+    {
+     "no": 11,
+     "text": "Quando una filiera strategica arriva a questo punto, bisognerebbe almeno avere l'umiltà di fare un esame degli errori fatti in questi anni.",
+     "pron": "콴도 우나 필리에라 스트라테지카 아리바 아 퀘스토 푼토, 비조녜레베 알메노 아베레 루밀타 디 파레 운 에자메 델리 에로리 파티 인 퀘스티 안니.",
+     "ko": "전략 산업의 한 축이 이 지경에 이르렀다면, 적어도 지난 세월의 잘못을 되짚어 볼 겸손은 있어야 합니다."
+    },
+    {
+     "no": 12,
+     "text": "E allora voglio dire da subito che il Partito Democratico si asterrà e lo farà esclusivamente per una scelta di responsabilità nei confronti dei lavoratori, lo farà proprio per rispettare quei lavoratori e quelle comunità dove gli stabilimenti dell'ex Ilva insistono.",
+     "pron": "에 알로라 볼리오 디레 다 수비토 케 일 파르티토 데모크라티코 시 아스테라 에 로 파라 에스클루시바멘테 페르 우나 셸타 디 레스폰사빌리타 네이 콘프론티 데이 라보라토리, 로 파라 프로프리오 페르 리스페타레 퀘이 라보라토리 에 퀠레 코무니타 도베 리 스타빌리멘티 델렉스 일바 인시스토노.",
+     "ko": "그래서 지금 분명히 말하겠습니다. 민주당은 기권합니다. 오직 노동자에 대한 책임의 선택으로 그렇게 합니다. ex-Ilva 공장이 자리한 그 노동자와 지역을 존중하기 위해서입니다."
     }
    ]
   }
