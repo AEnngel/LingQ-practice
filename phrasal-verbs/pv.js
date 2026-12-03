@@ -11,7 +11,7 @@ function itemOf(i) { return DATA.items.find(x => x.i === i); }
 function readHash() {
   const p = new URLSearchParams(location.hash.replace(/^#/, ''));
   if (p.get('p')) state.item = clampi(parseInt(p.get('p'), 10) || 1, 1, DATA.items.length);
-  if (p.get('view') === 'all') state.view = 'all';
+  state.view = p.get('view') === 'all' ? 'all' : 'one';
   const stored = parseInt(store.get('lang', 2), 10) || 2;
   state.lang = clampi(p.get('lang') ? parseInt(p.get('lang'), 10) : stored, 1, DATA.langs.length);
 }
@@ -158,4 +158,11 @@ function init() {
     $('#pcard').innerHTML = '<div class="empty">자료를 불러오지 못했어요. 새로 고쳐 주세요.</div>';
   });
 }
+addEventListener('hashchange', () => {
+  if (!DATA) return;
+  readHash();
+  $('#lang').value = String(state.lang);
+  renderList();
+  render();
+});
 init();

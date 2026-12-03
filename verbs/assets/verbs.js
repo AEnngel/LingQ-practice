@@ -16,7 +16,7 @@ function readHash() {
   const p = new URLSearchParams(h);
   if (p.get('v')) state.verb = clampi(parseInt(p.get('v'), 10) || 1, 1, META.verbs.length);
   if (p.get('lang')) state.lang = clampi(parseInt(p.get('lang'), 10) || 2, 1, META.langs.length);
-  if (p.get('view') === 'all') state.view = 'all';
+  state.view = p.get('view') === 'all' ? 'all' : 'one';
   state.lang = store.get('lang', state.lang);
   if (p.get('lang')) state.lang = clampi(parseInt(p.get('lang'), 10) || 2, 1, META.langs.length);
   if (p.get('p')) state.person = clampi(parseInt(p.get('p'), 10) || 0, 0, 6);
@@ -217,4 +217,11 @@ function init() {
     $('#vcard').innerHTML = '<div class="empty">자료를 불러오지 못했어요. 새로 고쳐 주세요.</div>';
   });
 }
+addEventListener('hashchange', () => {
+  if (!META) return;
+  readHash();
+  $('#lang').value = String(state.lang);
+  renderList();
+  selectVerb(state.verb, true);
+});
 init();
