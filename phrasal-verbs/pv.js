@@ -149,7 +149,10 @@ function init() {
     render();
     $('#plist').addEventListener('click', e => {
       const b = e.target.closest('[data-i]');
-      if (b) selectItem(parseInt(b.getAttribute('data-i'), 10));
+      if (!b) return;
+      selectItem(parseInt(b.getAttribute('data-i'), 10));
+      const c = $('#pcard');
+      if (c && c.getBoundingClientRect().top > innerHeight * 0.62) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     $('#q').addEventListener('input', e => { state.q = e.target.value; renderList(); });
     const rate = $('#rate');

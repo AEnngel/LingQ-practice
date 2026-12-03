@@ -74,7 +74,10 @@ function renderList() {
   ).join('');
   box.onclick = e => {
     const b = e.target.closest('[data-i]');
-    if (b) selectVerb(parseInt(b.getAttribute('data-i'), 10));
+    if (!b) return;
+    selectVerb(parseInt(b.getAttribute('data-i'), 10));
+    const c = $('#vcard');
+    if (c && c.getBoundingClientRect().top > innerHeight * 0.62) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 }
 
