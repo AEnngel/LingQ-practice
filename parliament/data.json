@@ -65,7 +65,7 @@
     },
     {
      "no": 6,
-     "text": "The Prime Minister has taken immediate action to help people now, removing VAT from household electricity bills and providing a new one hundred pound payment for up to twenty million households in England this winter.",
+     "text": "The Prime Minister has taken immediate action to help people now, removing VAT from household electricity bills and providing a new £100 payment for up to 20 million households in England this winter.",
      "pron": "더 프라임 미니스터 해즈 테이큰 이미디엇 액션 투 헬프 피플 나우, 리무빙 브이에이티 프롬 하우스홀드 일렉트리시티 빌즈 앤드 프로바이딩 어 뉴 원 헌드레드 파운드 페이먼트 포 업 투 트웬티 밀리언 하우스홀즈 인 잉글랜드 디스 윈터.",
      "ko": "총리는 지금 국민을 돕는 즉각 조치로 가계 전기요금의 부가세를 없애고, 이번 겨울 잉글랜드 2천만 가구까지 새로 100파운드를 지급합니다."
     },
@@ -128,7 +128,7 @@
    "session": "제119대 의회 · 2026년 12월 3일 본회의 (고별 연설)",
    "time": "오전 11시 2분(현지)",
    "president": "상원 의장석 (발언 중 ‘미스터 프레지던트’ 호칭)",
-   "topic": "코닌의 고별 연설 — ‘선거는 우리를, 통치는 우리를 위한다’",
+   "topic": "코닌의 고별 연설 — ‘선거는 나를, 통치는 우리를’",
    "topicOriginal": "Farewell Address to the Senate",
    "speaker": "존 코닌",
    "speakerOriginal": "John Cornyn",
@@ -208,7 +208,7 @@
     },
     {
      "no": 12,
-     "text": "I yearn for the return to the time when an eighty twenty win was still considered a win, and bipartisan is not a dirty word.",
+     "text": "I yearn for the return to the time when an 80/20 win was still considered a win, and bipartisan is not a dirty word.",
      "pron": "아이 언 포 더 리턴 투 더 타임 웬 언 에이티 트웬티 윈 워즈 스틸 컨시더드 어 윈, 앤드 바이파티즌 이즈 낫 어 더티 워드.",
      "ko": "8대 2의 승리도 승리로 여기고, 초당파라는 말이 욕이 아니던 시절로 돌아가기를 바랍니다."
     },
@@ -273,7 +273,7 @@
     },
     {
      "no": 4,
-     "text": "Just thirty six days ago, the Chancellor of the Exchequer stood up in the House of Commons to deliver a six hundred and fifty million pound real-terms cut to the Scottish Government's block grant funding.",
+     "text": "Just 36 days ago, the Chancellor of the Exchequer stood up in the House of Commons to deliver a £650 million real-terms cut to the Scottish Government's block grant funding.",
      "pron": "저스트 써티 식스 데이즈 어고, 더 챈슬러 어브 디 엑스체커 스터드 업 인 더 하우스 어브 커먼즈 투 딜리버 어 식스 헌드레드 앤드 피프티 밀리언 파운드 리얼텀즈 컷 투 더 스코티시 가번먼츠 블록 그랜트 펀딩.",
      "ko": "불과 36일 전, 영국 재무장관은 하원에서 스코틀랜드 정부의 재정 배정을 실질 기준 6억 5천만 파운드 깎겠다고 밝혔습니다."
     },
@@ -291,15 +291,15 @@
     },
     {
      "no": 7,
-     "text": "Today, I am proud to announce a fifteen per cent uplift to that fund, bringing it to a total of twenty six point five million pounds.",
-     "pron": "투데이, 아이 앰 프라우드 투 어나운스 어 피프틴 퍼센트 업리프트 투 댓 펀드, 브링잉 잇 투 어 토털 어브 트웬티 식스 포인트 파이브 밀리언 파운즈.",
-     "ko": "오늘 그 기금을 15퍼센트 늘려 모두 2,650만 파운드로 만들겠다고 발표합니다."
-    },
-    {
-     "no": 8,
      "text": "That violence is not inevitable; it is preventable and we are determined to see it eradicated.",
      "pron": "댓 바이얼런스 이즈 낫 이네비터블; 잇 이즈 프리벤터블 앤드 위 아 디터민드 투 시 잇 에러디케이티드.",
      "ko": "그 폭력은 피할 수 없는 것이 아닙니다. 막을 수 있는 것이며, 우리는 그것을 없애겠다고 결심했습니다."
+    },
+    {
+     "no": 8,
+     "text": "Today, I am proud to announce a 15 per cent uplift to that fund, bringing it to a total of £26.5 million.",
+     "pron": "투데이, 아이 앰 프라우드 투 어나운스 어 피프틴 퍼센트 업리프트 투 댓 펀드, 브링잉 잇 투 어 토털 어브 트웬티 식스 포인트 파이브 밀리언 파운즈.",
+     "ko": "오늘 그 기금을 15퍼센트 늘려 모두 2,650만 파운드로 만들겠다고 발표합니다."
     },
     {
      "no": 9,
@@ -309,7 +309,7 @@
     },
     {
      "no": 10,
-     "text": "Today, I can confirm that the budget will make that funding permanent, and it will allocate four million pounds to ensure that women are able to leave abusive relationships.",
+     "text": "Today, I can confirm that the budget will make that funding permanent, and it will allocate £4 million to ensure that women are able to leave abusive relationships.",
      "pron": "투데이, 아이 캔 컨펌 댓 더 버짓 윌 메이크 댓 펀딩 퍼머넌트, 앤드 잇 윌 앨러케이트 포 밀리언 파운즈 투 인슈어 댓 위민 아 에이블 투 리브 어뷰시브 릴레이션십즈.",
      "ko": "오늘 그 기금을 상설화하고, 여성이 폭력 관계를 떠날 수 있도록 400만 파운드를 배정한다고 확인합니다."
     },
@@ -386,19 +386,19 @@
     },
     {
      "no": 5,
-     "text": "Depuis deux mille dix huit, au moins cinq virgule cinq millions de personnes ont poussé la porte des Restos du cœur.",
+     "text": "Depuis 2018, au moins 5,5 millions de personnes ont poussé la porte des Restos du cœur.",
      "pron": "드퓌 드 밀 디즈위트, 오 맹 생크 비르귈 생크 밀리옹 드 페르손 옹 푸세 라 포르트 데 레스토 뒤 쾨르.",
      "ko": "2018년 이래 최소 550만 명이 ‘레스토 뒤 쾨르’(프랑스 무료급식 단체)의 문을 두드렸습니다."
     },
     {
      "no": 6,
-     "text": "Plus de sept millions de nos compatriotes déclarent manquer parfois ou souvent de nourriture.",
+     "text": "Plus de 7 millions de nos compatriotes déclarent manquer parfois ou souvent de nourriture.",
      "pron": "플뤼 드 셉 밀리옹 드 노 콩파트리오트 데클라르 망케 파르푀 우 수방 드 누리튀르.",
      "ko": "700만 명이 넘는 동포가 때때로, 혹은 자주 먹을 것이 부족하다고 말합니다."
     },
     {
      "no": 7,
-     "text": "En dix ans, le prix des légumes frais a augmenté de soixante deux pour cent, celui des fruits frais, de cinquante quatre pour cent.",
+     "text": "En dix ans, le prix des légumes frais a augmenté de 62 %, celui des fruits frais, de 54 %.",
      "pron": "앙 디 장, 르 프리 데 레귐 프레 아 오그망테 드 수아상트 되 퍼상, 셀뤼 데 프뤼 프레, 드 생캉트 카트르 퍼상.",
      "ko": "10년 동안 신선 채소 가격은 62퍼센트, 신선 과일은 54퍼센트 올랐습니다."
     },
@@ -505,7 +505,7 @@
     },
     {
      "no": 8,
-     "text": "Jennifer Kearney had sought one hundred and seventy two priority posts. She spoke up for patients, and what did she get? Threats and intimation from the Tánaiste's Minister.",
+     "text": "Jennifer Kearney had sought 172 priority posts. She spoke up for patients, and what did she get? Threats and intimation from the Tánaiste's Minister.",
      "pron": "제니퍼 컈니 해드 소트 원 헌드레드 앤드 세븐티 투 프라이오리티 포우츠. 시 스포크 업 포 페이션츠, 앤드 왓 디드 시 겟? 쓰렛츠 앤드 인티메이션 프롬 더 타니스테즈 미니스터.",
      "ko": "제니퍼 컈니는 172개의 우선 충원 자리를 요구했고, 환자를 위해 목소리를 냈습니다. 그 대가로 무엇을 얻었습니까? 타니스테의 장관에게서 온 협박과 압박이었습니다."
     },
@@ -576,7 +576,7 @@
     },
     {
      "no": 6,
-     "text": "Num país onde vinte por cento dos pensionistas estão em risco de pobreza, num país que do litoral ao interior os pensionistas sofrem para conseguir pagar medicamentos.",
+     "text": "Num país onde 20% dos pensionistas estão em risco de pobreza, num país que do litoral ao interior os pensionistas sofrem para conseguir pagar medicamentos.",
      "pron": "눙 파이스 온드 빙트 퍼센투 두스 펜시오니스타스 이스탕 엥 히스쿠 드 포브레자, 눙 파이스 케 두 리토랄 아우 인테리오르 우스 펜시오니스타스 소프렝 파라 콘세기르 파가르 메디카멘투스.",
      "ko": "연금생활자 20퍼센트가 빈곤 위험에 있는 나라, 해안에서 내륙까지 연금생활자가 약값을 대느라 고통스러운 나라에서 말입니다."
     },
