@@ -278,16 +278,18 @@
   /* ---------------- 언어별 번역 자료 (지연 로드 · 한 번만) ---------------- */
   const trCache=new Map();
   function trFor(){ return trCache.get(meta().n)||null; }
+  function enTr(){ return trCache.get(2)||null; }
+  /* 한국어(1)·영어(2) 보기에서도 영어 원문의 한국어 발음(l02)을 쓴다 */
   async function ensureTr(){
     const m=meta();
-    if(m.n<=2) return true;
-    if(trCache.has(m.n)) return true;
+    const need=(m.n<=2)?2:m.n;
+    if(trCache.has(need)) return true;
     try{
-      const r=await fetch("data/langs/l"+String(m.n).padStart(2,"0")+".json");
+      const r=await fetch("data/langs/l"+String(need).padStart(2,"0")+".json");
       if(!r.ok) throw new Error("HTTP "+r.status);
       const arr=await r.json();
       if(!Array.isArray(arr)) throw new Error("형식 오류");
-      trCache.set(m.n,arr);
+      trCache.set(need,arr);
       return true;
     }catch(err){
       toast(m.ko+" 자료를 불러오지 못했습니다 ("+err.message+")");
@@ -411,14 +413,14 @@
   }
   function subTitle(){
     const m=meta();
-    if(m.n===2) return "영어 원문 + 한국어 대역 · 박정현 낭독";
+    if(m.n===2) return "영어 원문 + 한국어 발음·대역 · 박정현 낭독";
     if(m.n===1) return "한국어 대역 + 영어 원문 · 박정현 낭독";
     return m.ko+" 원문 + 한국어 발음 · 박정현 낭독";
   }
   function tipText(){
     const m=meta();
-    if(m.n===2) return "원어민 낭독 음성";
-    if(m.n===1) return "한국어 음성 (ko-KR)";
+    if(m.n===2) return "원어민 낭독 음성 · 한국어 발음";
+    if(m.n===1) return "한국어 음성 (ko-KR) · 영어 원문 발음";
     return "한국어 발음 음역"+(m.n===25?" · 병음":(m.n===26?" · 월병(Jyutping)":""));
   }
 
@@ -474,7 +476,8 @@
   }
 
   function render(){
-    const m=meta(), tr=trFor(), off=epOff(data.no);
+    const m=meta(), off=epOff(data.no);
+    const tr=(m.n<=2)?enTr():trFor();
     $("epno").textContent=data.title;
     const mins=data.dur? Math.floor(data.dur/60)+":"+String(data.dur%60).padStart(2,"0") : null;
     $("epmeta").textContent=[data.books?("Books "+data.books):"", mins?("낭독 "+mins):""].filter(Boolean).join(" · ");
@@ -488,8 +491,8 @@
       const body=document.createElement("div");
       const main=document.createElement("div");
       let mainText, transText, transCls, row=null;
-      if(m.n===2){ main.className="en main"; mainText=s.en; transText=s.ko; transCls="trans ko"; }
-      else if(m.n===1){ main.className="ko-main main"; mainText=s.ko; transText=s.en; transCls="trans en2"; }
+      if(m.n===2){ main.className="en main"; mainText=s.en; transText=s.ko; transCls="trans ko"; row=tr?tr[off+i]:null; }
+      else if(m.n===1){ main.className="ko-main main"; mainText=s.ko; transText=s.en; transCls="trans en2"; row=tr?tr[off+i]:null; }
       else {
         row=tr?tr[off+i]:null;
         main.className="tr main"; mainText=row?row[0]:s.en;
@@ -504,6 +507,7 @@
       }
       const sub=document.createElement("div"); sub.className=transCls+(showKo?"":" hidden"); sub.textContent=transText;
       body.appendChild(sub);
+      if(m.n<=2&&row&&row[1]){ const pr=document.createElement("div"); if(m.n===1){ pr.className="pron trans-pron"+(showKo?"":" hidden"); } else { pr.className="pron"; } pr.textContent=row[1]; body.appendChild(pr); }
       const pb=document.createElement("button"); pb.className="play"; pb.textContent="🔊";
       pb.setAttribute("aria-label","듣기");
       pb.onclick=(ev)=>{ ev.stopPropagation(); queueOn=false; $("allbtn").textContent="전체 이어듣기"; playAt(i); };
@@ -547,6 +551,7 @@
   };
   $("kobtn").onclick=()=>{ showKo=!showKo; save();
     document.querySelectorAll("#sents .trans").forEach(el=>el.classList.toggle("hidden",!showKo));
+    if(meta().n===1) document.querySelectorAll("#sents .trans-pron").forEach(el=>el.classList.toggle("hidden",!showKo));
     toggleLabel();
   };
   $("rate").onchange=(e)=>{ rate=parseFloat(e.target.value)||1; save(); if(player) player.playbackRate=rate; };
