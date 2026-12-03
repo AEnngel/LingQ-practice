@@ -500,6 +500,7 @@
       }
       main.textContent=mainText;
       body.appendChild(main);
+      if(m.n===2&&row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.textContent=row[1]; body.appendChild(pr); }
       if(m.n>2){
         if(row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.textContent=row[1]; body.appendChild(pr); }
         if(row&&row[2]){ const ph=document.createElement("div"); ph.className="ph"; ph.textContent=row[2]; body.appendChild(ph); }
@@ -507,7 +508,7 @@
       }
       const sub=document.createElement("div"); sub.className=transCls+(showKo?"":" hidden"); sub.textContent=transText;
       body.appendChild(sub);
-      if(m.n<=2&&row&&row[1]){ const pr=document.createElement("div"); if(m.n===1){ pr.className="pron trans-pron"+(showKo?"":" hidden"); } else { pr.className="pron"; } pr.textContent=row[1]; body.appendChild(pr); }
+      if(m.n===1&&row&&row[1]){ const pr=document.createElement("div"); pr.className="pron trans-pron"+(showKo?"":" hidden"); pr.textContent=row[1]; body.appendChild(pr); }
       const pb=document.createElement("button"); pb.className="play"; pb.textContent="🔊";
       pb.setAttribute("aria-label","듣기");
       pb.onclick=(ev)=>{ ev.stopPropagation(); queueOn=false; $("allbtn").textContent="전체 이어듣기"; playAt(i); };
