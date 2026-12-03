@@ -1,0 +1,1160 @@
+{
+ "id": "beg-1-4",
+ "level_key": "beg",
+ "level": "초보자",
+ "level_en": "beginner",
+ "level_en_name": "Beginner",
+ "lesson": "1-4",
+ "title": "일기예보 듣기",
+ "title_en": "Listening to a Weather Forecast",
+ "pdf": "초보자-1-4-일기예보-듣기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "52번",
+   "dur": "1:26",
+   "url": "https://www.youtube.com/watch?v=Ril93abdoFk",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "일기예보를 들려 드리겠습니다. 어떤 내용입니까?",
+    "—",
+    "일기예보를 들려 드리겠습니다. 어떤 내용입니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "오늘 아침 내내 날씨가 맑겠습니다.",
+     "—",
+     "오늘 아침 내내 날씨가 맑겠습니다."
+    ],
+    [
+     "예보",
+     "하지만 오후에는 구름이 끼고, 밤에는 비가 내리겠습니다.",
+     "—",
+     "하지만 오후에는 구름이 끼고, 밤에는 비가 내리겠습니다."
+    ],
+    [
+     "예보",
+     "비는 오늘 밤부터 내일 아침 해가 뜰 때까지 계속되겠습니다.",
+     "—",
+     "비는 오늘 밤부터 내일 아침 해가 뜰 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침 내내 맑다가 오후에 흐려지고 밤에 비가 내려, 다음 날 아침 해가 뜰 때까지 이어집니다. 비가 그친 뒤에는 다시 맑아집니다.",
+   "tips": [
+    "‘내내’는 “처음부터 끝까지 줄곧”이라는 뜻입니다. “아침 내내”는 아침 동안 계속이라는 말입니다.",
+    "‘비가 내리다’는 ‘비가 오다’보다 문어적이고 방송체 느낌입니다. 뉴스·일기예보에서 자주 씁니다.",
+    "‘~까지’는 끝나는 시점을 말합니다. “해가 뜰 때까지”는 해가 뜨는 순간에 비가 그친다는 뜻입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어(영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "로마자",
+   "src": "58번",
+   "dur": "1:25",
+   "url": "https://www.youtube.com/watch?v=ABVG_9Yg4q8",
+   "badge": "자동 자막 확인",
+   "note": "영상은 미국식 영어로 녹음되었습니다. 원문은 미국식 그대로 두고, 발음 칸과 표현 메모는 영국식 RP 기준으로 적었습니다.",
+   "q": [
+    "You’re listening to the weather forecast. What’s the forecast?",
+    "유어 리스닝 투 더 웨더 포캐스트. 왓츠 더 포캐스트?",
+    "일기예보를 듣고 있습니다. 예보 내용은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "We’ll have sunny weather all through the morning.",
+     "윌 해브 서니 웨더 올 스루 더 모닝.",
+     "오전 내내 맑겠습니다."
+    ],
+    [
+     "예보",
+     "In the afternoon, though, it’s going to get cloudy, and we’ll have rain in the night.",
+     "인 디 애프터눈, 도우, 잇츠 고잉 투 겟 클라우디, 앤 윌 해브 레인 인 더 나이트.",
+     "그런데 오후에는 흐려지고, 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "The rain will continue through the night until early tomorrow morning, when the sun will start coming out again.",
+     "더 레인 윌 컨티뉴 스루 더 나이트 언틸 얼리 투모로우 모닝, 웬 더 선 윌 스타트 커밍 아웃 어게인.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나오기 시작할 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤에 비가 내려 다음 날 이른 아침 해가 다시 나올 때까지 이어집니다.",
+   "tips": [
+    "‘all through the morning’은 “오전 내내”. ‘all morning’보다 기간 전체가 강조됩니다.",
+    "원문의 ‘in the night’은 영국식으로는 ‘at night’가 더 자연스럽습니다(영상 댓글에서도 같은 지적이 있습니다).",
+    "‘get cloudy’는 “흐려지다”. 날씨가 변하는 과정은 get + 형용사로 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "64번",
+   "dur": "1:29",
+   "url": "https://www.youtube.com/watch?v=SA6DH8kQL0Q",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막 앞부분의 ‘SKS’는 오인식입니다. 나머지 대사는 독일어 자막 그대로입니다.",
+   "q": [
+    "Du hörst dir den Wetterbericht an. Wie ist die Wettervorhersage?",
+    "두 회르스트 디어 덴 베터베리히트 안. 비 이스트 디 베터포어헤어자게?",
+    "일기예보를 듣고 있습니다. 날씨 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Wir werden sonniges Wetter den ganzen Morgen lang haben.",
+     "비어 베어덴 존니게스 베터 덴 간첸 모르겐 랑 하벤.",
+     "오전 내내 맑은 날씨가 이어지겠습니다."
+    ],
+    [
+     "예보",
+     "Am Nachmittag jedoch wird es etwas bewölkter, und wir werden Regen in der Nacht haben.",
+     "암 나흐미타크 예도흐 비어트 에스 에트바스 베뵐크터, 운트 비어 베어덴 레겐 인 데어 나흐트 하벤.",
+     "그런데 오후에는 조금 더 흐려지고, 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Der Regen setzt sich über Nacht bis zum frühen Morgen fort, wenn die Sonne wieder aufgeht.",
+     "데어 레겐 제츠트 지히 위버 나흐트 비스 춤 프뤼엔 모르겐 포어트, 벤 디 존네 비더 아우프게트.",
+     "비는 밤새 이어져 내일 이른 아침 해가 다시 뜰 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤에 비가 내려 다음 날 이른 아침 해가 다시 뜰 때까지 이어집니다.",
+   "tips": [
+    "‘sich fortsetzen’은 “계속 이어지다”. 날씨나 행사가 길게 이어질 때 씁니다.",
+    "‘bewölkt’는 “구름 낀”, 비교급 ‘bewölkter’는 “더 흐려진”입니다.",
+    "‘den ganzen Morgen lang’처럼 기간을 강조할 때 lang을 덧붙입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어(멕시코)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자",
+   "src": "53번",
+   "dur": "1:21",
+   "url": "https://www.youtube.com/watch?v=HGwfJ2cOBuw",
+   "badge": "자동 자막 확인",
+   "note": "재생목록 영상이 멕시코판이라 ‘en la tarde(오후에)’ 같은 멕시코식 표현이 나옵니다. 유럽식으로는 ‘por la tarde’를 씁니다. 자동 자막 0:27 구간에서 빠진 ‘mañana’는 0:55 반복 구간에 있어 바로잡았습니다.",
+   "q": [
+    "¿Estás escuchando el informe del tiempo. ¿Cuál es el pronóstico?",
+    "에스타스 에스쿠찬도 엘 인포르메 델 티엠포. 쿠알 에스 엘 프로노스티코?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Va a estar soleado toda la mañana,",
+     "바 아 에스타르 솔레아도 토다 라 마냐나,",
+     "오전 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "pero en la tarde se va a nublar y va a llover desde la noche hasta la madrugada de mañana,",
+     "페로 엔 라 타르데 세 바 아 누블라르 이 바 아 요베르 데스데 라 노체 아스타 라 마드루가다 데 마냐나,",
+     "그런데 오후에는 흐려지고, 밤부터 내일 새벽까지 비가 오겠습니다,"
+    ],
+    [
+     "예보",
+     "cuando el sol debe salir nuevamente.",
+     "쿠안도 엘 솔 데베 살리르 누에바멘테.",
+     "그때 해가 다시 나올 것입니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤부터 내일 새벽까지 비가 내립니다. 비가 그치면 해가 다시 나옵니다.",
+   "tips": [
+    "‘va a + 동사원형’은 가까운 미래를 말하는 구어 표현입니다. ‘va a llover’ = 비가 오겠다.",
+    "‘nublarse’는 “흐려지다”. ‘la madrugada’는 자정부터 해뜨기 전까지의 새벽입니다.",
+    "멕시코에서는 ‘en la tarde/noche’, 스페인에서는 ‘por la tarde/noche’를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "59번",
+   "dur": "1:26",
+   "url": "https://www.youtube.com/watch?v=04hb8Eb6f2s",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 ‘soleggiato’를 ‘tempo su’로, ‘si annuvola’ 뒤의 ‘e piove’를 빠뜨려 흐름에 맞춰 바로잡았습니다.",
+   "q": [
+    "Stai ascoltando le previsioni del tempo. Quali sono le previsioni?",
+    "스타이 아스콜탄도 레 프레비시오니 델 템포. 콸리 소노 레 프레비시오니?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Soleggiato durante tutta la mattina.",
+     "솔레자토 두란테 투타 라 마티나.",
+     "오전 내내 맑겠습니다."
+    ],
+    [
+     "예보",
+     "Tuttavia nel pomeriggio si annuvola e piove durante la notte fino al primo mattino,",
+     "투타비아 넬 포메리조 시 안누볼라 에 피오베 두란테 라 노테 피노 알 프리모 마티노,",
+     "그런데 오후에는 흐려지고, 밤부터 이른 아침까지 비가 내리겠습니다,"
+    ],
+    [
+     "예보",
+     "quando tornerà di nuovo il sole.",
+     "콴도 토르네라 디 누오보 일 솔레.",
+     "그때 다시 해가 나오겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤부터 이른 아침까지 비가 내린 뒤 다시 맑아집니다.",
+   "tips": [
+    "‘previsioni del tempo’는 “일기예보”. 이탈리아어에서는 복수형으로 씁니다.",
+    "‘annuvolarsi’는 “흐려지다”. 재귀동사로 날씨 변화를 나타냅니다.",
+    "‘di nuovo’는 “다시”. ‘ancora’보다 “새로이 다시”의 느낌이 강합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어(브라질)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "62번",
+   "dur": "1:27",
+   "url": "https://www.youtube.com/watch?v=W3IQv9eBovY",
+   "badge": "자동 자막 확인",
+   "note": "재생목록에는 브라질판만 있습니다. 원문은 브라질 포르투갈어 그대로 두고, 유럽식 차이는 표현 메모에 적었습니다.",
+   "q": [
+    "Você está ouvindo a previsão do tempo. Qual é a previsão para os próximos dias?",
+    "보세 에스타 오빈두 아 프레비장 두 텡푸. 콸 에 아 프레비장 파라 우스 프로시무스 지아스?",
+    "일기예보를 듣고 있습니다. 앞으로 며칠 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "O dia começa ensolarado no período da manhã,",
+     "우 지아 코메사 엔솔라라두 누 페리오두 다 마냥,",
+     "아침 시간대에는 맑게 시작하겠습니다,"
+    ],
+    [
+     "예보",
+     "mas ficará nublado à tarde e com previsão de chuva à noite.",
+     "마스 피카라 누블라두 아 타르지 이 콩 프레비장 지 슈바 아 노이치.",
+     "그런데 오후에는 흐리고 밤에는 비가 예보되어 있습니다."
+    ],
+    [
+     "예보",
+     "Vai chover toda a noite até a madrugada de amanhã, quando o sol deve sair novamente.",
+     "바이 쇼베르 토다 아 노이치 아테 아 마드루가다 지 아마냥, 콴두 우 솔 데베 사이르 노바멘치.",
+     "비는 밤새 내려 내일 새벽, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침에는 맑고, 오후에 흐려지며, 밤에 비가 내려 내일 새벽까지 이어집니다. 비가 그치면 해가 다시 나옵니다.",
+   "tips": [
+    "브라질은 ‘estou ouvindo’(gerúndio), 유럽은 ‘estou a ouvir’(estar a + 동사원형)를 씁니다.",
+    "‘no período da manhã’는 브라질식. 유럽식으로는 ‘durante a manhã’가 자연스럽습니다.",
+    "‘chuva’는 “비”, ‘chover’는 “비가 오다”. ‘vai chover’ = 비가 오겠다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "54번",
+   "dur": "1:24",
+   "url": "https://www.youtube.com/watch?v=f4IleRV473I",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 프랑스어 음성을 영어 음가로 잘못 인식해 대사가 남지 않았습니다(0:28 ‘end foris’ 등). 확인된 다른 언어판과 같은 대화 흐름으로 프랑스어 대사를 복원했습니다.",
+   "q": [
+    "Vous écoutez le bulletin météo. Quel temps est annoncé ?",
+    "부 제쿠테 르 뷸탱 메테오. 켈 탕 에 타농세?",
+    "일기예보를 듣고 있습니다. 어떤 날씨가 예보되어 있습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Il va faire beau toute la matinée,",
+     "일 바 페르 보 투트 라 마티네,",
+     "오전 내내 날씨가 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "mais dans l’après-midi le ciel va se couvrir et il va pleuvoir dans la soirée.",
+     "메 당 레프레미디 르 시엘 바 스 쿠브리르 에 일 바 플뢰부아르 당 라 수아레.",
+     "그런데 오후에는 하늘이 흐려지고 저녁에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "La pluie va continuer toute la nuit jusqu’au petit matin, quand le soleil reviendra.",
+     "라 플뤼 바 콩티뉘에 투트 라 뉘 위스코 프티 마탱, 캉 르 솔레이 르르비앙드라.",
+     "비는 밤새 이어져 이른 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘il va faire beau’는 “날씨가 좋겠다”. 날씨에는 비인칭 주어 il을 씁니다.",
+    "‘le ciel se couvrir’는 “하늘이 흐려지다”, ‘pleuvoir’는 “비가 오다”.",
+    "‘le petit matin’은 “이른 아침(새벽녘)”입니다. ‘le matin’만 쓰면 그냥 아침입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "68번",
+   "dur": "1:25",
+   "url": "https://www.youtube.com/watch?v=V8OVWQdz2H8",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상에는 자막 트랙과 ‘스크립트 표시’ 패널이 없습니다(플레이어 ‘자막 사용 불가’). 같은 대화 흐름으로 네덜란드어 대사를 복원했습니다. 영상 음성은 ‘weersbericht’처럼 들리지만 표준 표기는 ‘weerbericht’입니다(댓글에서도 같은 지적이 있습니다).",
+   "q": [
+    "Je luistert naar het weerbericht. Wat is de weersverwachting?",
+    "여 뤼스테르트 나르 헛 베르베리흐트. 받 이스 더 베르스퍼르바흐팅?",
+    "일기예보를 듣고 있습니다. 날씨 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Het wordt de hele ochtend zonnig weer.",
+     "헛 워르트 더 헬레 오흐턴트 존니흐 베어.",
+     "오전 내내 맑겠습니다."
+    ],
+    [
+     "예보",
+     "In de middag raakt het echter bewolkt en ’s nachts krijgen we regen.",
+     "인 더 미다흐 라크트 헛 에흐터 버볼크트 엔 스 나흐츠 크레이헌 버 레이헌.",
+     "그런데 오후에는 흐려지고 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "De regen houdt aan tot vroeg in de ochtend van morgen, wanneer de zon weer tevoorschijn komt.",
+     "더 레이헌 하우트 안 토트 브루흐 인 더 오흐턴트 반 모르헌, 바네이르 더 존 베어 테포르스하인 콤트.",
+     "비는 내일 이른 아침, 해가 다시 나타날 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤에 비가 내려 다음 날 이른 아침 해가 다시 나올 때까지 이어집니다.",
+   "tips": [
+    "표준 표기는 ‘het weerbericht’입니다. ‘weersbericht’는 쓰지 않습니다.",
+    "‘bewolkt’는 “구름 낀”, ‘aanhouden’은 “계속되다”.",
+    "‘’s nachts’는 “밤에”. 옛 속격 ‘des nachts’가 줄어 s 앞에 아포스트로피를 붙입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "57번",
+   "dur": "1:25",
+   "url": "https://www.youtube.com/watch?v=D1bZB7RvxRc",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Du hører på værmeldingen. Hva er meldt?",
+    "뒤 회레르 포 베르멜딩엔. 바 에르 멜트?",
+    "일기예보를 듣고 있습니다. 무엇이 예보되어 있습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Vi skal ha solrikt vær hele morgenen,",
+     "비 스칼 하 솔릭트 베르 헬레 모르게넨,",
+     "오전 내내 맑은 날씨가 되겠습니다,"
+    ],
+    [
+     "예보",
+     "men om ettermiddagen skal det bli overskyet, og vi får regn om kvelden.",
+     "멘 옴 에테르미다겐 스칼 데 블리 오베르쉬에트, 오 비 포르 레인 옴 크벨덴.",
+     "그런데 오후에는 흐려지고, 저녁에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Regnet fortsetter gjennom natta til tidlig om morgenen i morgen, da sola begynner å komme ut igjen.",
+     "레그네 포르체테르 겐놈 나타 틸 티들리 옴 모르게넨 이 모르겐, 다 솔라 베귄네르 오 콤메 우트 이게엔.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나오기 시작할 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘værmelding’은 “일기예보”. ‘varsel’도 예보를 뜻합니다.",
+    "‘overskyet’은 “흐린(구름이 하늘을 덮은)”.",
+    "‘gjennom natta’는 “밤새”. 정관사가 붙은 ‘natta’ 형태를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "60번",
+   "dur": "1:27",
+   "url": "https://www.youtube.com/watch?v=9NOlczSBgdc",
+   "badge": "자동 자막 확인",
+   "note": "영상 설명의 장(chapter) 제목이 덴마크어와 영어로 함께 붙어 있어, 대사 확인에 도움이 되었습니다.",
+   "q": [
+    "Du lytter til vejrudsigten. Hvad er prognosen?",
+    "두 뤼테르 틸 바이루트식텐. 바 에르 프로노센?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Vi har solskinsvejr hele morgenen igennem,",
+     "비 하 솔스킨스바이어 헬레 모르게넨 이게넴,",
+     "오전 내내 맑은 날씨가 이어지겠습니다,"
+    ],
+    [
+     "예보",
+     "og eftermiddagen vil det dog blive overskyet, og det vil regne hen på aftenen.",
+     "오 에프테르미다겐 빌 데 도 블리베 오베르스퀴에트, 오 데 빌 라이네 헨 포 아프테넨.",
+     "그런데 오후에는 흐려지고 저녁 무렵 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Regnen vil fortsætte igennem natten til hen på de tidlige morgentimer, hvor solen endnu engang vil komme frem.",
+     "라이나 빌 포르체테 이게넴 나타 틸 헨 포 데 티들리에 모르겐티머, 보르 솔렌 엔누 앵강 빌 콤메 프렘.",
+     "비는 밤새 이어져 이른 아침 무렵, 해가 다시 나타날 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘vejrudsigt’는 “일기예보”. ‘prognose’도 같은 뜻으로 씁니다.",
+    "‘regne’는 “비가 오다”, 명사는 ‘regn’. ‘det regner’ = 비가 온다.",
+    "‘endnu engang’은 “한 번 더, 다시”입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "61번",
+   "dur": "1:27",
+   "url": "https://www.youtube.com/watch?v=R43KhI8Nf3w",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 스웨덴어 음성을 프랑스어로 잘못 인식해 스웨덴어 단어가 하나도 남지 않았습니다(0:18 ‘delitte chenal pauvre…’ 등). 확인된 이웃 언어판(덴마크어·노르웨이어)과 같은 흐름으로 스웨덴어 대사를 복원했습니다.",
+   "q": [
+    "Du lyssnar på väderprognosen. Hur lyder prognosen?",
+    "뒤 뤼스나르 포 베데르프로그노센. 휘르 뤼데르 프로그노센?",
+    "일기예보를 듣고 있습니다. 예보가 어떻게 나옵니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Det blir soligt hela morgonen,",
+     "데 블리르 솔리트 헬라 모르고넨,",
+     "오전 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "men på eftermiddagen blir det molnigt och på kvällen kommer det regn.",
+     "멘 포 에프테르미다겐 블리르 데 몰니트 오 포 크벨렌 콤메르 데 레인.",
+     "그런데 오후에는 흐려지고 저녁에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Regnet håller i sig hela natten fram till tidig morgon i morgon, då solen kommer fram igen.",
+     "레그네 홀레르 이 세이 헬라 나타 프람 틸 티그 모르곤 이 모르곤, 도 솔렌 콤메르 프람 이겐.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘väderprognos’는 “일기예보”, ‘väder’는 “날씨”입니다.",
+    "‘molnigt’는 “흐린”, ‘soligt’는 “맑은”.",
+    "‘hålla i sig’는 “계속 이어지다”. 직역하면 “자기 자신을 붙들다”입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자 (þ, ð)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Þú ert að hlusta á veðuspána. Hvers konar veður er spáð?",
+    "두 에르트 아 들뤼스타 아 베뒤스파우나. 베르스 코나르 베뒤르 에르 스파우드?",
+    "일기예보를 듣고 있습니다. 어떤 날씨가 예보되어 있습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Það verður sólríkt allan morguninn,",
+     "다 베르뒤르 솔리크트 아틀란 모르귄인,",
+     "오전 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "en síðdegis verður skýjað og á kvöldin fer að rigna.",
+     "엔 시드데이스 베르뒤르 스키야드 오 아 크뵐딘 페르 아 리그나.",
+     "그런데 오후에는 흐려지고 저녁에는 비가 오기 시작하겠습니다."
+    ],
+    [
+     "예보",
+     "Rigningin heldur áfram alla nóttina fram á snemma morguns í fyrramálið, þegar sólin kemur aftur fram.",
+     "리그닝인 헬뒤르 아프람 아들라 노틴아 프람 아 스넴마 모르귄스 이 피르라마울리드, 다가르 솔린 케뮈르 아프튀르 프람.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘veður’는 “날씨”, ‘veðuspá’는 “일기예보”. ð는 영어 this의 th 소리입니다.",
+    "‘skýjað’는 “흐린”. sk 앞의 s는 발음하지 않습니다.",
+    "‘í fyrramálið’는 “내일 아침”. 오늘 아침은 ‘í morgun’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자 (ą, ę, ł, ś, ź, ż)",
+   "src": "56번",
+   "dur": "1:31",
+   "url": "https://www.youtube.com/watch?v=xYsJn1VWEh8",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Słuchasz prognozy pogody. Jaka jest prognoza?",
+    "스우하슈 프로그노지 포고디. 야카 예스트 프로그노자?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Będzie słonecznie cały ranek,",
+     "벵지에 스워네치니 차위 라네크,",
+     "오전 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "po południu jednak zrobi się pochmurno i wieczorem będzie padać.",
+     "포 포우드니우 예드나크 즈로비 시엥 포훔르노 이 비에초렘 벵지에 파다치.",
+     "그런데 오후에는 흐려지고 저녁에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Deszcz będzie padał przez całą noc, aż do jutrzejszego ranka, kiedy to znów zrobi się słonecznie.",
+     "데슈치 벵지에 파다우 프제스 차워 노츠, 아시 도 유트셰이셰고 라네카, 키에디 토 즈누프 즈로비 시엥 스워네치니.",
+     "비는 밤새 내려 내일 아침, 다시 맑아질 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 아침 다시 맑아집니다.",
+   "tips": [
+    "‘padać’는 “(비·눈이) 오다”. ‘Deszcz pada’ = 비가 온다.",
+    "‘pochmurno’는 “흐리게”, ‘słonecznie’는 “맑게”. ą·ę는 코로 발음하는 비모음입니다.",
+    "‘aż do’는 “~까지(계속)”. 시간의 끝을 강조합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자",
+   "src": "63번",
+   "dur": "1:51",
+   "url": "https://www.youtube.com/watch?v=WAqZwhj0gi4",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 핀란드어 음성을 영어 음가로 잘못 인식해 단어가 남지 않았습니다(0:18 ‘Kunta let sad tiara…’ 등). 확인된 다른 언어판과 같은 흐름으로 핀란드어 대사를 복원했습니다.",
+   "q": [
+    "Kuuntelet säätiedotuksen. Millainen sää on luvassa?",
+    "쿠운텔레트 새티에도투크센. 밀라이넨 새 온 루바사?",
+    "일기예보를 듣고 있습니다. 어떤 날씨가 예상됩니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Aamu on aurinkoinen,",
+     "아무 온 아우린코이넨,",
+     "아침은 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "mutta iltapäivällä tulee pilvistä ja illalla alkaa sataa.",
+     "무타 일타패이벨래 투레 필비스태 야 일랄라 알카 사타.",
+     "그런데 오후에는 흐려지고 저녁에 비가 오기 시작하겠습니다."
+    ],
+    [
+     "예보",
+     "Sade jatkuu läpi yön huomisaamuun asti, jolloin aurinko tulee taas esiin.",
+     "사데 얏쿠우래피 윈 후오미사무운 아스티, 욜로인 아우린코 투레 타스 에신.",
+     "비는 밤새 이어져 내일 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침은 맑고, 오후에 흐려지며, 저녁부터 밤새 비가 내려 다음 날 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘säätiedotus’는 “일기예보”, ‘sää’는 “날씨”.",
+    "‘sataa’는 “비·눈이 오다”. 주어 없이 쓰는 비인칭 동사입니다.",
+    "‘asti’는 “~까지(계속)”. ‘saakka’와 함께 시간의 끝을 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자 (fada á, é, í, ó, ú)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Tá tú ag éisteacht leis an réamhaisnéis aimsire. Cén aimsir atá i ndán?",
+    "타 투 에그 에슈타흐트 레쉬 안 레이브헤슈네이슈 아임시레. 켄 아임시르 아타 이 난?",
+    "일기예보를 듣고 있습니다. 어떤 날씨가 예정되어 있습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Beidh sé grianmhar ar maidin,",
+     "베이 세 그리언바르 에르 마진,",
+     "아침에는 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "ach tráthnóna éireoidh sé scamallach agus beidh báisteach ann istoíche.",
+     "아흐 트라노나 에이로이 세 스카말라흐 아구스 베이 바슈타흐 안 이슈티헤.",
+     "그런데 오후에는 흐려지고 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Leanfaidh an bháisteach ar feadh na hoíche go dtí maidin amárach, nuair a thiocfaidh an ghrian amach arís.",
+     "란히 안 바슈타흐 에르 파 나 히헤 고 디 마진 아마라흐, 누어르 아 히크히 안 그리언 아마흐 아리쉬.",
+     "비는 밤새 이어져 내일 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침에는 맑고, 오후에 흐려지며, 밤새 비가 내려 다음 날 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘réamhaisnéis aimsire’는 “일기예보”. 아일랜드어는 동사가 문장 맨 앞에 오는 VSO 어순입니다.",
+    "‘beidh’는 “~일 것이다”. ‘tá’의 미래형입니다.",
+    "fada(á é í ó ú)는 모음을 길게 끕니다. ‘maidin’(아침)과 ‘amárach’(내일)를 구별해 익히세요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "고전 라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자 (장모음 ā, ē, ī, ō, ū)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다. 표기는 고전식 발음(c=[k], v=[w])과 장모음 부호를 따랐습니다.",
+   "q": [
+    "Caelī praedictiōnem audīs. Quālis erit tempestās?",
+    "카엘리 프라이딕티오넴 아우디스. 콸리스 에리트 템페스타스?",
+    "하늘의 예보를 듣고 있습니다. 날씨가 어떻겠습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Māne tōtō serēnum erit,",
+     "마네 토토 세레눔 에리트,",
+     "아침 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "sed post merīdiem nūbilum fiet et noctū pluet.",
+     "세드 포스트 메리디엠 누빌룸 피에트 에트 녹투 플루에트.",
+     "그런데 오후에는 흐려지고 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Imber tōtam noctem ūsque ad lūcem crāstinam permanēbit, cum sōl iterum oriētur.",
+     "임베르 토탐 녹템 우스쿠에 아드 루켐 크라스티남 페르마네비트, 쿰 솔 이테룸 오리에투르.",
+     "비는 밤새 이어져 내일 새벽, 해가 다시 뜰 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침에는 맑고, 오후에 흐려지며, 밤새 비가 내려 다음 날 새벽 해가 다시 뜰 때까지 이어집니다.",
+   "tips": [
+    "장모음 ā ē ī ō ū는 두 박자로 길게 발음합니다(serēnum의 ē 등). c는 항상 [k], v는 [w]로 읽습니다.",
+    "‘pluet’는 “비가 오겠다”. 비인칭 동사 pluere의 미래형입니다.",
+    "‘cum’ + 직설법은 “~할 때”. 여기서는 해가 다시 뜰 때를 가리킵니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Jy luister na die weervoorspelling. Wat is die voorspelling?",
+    "유 뤼스터르 나 디 베어포어스펠링. 받 이스 디 포어스펠링?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Dit sal die hele oggend sonskynweer wees,",
+     "딧 살 디 헬레 오헌트 손스케인베어 베이스,",
+     "오전 내내 맑은 날씨가 되겠습니다,"
+    ],
+    [
+     "예보",
+     "maar in die middag word dit bewolk en in die nag kry ons reën.",
+     "마르 인 디 미다흐 보르트 딧 버볼크 엔 인 디 나흐 크라이 온스 레엔.",
+     "그런데 오후에는 흐려지고 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Die reën hou aan deur die nag tot vroeg moreoggend, wanneer die son weer begin uitkom.",
+     "디 레엔 하우 안 데이르 디 나흐 토트 프로흐 모레오헌트, 바네이르 디 손 베어 버힌 에이트콤.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나오기 시작할 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘weervoorspelling’은 “일기예보”, ‘weer’는 “날씨”.",
+    "‘bewolk’는 “흐린”, ‘sonskynweer’는 “맑은 날씨”.",
+    "‘deur die nag’는 “밤새”, ‘moreoggend’는 “내일 아침”입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文 (普通话)",
+   "script": "간체 + 병음·성조",
+   "src": "65번",
+   "dur": "1:28",
+   "url": "https://www.youtube.com/watch?v=u5E__NaY7XU",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 보통화 음성을 영어 음가로 잘못 인식해 한자가 남지 않았습니다(0:13 ‘new John 13 TNT bar TNT’ 등). 확인된 다른 언어판과 같은 흐름으로 대사를 복원했습니다.",
+   "q": [
+    "你在听天气预报。天气预报怎么说？",
+    "Nǐ zài tīng tiānqì yùbào. Tiānqì yùbào zěnme shuō?",
+    "일기예보를 듣고 있습니다. 예보가 어떻게 말하고 있습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "今天上午大部分时间都是晴天，",
+     "Jīntiān shàngwǔ dà bùfèn shíjiān dōu shì qíngtiān,",
+     "오늘 오전 대부분 시간은 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "但是下午会转阴，夜里会开始下雨。",
+     "Dànshì xiàwǔ huì zhuǎn yīn, yèlǐ huì kāishǐ xià yǔ.",
+     "그런데 오후에는 흐려지고, 밤에는 비가 오기 시작하겠습니다."
+    ],
+    [
+     "예보",
+     "这场雨会一直下到明天清晨，然后天气会转晴。",
+     "Zhè chǎng yǔ huì yīzhí xià dào míngtiān qīngchén, ránhòu tiānqì huì zhuǎn qíng.",
+     "이 비는 내일 새벽까지 계속 내린 뒤 날씨가 맑아지겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤부터 비가 내려 다음 날 새벽까지 이어집니다. 비가 그친 뒤 날씨가 맑아집니다.",
+   "tips": [
+    "성조: 晴 qíng(2성) “맑다”, 阴 yīn(1성) “흐리다”, 雨 yǔ(3성) “비”입니다.",
+    "‘转’ zhuǎn(3성)은 “바뀌다”. 转阴은 흐려지다, 转晴은 맑아지다입니다.",
+    "‘一直’ yīzhí는 “줄곧”. 시간이 끊기지 않고 이어짐을 강조합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話",
+   "script": "홍콩 번체 + 월병(jyutping) 6성",
+   "src": "67번",
+   "dur": "1:13",
+   "url": "https://www.youtube.com/watch?v=mHLI3enh73M",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 광둥어 음성을 영어로만 받아 적어 광둥어 대사 구간이 비어 있습니다(0:20~0:55). 확인된 다른 언어판과 같은 흐름으로 대사를 복원했습니다.",
+   "q": [
+    "你喺聽天氣報告。天氣報告講咩？",
+    "nei5 hai2 teng1 tin1 hei3 bou3 gou3. tin1 hei3 bou3 gou3 gong2 me1?",
+    "일기예보를 듣고 있습니다. 예보가 뭐라고 합니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "今日上晝大部分時間都好天，",
+     "gam1 jat6 soeng6 zau3 daai6 bou6 fan6 si4 gaan3 dou1 hou2 tin1,",
+     "오늘 오전 대부분 시간은 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "但係下晝會多雲，夜晚就會落雨。",
+     "daan6 hai6 haa6 zau3 wui5 do1 wan4, je6 maan5 zau6 wui5 lok6 jyu5.",
+     "그런데 오후에는 흐려지고, 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "場雨會落到聽朝早，跟住天氣會轉晴，出返太陽。",
+     "coeng4 jyu5 wui5 lok6 dou3 ting1 ziu1 zou2, gan1 zyu6 tin1 hei3 wui5 zyun3 cing4, ceot1 faan1 taai3 joeng4.",
+     "비는 내일 아침까지 내린 뒤 날씨가 개어 해가 다시 나오겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤부터 비가 내려 다음 날 아침까지 이어집니다. 그 뒤 날씨가 개어 해가 다시 나옵니다.",
+   "tips": [
+    "월병(jyutping)의 숫자는 성조입니다. 1·2·3성은 높은 계열, 4·5·6성은 낮은 계열로 소리가 내려갑니다.",
+    "‘落雨’ lok6 jyu5는 “비가 오다”. 보통화의 下雨에 해당합니다.",
+    "‘上晝’ soeng6 zau3은 오전, ‘下晝’ haa6 zau3은 오후, ‘聽朝早’ ting1 ziu1 zou2는 “내일 아침”입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Ye’re listenin tae the wather forecast. Whit’s the forecast?",
+    "이어 리스닌 테 더 와더 포캐스트. 휫스 더 포캐스트?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "We’ll hae sunny wather aw through the morn,",
+     "윌 헤 서니 와더 어 스루 더 모른,",
+     "오전 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "but in the efternuin it’ll get cloody an we’ll hae rain in the nicht.",
+     "벗 인 디 에프터눈 잇을 겟 클루디 언 윌 헤 레인 인 더 니히트.",
+     "그런데 오후에는 흐려지고 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "The rain’ll keep gaun aw nicht till early the morn’s mornin, whan the sun comes oot again.",
+     "더 레인을 킵 간 어 니히트 틸 얼리 더 모른스 모르닌, 휜 더 선 콤스 우트 어게인.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "스코츠의 기본 대응: aw = all, whit = what, tae = to, hae = have, gaun = going, oot = out.",
+    "‘the morn’s mornin’은 “내일 아침”이라는 스코틀랜드식 표현입니다.",
+    "‘nicht’는 “밤”(night). 독일어 Nacht, 네덜란드어 nacht와 같은 어원입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney English",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름을 런던 코크니 말투와 운율 속어로 새로 작성했습니다.",
+   "q": [
+    "You ’avin’ a butcher’s at the weather forecast, then? Wot’s it sayin’?",
+    "유 애빈 어 부처스 앳 더 웨버 포캐스트, 덴? 웃스 잇 세인?",
+    "날씨 예보 한번 들여다보는 거야? 뭐라고 하던?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "It’s gonna be lovely — sunny all the mornin’.",
+     "잇츠 거너 비 러블리 — 서니 올 더 모닝.",
+     "좋겠어요 — 오전 내내 맑습니다."
+    ],
+    [
+     "예보",
+     "But come the arvo it’ll turn a bit murky, an’ we’re in for rain ternight.",
+     "벗 컴 더 아보 잇을 턴 어 빗 머키, 언 위어 인 포 레인 터나이트.",
+     "그런데 오후에는 좀 흐려지고, 오늘 밤엔 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "It’ll keep comin’ dahn all night till early termorrer, when the old sun pops out again.",
+     "잇을 킵 커민 다운 올 나이트 틸 얼리 터모러, 웬 디 올드 선 팝스 아웃 어게인.",
+     "비는 밤새 내려 내일 이른 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "‘butcher’s (hook)’ = look. 코크니 운율 속어의 대표 예로, “한번 보다”를 butcher’s라고 합니다.",
+    "‘comin’ dahn’은 coming down, 곧 “비가 쏟아지다”. ‘it’s chucking it down’도 같은 뜻입니다.",
+    "‘arvo’는 afternoon, ‘ternight’는 tonight의 런던 방언형입니다. h 소리를 떨어뜨리는 것이 코크니의 특징입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "55번",
+   "dur": "1:21",
+   "url": "https://www.youtube.com/watch?v=rGJHO5Qni2s",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Вы слушаете прогноз погоды. Какой прогноз?",
+    "비 슬루샤예테 프로그노스 포고디. 카코이 프로그노스?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Утром нас ожидает солнечная погода.",
+     "우트롬 나스 오지다예트 솔네치나야 포고다.",
+     "아침에는 맑은 날씨가 우리를 맞이하겠습니다."
+    ],
+    [
+     "예보",
+     "Однако в обед будет облачно, а ночью пойдёт дождь.",
+     "오드나코 브 아베트 부데트 오블라치노, 아 노치유 포이됴트 도시치.",
+     "그런데 낮에는 흐리고 밤에는 비가 내리겠습니다."
+    ],
+    [
+     "예보",
+     "Дождь будет продолжаться всю ночь до следующего утра, до восхода солнца.",
+     "도시치 부데트 프로돌자차 시아 프슈 노치 도 슬레두유셰고 우트라, 도 보스호다 솔른차.",
+     "비는 밤새 이어져 다음 날 아침 해가 뜰 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침에는 맑고, 낮에 흐려지며, 밤에 비가 내려 다음 날 아침 해가 뜰 때까지 이어집니다.",
+   "tips": [
+    "‘прогноз погоды’는 “일기예보”. ‘погода’(날씨)가 생격 ‘погоды’로 바뀝니다.",
+    "‘облачно’는 “흐리다”, ‘дождь’는 “비”. дождь는 [도시치]처럼 발음합니다.",
+    "‘до восхода солнца’는 “해가 뜨기까지”. ‘восход’는 해돋이입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자 (і, ї, є, ґ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Ти слухаєш прогноз погоди. Який прогноз?",
+    "티 슬루하예시 프로그노즈 포호디. 야키이 프로그노즈?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Уранці нас чекає сонячна погода.",
+     "우란치 나스 체카예 손야치나 포호다.",
+     "아침에는 맑은 날씨가 우리를 기다립니다."
+    ],
+    [
+     "예보",
+     "Однак опівдні буде хмарно, а вночі піде дощ.",
+     "오드나크 오피우드니 부데 흐마르노, 아 브노치 피데 도슈치.",
+     "그런데 정오에는 흐리고 밤에는 비가 내리겠습니다."
+    ],
+    [
+     "예보",
+     "Дощ триватиме всю ніч до наступного ранку, до сходу сонця.",
+     "도슈치 트리바티메 프슈 니치 도 나스투프노호 란쿠, 도 스호두 손차.",
+     "비는 밤새 이어져 다음 날 아침 해가 뜰 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "아침에는 맑고, 정오에 흐려지며, 밤에 비가 내려 다음 날 아침 해가 뜰 때까지 이어집니다.",
+   "tips": [
+    "і는 [이], ї는 [이]에 y 소리가 더해진 소리, є는 [예], ґ는 [그]로 읽습니다. 러시아어와 달리 ы·ъ·э를 쓰지 않습니다.",
+    "‘дощ’는 “비”. 러시아어 дождь와 같은 뜻이지만 발음이 다릅니다.",
+    "‘схід сонця’는 “해돋이”. 러시아어 восход에 해당합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자 (악센트 ά, έ, ή, ί, ό, ύ, ώ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 같은 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Ακούς το δελτίο καιρού. Ποια είναι η πρόγνωση;",
+    "아쿠스 토 델티오 케루. 피아 이네 이 프로그노시?",
+    "일기예보를 듣고 있습니다. 예보가 어떻습니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "Θα έχει ηλιοφάνεια όλο το πρωί,",
+     "타 에히 일리오파니아 올로 토 프로이,",
+     "오전 내내 맑겠습니다,"
+    ],
+    [
+     "예보",
+     "αλλά το απόγευμα θα συννεφιάσει και τη νύχτα θα βρέξει.",
+     "알라 토 아포게브마 타 시네프야시 케 티 니흐타 타 브렉시.",
+     "그런데 오후에는 흐려지고 밤에는 비가 오겠습니다."
+    ],
+    [
+     "예보",
+     "Η βροχή θα συνεχιστεί όλη τη νύχτα μέχρι νωρίς αύριο το πρωί, όταν ο ήλιος θα ξαναβγεί.",
+     "이 브로히 타 시네히스티 올리 티 니흐타 메흐리 노리스 아브리오 토 프로이, 오탄 오 일리오스 타 크사나브기.",
+     "비는 밤새 이어져 내일 이른 아침, 해가 다시 나올 때까지 계속되겠습니다."
+    ]
+   ],
+   "ans": "오전에는 맑고, 오후에 흐려지며, 밤새 비가 내려 다음 날 이른 아침 해가 다시 나옵니다.",
+   "tips": [
+    "악센트(ά έ ή ί ό ύ ώ)는 강세 위치를 나타냅니다. βρέξει의 έ에 강세가 있습니다.",
+    "‘ηλιοφάνεια’는 “햇살(맑은 날씨)”, ‘βροχή’는 “비”입니다.",
+    "‘θα’ + 동사는 미래를 만듭니다. θα βρέξει = 비가 오겠다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "66번",
+   "dur": "1:39",
+   "url": "https://www.youtube.com/watch?v=5SNrXa_wGZw",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 0:28에서 ‘今日は午前中は’를 ‘か日は中は’로 받아 적어 바로잡았습니다. 고저 악센트는 아래 표의 도쿄 표준어 기준입니다.",
+   "q": [
+    "天気予報を聞いています。どんな天気予報ですか。",
+    "텐키요호-오 키이테 이마스. 돈나 텐키요호- 데스카.",
+    "일기예보를 듣고 있습니다. 어떤 일기예보입니까?"
+   ],
+   "lines": [
+    [
+     "예보",
+     "今日は午前中は大体晴れますが、",
+     "쿄-와 고젠추-와 다이타이 하레마스가,",
+     "오늘은 오전 중에는 대체로 맑겠습니다만,"
+    ],
+    [
+     "예보",
+     "午後には雲が多くなるでしょう。そして夜には雨が降り出すでしょう。",
+     "고고니와 쿠모가 오오쿠 나루 데쇼-. 소시테 요루니와 아메가 후리다스 데쇼-.",
+     "오후에는 구름이 많아지겠습니다. 그리고 밤에는 비가 내리기 시작하겠습니다."
+    ],
+    [
+     "예보",
+     "この雨は明日の早朝まで残りますが、天気はだんだん良くなり晴れてくるでしょう。",
+     "코노 아메와 아스노 소-초-마데 노코리마스가, 텐키와 단단 요쿠 나리 하레테 쿠루 데쇼-.",
+     "이 비는 내일 이른 아침까지 남겠지만, 날씨는 점점 좋아져 맑아지겠습니다."
+    ]
+   ],
+   "ans": "오전 중에는 대체로 맑고, 오후에 구름이 많아지며, 밤에 비가 내려 다음 날 이른 아침까지 이어집니다. 이후 점점 맑아집니다.",
+   "tips": [
+    "‘降り出す’는 “내리기 시작하다”. 出す를 붙여 동작의 시작을 나타냅니다.",
+    "‘晴れてくる’의 来る는 “점점 ~되어 오다”라는 변화의 방향을 나타냅니다(영상 댓글에서도 이 점을 묻고 있습니다).",
+    "일기예보에서는 ‘でしょう’로 단정을 부드럽게 만듭니다."
+   ],
+   "pitch": [
+    "天気予報",
+    "L H H H H H",
+    "午前中",
+    "H L L L L",
+    "早朝",
+    "L H H H H",
+    "雨",
+    "L H",
+    "雲",
+    "H L",
+    "晴れる",
+    "L H L",
+    "明日",
+    "H L",
+    "夜",
+    "H L",
+    "받아쓰기 · Dictation",
+    "영상을 듣고 예보의 세 문장을 순서대로 적어 보세요. 답은 위 ‘원문’ 칸에서 확인할 수 있습니다.",
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ]
+}

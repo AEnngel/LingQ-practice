@@ -1,0 +1,1759 @@
+{
+ "id": "beg-1-5",
+ "level_key": "beg",
+ "level": "초보자",
+ "level_en": "beginner",
+ "level_en_name": "Beginner",
+ "lesson": "1-5",
+ "title": "새 디자인 논의하기",
+ "title_en": "Discussing a New Design",
+ "pdf": "초보자-1-5-새-디자인-논의하기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "69번",
+   "dur": "2:36",
+   "url": "https://www.youtube.com/watch?v=GKFpih0G-nA",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "남자와 여자가 회사의 명함 디자인에 대해서 이야기하고 있습니다. 어떤 디자인으로 결정하였습니까?",
+    "—",
+    "남자와 여자가 회사의 명함 디자인에 대해서 이야기하고 있습니다. 어떤 디자인으로 결정하였습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "회사 명함을 위한 새로운 디자인 안을 받았습니다. 어떤 게 가장 좋을까요? 한번 볼까요?",
+     "—",
+     "회사 명함 새 디자인 시안이 나왔어요. 어느 게 제일 좋아 보이세요? 한번 볼까요?"
+    ],
+    [
+     "여자",
+     "저는 회사 이름이 큰 게 좋다고 생각해요.",
+     "—",
+     "저는 회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "그럼 이 둘 중에 하나겠네요.",
+     "—",
+     "그럼 이 둘 중에 하나겠네요."
+    ],
+    [
+     "여자",
+     "맞아요. 이 두 디자인은 회사 이름이 크게 상단에 적혀 있어서 좋아요. 이 디자인은 사진을 넣을 수 있는 공간이 있네요. 어떻게 생각하세요?",
+     "—",
+     "맞아요. 이 두 디자인은 회사 이름이 크게 맨 위에 적혀 있어서 좋아요. 이 디자인은 사진을 넣을 수 있는 자리가 있네요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "흠, 그게 사진 때문에 글자가 너무 작게 되는 것 같아요.",
+     "—",
+     "흠, 그러면 사진 때문에 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "맞아요. 사진이랑 같이 있으면 글자를 읽기 조금 힘들 것 같아요.",
+     "—",
+     "맞아요. 사진이랑 같이 있으면 글자가 조금 읽기 어려울 것 같아요."
+    ],
+    [
+     "남자",
+     "자, 그럼 그 옆에 있는 다른 안으로 결정하죠.",
+     "—",
+     "좋아요, 그럼 그 옆에 있는 다른 안으로 하죠."
+    ]
+   ],
+   "ans": "회사 이름이 크게 맨 위에 있고 사진 자리가 없는 다른 안. 사진을 넣는 안은 글자가 작아져 읽기 어렵다고 보았습니다.",
+   "tips": [
+    "‘어떤 게 가장 좋을까요?’의 ‘-ㄹ까요?’는 함께 정할 때 쓰는 물음입니다. 혼자 생각을 말할 때도 “뭘로 할까?”처럼 씁니다.",
+    "‘-네요’는 지금 새로 알게 된 것을 부드럽게 말합니다. “하나겠네요”는 “하나인 것 같네요”의 뜻입니다.",
+    "‘-죠’는 “그렇게 정하자”는 제안입니다. “다른 안으로 결정하죠”는 회의에서 결론을 맺는 말투입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어(영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "로마자",
+   "src": "81번",
+   "dur": "2:11",
+   "url": "https://www.youtube.com/watch?v=__Ishinaf-Y",
+   "badge": "자동 자막 확인",
+   "note": "영상은 미국식 영어로 녹음되었습니다. 원문은 미국식 그대로 두고, 발음 칸과 표현 메모는 영국식 RP 기준으로 적었습니다.",
+   "q": [
+    "A man and a woman are talking about the design of the company business card. Which design did they decide on?",
+    "어 맨 앤드 어 우먼 토킹 어바웃 더 디자인 오브 더 컴퍼니 비즈니스 카드. 위치 디자인 디드 데이 디사이드 온?",
+    "남자와 여자가 회사 명함 디자인에 대해서 이야기하고 있습니다. 어떤 디자인으로 결정했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "We’ve got some new designs for the company business card. Which one do you think is best? Let’s see.",
+     "위브 갓 썸 뉴 디자인즈 포 더 컴퍼니 비즈니스 카드. 위치 원 두 유 씽크 이즈 베스트? 렛츠 시.",
+     "회사 명함 새 디자인이 몇 개 나왔어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "I think the company name should be bigger.",
+     "아이 씽크 더 컴퍼니 네임 슈드 비 비거.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Okay, then it should be one of these, right?",
+     "오케이, 덴 잇 슈드 비 원 오브 디즈, 라이트?",
+     "그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "I like these because the company name is big and on top. One of these has a space for a photo. What do you think?",
+     "아이 라이크 디즈 비코즈 더 컴퍼니 네임 이즈 빅 앤드 온 톱. 원 오브 디즈 해즈 어 스페이스 포 어 포토우. 왓 두 유 씽크?",
+     "이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, I think it makes the text a little too small.",
+     "흠, 아이 씽크 잇 메익스 더 텍스트 어 리틀 투 스몰.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Yeah, the text could be a little hard to read with the picture.",
+     "예어, 더 텍스트 쿠드 비 어 리틀 하드 투 리드 윗 더 픽처.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Okay, then let’s go with the other one.",
+     "오케이, 덴 렛츠 고우 윗 디 아더 원.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "The other one — 사진 자리가 없고 회사 이름만 크게 맨 위에 있는 안. 사진을 넣는 안은 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘We’ve got ~’은 회화에서 ‘We have ~’ 대신 흔히 쓰는 형태입니다. RP로는 ‘we’ve’의 v를 약하게 흘립니다.",
+    "‘go with ~’는 “~로 정하다·~를 고르다”입니다. 회의에서 “let’s go with this one”이 바로 그 쓰임입니다.",
+    "‘a little too small’은 “조금 너무 작다”로, 과함을 부드럽게 말하는 표현입니다. RP는 r을 발음하지 않아 ‘small’의 l만 남깁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "79번",
+   "dur": "2:21",
+   "url": "https://www.youtube.com/watch?v=h4ysPkagNSs",
+   "badge": "자동 자막 확인",
+   "note": "질문은 존칭(Sie)으로, 본문 대화는 동료 사이의 반말(du)로 되어 있습니다. 영상 자막 그대로 두었습니다.",
+   "q": [
+    "Ein Mann und eine Frau reden über das Design der Firmenvisitenkarte. Für welches Design haben Sie sich entschieden?",
+    "아인 만 운트 아이네 프라우 레덴 위버 다스 디자인 데어 피어멘비지텐카르테. 퓌어 벨헤스 디자인 하벤 지 지히 엔트시덴?",
+    "남자와 여자가 회사 명함 디자인에 대해 이야기하고 있습니다. 어떤 디자인으로 정했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Wir haben einige neue Designs für die Firmenvisitenkarte. Welches denkst du ist das beste? Lass uns nachdenken.",
+     "비어 하벤 아이니게 노이에 디자인스 퓌어 디 피어멘비지텐카르테. 벨헤스 덩크스트 두 이스트 다스 베스테? 라스 운스 나흐덩켄.",
+     "회사 명함 새 디자인이 몇 개 나왔어. 어느 게 제일 좋다고 생각해? 한번 보자."
+    ],
+    [
+     "여자",
+     "Ich denke, der Name der Firma sollte größer sein.",
+     "이히 덩케, 데어 나메 데어 피르마 졸테 그뢰서 자인.",
+     "회사 이름이 더 크면 좋겠어."
+    ],
+    [
+     "남자",
+     "Okay, dann sollte es einer von diesen sein.",
+     "오케이, 단 졸테 에스 아이너 폰 디젠 자인.",
+     "그럼 이 중에 하나겠네, 그렇지?"
+    ],
+    [
+     "여자",
+     "Genau, ich mag diese, weil der Firmenname groß und ganz oben ist. Eine von diesen hat Platz für ein Foto. Was denkst du?",
+     "게나우, 이히 마크 디제, 바일 데어 피어멘나메 그로스 운트 간츠 오벤 이스트. 아이네 폰 디젠 하트 플라츠 퓌어 아인 포토. 바스 덩크스트 두?",
+     "맞아, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아. 이건 사진 넣을 자리가 있어. 어떻게 생각해?"
+    ],
+    [
+     "남자",
+     "Ich denke, es macht den Text ein bisschen zu klein.",
+     "이히 덩케, 에스 마흐트 덴 텍스트 아인 비스헨 추 클라인.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아."
+    ],
+    [
+     "여자",
+     "Ja, der Text mit diesem Bild könnte etwas schwierig zum Lesen werden.",
+     "야, 데어 텍스트 미트 디젬 빌트 퀸테 에트바스 슈비리히 춤 레젠 베르덴.",
+     "맞아, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네."
+    ],
+    [
+     "남자",
+     "Okay, dann lass uns das andere nehmen.",
+     "오케이, 단 라스 운스 다스 안데레 네멘.",
+     "좋아, 그럼 다른 걸로 하자."
+    ]
+   ],
+   "ans": "Das andere — 사진 자리가 없는 다른 안. 회사 이름이 크게 위에 있고 사진이 없는 쪽을 골랐습니다.",
+   "tips": [
+    "‘Welches denkst du ist das beste?’는 의문사가 문장 앞에 오는 간접의문문 어순입니다. 동사(ist)는 뒤에 남습니다.",
+    "‘einer von diesen’은 중성명사 Design을 ‘einer’로 받은 자막 그대로입니다. 문법적으로는 ‘eines’가 맞다는 지적이 댓글에 있습니다.",
+    "‘etwas schwierig zum Lesen’은 “읽기에 조금 어렵다”입니다. zu + 동사원형 구문보다 부드러운 회화 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어(멕시코판)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자 + 악센트",
+   "src": "76번",
+   "dur": "2:31",
+   "url": "https://www.youtube.com/watch?v=E8jkjP_HRKo",
+   "badge": "자동 자막 확인",
+   "note": "이 편은 멕시코판 자막을 기준으로 했습니다. 멕시코에서는 platicar(이야기하다)·¿Qué te parece?를 즐겨 쓰고, 스페인에서는 hablar·¿Qué opinas?가 더 흔합니다.",
+   "q": [
+    "Un hombre y una mujer están platicando acerca del nuevo diseño de la tarjeta de presentación de la empresa. ¿Qué diseño eligieron ellos?",
+    "운 옴브레 이 우나 무헤르 에스탄 플라티칸도 아세르카 델 누에보 디세뇨 데 라 타르헤타 데 프레센타시온 데 라 엠프레사. 케 디세뇨 엘리히에론 에요스?",
+    "남자와 여자가 회사 명함의 새 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Tenemos algunos diseños nuevos para la tarjeta de presentación de nuestra empresa. ¿Cuál te gusta más? A ver.",
+     "테네모스 알구노스 디세뇨스 누에보스 파라 라 타르헤타 데 프레센타시온 데 누에스트라 엠프레사. 쿠알 테 구스타 마스? 아 베르.",
+     "우리 회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 마음에 드세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Creo que el nombre de la empresa debería ser más grande.",
+     "크레오 케 엘 놈브레 데 라 엠프레사 데베리아 세르 마스 그란데.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Bueno, entonces uno de estos. Exacto.",
+     "부에노, 엔톤세스 우노 데 에스토스. 엑삭토.",
+     "그럼 이 중에 하나네요. 맞아요."
+    ],
+    [
+     "여자",
+     "A mí me gustan estos porque el nombre de la empresa es grande y justo arriba. Uno de estos tiene espacio para foto. ¿Qué te parece?",
+     "아 미 메 구스탄 에스토스 포르케 엘 놈브레 데 라 엠프레사 에스 그란데 이 후스토 아리바. 우노 데 에스토스 티에네 에스파시오 파라 포토. 케 테 파레세?",
+     "이 두 개는 회사 이름이 크고 바로 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Creo que así el texto se ve muy chico, ¿verdad?",
+     "크레오 케 아시 엘 텍스토 세 베 무이 치코, 베르닷?",
+     "그러면 글자가 너무 작아 보이는 것 같아요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Tal vez sea un poco difícil de leer el texto con la foto.",
+     "탈 베스 세아 운 포코 디피실 데 레에르 엘 텍스트 콘 라 포토.",
+     "사진이 있으면 글자를 읽기가 조금 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Muy bien. Entonces vamos a usar el otro diseño.",
+     "무이 비엔. 엔톤세스 바모스 아 우사르 엘 오트로 디세뇨.",
+     "좋아요. 그럼 다른 디자인을 사용하죠."
+    ]
+   ],
+   "ans": "El otro diseño — 사진 자리가 없는 다른 디자인. 사진을 넣으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘¿Qué te parece?’는 “어떻게 생각해?”라는 뜻으로, 물건을 함께 볼 때 가장 흔한 물음입니다.",
+    "‘chico’는 멕시코에서 “작다”로 즐겨 씁니다. 스페인에서는 ‘pequeño’가 기본입니다.",
+    "‘A mí me gustan’처럼 좋아하는 대상이 여러 개면 gustan으로 맞춥니다. 주어는 ‘나’가 아니라 ‘디자인들’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "74번",
+   "dur": "2:25",
+   "url": "https://www.youtube.com/watch?v=N58J1t3UV1Y",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Un uomo e una donna stanno parlando del modello del biglietto da visita dell’azienda. Per quale modello hanno optato?",
+    "운 우오모 에 우나 도나 스탄노 파를란도 델 모델로 델 빌리에토 다 비시타 델라치엔다. 페르 콸레 모델로 안노 옵타토?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Abbiamo alcuni nuovi modelli per il biglietto da visita dell’azienda. Quale pensi che sia il migliore? Vediamo.",
+     "아비아모 알쿠니 누오비 모델리 페르 일 빌리에토 다 비시타 델라치엔다. 콸레 펜시 케 시아 일 밀리오레? 베디아모.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Penso che il nome dell’azienda dovrebbe essere più grande.",
+     "펜소 케 일 노메 델라치엔다 도브레베 에세레 피우 그란데.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "OK. Allora dovrebbe essere uno di questi, giusto?",
+     "오케이. 알로라 도브레베 에세레 우노 디 퀘스티, 주스토?",
+     "좋아요. 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Mi piacciono questi perché il nome dell’azienda è grande, in alto. Uno di questi ha lo spazio per una foto. Cosa ne pensi?",
+     "미 피아치오노 퀘스티 페르케 일 노메 델라치엔다 에 그란데, 인 알토. 우노 디 퀘스티 아 로 스파치오 페르 우나 포토. 코사 네 펜시?",
+     "이 두 개는 회사 이름이 크고 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Mmm, penso che rende il testo troppo piccolo.",
+     "음, 펜소 케 렌데 일 테스토 트로포 피콜로.",
+     "음, 그러면 글자가 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Sì, potrebbe essere un po’ difficile leggere il testo con la foto.",
+     "시, 포트레베 에세레 운 포 디피칠레 레제레 일 테스토 콘 라 포토.",
+     "맞아요, 사진이 있으면 글자를 읽기가 조금 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "OK. Allora vada per l’altro.",
+     "오케이. 알로라 바다 페르 랄트로.",
+     "좋아요. 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "L’altro — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Vada per ~’는 “~로 하죠”라는 결정 표현입니다. 회의에서 결론을 낼 때 그대로 씁니다.",
+    "‘Cosa ne pensi?’는 “그것에 대해 어떻게 생각해?”입니다. ne는 앞에 나온 대상(디자인)을 가리킵니다.",
+    "‘Mi piacciono’는 대상이 복수일 때 씁니다. 단수면 ‘mi piace’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어(브라질)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자 + 악센트",
+   "src": "85번",
+   "dur": "2:19",
+   "url": "https://www.youtube.com/watch?v=jVWSjGsg1BM",
+   "badge": "자동 자막 확인",
+   "note": "이 편은 브라질판으로 녹음·자막이 모두 브라질 포르투갈어입니다. 유럽식과 다른 점은 표현 메모에 적었습니다.",
+   "q": [
+    "Um homem e uma mulher estão conversando sobre o modelo de cartão de visitas da empresa. Qual modelo eles escolheram?",
+    "움 오멩 이 우마 무예르 에스탕 콘베르산두 소브리 오 모델루 지 카르탕 지 비지타스 다 엠프레자. 콸 모델루 에루스 에스콜레랑?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Nós temos novos modelos para o cartão de visitas da nossa empresa. Qual você acha melhor? Deixa eu ver.",
+     "노스 테무스 노부스 모델루스 파라 오 카르탕 지 비지타스 다 노사 엠프레자. 콸 보세 아샤 메료르? 데이샤 에우 베르.",
+     "우리 회사 명함 새 디자인이 있어요. 어느 게 더 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Eu acho que o nome da empresa deveria ser maior.",
+     "에우 아슈 키 오 노미 다 엠프레자 데베리아 세르 마이오르.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Ok, então deveria ser um desses aqui, certo?",
+     "오케이, 엔탕 데베리아 세르 움 데시스 아키, 세르투?",
+     "좋아요, 그럼 여기 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Eu gosto desses aqui porque tem o nome da empresa bem grande em cima. Um deles tem espaço para foto. O que você acha?",
+     "에우 고스투 데시스 아키 포르키 텡 오 노미 다 엠프레자 벵 그란지 엥 시마. 움 델리스 텡 에스파수 파라 포투. 오 키 보세 아샤?",
+     "이 두 개는 회사 이름이 아주 크게 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hum, eu acho que daí o texto fica muito pequeno.",
+     "훔, 에우 아슈 키 다이 오 테스투 피카 무이투 피케누.",
+     "음, 그러면 글자가 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "É verdade, talvez fique um pouco difícil de ler com a foto.",
+     "에 베르다지, 타우베스 피키 움 포우쿠 지피실 지 레르 콩 아 포투.",
+     "맞아요, 사진이 있으면 글자를 읽기가 조금 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Então OK, vamos usar o outro modelo.",
+     "엔탕 오케이, 바무스 우자르 오 오트루 모델루.",
+     "그럼 좋아요, 다른 디자인을 사용하죠."
+    ]
+   ],
+   "ans": "O outro modelo — 사진 자리가 없는 다른 안. 사진을 넣으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "브라질식으로 ‘você’를 쓰고 동사도 3인칭 단수로 맞춥니다(acha, tem). 유럽식은 ‘tu achas / tens’를 씁니다.",
+    "브라질은 ‘cartão de visitas’, 유럽식은 ‘cartão de visita’입니다. ‘foto’도 유럽식에서는 ‘fotografia’를 더 씁니다.",
+    "‘daí o texto fica’는 “그러면 글이 된다”로, 브라질 회화에서 결과를 이어 말할 때 자주 쓰는 daí입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자 + 악센트",
+   "src": "70번",
+   "dur": "2:27",
+   "url": "https://www.youtube.com/watch?v=ptLuVhvm6Pc",
+   "badge": "자동 자막 확인",
+   "note": "영상에 ‘자동 더빙’ 태그가 붙어 있으나 원음과 자막은 모두 프랑스어입니다. 동료 사이이므로 tu(반말)로 말합니다.",
+   "q": [
+    "Un homme et une femme discutent du modèle de la carte de visite de l’entreprise. Quel modèle ont-ils choisi?",
+    "앙놈 에 윈 팜 디스퀴트 뒤 모델 드 라 카르트 드 비지트 드 랑트르프리즈. 켈 모델 옹 틸 슈아지?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "On a reçu quelques nouveaux modèles pour la carte de visite de l’entreprise. Laquelle conviendrait le mieux à ton avis? Voyons ça.",
+     "옹 나 르쉬 켈크 누보 모델 푸르 라 카르트 드 비지트 드 랑트르프리즈. 라켈 콩비앙드레 르 미외 아 통 아비? 부아용 사.",
+     "회사 명함 새 디자인이 몇 개 왔어. 어느 게 제일 나을까? 한번 보자."
+    ],
+    [
+     "여자",
+     "Je pense que le nom de l’entreprise devrait être plus gros.",
+     "주 팡스 크 르 농 드 랑트르프리즈 드브레 에트르 플뤼 그로.",
+     "회사 이름이 더 크면 좋겠어."
+    ],
+    [
+     "남자",
+     "OK, donc ça serait une de celles-ci.",
+     "오케, 동크 사 스레 윈 드 셀시.",
+     "좋아, 그럼 이 중에 하나겠네."
+    ],
+    [
+     "여자",
+     "Oui, j’aime celle-ci parce que le nom de l’entreprise est gros et en haut. Il y en a une avec un espace pour une photo. Qu’en penses-tu?",
+     "위, 젬 셀시 파르스 크 르 농 드 랑트르프리즈 에 그로 에 앙 오. 일리 앙 나 윈 아베크 앙 네스파스 푸르 윈 포토. 캉 팡스 튀?",
+     "응, 이건 회사 이름이 크고 맨 위에 있어서 좋아. 사진 넣을 자리가 있는 것도 있어. 어떻게 생각해?"
+    ],
+    [
+     "남자",
+     "Hmm, je pense que ça réduit trop la taille du texte.",
+     "음, 주 팡스 크 사 레뒤 트로 라 타유 뒤 텍스트.",
+     "음, 그러면 글자 크기가 너무 줄어드는 것 같아."
+    ],
+    [
+     "여자",
+     "Ouais, le texte va être un peu difficile à lire à cause de l’image.",
+     "우에, 르 텍스트 바 에트르 앙 푀 디피실 아 리르 아 코즈 드 리마주.",
+     "맞아, 사진 때문에 글자가 조금 읽기 어려울 거야."
+    ],
+    [
+     "남자",
+     "OK, donc on va prendre l’autre.",
+     "오케, 동크 옹 바 프랑드르 로트르.",
+     "좋아, 그럼 다른 걸로 하자."
+    ]
+   ],
+   "ans": "L’autre — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Il y en a une avec ~’는 “~이 있는 것이 하나 있다”입니다. en은 앞에 나온 ‘모델들’을 받습니다.",
+    "‘Qu’en penses-tu?’는 “그것에 대해 어떻게 생각해?”입니다. 회화에서는 ‘Qu’est-ce que tu en penses?’도 같은 뜻입니다.",
+    "‘réduire la taille’는 “크기를 줄이다”입니다. 사진이 들어가면 글자가 작아진다는 뜻을 이 한 마디로 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "73번",
+   "dur": "2:33",
+   "url": "https://www.youtube.com/watch?v=js6aPm4n4O0",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막 트랙이 없습니다(플레이어 ‘자막 사용 불가’, 설명을 펼쳐도 ‘스크립트 표시’가 없음). 확인된 다른 언어판의 대화 흐름에 맞춰 복원했습니다.",
+   "q": [
+    "Een man en een vrouw praten over het ontwerp van het visitekaartje van het bedrijf. Voor welk ontwerp hebben ze gekozen?",
+    "언 만 엔 언 프라우 프라턴 오버 헛 온트베르프 반 헛 비지테카르트예 반 헛 베드레이프. 포르 벨크 온트베르프 헤번 제 헤코전?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "We hebben een paar nieuwe ontwerpen voor het visitekaartje van het bedrijf. Welke vind jij het beste? Laten we kijken.",
+     "버 헤번 언 파르 니우어 온트베르펀 포르 헛 비지테카르트예 반 헛 베드레이프. 벨커 빈트 제이 헛 베스터? 라턴 버 베이커.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Ik vind dat de naam van het bedrijf groter moet.",
+     "익 빈트 닷 더 남 반 헛 베드레이프 흐로터 무트.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Oké, dan wordt het een van deze, toch?",
+     "오케, 단 보르트 헛 언 반 데저, 톡?",
+     "좋아요, 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Ja, ik vind deze mooi, want de naam van het bedrijf is groot en staat bovenaan. Een van deze heeft ruimte voor een foto. Wat vind jij?",
+     "야, 익 빈트 데저 모이, 반트 더 남 반 헛 베드레이프 이스 흐로트 엔 스탓 보번안. 언 반 데저 헤프트 로임터 포르 언 포토. 팟 빈트 제이?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, ik vind dat de tekst dan een beetje te klein wordt.",
+     "험, 익 빈트 닷 더 텍스트 단 언 베이처 트 클라인 보르트.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Ja, de tekst is met de foto misschien wat moeilijk te lezen.",
+     "야, 더 텍스트 이스 멧 더 포토 미스히엔 팟 무이럭 트 레전.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Oké, dan nemen we de andere.",
+     "오케, 단 네멘 버 더 안데러.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "De andere — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Welke vind jij het beste?’는 “어느 것을 가장 좋다고 보나?”입니다. 물건을 고를 때 vind(생각하다)를 씁니다.",
+    "‘bovenaan’은 “맨 위에”입니다. 명함에서 회사 이름의 위치를 말할 때 그대로 씁니다.",
+    "‘nemen we’처럼 동사를 문장 앞에 두면 “~하죠”라는 제안이 됩니다(V2 어순)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자 (å, ø, æ)",
+   "src": "80번",
+   "dur": "2:22",
+   "url": "https://www.youtube.com/watch?v=ZW-LaqoIs24",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "자막 패널은 있으나 본 대화가 영어 음가로 오인식되어(“an man like Venus sacrum design till telescope…”) 그대로 쓸 수 없었습니다. 확인된 다른 언어판의 흐름에 맞춰 복원했습니다.",
+   "q": [
+    "En mann og en kvinne snakker om designet til firmavisittkortet. Hvilket design valgte de?",
+    "엔 만 오 엔 크빈네 스낵커 옴 디자이네 틸 피르마비시트코르테. 빌케 디자인 발테 데?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Vi har fått noen nye design til firmavisittkortet. Hvilket synes du er best? La oss se.",
+     "비 하르 포트 누엔 뉘에 디자인 틸 피르마비시트코르테. 빌케 쉬네스 두 에르 베스트? 라 오스 세.",
+     "회사 명함 새 디자인이 몇 개 나왔어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Jeg synes firmanavnet burde være større.",
+     "제이 쉬네스 피르마나브네 부르데 베레 스퇴레레.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Ok, da blir det ett av disse, ikke sant?",
+     "오케이, 다 블리르 데 에트 아브 디세, 이케 산트?",
+     "좋아요, 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Ja, jeg liker disse, fordi firmanavnet er stort og øverst. Ett av dem har plass til et bilde. Hva synes du?",
+     "야, 제이 리커르 디세, 포르디 피르마나브네 에르 스토르트 오 외베르스트. 에트 아브 뎀 하르 플라스 틸 에트 빌데. 바 쉬네스 두?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, jeg synes det gjør teksten litt for liten.",
+     "험, 제이 쉬네스 데 죄르 텍스텐 리트 포르 리텐.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Ja, teksten kan bli litt vanskelig å lese med bildet.",
+     "야, 텍스텐 칸 블리 리트 반스켈리 오 레세 메 빌데.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Ok, da tar vi det andre.",
+     "오케이, 다 타르 비 데 안드레.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "Det andre — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Hvilket synes du er best?’는 “어느 것이 가장 좋다고 생각해?”입니다. synes는 자기 생각을 말할 때 씁니다.",
+    "‘litt for liten’은 “조금 너무 작다”입니다. for를 넣으면 정도가 지나침을 말합니다.",
+    "‘da tar vi’처럼 동사가 앞에 오면 “그럼 ~하죠”라는 제안이 됩니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자 (æ, ø, å)",
+   "src": "75번",
+   "dur": "2:15",
+   "url": "https://www.youtube.com/watch?v=0JoWagzqJZY",
+   "badge": "자동 자막 확인",
+   "note": "영상 도입부의 영어 내레이션은 자동 자막이 영어로, 본 대화는 덴마크어로 인식되어 있습니다. 대화 부분을 그대로 살렸습니다.",
+   "q": [
+    "En mand og en kvinde taler om designet på firmaets visitkort. Hvilket design besluttede de sig for?",
+    "엔 만 오 엔 크빈데 탈레르 옴 디자이네 포 피르마에츠 비시트코르트. 빌케 디자인 베슬루테데 데 사이 포?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인으로 정했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Vi har fået nogle nye designmuligheder til visitkortet. Hvilken synes du er bedst? Lad mig se.",
+     "비 하르 포엣 노이레 디자인물리헤데르 틸 비시트코르테. 빌켄 쉬네스 두 에르 베스트? 라 미 세.",
+     "명함 새 디자인이 몇 개 나왔어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Jeg synes, firmanavnet burde være større.",
+     "제이 쉬네스, 피르마나브네 부르데 베레 스퇴레레.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Okay, en af dem her så.",
+     "오케이, 엔 아프 뎀 헤르 소.",
+     "좋아요, 그럼 여기 이 중에 하나네요."
+    ],
+    [
+     "여자",
+     "Ja, jeg kan lide dem, fordi firmanavnet er stort og i toppen. En af dem har plads til et billede. Hvad synes du?",
+     "야, 제이 칸 리데 뎀, 포르디 피르마나브네 에르 스토르트 오이 토펜. 엔 아프 뎀 하르 플라스 틸 에트 빌레데. 바 쉬네스 두?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Mm, jeg synes, det gør teksten en smule for lille.",
+     "음, 제이 쉬네스, 데 죄르 텍스텐 엔 스물레 포르 릴레.",
+     "음, 그러면 글자가 조금 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Ja, teksten kan være en smule svær at læse med billedet.",
+     "야, 텍스텐 칸 베레 엔 스물레 스베르 아트 레세 메 빌레데.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Okay, så lad os tage den anden.",
+     "오케이, 소 라 오스 타게 덴 안덴.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "Den anden — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Hvilken synes du er bedst?’는 “어느 것이 가장 좋다고 생각해?”입니다. synes는 의견을 말할 때 씁니다.",
+    "‘en smule for lille’는 “조금 너무 작다”입니다. for는 정도가 지나침을 나타냅니다.",
+    "‘lad os tage den anden’은 “다른 것을 잡읍시다”입니다. 덴마크어는 정관사보다 den/det를 앞에 붙입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자 (å, ä, ö)",
+   "src": "77번",
+   "dur": "2:19",
+   "url": "https://www.youtube.com/watch?v=ZtcHtwC3EMM",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막 트랙이 없습니다(플레이어 ‘자막 사용 불가’, 설명을 펼쳐도 ‘스크립트 표시’ 없음). 확인된 다른 언어판의 흐름에 맞춰 복원했습니다.",
+   "q": [
+    "En man och en kvinna pratar om designen på företagets visitkort. Vilken design valde de?",
+    "엔 만 오 엔 크빈나 프라타르 옴 디사이엔 포 푀레타게츠 비시트코르트. 빌켄 디사인 발데 데?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Vi har fått några nya designförslag till företagets visitkort. Vilken tycker du är bäst? Låt oss titta.",
+     "비 하르 포트 노그라 뉘아 디사인푀르슬라그 틸 푀레타게츠 비시트코르트. 빌켄 튀케르 두 에 베스트? 로트 오스 티타.",
+     "회사 명함 새 디자인이 몇 개 나왔어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Jag tycker att företagets namn borde vara större.",
+     "야 튀케르 아트 푀레타게츠 남 보르데 바라 스퇴레레.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Okej, då blir det en av de här, eller hur?",
+     "오케이, 도 블리르 데 엔 아브 데 헤르, 엘레르 후르?",
+     "좋아요, 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Ja, jag gillar de här eftersom företagsnamnet är stort och högst upp. En av dem har plats för ett foto. Vad tycker du?",
+     "야, 야 길라르 데 헤르 엡테르솜 푀레탁스남네트 에 스토르트 오 회그스트 업. 엔 아브 뎀 하르 플라츠 푀르 에트 포투. 바드 튀케르 두?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, jag tycker att texten blir lite för liten.",
+     "험, 야 튀케르 아트 텍스텐 블리르 리테 푀르 리텐.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Ja, texten kan bli lite svår att läsa med fotot.",
+     "야, 텍스텐 칸 블리 리테 스보르 아트 레사 메 포투트.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Okej, då tar vi den andra.",
+     "오케이, 도 타르 비 덴 안드라.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "Den andra — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Vilken tycker du är bäst?’는 “어느 것이 가장 좋다고 생각해?”입니다. tycker는 의견, tänker는 생각을 말합니다.",
+    "‘högst upp’는 “맨 위에”입니다. 명함에서 회사 이름의 위치를 말할 때 그대로 씁니다.",
+    "‘lite för liten’은 “조금 너무 작다”입니다. 회화에서는 ‘lite’를 ‘litet’ 대신 그대로 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자 (þ, ð, á, é, í, ó, ú, ý, æ, ö)",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Karl og kona eru að ræða um hönnunina á nafnspjaldi fyrirtækisins. Hvaða hönnun völdu þau?",
+    "카를 오 코나 에루 아 라이다 움 횐누니나 아 나브스피알디 피르타에키신스. 크바다 횐눈 뵐두 파이?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Við höfum fengið nokkrar nýjar hönnur fyrir nafnspjald fyrirtækisins. Hverri finnst þér best? Lítum á þær.",
+     "비드 회붐 펭기드 노크라르 니야르 횐뉘르 피리르 나브스피알드 피르타에키신스. 크베리 핀스트 페르 베스트? 리툼 아 페르.",
+     "회사 명함 새 디자인이 몇 개 나왔어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Mér finnst nafn fyrirtækisins eiga að vera stærra.",
+     "미에르 핀스트 나브 피르타에키신스 에이가 아 베라 스타에라.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Jæja, þá hlýtur það að vera eitt af þessum, ekki satt?",
+     "야이야, 파 흘루투르 파드 아 베라 에이트 아브 페숨, 에키 사트?",
+     "좋아요, 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Já, mér líst vel á þessi vegna þess að nafn fyrirtækisins er stórt og efst. Á einu þeirra er pláss fyrir mynd. Hvað finnst þér?",
+     "야우, 미에르 리스트 벨 아 페시 베그나 페스 아드 나브 피르타에키신스 에르 스토르트 오 에프스트. 아 에이뉘 페이라 에르 플라스 피리르 민드. 크바드 핀스트 페르?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 마음에 들어요. 이건 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, mér finnst það gera textann of lítinn.",
+     "험, 미에르 핀스트 파드 게이라 텍스탄 오 리틴.",
+     "음, 그러면 글자가 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Já, textinn gæti orðið svolítið erfiður að lesa með myndinni.",
+     "야우, 텍스틴 가이티 오르디드 스볼리티드 에르비두르 아 레사 메 민딘니.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Jæja, þá tökum við hitt.",
+     "야이야, 파 퇴쿰 비드 히트.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "Hitt — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "þ는 [θ](think의 th), ð는 [ð](this의 th)입니다. þér·það·þessi에서 그대로 들립니다.",
+    "‘Hverri finnst þér best?’는 “어느 것이 가장 좋게 느껴지나?”입니다. finnst는 느낌·의견을 말합니다.",
+    "명사의 격이 바뀝니다. nafn → nafnspjald, fyrirtæki → fyrirtækisins(속격 ‘회사의’)처럼 소유를 격으로 표시합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자 (ą, ę, ł, ś, ź, ż)",
+   "src": "72번",
+   "dur": "2:35",
+   "url": "https://www.youtube.com/watch?v=zIs9QV4-eVY",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Mężczyzna i kobieta rozmawiają o projekcie firmowych wizytówek. Na który projekt się zdecydowali?",
+    "멘치즈나 이 코비에타 로즈마비아요 오 프로예크치에 피르모비흐 비지투베크. 나 투리 프로예크트 시엥 즈데치도발리?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인으로 정했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Mamy kilka nowych projektów firmowych wizytówek. Który ci się najbardziej podoba? Zobaczmy.",
+     "마미 킬카 노비흐 프로예크투프 피르모비흐 비지투베크. 크투리 치 시엥 나이바르지에이 포도바? 조바치미.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 마음에 드세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Uważam, że nazwa firmy powinna być większa.",
+     "우바잠, 제 나즈바 피르미 포빈나 비치 비엥크샤.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Dobrze, więc to powinna być jedna z tych.",
+     "도브제, 비엥츠 토 포빈나 비치 예드나 즈 티흐.",
+     "좋아요, 그럼 이 중에 하나겠네요."
+    ],
+    [
+     "여자",
+     "Tak, mi się podobają, bo nazwa firmy jest duża i jest na górze wizytówki. Jedna z nich ma miejsce na zdjęcie. Co o tym myślisz?",
+     "타크, 미 시엥 포도바이온, 보 나즈바 피르미 예스트 두자 이 예스트 나 구제 비지투프키. 예드나 즈 니흐 마 미에이스체 나 즈디엥치에. 초 오 팀 미실리슈?",
+     "네, 이 두 개는 회사 이름이 크고 명함 맨 위에 있어서 좋아요. 하나는 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Wydaje mi się, że to sprawia, że tekst jest zbyt mały.",
+     "비다예 미 시엥, 제 토 스프라비아, 제 텍스트 예스트 즈비트 마위.",
+     "음, 그러면 글자가 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Tak, może być trochę trudno przeczytać tekst, jeśli jest zdjęcie.",
+     "타크, 모제 비치 트로헹 트루드노 프셰치타치 텍스트, 옐리 예스트 즈디엥치에.",
+     "맞아요, 사진이 있으면 글자를 읽기가 조금 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Dobrze, więc weźmiemy poprzedni.",
+     "도브제, 비엥츠 베즈미에미 포프셰드니.",
+     "좋아요, 그럼 앞의 걸로 하죠."
+    ]
+   ],
+   "ans": "Poprzedni projekt — 사진 자리가 없는 앞의 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Który ci się podoba?’는 “어느 것이 마음에 드나?”입니다. podobać się는 주어가 물건일 때 씁니다.",
+    "‘na górze wizytówki’는 “명함 맨 위에”입니다. 장소를 말할 때 na + 처격을 씁니다.",
+    "ą·ę는 비모음, ł는 [w], ś·ź·ż는 혀를 가까이 대는 마찰음입니다. ‘większa’의 ę는 비음을 살려 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자 (ä, ö)",
+   "src": "78번",
+   "dur": "2:52",
+   "url": "https://www.youtube.com/watch?v=R413ik2Nbes",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "자막 트랙은 있으나 본 대화가 영어 음가로 완전히 오인식되어 그대로 쓸 수 없었습니다. 확인된 대화 흐름에 맞춰 복원했고, 댓글에서 비교급(isommalla) 표현이 지적된 것을 확인했습니다.",
+   "q": [
+    "Mies ja nainen keskustelevat yrityksen käyntikortin ulkoasusta. Minkä mallin he valitsivat?",
+    "미에스 야 나이넨 케스쿠스텔레바트 위리튁센 캐윈트코르틴 울코아수스타. 밍캐 말린 헤 발리트시바트?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Meillä on uusia malleja yrityksen käyntikorttiin. Mikä sinun mielestäsi on paras? Katsotaanpa.",
+     "메일래 온 우우시아 말레야 위리튁센 캐윈트코르틴. 미캐 시눈 미엘레스태시 온 파라스? 캇소타암파.",
+     "회사 명함 새 디자인이 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Minusta yrityksen nimen pitäisi olla isompi.",
+     "미누스타 위리튁센 니멘 피태시 올라 이솜피.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Okei, sitten se on yksi näistä, eikö niin?",
+     "오케이, 시텐 세 온 위크시 내이스태, 에이커 닌?",
+     "좋아요, 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Niin, minä pidän näistä, koska yrityksen nimi on iso ja ylhäällä. Yhdessä näistä on tilaa kuvalle. Mitä mieltä sinä olet?",
+     "닌, 미내 피단 내이스태, 코스카 위리튁센 니미 온 이소 야 율해알래. 위데새 내이스태 온 틸라 쿠발레. 미태 미엘태 시내 오레트?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 하나는 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, minusta se tekee tekstistä vähän liian pienen.",
+     "험, 미누스타 세 테케 텍스티스태 배핸 리안 피에넨.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Niin, tekstin lukeminen kuvan kanssa voi olla vähän vaikeaa.",
+     "닌, 텍스틴 루케미넨 쿠반 캉사 보이 올라 배핸 바이케아.",
+     "맞아요, 사진이 있으면 글자를 읽기가 조금 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Okei, otetaan sitten se toinen.",
+     "오케이, 오테타안 시텐 세 토이넨.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "Toinen malli — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘Mitä mieltä sinä olet?’는 “너는 무슨 생각이야?”라는 의견 묻기입니다. vastaus는 ‘Minusta ~’로 시작합니다.",
+    "비교급은 -mpi입니다. iso → isompi(더 크다), isommalla는 그 격변화형으로 댓글에서 지적된 형태입니다.",
+    "‘vähän liian pieni’는 “조금 너무 작다”입니다. liian은 정도가 지나침을 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자 (fada: á, é, í, ó, ú)",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Tá fear agus bean ag caint faoi dhearadh chárta gnó na cuideachta. Cén dearadh a roghnaigh siad?",
+    "타 파르 아구스 반 어 간트 퓌 야라 후아르타 그노 나 쿠더흐타. 켄 야라 아 로너 시어드?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Tá cuid de dhearaí nua againn do chárta gnó na cuideachta. Cé acu is fearr leat? Féachaimis orthu.",
+     "타 쿠지 데 야리 누아 아긴 도 후아르타 그노 나 쿠더흐타. 케 아쿠 이스 파르 래트? 페아히미시 오르투.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋으세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Ceapaim gur cheart ainm na cuideachta a bheith níos mó.",
+     "캐핌 구르 햐르트 아님 나 쿠더흐타 아 베 니어스 모.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Ceart go leor, mar sin beidh sé ar cheann acu seo, nach ea?",
+     "캬르트 고 로르, 마르 신 베 이셰 에르 햔 아쿠 쇼, 나흐 아?",
+     "좋아요, 그럼 이 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Sea, is maith liom iad seo mar tá ainm na cuideachta mór agus ar bharr. Tá áit le haghaidh grianghraf ar cheann acu. Cad a cheapann tú?",
+     "샤, 이스 마흐 름 이어드 쇼 마르 타 아님 나 쿠더흐타 모르 아구스 에르 바르. 타 아트 레 하이 그리언흐라프 에르 햔 아쿠. 카드 아 햐판 투?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 하나는 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, ceapaim go ndéanann sé an téacs beagán róbheag.",
+     "험, 캐핌 고 냐난 셰 언 테악스 뱌간 로벽.",
+     "음, 그러면 글자가 조금 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Sea, b’fhéidir go mbeadh an téacs beagán deacair a léamh leis an ngrianghraf.",
+     "샤, 베이디르 고 맥 안 테악스 뱌간 댜키르 아 레브 레스 언 응리언흐라프.",
+     "맞아요, 사진이 있으면 글자를 읽기가 조금 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Ceart go leor, mar sin tógaimis an ceann eile.",
+     "캬르트 고 로르, 마르 신 토가미시 언 캰 엘레.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "An ceann eile — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "아일랜드어는 동사가 문장 맨 앞에 옵니다(VSO). ‘Tá … againn’은 “우리에게 ~이 있다”입니다.",
+    "fada(á, é, í, ó, ú)는 길게 발음합니다. ‘cárta’의 á, ‘gnó’의 ó를 늘여 읽습니다.",
+    "‘níos mó’는 “더 크게”입니다. 비교급은 níos + 형용사로 만듭니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "고전 라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자 (장모음 ā, ē, ī, ō, ū)",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "고전식 발음(c=[k], v=[w], 장모음 구분)을 기준으로 적었습니다.",
+   "q": [
+    "Vir et fēmina dē fōrmā chartulae officiālis societātis colloquuntur. Quam fōrmam ēlēgērunt?",
+    "비르 에트 페미나 데 포르마 카르툴라이 오피키알리스 소키에타티스 콜로쿤투르. 콰암 포르맘 에레게룬트?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Nova quaedam exempla chartulae officiālis societātis accēpimus. Quod tibi vidētur optimum? Inspiciāmus.",
+     "노와 콰이담 엑셈플라 카르툴라이 오피키알리스 소키에타티스 아크케피무스. 콰드 티비 위데투르 옵티뭄? 인스피키아무스.",
+     "회사 명함 새 시안을 몇 개 받았습니다. 어느 것이 가장 좋아 보입니까? 한번 봅시다."
+    ],
+    [
+     "여자",
+     "Mihi vidētur nōmen societātis maius esse dēbēre.",
+     "미히 위데투르 노멘 소키에타티스 마이우스 에세 데베레.",
+     "회사 이름이 더 커야 한다고 생각합니다."
+    ],
+    [
+     "남자",
+     "Bene, igitur ūnum ex hīs erit, nōnne?",
+     "베네, 이기투르 우눔 엑스 히스 에리트, 논네?",
+     "좋습니다, 그럼 이 중에 하나겠군요, 그렇지요?"
+    ],
+    [
+     "여자",
+     "Ita, haec mihi placent, quod nōmen societātis magnum et in summō est. Ūnum ex hīs locum imāginis habet. Quid tibi vidētur?",
+     "이타, 하이크 미히 플라켄트, 콰드 노멘 소키에타티스 마그눔 에트 인 숨모 에스트. 우눔 엑스 히스 로쿰 이마기니스 하베트. 콰드 티비 위데투르?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 마음에 듭니다. 하나는 사진 넣을 자리가 있습니다. 어떻게 보십니까?"
+    ],
+    [
+     "남자",
+     "Mihi vidētur litterās nimis parvās facere.",
+     "미히 위데투르 리테라스 니미스 파르와스 파케레.",
+     "글자를 너무 작게 만드는 것 같습니다."
+    ],
+    [
+     "여자",
+     "Vērum est, litterae cum imāgine paulō difficilius legī possunt.",
+     "베룸 에스트, 리테라이 쿰 이마기네 파울로 디피킬리우스 레기 포순트.",
+     "맞습니다, 사진이 있으면 글자를 읽기가 조금 어려울 수 있습니다."
+    ],
+    [
+     "남자",
+     "Bene, igitur alterum sūmāmus.",
+     "베네, 이기투르 알테룸 수마무스.",
+     "좋습니다, 그럼 다른 것을 택합시다."
+    ]
+   ],
+   "ans": "Alterum exemplum — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "v는 고전식으로 [w]입니다. ‘vidētur’는 ‘위데투르’, ‘vērum’은 ‘베룸’으로 읽습니다.",
+    "c는 언제나 [k]입니다. ‘placere’는 ‘플라케레’, ‘difficilius’는 ‘디피킬리우스’입니다.",
+    "장모음은 두 박자로 길게 읽습니다. ō in ‘nōmen’, ā in ‘sūmāmus’의 구분이 뜻을 가릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "’n Man en ’n vrou praat oor die ontwerp van die maatskappy se besigheidskaartjie. Watter ontwerp het hulle gekies?",
+    "언 만 엔 언 프라우 프라트 오르 디 온트베르프 반 디 마츠캅피 세 베시헤이츠카르트키. 바터 온트베르프 헷 훌러 헤키스?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Ons het ’n paar nuwe ontwerpe vir die maatskappy se besigheidskaartjie. Watter een dink jy is die beste? Kom ons kyk.",
+     "온스 헷 언 파르 뉘어 온트베르퍼 피르 디 마츠캅피 세 베시헤이츠카르트키. 바터 언 딩크 제이 이스 디 베스터? 콤 온스 케이크.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "Ek dink die maatskappy se naam moet groter wees.",
+     "엑 딩크 디 마츠캅피 세 남 무트 흐로터 베스.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "Goed, dan moet dit een van hierdie wees, of hoe?",
+     "훗, 단 무트 딧 언 반 히르디 베스, 오프 후?",
+     "좋아요, 그럼 이 중에 하나여야겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "Ja, ek hou van hierdie, want die maatskappy se naam is groot en bo. Een van hulle het plek vir ’n foto. Wat dink jy?",
+     "야, 엑 호우 반 히르디, 반트 디 마츠캅피 세 남 이스 흐로트 엔 보. 언 반 훌러 헷 플렉 피르 언 포토. 바트 딩크 제이?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 하나는 사진 넣을 자리가 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "Hmm, ek dink dit maak die teks ’n bietjie te klein.",
+     "험, 엑 딩크 딧 마크 디 텍스 언 비트키 테 클라인.",
+     "음, 그러면 글자가 조금 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "Ja, die teks kan met die foto ’n bietjie moeilik wees om te lees.",
+     "야, 디 텍스 칸 멧 디 포토 언 비트키 무일리크 베스 옴 테 레스.",
+     "맞아요, 사진이 있으면 글자가 조금 읽기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "Goed, dan vat ons die ander een.",
+     "훗, 단 팟 온스 디 안더 언.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "Die ander een — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "소유는 ‘die maatskappy se naam’처럼 se로 표시합니다. “회사의 이름”이 그대로 드러납니다.",
+    "‘Kom ons kyk’는 “우리(함께) 보자”입니다. 권유할 때 ons를 동사 앞에 둡니다.",
+    "‘vat ons’처럼 동사가 앞에 오면 “~하죠”라는 제안이 됩니다.네덜란드어와 같은 V2 어순입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文 (普通话)",
+   "script": "간체자 + 병음·성조",
+   "src": "82번",
+   "dur": "2:09",
+   "url": "https://www.youtube.com/watch?v=S7D_YnfpDzs",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막 트랙이 없습니다(플레이어 ‘자막 사용 불가’, 설명을 펼쳐도 ‘스크립트 표시’ 없음). 확인된 다른 언어판의 흐름에 맞춰 복원했습니다.",
+   "q": [
+    "一个男人和一个女人在谈论公司名片的设计。他们选了哪个设计？",
+    "Yī ge nánrén hé yī ge nǚrén zài tánlùn gōngsī míngpiàn de shèjì. Tāmen xuǎn le nǎge shèjì?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "我们有几个新的公司名片设计。你觉得哪个最好？我们来看看吧。",
+     "Wǒmen yǒu jǐ ge xīn de gōngsī míngpiàn shèjì. Nǐ juéde nǎge zuì hǎo? Wǒmen lái kànkan ba.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "我觉得公司的名字应该大一点。",
+     "Wǒ juéde gōngsī de míngzi yīnggāi dà yīdiǎn.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "好，那就应该是这两个当中的一个，对吧？",
+     "Hǎo, nà jiù yīnggāi shì zhè liǎng ge dāngzhōng de yī ge, duì ba?",
+     "좋아요, 그럼 이 둘 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "对，我喜欢这两个，因为公司的名字很大，而且在最上面。这个还有放照片的地方。你觉得怎么样？",
+     "Duì, wǒ xǐhuan zhè liǎng ge, yīnwèi gōngsī de míngzi hěn dà, érqiě zài zuì shàngmian. Zhège hái yǒu fàng zhàopiàn de dìfang. Nǐ juéde zěnmeyàng?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리도 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "嗯，我觉得这样字就有点太小了。",
+     "Èn, wǒ juéde zhèyàng zì jiù yǒudiǎn tài xiǎo le.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "对，有照片的话，字可能会有点难看清。",
+     "Duì, yǒu zhàopiàn de huà, zì kěnéng huì yǒudiǎn nán kànqīng.",
+     "맞아요, 사진이 있으면 글자가 조금 보기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "好，那我们就用另一个吧。",
+     "Hǎo, nà wǒmen jiù yòng lìng yī ge ba.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "另一个设计 — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘这个/那个’은 사물을 가리키는 지시대명사입니다. ‘这些/那些’는 복수입니다.",
+    "‘有点 + 형용사’는 “조금 ~하다”입니다. ‘太小了’처럼 太를 넣으면 “너무 작다”가 됩니다.",
+    "‘的话’는 “~라면”이라는 조건 표지입니다. “有照片的话”는 “사진이 있다면”입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話 (香港)",
+   "script": "번체자 + 월병 6성",
+   "src": "84번",
+   "dur": "2:16",
+   "url": "https://www.youtube.com/watch?v=7xzELhHqaFE",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "자막 패널은 있으나 자동 자막이 영어 안내문만 인식하고 광둥어 대화는 “foree / fore / ready”처럼 사실상 미인식이었습니다. 다른 언어판에서 확인한 흐름으로 복원했습니다.",
+   "q": [
+    "一個男人同一個女人喺度傾公司名片嘅設計。佢哋揀咗邊個設計？",
+    "Jat1 go3 naam4 jan4 tung4 jat1 go3 neoi5 jan4 hai2 dou6 king1 gung1 si1 ming4 pin2 ge3 cit3 gai3. Keoi5 dei6 gaan2 zo2 bin1 go3 cit3 gai3?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "我哋有幾個新嘅公司名片設計。你覺得邊個最好？我哋睇吓。",
+     "Ngo5 dei6 jau5 gei2 go3 san1 ge3 gung1 si1 ming4 pin2 cit3 gai3. Nei5 gok3 dak1 bin1 go3 zeoi3 hou2? Ngo5 dei6 tai2 haa5.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+    ],
+    [
+     "여자",
+     "我覺得公司嘅名應該大啲。",
+     "Ngo5 gok3 dak1 gung1 si1 ge3 meng2 jing1 goi1 daai6 di1.",
+     "회사 이름이 더 크면 좋겠어요."
+    ],
+    [
+     "남자",
+     "好，咁就應該係呢兩個其中一個，係咪？",
+     "Hou2, gam2 zau6 jing1 goi1 hai6 ni1 loeng5 go3 kei4 zung1 jat1 go3, hai6 mai6?",
+     "좋아요, 그럼 이 둘 중에 하나겠네요, 그렇죠?"
+    ],
+    [
+     "여자",
+     "係呀，我鍾意呢兩個，因為公司個名好大，又喺最上面。呢個仲有位放相。你覺得點？",
+     "Hai6 aa3, ngo5 zung1 ji3 ni1 loeng5 go3, jan1 wai6 gung1 si1 go3 meng2 hou2 daai6, jau6 hai2 zeoi3 soeng6 min6. Ni1 go3 zung6 jau5 wai2 fong3 soeng2. Nei5 gok3 dak1 dim2?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리도 있어요. 어떻게 생각하세요?"
+    ],
+    [
+     "남자",
+     "嗯，我覺得咁啲字會細咗啲。",
+     "Ng6, ngo5 gok3 dak1 gam2 di1 zi6 wui5 sai3 zo2 di1.",
+     "음, 그러면 글자가 좀 작아지는 것 같아요."
+    ],
+    [
+     "여자",
+     "係呀，有張相嘅話，啲字可能會難睇啲。",
+     "Hai6 aa3, jau5 zoeng1 soeng2 ge3 waa6, di1 zi6 ho2 nang4 wui5 naan4 tai2 di1.",
+     "맞아요, 사진이 있으면 글자가 조금 보기 어려울 수도 있겠네요."
+    ],
+    [
+     "남자",
+     "好，咁我哋就用另一個啦。",
+     "Hou2, gam2 ngo5 dei6 zau6 jung6 ling6 jat1 go3 laa1.",
+     "좋아요, 그럼 다른 걸로 하죠."
+    ]
+   ],
+   "ans": "另一個設計 — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "월병 6성: 1(높은 평성)·2(높은 상성)·3(중간 평성)·4(낮은 하강)·5(낮은 상성)·6(낮은 평성). 숫자가 성조입니다.",
+    "‘嘅’는 표준중국어의 的에 해당합니다. “公司嘅名”은 “회사의 이름”입니다.",
+    "‘啲’는 “조금·좀”입니다. ‘大啲(daai6 di1)’는 “조금 더 크게”로, 형용사 뒤에 붙입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "A man an a wumman are talkin aboot the design o the company’s business caird. Whilk design did they pick?",
+    "어 만 안 어 우먼 아 톡킨 어부트 더 디자인 오 더 컴퍼니즈 비즈니스 케어드. 휠크 디자인 디드 데이 픽?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "We’ve got some new designs for the company’s business caird. Whilk ane d’ye think is best? Lat’s hae a look.",
+     "위브 갓 섬 뉴 디자인즈 포 더 컴퍼니즈 비즈니스 케어드. 휠크 언 디 예 씽크 이즈 베스트? 랫츠 헤이 어 룩.",
+     "회사 명함 새 디자인이 몇 개 있어. 어느 게 제일 좋다고 생각해? 한번 보자."
+    ],
+    [
+     "여자",
+     "A think the company’s name shoud be bigger.",
+     "아 씽크 더 컴퍼니즈 네임 슈드 비 비거.",
+     "회사 이름이 더 크면 좋겠어."
+    ],
+    [
+     "남자",
+     "Och, than it’ll be ane o thir, is it no?",
+     "오크, 단 이틀 비 언 오 디르, 이즈 잇 노?",
+     "그럼 이 중에 하나겠네, 그렇지?"
+    ],
+    [
+     "여자",
+     "Aye, A like thir yins, acause the company’s name is big an at the tap. Ane o thaim has room for a photie. Whit dae ye think?",
+     "아이, 아 라이크 디르 인즈, 어코즈 더 컴퍼니즈 네임 이즈 비그 안 앳 더 탭. 언 오 뎀 해즈 룸 포 어 포티. 휫 데 예 씽크?",
+     "응, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아. 하나는 사진 넣을 자리가 있어. 어떻게 생각해?"
+    ],
+    [
+     "남자",
+     "Hmm, A think it maks the text a wee bit ower sma.",
+     "험, 아 씽크 잇 맥스 더 텍스트 어 위 빗 오워 스마.",
+     "음, 그러면 글자가 조금 너무 작아지는 것 같아."
+    ],
+    [
+     "여자",
+     "Aye, the text micht be a wee bittie sair tae read wi the photie.",
+     "아이, 더 텍스트 믹트 비 어 위 비티 세어 테 리드 위 더 포티.",
+     "맞아, 사진이 있으면 글자가 조금 읽기 어려울 거야."
+    ],
+    [
+     "남자",
+     "Och, than we’ll tak the ither ane.",
+     "오크, 단 윌 탁 디 이더 언.",
+     "좋아, 그럼 다른 걸로 하자."
+    ]
+   ],
+   "ans": "The ither ane — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "ane = one, twa = two, thaim = them. Scots는 자기 숫자말과 대명사를 씁니다.",
+    "‘Whit dae ye think?’는 “어떻게 생각해?”입니다. dae는 do, ye는 you입니다.",
+    "‘a wee bit ower sma’는 “조금 너무 작다”입니다. sma는 small의 Scots형입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney (London)",
+   "script": "로마자",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "슬랭을 한두 개씩 섞되 대화가 이해되도록 만들었습니다. 슬랭의 원뜻은 표현 메모에 적었습니다.",
+   "q": [
+    "A geezer an’ his mate are ’aving a butcher’s at the new designs for the firm’s business card. Which one did they go for?",
+    "어 기저 언 히즈 메이트 아 해빙 어 부처즈 앳 더 뉴 디자인즈 포 더 펌즈 비즈니스 카드. 위치 원 디드 데이 고우 포?",
+    "남자와 동료가 회사 명함 새 디자인을 살펴보고 있습니다. 어느 것으로 정했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "We’ve got a few new designs for the firm’s business card. Which one d’you reckon’s the dog’s bollocks? ’Ave a butcher’s.",
+     "위브 갓 어 퓌 뉴 디자인즈 포 더 펌즈 비즈니스 카드. 위치 원 두 유 레컨즈 더 독스 볼록스? 해브 어 부처즈.",
+     "회사 명함 새 디자인이 몇 개 있어. 어느 게 제일 끝내준다고 봐? 한번 봐 봐."
+    ],
+    [
+     "여자",
+     "I reckon the firm’s name ought to be bigger, innit.",
+     "아이 레컨 더 펌즈 네임 오트 투 비 비거, 이닛.",
+     "회사 이름이 더 커야 할 것 같아, 그렇지."
+    ],
+    [
+     "남자",
+     "Right then, so it’s one of these ’ere, yeah?",
+     "라이트 덴, 소 잇츠 원 오브 디즈 히어, 예아?",
+     "그럼 여기 이 중에 하나겠네, 그렇지?"
+    ],
+    [
+     "여자",
+     "Yeah, I like these ’cause the name’s big and right up the top. This one’s got a bit of space for a photo. What d’you reckon?",
+     "예아, 아이 라이크 디즈 코즈 더 네임즈 비그 앤 라이트 업 더 톱. 디스 원즈 갓 어 빗 오브 스페이스 포 어 포토우. 왓 두 유 레컨?",
+     "응, 이 두 개는 이름이 크고 바로 맨 위에 있어서 좋아. 이건 사진 넣을 자리가 조금 있어. 어떻게 생각해?"
+    ],
+    [
+     "남자",
+     "Hmm, that makes the writing a bit too small, don’t it.",
+     "험, 댓 메익스 더 라이팅 어 빗 투 스몰, 돈 잇.",
+     "음, 그러면 글씨가 좀 너무 작아지는데, 그렇지."
+    ],
+    [
+     "여자",
+     "Yeah, with the photo the writing’s gonna be a bit of a ’mare to read.",
+     "예아, 윗 더 포토우 더 라이팅즈 거너 비 어 빗 오브 어 메어 투 리드.",
+     "맞아, 사진이 있으면 글씨 읽기가 좀 골치 아플 거야."
+    ],
+    [
+     "남자",
+     "Alright then, let’s ’ave the other one.",
+     "올라이트 덴, 렛츠 해브 디 아더 원.",
+     "좋아, 그럼 다른 걸로 하자."
+    ]
+   ],
+   "ans": "The other one — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "butcher’s = butcher’s hook → look(보다). “’Ave a butcher’s”는 “한번 봐 봐”입니다.",
+    "dog’s bollocks = “최고로 멋진 것”. 코크니 특유의 과장 표현으로, 여기서는 “제일 끝내주는 것”입니다.",
+    "’mare = nightmare(골칫거리). h를 떨어뜨려 ’ave·’ere로 적는 것이 코크니 표기의 특징입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "71번",
+   "dur": "2:32",
+   "url": "https://www.youtube.com/watch?v=OA5-heb0tRQ",
+   "badge": "자동 자막 확인",
+   "note": "질문과 대화 모두 존칭(вы)으로 되어 있습니다. 동료 사이지만 자막 그대로 두었습니다.",
+   "q": [
+    "Мужчина и женщина разговаривают о дизайне визитной карточки своей компании. Какой дизайн они выбрали?",
+    "무시나 이 제엔시나 라즈가바리바윳 어 디자이네 비지트노이 카르토치키 스바예이 콤파니. 카코이 디자인 아니 비브랄리?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "У нас есть несколько новых дизайнов для визитной карточки компании. Какой из них вы считаете лучшим? Давайте посмотрим.",
+     "우 나스 예스티 녜스콜코 노비흐 디자이노프 들랴 비지트노이 카르토치키 콤파니. 카코이 이즈 니흐 븨 쉬타예테 루치심? 다바이테 파스모트림.",
+     "회사 명함 새 디자인이 몇 개 있습니다. 어느 것이 가장 좋다고 보십니까? 한번 봅시다."
+    ],
+    [
+     "여자",
+     "Я думаю, что название компании должно быть больше.",
+     "야 두마유, 슈토 나즈바니예 콤파니 돌주노 비티 볼셰.",
+     "회사 이름이 더 커야 한다고 생각합니다."
+    ],
+    [
+     "남자",
+     "Хорошо, тогда это должен быть один из этих. Верно?",
+     "하라쇼, 타그다 에토 돌젠 비티 아딘 이즈 에티흐. 베르나?",
+     "좋습니다, 그럼 이 중에 하나겠군요, 그렇지요?"
+    ],
+    [
+     "여자",
+     "Они мне нравятся, потому что название компании большое и в самом верху. Один из дизайнов предусматривает место для фотографии. Что вы думаете об этом?",
+     "아니 므네 늬라뱌차, 파타무 슈토 나즈바니예 콤파니 발쇼예 이 프 삼범 베르후. 아딘 이즈 디자이노프 프레두스마트리바예트 메스토 들랴 파타그라피. 슈토 븨 두마예테 아프 에톰?",
+     "이 두 개는 회사 이름이 크고 맨 위에 있어서 마음에 듭니다. 하나는 사진 넣을 자리를 마련해 두었습니다. 이에 대해 어떻게 생각하십니까?"
+    ],
+    [
+     "남자",
+     "Хм, я думаю, что это делает текст слишком маленьким.",
+     "흠, 야 두마유, 슈토 에토 델라예트 텍스트 슬리시콤 마렌킴.",
+     "음, 그러면 글자가 너무 작아지는 것 같습니다."
+    ],
+    [
+     "여자",
+     "Да, возможно, текст будет немного трудно читать с фотографией.",
+     "다, 바즈모즈나, 텍스트 부데트 녜므노고 트루드노 치타티 에스 파타그라피예이.",
+     "맞습니다, 사진이 있으면 글자를 읽기가 조금 어려울 수 있습니다."
+    ],
+    [
+     "남자",
+     "Хорошо, тогда давайте возьмём предыдущий.",
+     "하라쇼, 타그다 다바이테 바즈몀 프레듀두시.",
+     "좋습니다, 그럼 앞의 것으로 하시죠."
+    ]
+   ],
+   "ans": "Предыдущий дизайн — 사진 자리가 없는 앞의 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘вы считаете’는 존칭 복수·정중형입니다. 동료 사이의 반말은 ‘ты считаешь’입니다.",
+    "‘предусматривает’는 “마련해 두다·전제하다”입니다. 댓글에서 이 어휘가 어렵다는 지적이 있었습니다.",
+    "‘возьмём’은 “(우리가) 잡읍시다”입니다. давайте + 1인칭 복수형으로 함께 하자는 제안을 만듭니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자 (і, ї, є, ґ)",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Чоловік і жінка розмовляють про дизайн візитівки компанії. Який дизайн вони обрали?",
+    "초로빅 이 진카 로즈모울랴유트 프로 디자인 비지티우키 콤파니. 야키 디자인 보니 오브랄리?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "У нас є кілька нових дизайнів для візитівки компанії. Який, на вашу думку, найкращий? Погляньмо.",
+     "우 나스 예 킬카 노비흐 디자이니우 들랴 비지티우키 콤파니. 야키, 나 바슈 둠쿠, 나이크라시치? 포흘랸모.",
+     "회사 명함 새 디자인이 몇 개 있습니다. 어느 것이 가장 좋다고 보십니까? 한번 봅시다."
+    ],
+    [
+     "여자",
+     "Я думаю, що назва компанії має бути більшою.",
+     "야 두마유, 슈초 나즈바 콤파니 마예 부티 빌쇼유.",
+     "회사 이름이 더 커야 한다고 생각합니다."
+    ],
+    [
+     "남자",
+     "Гаразд, тоді це має бути один із цих, правда?",
+     "하라즈드, 토디 체 마예 부티 오딘 이즈 치흐, 프라우다?",
+     "좋습니다, 그럼 이 중에 하나여야겠군요, 그렇지요?"
+    ],
+    [
+     "여자",
+     "Так, мені подобаються ці, бо назва компанії велика і вгорі. Один із них має місце для фотографії. Що ви думаєте?",
+     "타크, 메니 포도바유차 치, 보 나즈바 콤파니 벨리카 이 브호리. 오딘 이즈 니흐 마예 미스체 들랴 포토흐라피. 슈초 비 두마예테?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 마음에 듭니다. 하나는 사진 넣을 자리가 있습니다. 어떻게 생각하십니까?"
+    ],
+    [
+     "남자",
+     "Хм, я думаю, що через це текст стає замалим.",
+     "흠, 야 두마유, 슈초 체레즈 체 텍스트 스타예 자말림.",
+     "음, 그러면 글자가 너무 작아지는 것 같습니다."
+    ],
+    [
+     "여자",
+     "Так, із фотографією текст може бути трохи важко читати.",
+     "타크, 이즈 포토흐라피예유 텍스트 모제 부티 트로히 바즈코 치타티.",
+     "맞습니다, 사진이 있으면 글자를 읽기가 조금 어려울 수 있습니다."
+    ],
+    [
+     "남자",
+     "Гаразд, тоді візьмімо інший.",
+     "하라즈드, 토디 비즈미모 인시.",
+     "좋습니다, 그럼 다른 것으로 하시죠."
+    ]
+   ],
+   "ans": "Інший дизайн — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "і는 [i], ї는 [ji], є는 [je], ґ는 [g]입니다. ‘їх’(그들의)·‘є’(있다)에서 소리가 다릅니다.",
+    "‘на вашу думку’는 “당신 생각으로는”이라는 정중한 의견 묻기입니다.",
+    "‘візьмімо’는 “잡읍시다”입니다. -мо 어미가 함께 하자는 제안을 만듭니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자 (악센트 ά, έ, ή, ί, ό, ύ, ώ)",
+   "src": "신규 작성",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Ένας άντρας και μια γυναίκα συζητούν για το σχέδιο της επαγγελματικής κάρτας της εταιρείας. Ποιο σχέδιο διάλεξαν;",
+    "에나스 안드라스 케 미아 기네카 시지툰 야 토 스헤디오 티스 에팡겔마티키스 카르타스 티스 에테리아스. 피오 스헤디오 디알렉산?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인을 골랐습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Έχουμε μερικά νέα σχέδια για την επαγγελματική κάρτα της εταιρείας. Ποιο νομίζεις ότι είναι το καλύτερο; Ας δούμε.",
+     "에후메 메리카 네아 스헤디아 야 틴 에팡겔마티키 카르타 티스 에테리아스. 피오 노미지스 오티 이네 토 카리테로? 아스 두메.",
+     "회사 명함 새 디자인이 몇 개 있습니다. 어느 것이 가장 좋다고 생각하십니까? 한번 봅시다."
+    ],
+    [
+     "여자",
+     "Νομίζω ότι το όνομα της εταιρείας θα έπρεπε να είναι μεγαλύτερο.",
+     "노미조 오티 토 오노마 티스 에테리아스 타 에프레페 나 이네 메갈리테로.",
+     "회사 이름이 더 커야 한다고 생각합니다."
+    ],
+    [
+     "남자",
+     "Εντάξει, τότε θα είναι ένα από αυτά, σωστά;",
+     "엔다시, 토테 타 이네 에나 아포 아프타, 소스타?",
+     "좋습니다, 그럼 이 중에 하나겠군요, 그렇지요?"
+    ],
+    [
+     "여자",
+     "Ναι, μου αρέσουν αυτά γιατί το όνομα της εταιρείας είναι μεγάλο και στην κορυφή. Ένα από αυτά έχει χώρο για φωτογραφία. Εσύ τι λες;",
+     "네, 무 아레순 아프타 야티 토 오노마 티스 에테리아스 이네 메갈로 케 스틴 코리피. 에나 아포 아프타 에히 호로 야 포토그라피아. 에시 티 레스?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 마음에 듭니다. 하나는 사진 넣을 자리가 있습니다. 어떻게 생각하십니까?"
+    ],
+    [
+     "남자",
+     "Χμ, νομίζω ότι έτσι το κείμενο γίνεται λίγο πολύ μικρό.",
+     "흠, 노미조 오티 에치 토 키메노 기네테 리고 폴리 미크로.",
+     "음, 그러면 글자가 조금 너무 작아지는 것 같습니다."
+    ],
+    [
+     "여자",
+     "Ναι, με τη φωτογραφία το κείμενο μπορεί να είναι λίγο δύσκολο να το διαβάσεις.",
+     "네, 메 티 포토그라피아 토 키메노 보리 나 이네 리고 디스콜로 나 토 디아바시스.",
+     "맞습니다, 사진이 있으면 글자를 읽기가 조금 어려울 수 있습니다."
+    ],
+    [
+     "남자",
+     "Εντάξει, τότε ας πάρουμε το άλλο.",
+     "엔다시, 토테 아스 파루메 토 알로.",
+     "좋습니다, 그럼 다른 것으로 하시죠."
+    ]
+   ],
+   "ans": "Το άλλο — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "악센트는 강세 위치를 알려 줍니다. ‘εταιρείας’는 끝에서 둘째 음절, ‘κάρτα’는 첫 음절에 강세가 있습니다.",
+    "‘Εσύ τι λες;’는 반말로 “너는 뭐라고 생각해?”입니다. 정중하게는 ‘Εσείς τι λέτε;’입니다.",
+    "‘το κείμενο’는 글·본문입니다. ‘να το διαβάσεις’는 “그것을 읽다”로, να + 접속형이 목적을 만듭니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "83번",
+   "dur": "2:30",
+   "url": "https://www.youtube.com/watch?v=AWuMLhjxIeA",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막에 화자 구분이 없어 대화 흐름에 맞춰 남녀 대사를 배치했습니다. 댓글에서 “新しい会社の名刺のデザインの案ができる”“字が見難いかも知れません” 발화가 확인됩니다. 고저 악센트는 도쿄 표준어 기준입니다.",
+   "q": [
+    "男の人と女の人が会社の名刺のデザインについて話しています。どのデザインにしますか。",
+    "오토코노 히토토 온나노 히토가 카이샤노 메이시노 자이니 츠이테 하나시테이마스. 도노 자이니 시마스카.",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 어떤 디자인으로 하겠습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "新しい名刺のデザインの案ができました。どれがいいでしょうか。うーん、そうですね。",
+     "아타라시이 메이시노 자이노 안가 데키마시타. 도레가 이이데쇼오카. 우운, 소오데스네.",
+     "새 명함 디자인 시안이 나왔습니다. 어느 것이 좋을까요. 음, 그러네요."
+    ],
+    [
+     "여자",
+     "会社の名前は大きい方がいいですね。",
+     "카이샤노 나마에와 오오키이 호오가 이이데스네.",
+     "회사 이름은 큰 쪽이 좋네요."
+    ],
+    [
+     "남자",
+     "では、これかこれにしましょうか。",
+     "데와, 코레카 코레니 시마쇼오카.",
+     "그럼 이것이나 이것으로 할까요."
+    ],
+    [
+     "여자",
+     "そうですね。この2つは会社名が大きくて一番上にあるからいいですね。こちらはここに写真を入れられます。でも少し字が小さくなりますね。",
+     "소오데스네. 코노 후타츠와 카이샤메이가 오오키쿠테 이치반 우에니 아루카라 이이데스네. 코치라와 코코니 샤신오 이레라레마스. 데모 스코시 지가 치이사쿠 나리마스네.",
+     "그러네요. 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋네요. 이쪽은 여기에 사진을 넣을 수 있어요. 그런데 글자가 조금 작아지네요."
+    ],
+    [
+     "남자",
+     "はい、少し字が見にくいかもしれません。",
+     "하이, 스코시 지가 미니쿠이 카모 시레마센.",
+     "네, 글자가 조금 보기 어려울지도 모르겠습니다."
+    ],
+    [
+     "여자",
+     "そうですね、写真と一緒だと読みにくいかもしれませんね。",
+     "소오데스네, 샤신토 잇쇼다토 요미니쿠이 카모 시레마센네.",
+     "그러네요, 사진과 함께면 읽기 어려울지도 모르겠네요."
+    ],
+    [
+     "남자",
+     "じゃあ、やっぱりこっちにしましょう。",
+     "자아, 얏파리 콧치니 시마쇼오.",
+     "그럼, 역시 이쪽으로 하죠."
+    ]
+   ],
+   "ans": "写真のない方 — 사진이 들어가지 않고 회사 이름만 크게 위에 있는 디자인. 사진을 넣으면 글자가 작아진다고 보았습니다.",
+   "tips": [
+    "‘〜にしましょう’는 “~로 정하죠”라는 결정 표현입니다. 회의에서 결론을 낼 때 그대로 씁니다.",
+    "‘〜かもしれません’은 “~할지도 모릅니다”입니다. 見にくい·読みにくい처럼 〜にくい는 “~하기 어렵다”입니다.",
+    "‘やっぱり’는 “역시”입니다. 여러 안을 두고 고민하다 결론을 낼 때 자주 나옵니다."
+   ],
+   "pitch": [
+    "めいし",
+    "H L L",
+    "かいしゃ",
+    "H L L",
+    "なまえ",
+    "H L L",
+    "おおきい",
+    "H L L L",
+    "しゃしん",
+    "H L L",
+    "いれる",
+    "L H H",
+    "もじ",
+    "H L",
+    "すこし",
+    "L H L",
+    "よむ",
+    "H L",
+    "こっち",
+    "H L L"
+   ]
+  }
+ ]
+}
