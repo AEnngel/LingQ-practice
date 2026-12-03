@@ -1,13 +1,619 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "edition": {
-  "no": 3,
-  "date": "2026-12-03",
-  "label": "3회차"
+  "no": 4,
+  "date": "2026-12-04",
+  "label": "4회차"
  },
  "items": [
+  {
+   "id": "uk-20261203-energy-independence",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국식)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 2회기 · 2026년 12월 3일 본회의 (에너지 독립 법안 2차 낭독)",
+   "time": "오후 0시 49분(현지)",
+   "president": "부의장 주디스 커민스 (Judith Cummins)",
+   "topic": "에너지 독립 법안 2차 낭독 — ‘통제권은 거의 없는데, 왜 국민이 위험을 다 떠안나’",
+   "topicOriginal": "Energy Independence Bill: Second Reading",
+   "speaker": "미아타 파른불레",
+   "speakerOriginal": "Miatta Fahnbulleh",
+   "role": "에너지 안보·탄소중립 장관 (에너지부 장관)",
+   "result": "이유서 수정안 부결 81 대 256(16:55) → 2차 낭독 가결 찬성 250 · 반대 84(17:09), 과반 166",
+   "lead": "영국 하원이 186개 조항짜리 에너지 독립 법안의 2차 낭독을 열었습니다. 장관은 ‘에너지는 날마다의 필수품인데, 그 필수품이 우리 손 밖의 사건에 이렇게 취약하다’는 것부터 말합니다. 소비자 보호, 따뜻한 집, 우리가 통제하는 국내 청정 에너지라는 세 목표를 내걸고, 보수·SNP·자유민주·개혁당의 반대 수정안을 뚫고 가결됐습니다. 로즈뱅크 유전 승인 문제는 ‘사법적 판단’이라며 답을 미뤘습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-03/debates/4C7FE17D-FF61-498D-8F70-DFFB0B26BD4F/EnergyIndependenceBill",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-03 Energy Independence Bill",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I beg to move, That the Bill be now read a Second time.",
+     "pron": "아이 베그 투 무브, 댓 더 빌 비 나우 리드 어 세컨드 타임.",
+     "ko": "법안을 지금 2차로 낭독하자는 동의를 제출합니다."
+    },
+    {
+     "no": 2,
+     "text": "Energy is an everyday essential. It heats our homes, powers our hospitals and schools, and keeps our businesses running.",
+     "pron": "에너지 이즈 언 에브리데이 이센셜. 잇 히츠 아우어 홈즈, 파우어즈 아우어 하스피털즈 앤드 스쿨즈, 앤드 킵스 아우어 비즈니시즈 러닝.",
+     "ko": "에너지는 날마다 필요한 필수품입니다. 집을 데우고, 병원과 학교에 힘을 대고, 기업이 돌아가게 합니다."
+    },
+    {
+     "no": 3,
+     "text": "But there is something fundamentally wrong when something essential to our lives is so vulnerable to events beyond our control.",
+     "pron": "벗 데어 이즈 서씽 펀더멘털리 롱 웬 서씽 이센셜 투 아우어 리브즈 이즈 소 버너러블 투 이벤츠 비욘드 아우어 컨트롤.",
+     "ko": "그러나 우리 삶에 꼭 필요한 것이 우리 힘 밖의 일에 이토록 취약하다는 것은 근본적으로 잘못된 일입니다."
+    },
+    {
+     "no": 4,
+     "text": "We have built an energy system that leaves too many people exposed.",
+     "pron": "위 해브 빌트 언 에너지 시스템 댓 리브즈 투 메니 피플 익스포우즈드.",
+     "ko": "우리는 너무 많은 사람을 위험에 내몰아 둔 에너지 체계를 만들어 왔습니다."
+    },
+    {
+     "no": 5,
+     "text": "Why should the British public carry so much of the risk when they have so little control? That is the question at the very heart of this Bill.",
+     "pron": "와이 슈드 더 브리티시 퍼블릭 캐리 소 머치 어브 더 리스크 웬 데이 해브 소 리틀 컨트롤? 댓 이즈 더 퀘스천 앳 더 베리 하트 어브 디스 빌.",
+     "ko": "통제권은 거의 없으면서 왜 영국 국민이 그 큰 위험을 떠안아야 합니까? 그것이 이 법안의 가장 중심에 있는 질문입니다."
+    },
+    {
+     "no": 6,
+     "text": "The Prime Minister has taken immediate action to help people now, removing VAT from household electricity bills and providing a new one hundred pound payment for up to twenty million households in England this winter.",
+     "pron": "더 프라임 미니스터 해즈 테이큰 이미디엇 액션 투 헬프 피플 나우, 리무빙 브이에이티 프롬 하우스홀드 일렉트리시티 빌즈 앤드 프로바이딩 어 뉴 원 헌드레드 파운드 페이먼트 포 업 투 트웬티 밀리언 하우스홀즈 인 잉글랜드 디스 윈터.",
+     "ko": "총리는 지금 국민을 돕는 즉각 조치로 가계 전기요금의 부가세를 없애고, 이번 겨울 잉글랜드 2천만 가구까지 새로 100파운드를 지급합니다."
+    },
+    {
+     "no": 7,
+     "text": "But relief is not the same as reform.",
+     "pron": "벗 릴리프 이즈 낫 더 세임 애즈 리폼.",
+     "ko": "그러나 구제는 개혁과 같지 않습니다."
+    },
+    {
+     "no": 8,
+     "text": "If we leave the system unchanged then we simply leave people exposed to the next crisis and the one after that.",
+     "pron": "이프 위 리브 더 시스템 언체인지드 덴 위 심플리 리브 피플 익스포우즈드 투 더 넥스트 크라이시스 앤드 더 원 애프터 댓.",
+     "ko": "체계를 그대로 둔다면 다음 위기, 그다음 위기에 사람들을 그대로 노출시키는 것뿐입니다."
+    },
+    {
+     "no": 9,
+     "text": "The Bill has three objectives: a fairer deal for consumers; warmer homes and empowered communities; and home-grown clean energy that we control.",
+     "pron": "더 빌 해즈 쓰리 업젝티브즈: 어 페어러 딜 포 컨슈머즈; 워머 홈즈 앤드 임파우어드 커뮤니티즈; 앤드 홈그로운 클린 에너지 댓 위 컨트롤.",
+     "ko": "이 법안에는 세 가지 목표가 있습니다. 소비자에게 더 공정한 조건, 더 따뜻한 집과 힘을 얻은 지역사회, 그리고 우리가 통제하는 국내 청정 에너지입니다."
+    },
+    {
+     "no": 10,
+     "text": "If energy is an essential service, the people who depend on it should come first, not the companies selling it or the brokers taking commissions, but the people paying the bills.",
+     "pron": "이프 에너지 이즈 언 이센셜 서비스, 더 피플 후 디펜드 온 잇 슈드 컴 퍼스트, 낫 더 컴퍼니즈 셀링 잇 오어 더 브로커즈 테이킹 커미션즈, 벗 더 피플 페이잉 더 빌즈.",
+     "ko": "에너지가 필수 서비스라면 그것에 기대는 사람이 먼저여야 합니다. 파는 회사도, 수수료를 받는 중개업자도 아니라 요금을 내는 사람입니다."
+    },
+    {
+     "no": 11,
+     "text": "For the first time, energy brokers and price comparison services will come under Ofgem's regulation.",
+     "pron": "포 더 퍼스트 타임, 에너지 브로커즈 앤드 프라이스 컴패리슨 서비시즈 윌 컴 언더 오브젬즈 레귤레이션.",
+     "ko": "처음으로 에너지 중개업자와 요금 비교 서비스가 오브젬(영국 에너지 규제기관)의 규제 아래 들어옵니다."
+    },
+    {
+     "no": 12,
+     "text": "Nowhere is change needed more than in our homes.",
+     "pron": "노우웨어 이즈 체인지 니디드 모어 덴 인 아우어 홈즈.",
+     "ko": "변화가 가장 필요한 곳은 바로 우리의 집입니다."
+    },
+    {
+     "no": 13,
+     "text": "The more clean power we generate here in Britain, the less exposed we are to volatile international fossil fuel markets.",
+     "pron": "더 모어 클린 파워 위 제너레이트 히어 인 브리튼, 더 레스 익스포우즈드 위 아 투 볼래타일 인터내셔널 파슬 퓨얼 마킷츠.",
+     "ko": "영국에서 청정 전력을 많이 만들수록 국제 화석연료 시장의 변동에 덜 노출됩니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
+  {
+   "id": "us-20261203-cornyn-farewell",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "미국",
+   "flag": "🇺🇸",
+   "lang": "en-US",
+   "langLabel": "영어 (미국식)",
+   "chamber": "미국 상원",
+   "chamberOriginal": "United States Senate",
+   "session": "제119대 의회 · 2026년 12월 3일 본회의 (고별 연설)",
+   "time": "오전 11시 2분(현지)",
+   "president": "상원 의장석 (발언 중 ‘미스터 프레지던트’ 호칭)",
+   "topic": "코닌의 고별 연설 — ‘선거는 우리를, 통치는 우리를 위한다’",
+   "topicOriginal": "Farewell Address to the Senate",
+   "speaker": "존 코닌",
+   "speakerOriginal": "John Cornyn",
+   "role": "공화당 상원의원 (텍사스, 2002~2026 · 4선)",
+   "result": "고별 연설 — 24년 상원 생활 마무리, 필리버스터·초당파주의·이민 논쟁에 대한 소신 표명",
+   "lead": "24년 만에 상원을 떠나는 존 코닌이 약 30분짜리 고별 연설을 했습니다. 자기 축하를 피하겠다고 말문을 연 그는 국가 부채와 메디케어·사회보장의 안정을 미완의 과제로 꼽고, ‘정치의 추’가 흔들릴 때일수록 회로 차단기 같은 제도가 필요하다고 말합니다. ‘8대 2의 승리도 승리’라던 초당파의 언어를 되살리자고 요청하며, 극단적 민족주의를 텍사스의 이름으로 거부한다고 밝혔습니다.",
+   "videoUrl": "",
+   "videoLabel": "C-SPAN 중계 (2026-12-03 상원 본회의)",
+   "sourceUrl": "https://www.kvue.com/article/news/politics/national-politics/john-conryn-final-address-to-senate-election-james-talarico/287-c84a7210-3db7-43c1-a747-0557bee2caad",
+   "sourceLabel": "상원 본회의 고별 연설 전문 전재(KVUE) — 2026-12-03 · 미 상원 공식 일일기록과 일치",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "We were born on third base. But we're temporary occupants of these seats.",
+     "pron": "위 워 본 온 써드 베이스. 벗 위어 템퍼레리 아큐펀츠 어브 디즈 시츠.",
+     "ko": "우리는 3루에서 태어난 사람들입니다. 그러나 이 자리의 임시 거주자일 뿐입니다."
+    },
+    {
+     "no": 2,
+     "text": "Farewell speeches have a way of turning into an exercise in self-congratulation. I promise to do my best to save you from that.",
+     "pron": "페어웰 스피치즈 해브 어 웨이 어브 터닝 인투 언 엑서사이즈 인 셀프컨그래출레이션. 아이 프라미스 투 두 마이 베스트 투 세이브 유 프롬 댓.",
+     "ko": "고별 연설은 자기 축하로 흐르기 마련입니다. 여러분을 그런 자리에서 구해 보겠습니다."
+    },
+    {
+     "no": 3,
+     "text": "Unfortunately, we live in a dangerous world. The Chinese Communist Party is the single most serious threat to world peace today.",
+     "pron": "언포처넛리, 위 리브 인 어 데인저러스 월드. 더 차이니즈 카뮤니스트 파티 이즈 더 싱글 모스트 시리어스 쓰렛 투 월드 피스 투데이.",
+     "ko": "안타깝게도 우리는 위험한 세계에 살고 있습니다. 중국 공산당은 오늘날 세계 평화에 가장 심각한 단일 위협입니다."
+    },
+    {
+     "no": 4,
+     "text": "Russia, Iran, North Korea, and China are the axis of autocracy.",
+     "pron": "러시아, 이란, 노스 코리아, 앤드 차이나 아 디 액시스 어브 오토크러시.",
+     "ko": "러시아, 이란, 북한, 중국은 독재의 축입니다."
+    },
+    {
+     "no": 5,
+     "text": "It is a strategic asset, not a burden, to have trusted friends who are confident that America, the indispensable partner, has their back.",
+     "pron": "잇 이즈 어 스트러티직 애셋, 낫 어 버든, 투 해브 트러스티드 프렌즈 후 아 컨피던트 댓 아메리카, 디 인디스펜서블 파트너, 해즈 데어 백.",
+     "ko": "미국이라는 없어서는 안 될 동반자가 뒤를 봐 준다고 믿는 신뢰할 친구를 두는 것은 부담이 아니라 전략적 자산입니다."
+    },
+    {
+     "no": 6,
+     "text": "Among the unfinished business here in Washington, DC, is our mounting national debt.",
+     "pron": "어몽 디 언피니시트 비즈니스 히어 인 워싱턴 디시, 이즈 아우어 마운팅 내셔널 뎃.",
+     "ko": "워싱턴에 남은 미완의 과제 가운데 하나는 눈덩이처럼 늘어나는 국가 부채입니다."
+    },
+    {
+     "no": 7,
+     "text": "Addressing it cannot be put off forever, nor can ensuring the stability of programs like Medicare and Social Security.",
+     "pron": "어드레싱 잇 캐낫 비 풋 오프 포에버, 노어 캔 인슈어링 더 스터빌리티 어브 프로그램즈 라이크 메디케어 앤드 소셜 시큐리티.",
+     "ko": "이 문제를 영원히 미룰 수는 없고, 메디케어와 사회보장 같은 제도의 안정도 마찬가지입니다."
+    },
+    {
+     "no": 8,
+     "text": "When the political pendulum swings, as it always does, it's especially tempting to break the rules and smash the norms so you can make the most out of your temporary time and power.",
+     "pron": "웬 더 펄리티컬 펜듈럼 스윙즈, 애즈 잇 올웨이즈 더즈, 잇츠 익스페셜리 템프팅 투 브레이크 더 룰즈 앤드 스매시 더 노름즈 소 유 캔 메이크 더 모스트 아웃 어브 유어 템퍼레리 타임 앤드 파워.",
+     "ko": "정치의 추는 늘 그렇듯 흔들리기 마련이고, 그럴 때일수록 잠깐의 시간과 권력을 최대한 챙기려고 규칙을 깨고 관례를 부수고 싶어집니다."
+    },
+    {
+     "no": 9,
+     "text": "But our ultimate duty is to do the opposite. It is at times like this that the stabilizing institutions of this great republic, the circuit breakers, are most essential and most need defending.",
+     "pron": "벗 아우어 얼티밋 듀티 이즈 투 두 디 오퍼짓. 잇 이즈 앳 타임즈 라이크 디스 댓 더 스터빌라이징 인스티튜션즈 어브 디스 그레이트 리퍼블릭, 더 서킷 브레이커즈, 아 모스트 이센셜 앤드 모스트 니드 디펜딩.",
+     "ko": "그러나 우리의 궁극적 의무는 그 반대입니다. 이 위대한 공화국의 안정 장치, 곧 회로 차단기가 가장 필요하고 가장 지켜야 할 때가 바로 지금입니다."
+    },
+    {
+     "no": 10,
+     "text": "Of course, that includes the Senate. And the filibuster.",
+     "pron": "어브 코스, 댓 인클루드즈 더 세닛. 앤드 더 필리버스터.",
+     "ko": "물론 상원도, 필리버스터 제도도 그렇습니다."
+    },
+    {
+     "no": 11,
+     "text": "Getting a bill through the Senate is supposed to be hard by design. It's like running a gauntlet. That is a feature, not a bug.",
+     "pron": "게팅 어 빌 쓰루 더 세닛 이즈 서포우즈드 투 비 하드 바이 디자인. 잇츠 라이크 러닝 어 곤틀릿. 댓 이즈 어 피처, 낫 어 버그.",
+     "ko": "상원에서 법안을 통과시키는 일은 설계상 어렵게 되어 있습니다. 마치 곤틀릿을 달리는 것과 같습니다. 그것은 결함이 아니라 기능입니다."
+    },
+    {
+     "no": 12,
+     "text": "I yearn for the return to the time when an eighty twenty win was still considered a win, and bipartisan is not a dirty word.",
+     "pron": "아이 언 포 더 리턴 투 더 타임 웬 언 에이티 트웬티 윈 워즈 스틸 컨시더드 어 윈, 앤드 바이파티즌 이즈 낫 어 더티 워드.",
+     "ko": "8대 2의 승리도 승리로 여기고, 초당파라는 말이 욕이 아니던 시절로 돌아가기를 바랍니다."
+    },
+    {
+     "no": 13,
+     "text": "Campaigning for office puts the focus on us. But governing requires the opposite. It is about we.",
+     "pron": "캠페인잉 포 오피스 풋츠 더 포커스 온 어스. 벗 거버닝 리콰이어즈 디 오퍼짓. 잇 이즈 어바웃 위.",
+     "ko": "선거운동은 우리 자신에게 초점을 맞춥니다. 그러나 통치는 그 반대입니다. ‘우리’의 일입니다."
+    },
+    {
+     "no": 14,
+     "text": "So, Mr. President, I leave you with the job title that I've been so honored to hold: John Cornyn, United States Senator for Texas.",
+     "pron": "소, 미스터 프레지던트, 아이 리브 유 위드 더 잡 타이틀 댓 아이브 빈 소 아너드 투 홀드: 존 코닌, 유나이티드 스테이츠 세너터 포 텍사스.",
+     "ko": "그럼 의장님, 제가 그토록 영광스럽게 지켜 온 직함을 남기고 물러갑니다. 존 코닌, 텍사스주를 대표하는 미합중국 상원의원입니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
+  {
+   "id": "scot-20261203-budget-2027",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (스코틀랜드)",
+   "chamber": "스코틀랜드 의회",
+   "chamberOriginal": "Scottish Parliament",
+   "session": "제7대 스코틀랜드 의회 · 2026년 12월 3일 본회의 (2027-28 예산 성명)",
+   "time": "오후 2시 40분(현지)",
+   "president": "케네스 기브슨 의장 (Kenneth Gibson)",
+   "topic": "첫 예산 성명 — ‘웨스트민스터가 막은 만큼, 우리는 독립으로 간다’",
+   "topicOriginal": "Scottish Budget 2027-28 — Ministerial Statement",
+   "speaker": "제니 길루스",
+   "speakerOriginal": "Jenny Gilruth",
+   "role": "부수상 겸 재정·지방정부 내각장관",
+   "result": "성명 — 2027-28 예산안 제출, 15% 증액한 ‘안전하게 평등하게’ 기금 2,650만 파운드·가정폭력 탈출 기금 400만 파운드 상설화 발표",
+   "lead": "첫 예산을 내놓은 부수상은 ‘스코틀랜드가 할 수 있는 모든 지렛대를 당겼다’고 말하면서도, 36일 전 영국 재무장관이 스코틀랜드 정부 재정 배정을 실질 기준 6억 5천만 파운드 깎았다는 점을 앞세웁니다. 예산의 절반은 여성 폭력 대응과 사회보장 수호에 할애됐고, 마지막은 ‘웨스트민스터 결정의 청구서’라는 말로 독립론으로 이어집니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.parliament.scot/api/sitecore/CustomMedia/OfficialReport?meetingId=20382",
+   "sourceLabel": "스코틀랜드 의회 공식 속기록(Official Report) — 2026-12-03",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I am proud to present my first budget to the Parliament.",
+     "pron": "아이 앰 프라우드 투 프리젠트 마이 퍼스트 버짓 투 더 팔러먼트.",
+     "ko": "제 첫 예산을 의회에 내놓게 되어 자랑스럽습니다."
+    },
+    {
+     "no": 2,
+     "text": "This budget pulls every lever to ensure the best possible deal for the people of Scotland, and it focuses on the things that matter most.",
+     "pron": "디스 버짓 풀즈 에브리 리버 투 인슈어 더 베스트 파서블 딜 포 더 피플 어브 스코틀랜드, 앤드 잇 포커시즈 온 더 씽즈 댓 매터 모스트.",
+     "ko": "이 예산은 스코틀랜드 사람들에게 가능한 가장 좋은 조건을 만들기 위해 모든 지렛대를 당겼고, 가장 중요한 일에 초점을 맞췄습니다."
+    },
+    {
+     "no": 3,
+     "text": "The budget is not delivered in isolation, because events far beyond our shores have created major economic impacts.",
+     "pron": "더 버짓 이즈 낫 딜리버드 인 아이솔레이션, 비코즈 이벤츠 파 비욘드 아우어 쇼어즈 해브 크리에이티드 메이저 이코노믹 임팩츠.",
+     "ko": "예산은 홀로 나오는 것이 아닙니다. 우리 해안에서 아주 먼 곳의 일들이 큰 경제적 충격을 만들었기 때문입니다."
+    },
+    {
+     "no": 4,
+     "text": "Just thirty six days ago, the Chancellor of the Exchequer stood up in the House of Commons to deliver a six hundred and fifty million pound real-terms cut to the Scottish Government's block grant funding.",
+     "pron": "저스트 써티 식스 데이즈 어고, 더 챈슬러 어브 디 엑스체커 스터드 업 인 더 하우스 어브 커먼즈 투 딜리버 어 식스 헌드레드 앤드 피프티 밀리언 파운드 리얼텀즈 컷 투 더 스코티시 가번먼츠 블록 그랜트 펀딩.",
+     "ko": "불과 36일 전, 영국 재무장관은 하원에서 스코틀랜드 정부의 재정 배정을 실질 기준 6억 5천만 파운드 깎겠다고 밝혔습니다."
+    },
+    {
+     "no": 5,
+     "text": "I say this plainly: were it not for decisions taken in Westminster, there would be billions of pounds more for this Parliament to spend on Scotland's priorities.",
+     "pron": "아이 세이 디스 플레인리: 워 잇 낫 포 디시전즈 테이큰 인 웨스트민스터, 데어 우드 비 빌리언즈 어브 파운즈 모어 포 디스 팔러먼트 투 스펜드 온 스코틀랜즈 프라이오리티즈.",
+     "ko": "분명히 말씀드립니다. 웨스트민스터의 결정이 없었다면 이 의회가 스코틀랜드의 우선순위에 쓸 수 있는 돈이 수십억 파운드 더 있었을 것입니다."
+    },
+    {
+     "no": 6,
+     "text": "That is why I am more certain than ever that Scotland's best future lies in the fresh start of independence.",
+     "pron": "댓 이즈 와이 아이 앰 모어 서튼 덴 에버 댓 스코틀랜즈 베스트 퓨처 라이즈 인 더 프레시 스타트 어브 인디펜던스.",
+     "ko": "그래서 저는 스코틀랜드의 가장 좋은 미래가 독립이라는 새 출발에 있다고 그 어느 때보다 확신합니다."
+    },
+    {
+     "no": 7,
+     "text": "Today, I am proud to announce a fifteen per cent uplift to that fund, bringing it to a total of twenty six point five million pounds.",
+     "pron": "투데이, 아이 앰 프라우드 투 어나운스 어 피프틴 퍼센트 업리프트 투 댓 펀드, 브링잉 잇 투 어 토털 어브 트웬티 식스 포인트 파이브 밀리언 파운즈.",
+     "ko": "오늘 그 기금을 15퍼센트 늘려 모두 2,650만 파운드로 만들겠다고 발표합니다."
+    },
+    {
+     "no": 8,
+     "text": "That violence is not inevitable; it is preventable and we are determined to see it eradicated.",
+     "pron": "댓 바이얼런스 이즈 낫 이네비터블; 잇 이즈 프리벤터블 앤드 위 아 디터민드 투 시 잇 에러디케이티드.",
+     "ko": "그 폭력은 피할 수 없는 것이 아닙니다. 막을 수 있는 것이며, 우리는 그것을 없애겠다고 결심했습니다."
+    },
+    {
+     "no": 9,
+     "text": "No woman should find herself unable to leave an abusive man for financial reasons.",
+     "pron": "노 우먼 슈드 파인드 허셀프 언에이블 투 리브 언 어뷰시브 맨 포 파이낸셜 리즌즈.",
+     "ko": "어떤 여성도 돈이 없어서 폭력적인 남자를 떠나지 못하는 일은 없어야 합니다."
+    },
+    {
+     "no": 10,
+     "text": "Today, I can confirm that the budget will make that funding permanent, and it will allocate four million pounds to ensure that women are able to leave abusive relationships.",
+     "pron": "투데이, 아이 캔 컨펌 댓 더 버짓 윌 메이크 댓 펀딩 퍼머넌트, 앤드 잇 윌 앨러케이트 포 밀리언 파운즈 투 인슈어 댓 위민 아 에이블 투 리브 어뷰시브 릴레이션십즈.",
+     "ko": "오늘 그 기금을 상설화하고, 여성이 폭력 관계를 떠날 수 있도록 400만 파운드를 배정한다고 확인합니다."
+    },
+    {
+     "no": 11,
+     "text": "We will not balance this budget on the backs of the poor, the disabled and the most vulnerable in our society.",
+     "pron": "위 윌 낫 밸런스 디스 버짓 온 더 백스 어브 더 푸어, 디 디세이블드 앤드 더 모스트 버너러블 인 아우어 소사이어티.",
+     "ko": "우리는 가난한 사람, 장애인, 우리 사회에서 가장 약한 사람들의 등 위에서 이 예산의 균형을 맞추지 않겠습니다."
+    },
+    {
+     "no": 12,
+     "text": "Those are our values in action, progressive policies and a better deal for Scotland, all protected by the SNP budget.",
+     "pron": "도즈 아 아우어 밸류즈 인 액션, 프로그레시브 폴리시즈 앤드 어 베터 딜 포 스코틀랜드, 올 프로텍티드 바이 디 에스엔피 버짓.",
+     "ko": "그것이 행동으로 옮긴 우리의 가치입니다. 진보적 정책과 스코틀랜드에 더 나은 조건을, 이 SNP 예산이 모두 지켜 냅니다."
+    },
+    {
+     "no": 13,
+     "text": "The Government has balanced its budget every year, and we will do so again this year.",
+     "pron": "더 가번먼트 해즈 밸런스트 잇츠 버짓 에브리 이어, 앤드 위 윌 두 소 어게인 디스 이어.",
+     "ko": "정부는 매해 예산 균형을 맞춰 왔고, 올해도 그렇게 할 것입니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
+  {
+   "id": "fr-20261203-panier-coutant",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 3일 제2차 본회의 (건강 식품 100종 원가 판매 법안)",
+   "time": "오후 3시대(현지)",
+   "president": "크리스토프 블랑셰 부의장 (Christophe Blanchet)",
+   "topic": "‘코코가 콜라를 먹여 살린다’ — 건강 식품 100종 원가 판매법",
+   "topicOriginal": "Accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+   "speaker": "보리스 타베르니에",
+   "speakerOriginal": "Boris Tavernier",
+   "role": "경제위원회 보고관 (생태당)",
+   "result": "가결 — 프랑스 전역 슈퍼마켓에서 건강 식품 100종을 원가에 판매하도록 의무화(투표 결과 T.A. 389)",
+   "lead": "인권의 나라와 미식의 나라라는 두 명성 사이에서, 보고관은 ‘먹는 일을 권리로 만들자’고 말합니다. 550만 명이 무료급식소 문을 두드렸고 신선 채소는 10년 새 62퍼센트 올랐는데, 대형 유통이 과자와 탄산음료를 미끼로 팔고 그 손실을 과일·채소 마진으로 메운다는 것입니다. 정부는 ‘시장이 이미 움직이고 있다’며 방법론에 반대했지만, 법안은 이날 가결됐습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-03-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral) — 2026-12-03 제2차 본회의",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Nous sommes la France et notre pays jouit d'une double réputation : celle de patrie des droits de l'homme et celle de pays de la gastronomie.",
+     "pron": "누 솜 라 프랑스 에 노트르 페이 주이 뒨 두블 레퓌타시옹: 셀 드 파트리 데 드로아 드 롬 에 셀 드 페이 드 라 가스트로노미.",
+     "ko": "우리는 프랑스이고, 우리나라는 인권의 조국과 미식의 나라라는 두 가지 명성을 누립니다."
+    },
+    {
+     "no": 2,
+     "text": "De ces deux réputations, même si elles s'abîment, nous pouvons et devons être fiers.",
+     "pron": "드 세 두 레퓌타시옹, 멤 시 엘 사빔, 누 푸봉 에 드봉 제트르 피에르.",
+     "ko": "이 두 명성이 조금씩 상하고 있더라도 우리는 그것을 자랑스러워할 수 있고 또 그래야 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Mais cela nous confère une responsabilité évidente : faire de l'alimentation un droit.",
+     "pron": "메 셀라 누 콩페르 윈 르스퐁사빌리테 에비당트: 페르 드 랄리망타시옹 앙 드로아.",
+     "ko": "그러나 그것은 우리에게 분명한 책임을 줍니다. 먹는 일을 하나의 권리로 만드는 것입니다."
+    },
+    {
+     "no": 4,
+     "text": "Or un droit, ça ne se décrète pas, ça se construit.",
+     "pron": "오르 앙 드로아, 사 느 스 데크레트 파, 사 스 콩스트뤼.",
+     "ko": "권리는 선포한다고 생기지 않고 쌓아 올려야 합니다."
+    },
+    {
+     "no": 5,
+     "text": "Depuis deux mille dix huit, au moins cinq virgule cinq millions de personnes ont poussé la porte des Restos du cœur.",
+     "pron": "드퓌 드 밀 디즈위트, 오 맹 생크 비르귈 생크 밀리옹 드 페르손 옹 푸세 라 포르트 데 레스토 뒤 쾨르.",
+     "ko": "2018년 이래 최소 550만 명이 ‘레스토 뒤 쾨르’(프랑스 무료급식 단체)의 문을 두드렸습니다."
+    },
+    {
+     "no": 6,
+     "text": "Plus de sept millions de nos compatriotes déclarent manquer parfois ou souvent de nourriture.",
+     "pron": "플뤼 드 셉 밀리옹 드 노 콩파트리오트 데클라르 망케 파르푀 우 수방 드 누리튀르.",
+     "ko": "700만 명이 넘는 동포가 때때로, 혹은 자주 먹을 것이 부족하다고 말합니다."
+    },
+    {
+     "no": 7,
+     "text": "En dix ans, le prix des légumes frais a augmenté de soixante deux pour cent, celui des fruits frais, de cinquante quatre pour cent.",
+     "pron": "앙 디 장, 르 프리 데 레귐 프레 아 오그망테 드 수아상트 되 퍼상, 셀뤼 데 프뤼 프레, 드 생캉트 카트르 퍼상.",
+     "ko": "10년 동안 신선 채소 가격은 62퍼센트, 신선 과일은 54퍼센트 올랐습니다."
+    },
+    {
+     "no": 8,
+     "text": "Mais contrairement à ce que l'on nous répète dans la presse, cette inflation était évitable.",
+     "pron": "메 콩트레르망 타 스 쾨 롱 누 레페트 당 라 프레스, 세트 앵플라시옹 에테 테비타블.",
+     "ko": "그러나 언론이 되풀이하는 것과 달리, 이 물가 상승은 피할 수 있었습니다."
+    },
+    {
+     "no": 9,
+     "text": "Cela résulte d'un choix fait par la grande distribution : le scandale se cache derrière ses marges.",
+     "pron": "슬라 레졸트 됭 슈아 페 파르 라 그랑드 디스트리뷔시옹: 르 스칸달 스 카슈 데리에르 세 마르주.",
+     "ko": "이것은 대형 유통업체가 한 선택의 결과입니다. 스캔들은 그들의 마진 뒤에 숨어 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Nous, nous ne trouvons pas cela normal : nous trouvons cela indécent ! Nous allons le corriger !",
+     "pron": "누, 누 느 트루봉 파 슬라 노르말: 누 트루봉 슬라 앵데상! 누 알롱 르 코리제!",
+     "ko": "우리는 그것을 정상이라고 보지 않습니다. 부끄러운 일이라고 봅니다. 우리는 바로잡겠습니다."
+    },
+    {
+     "no": 11,
+     "text": "Concrètement, il tend à imposer la vente de cent produits sains à prix coûtant dans l'ensemble des supermarchés de France.",
+     "pron": "콩크레트망, 일 탕 타 앵포제 라 방트 드 상 프로뒤 생 타 프리 쿠탕 당 랑상블 데 수페르마르셰 드 프랑스.",
+     "ko": "구체적으로는 프랑스 모든 슈퍼마켓에서 건강에 좋은 100개 품목을 원가로 팔도록 합니다."
+    },
+    {
+     "no": 12,
+     "text": "C'est un dispositif mesuré qui permettra de mieux remplir le frigo des Français.",
+     "pron": "세 탕 디스포지티프 므쥐레 키 페르메트라 드 미외 르쁠리르 르 프리고 데 프랑세.",
+     "ko": "프랑스 사람들의 냉장고를 좀 더 채울 수 있게 하는, 절제된 장치입니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
+  {
+   "id": "ie-20261203-leaders-hse",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "아일랜드",
+   "flag": "🇮🇪",
+   "lang": "en-IE",
+   "langLabel": "영어 (아일랜드식)",
+   "chamber": "아일랜드 하원",
+   "chamberOriginal": "Dáil Éireann",
+   "session": "제34대 달 · 2026년 12월 3일 본회의 (Leaders' Questions)",
+   "time": "정오 무렵(현지)",
+   "president": "베로나 머피 의장 (Verona Murphy, An Ceann Comhairle)",
+   "topic": "‘말한 대로입니다. 협박이었습니다’ — 병원장 증언과 보건장관",
+   "topicOriginal": "Ceisteanna ó Cheannairí — Leaders' Questions (HSE)",
+   "speaker": "피어스 도허티",
+   "speakerOriginal": "Pearse Doherty",
+   "role": "신 페인 당 대표",
+   "result": "질의 — 보건장관 사퇴 요구, 타니스테는 ‘직접 대화로 풀겠다’며 즉답 회피",
+   "lead": "12월 1일에 이어 다시 HSE 문제입니다. 코크대학병원 최고경영자 제니퍼 컈니가 이날 아침 공공회계위원회에서 ‘다른 사람들처럼 HSE에 합류하지 않으면 고립될 것’이라는 말을 들었다고 증언했습니다. 야당 대표는 장관이 세 번 부인했지만 이제 증언과 메모가 나왔다며 사퇴를 요구했고, 타니스테는 ‘장관이 상처를 줬다면 사과할 것’이라면서도 책임론은 피했습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.oireachtas.ie/en/debates/debate/dail/2026-12-03/31/",
+   "sourceLabel": "달 공식 의사록 — 2026-12-03 Leaders' Questions",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "This morning we heard explosive, shocking, damning evidence at the PAC that leaves the credibility of a Fine Gael Minister lying completely in tatters.",
+     "pron": "디스 모닝 위 허드 익스플로시브, 쇼킹, 대밍 에비던스 앳 더 피에이시 댓 리브즈 더 크레더빌리티 어브 어 피너 게일 미니스터 라잉 컴플리틀리 인 태터즈.",
+     "ko": "오늘 아침 공공회계위원회에서 폭발적이고 충격적이며 결정적인 증언이 나왔고, 피너 게일당 장관의 신뢰성은 완전히 무너졌습니다."
+    },
+    {
+     "no": 2,
+     "text": "The CEO of Cork University Hospital, Jennifer Kearney, told the Committee of Public Accounts that she stands over the letter she wrote about patient safety at that hospital.",
+     "pron": "더 시이오 어브 코크 유니버시티 하스피털, 제니퍼 컈니, 톨드 더 커미티 어브 퍼블릭 어카운츠 댓 시 스탠즈 오버 더 레터 시 로트 어바웃 페이션트 세이프티 앳 댓 하스피털.",
+     "ko": "코크대학병원 최고경영자 제니퍼 컈니는 공공회계위원회에서 그 병원의 환자 안전에 관해 자신이 쓴 편지 내용을 그대로 지킨다고 말했습니다."
+    },
+    {
+     "no": 3,
+     "text": "She said she welcomed the chance to discuss those concerns with the Minister when she took her for a walk at the opening of a surgical hub.",
+     "pron": "시 세드 시 웰컴드 더 챈스 투 디스커스 도즈 컨선즈 위드 더 미니스터 웬 시 툭 허 포 어 워크 앳 디 오프닝 어브 어 서지컬 허브.",
+     "ko": "그녀는 수술센터 개관식에서 장관과 산책할 때 그 걱정을 이야기할 기회를 반가워했다고 했습니다."
+    },
+    {
+     "no": 4,
+     "text": "When the Minister disputed the vacancy rate, Ms Kearney tried to explain the staffing difficulties her hospital faced, but the Minister would not accept what she was telling her.",
+     "pron": "웬 더 미니스터 디스퓨티드 더 베이컨시 레이트, 미즈 컈니 트라이드 투 익스플레인 더 스태핑 디피컬티즈 허 하스피털 페이스트, 벗 더 미니스터 우드 낫 억셉트 왓 시 워즈 텔링 허.",
+     "ko": "장관이 결원 비율을 문제 삼자 컈니는 병원의 인력난을 설명하려 했지만, 장관은 그 말을 받아들이지 않았습니다."
+    },
+    {
+     "no": 5,
+     "text": "She said the conversation quickly turned to reminding me that if I do not get on board like everybody else in the HSE, I am going to find myself isolated.",
+     "pron": "시 세드 더 컨버세이션 퀵리 턴드 투 리마인딩 미 댓 이프 아이 두 낫 겟 온 보드 라이크 에브리바디 엘스 인 디 에이치에스이, 아이 앰 고잉 투 파인드 마이셀프 아이솔레이티드.",
+     "ko": "그 대화는 곧 ‘다른 사람들처럼 HSE에 합류하지 않으면 고립될 것’이라고 일러 주는 쪽으로 바뀌었다고 했습니다."
+    },
+    {
+     "no": 6,
+     "text": "She went on to say she felt threatened by the Minister.",
+     "pron": "시 웬트 온 투 세이 시 펠트 쓰레튼드 바이 더 미니스터.",
+     "ko": "그녀는 장관에게 위협을 느꼈다고 덧붙였습니다."
+    },
+    {
+     "no": 7,
+     "text": "She said she felt that if I keep speaking the truth, I may be out of a job.",
+     "pron": "시 세드 시 펠트 댓 이프 아이 킵 스피킹 더 트루스, 아이 메이 비 아웃 어브 어 잡.",
+     "ko": "진실을 계속 말한다면 일자리를 잃을 수도 있다고 느꼈다고 했습니다."
+    },
+    {
+     "no": 8,
+     "text": "Jennifer Kearney had sought one hundred and seventy two priority posts. She spoke up for patients, and what did she get? Threats and intimation from the Tánaiste's Minister.",
+     "pron": "제니퍼 컈니 해드 소트 원 헌드레드 앤드 세븐티 투 프라이오리티 포우츠. 시 스포크 업 포 페이션츠, 앤드 왓 디드 시 겟? 쓰렛츠 앤드 인티메이션 프롬 더 타니스테즈 미니스터.",
+     "ko": "제니퍼 컈니는 172개의 우선 충원 자리를 요구했고, 환자를 위해 목소리를 냈습니다. 그 대가로 무엇을 얻었습니까? 타니스테의 장관에게서 온 협박과 압박이었습니다."
+    },
+    {
+     "no": 9,
+     "text": "The Minister, Deputy Carroll MacNeill, cannot stay in her position. The Tánaiste has an obligation to act and relieve her of her duties, to sack her, because of the threats she issued to somebody who was doing her job.",
+     "pron": "더 미니스터, 데퓨티 캐럴 맥닐, 캐낫 스테이 인 허 포지션. 더 타니스테 해즈 언 아블리게이션 투 액트 앤드 릴리브 허 어브 허 듀티즈, 투 색 허, 비코즈 어브 더 쓰렛츠 시 이슈드 투 썸바디 후 워즈 두잉 허 잡.",
+     "ko": "캐럴 맥닐 장관은 그 자리에 남을 수 없습니다. 타니스테는 자기 일을 하던 사람에게 협박을 한 장관을 해임할 의무가 있습니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
+  {
+   "id": "pt-20261203-iva-zero-debate",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "포르투갈",
+   "flag": "🇵🇹",
+   "lang": "pt-PT",
+   "langLabel": "포르투갈어 (유럽식)",
+   "chamber": "포르투갈 공화국 의회",
+   "chamberOriginal": "Assembleia da República",
+   "session": "제17대 의회 2차 회기 · 2026년 12월 3일 본회의 제24차 회의 (긴급 토론)",
+   "time": "오후 3시(현지)",
+   "president": "조제 페드루 아기아르-브랑쿠 의장 (José Pedro Aguiar-Branco)",
+   "topic": "식품 부가세를 내리지 않는 것은 ‘정치적 선택’이 아니라 ‘배신’",
+   "topicOriginal": "Debate de urgência — incumprimento do Governo sobre IVA dos alimentos e pensões (OE2027)",
+   "speaker": "안드레 벤투라",
+   "speakerOriginal": "André Ventura",
+   "role": "CHEGA 대표",
+   "result": "긴급 토론(48분) — 정부는 승인된 조항을 ‘정치적 권고’로 규정하며 이행 거부 입장 유지, 합의 없이 종료",
+   "lead": "CHEGA가 요구한 긴급 토론이 열렸습니다. 2027년 예산에서 의회가 정한 식품 ‘부가세 제로’와 연금 인상 조항을 정부가 이행하지 않겠다고 하자, 벤투라 대표는 ‘법이 아니라 민주주의까지 거부하는 것’이라고 몰아붙였습니다. ‘쿠데타 같은’ 표현 대신 장바구니와 연금이라는 생활의 언어로 정부를 압박한 토론이었고, 정부는 헌법상 권력분립을 내세우며 물러서지 않았습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://jornaleconomico.sapo.pt/noticias/nao-descer-o-iva-dos-alimentos-nao-e-uma-escolha-politica-e-uma-traicao-diz-ventura/",
+   "sourceLabel": "보도 인용(Jornal Económico·Lusa) — 공화국 의회 2026-12-03 긴급 토론, 공식 속기록 미게시",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "O primeiro-ministro não quer cumprir a lei nem com a democracia que existe no nosso país.",
+     "pron": "우 프리메이루 미니스투루 낭 케르 쿰프리르 아 레이 넹 콩 아 데모크라시아 케 이시스트 누 누수 파이스.",
+     "ko": "총리는 법도, 우리나라에 있는 민주주의도 지키지 않으려 합니다."
+    },
+    {
+     "no": 2,
+     "text": "Luís Montenegro não quer cumprir a decisão do Parlamento, em baixar os impostos sobre os alimentos.",
+     "pron": "루이스 몬테네그루 낭 케르 쿰프리르 아 데지상 두 파를라멘투, 엥 바이샤르 우스 인포스투스 소브리 우스 알리멘투스.",
+     "ko": "루이스 몬테네그루 총리는 식품세를 내리라는 의회의 결정을 이행하지 않으려 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Quer que as famílias continuem a ser saqueadas quando vão ao supermercado.",
+     "pron": "케르 케 아스 파밀리아스 콘티누엥 아 세르 사케아다스 콴두 방 아우 수페르메르카두.",
+     "ko": "가정이 슈퍼마켓에 갈 때마다 계속 털리게 두겠다는 것입니다."
+    },
+    {
+     "no": 4,
+     "text": "É uma rejeição de aplicar a descida de impostos, competência desta casa e desta Assembleia.",
+     "pron": "에 우마 레제이상 드 아플리카르 아 데시다 드 인포스투스, 콤페텡시아 데스타 카자 이 데스타 아셍블레야.",
+     "ko": "이곳의 권한인 세금 인하를 적용하기를 거부하는 것입니다."
+    },
+    {
+     "no": 5,
+     "text": "É uma recusa em aumentar pensões e devíamos falar sobre isso.",
+     "pron": "에 우마 헤쿠자 엥 아우멘타르 펜소잉스 이 데비아무스 팔라르 소브리 이수.",
+     "ko": "연금을 올리기를 거부하는 것이고, 우리는 그것부터 이야기해야 합니다."
+    },
+    {
+     "no": 6,
+     "text": "Num país onde vinte por cento dos pensionistas estão em risco de pobreza, num país que do litoral ao interior os pensionistas sofrem para conseguir pagar medicamentos.",
+     "pron": "눙 파이스 온드 빙트 퍼센투 두스 펜시오니스타스 이스탕 엥 히스쿠 드 포브레자, 눙 파이스 케 두 리토랄 아우 인테리오르 우스 펜시오니스타스 소프렝 파라 콘세기르 파가르 메디카멘투스.",
+     "ko": "연금생활자 20퍼센트가 빈곤 위험에 있는 나라, 해안에서 내륙까지 연금생활자가 약값을 대느라 고통스러운 나라에서 말입니다."
+    },
+    {
+     "no": 7,
+     "text": "Os nossos pensionistas merecem aumentos, não é migalhas eleitorais em Portugal.",
+     "pron": "우스 노수스 펜시오니스타스 메레셍 아우멘투스, 낭 에 미갈랴스 엘레이토라이스 엥 포르투갈.",
+     "ko": "우리 연금생활자는 인상을 받을 자격이 있습니다. 선거용 부스러기가 아니라요."
+    },
+    {
+     "no": 8,
+     "text": "Nunca foi tão caro ir ao supermercado, nunca foi tão caro comprar alimentos, nunca foi tão caro comprar medicamentos.",
+     "pron": "눙카 포이 탐 카루 이르 아우 수페르메르카두, 눙카 포이 탐 카루 콤프라르 알리멘투스, 눙카 포이 탐 카루 콤프라르 메디카멘투스.",
+     "ko": "슈퍼마켓에 가는 일이 이렇게 비싼 적이 없었고, 먹을 것을 사는 일도, 약을 사는 일도 이렇게 비싼 적이 없었습니다."
+    },
+    {
+     "no": 9,
+     "text": "Num país onde quase quatrocentas mil pessoas dependem do banco alimentar para viver, não querer descer o IVA dos alimentos não é uma escolha política, é uma traição ao nosso país, é uma traição ao nosso povo.",
+     "pron": "눙 파이스 온드 콰지 콰트루센타스 밀 페소아스 데펜뎅 두 방쿠 알리멘타르 파라 비베르, 낭 케레르 데세르 우 이브이아 두스 알리멘투스 낭 에 우마 에스콜랴 폴리티카, 에 우마 트라이상 아우 노수 파이스, 에 우마 트라이상 아우 노수 포부.",
+     "ko": "거의 40만 명이 푸드뱅크에 기대어 사는 나라에서 식품 부가세를 내리지 않으려는 것은 정치적 선택이 아니라 우리나라에 대한 배신이고, 우리 국민에 대한 배신입니다."
+    },
+    {
+     "no": 10,
+     "text": "Isto não tem que ver com competências do Governo e da Assembleia. Tem que ver com a insensibilidade de um Governo que vê as pessoas a não conseguir comprar alimentos dos supermercados e não quer saber.",
+     "pron": "이스투 낭 텡 케 베르 콩 콤페텡시아스 두 고베르누 이 다 아셍블레야. 텡 케 베르 콩 아 인센시빌리다드 드 웅 고베르누 케 베 아스 페소아스 아 낭 콘세기르 콤프라르 알리멘투스 두스 수페르메르카두스 이 낭 케르 사베르.",
+     "ko": "이것은 정부와 의회의 권한 문제가 아닙니다. 사람들이 슈퍼마켓에서 먹을 것을 사지 못하는 것을 보면서도 아랑곳하지 않는 정부의 무감각 문제입니다."
+    },
+    {
+     "no": 11,
+     "text": "O único casamento que se viu neste Parlamento durante o Orçamento foi o casamento do PS e do PSD, que aprovaram este Orçamento do Estado.",
+     "pron": "우 우니쿠 카자멘투 케 시 비우 네스테 파를라멘투 두랑트 우 오르사멘투 포이 우 카자멘투 두 페에시 이 두 페에스데, 케 아프로바랑 이스테 오르사멘투 두 이스타두.",
+     "ko": "예산 논의 동안 이 의회에서 보인 유일한 ‘결혼’은 이 예산을 통과시킨 사회당과 사회민주당의 결혼이었습니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
   {
    "id": "scot-20261202-cop31-cost",
    "date": "2026-12-02",
@@ -2490,59 +3096,7 @@
    "date": "2026-12-03",
    "label": "12월 3일",
    "weekday": "목",
-   "status": "pending",
-   "note": "오늘(12월 3일)의 회의는 이 글을 쓰는 시각(한국시간 13시)에 막 시작했거나 아직 열리지 않았습니다. 각 의회 속기록은 회의가 끝난 뒤 게시되므로, 이 칸은 오늘 밤 이후 채워집니다. 아래는 지금 확인되는 오늘의 일정입니다.",
-   "agenda": [
-    {
-     "country": "영국",
-     "flag": "🇬🇧",
-     "chamber": "하원",
-     "when": "한국시간 18:30 개회",
-     "text": "환경·식량·농촌부 질의 → 사업 질의(하원 원내대표 앨런 캠벨) → 에너지 독립 법안 2차 낭독"
-    },
-    {
-     "country": "캐나다",
-     "flag": "🇨🇦",
-     "chamber": "하원",
-     "when": "한국시간 12월 4일 00:00 개회",
-     "text": "회의일 — 본회의 의사일정은 당일 아침 공개, 위원회는 같은 시각부터"
-    },
-    {
-     "country": "포르투갈",
-     "flag": "🇵🇹",
-     "chamber": "공화국 의회",
-     "when": "한국시간 12월 4일 00:00",
-     "text": "긴급 토론(Chega 요청) — 2027년 예산의 식품 부가세 인하·연금 인상 이행 문제"
-    },
-    {
-     "country": "독일",
-     "flag": "🇩🇪",
-     "chamber": "연방하원",
-     "when": "본회의 없음",
-     "text": "다음 본회의는 12월 9일(114차)"
-    },
-    {
-     "country": "스페인",
-     "flag": "🇪🇸",
-     "chamber": "하원",
-     "when": "의회 해산 중",
-     "text": "11월 29일 총선 이후 해산 상태 — 새 의회는 12월 23일 구성"
-    },
-    {
-     "country": "호주",
-     "flag": "🇦🇺",
-     "chamber": "하원",
-     "when": "하원 휴회 중",
-     "text": "마지막 본회의는 11월 26일, 다음 회기는 2027년"
-    },
-    {
-     "country": "뉴질랜드",
-     "flag": "🇳🇿",
-     "chamber": "하원",
-     "when": "하원 휴회 중",
-     "text": "마지막 본회의는 9월 23일"
-    }
-   ]
+   "status": "ready"
   }
  ]
 }
