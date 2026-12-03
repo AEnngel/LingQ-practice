@@ -112,9 +112,10 @@ function render() {
       <tbody>${DATA.langs.map(l => {
         const w = d.w[l.no - 1], e = d.e[l.no - 1];
         const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? d.py : d.jy)} · ${esc(l.no === 25 ? d.epy : d.ejy)}</div>` : '';
+        const lc = codeOf(l.no);
         return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>
-          <td><div class="n">${esc(w[0])}</div>${w[1] ? `<div class="p">${esc(w[1])}</div>` : ''}</td>
-          <td><div class="n">${esc(e[0])}</div>${e[1] ? `<div class="p">${esc(e[1])}</div>` : ''}${tone}</td></tr>`;
+          <td><div class="nrow"><span class="n">${esc(w[0])}</span>${sayBtn(w[0], lc)}</div>${w[1] ? `<div class="p">${esc(w[1])}</div>` : ''}</td>
+          <td><div class="nrow"><span class="n">${esc(e[0])}</span>${sayBtn(e[0], lc)}</div>${e[1] ? `<div class="p">${esc(e[1])}</div>` : ''}${tone}</td></tr>`;
       }).join('')}</tbody></table></div>`;
   }
 

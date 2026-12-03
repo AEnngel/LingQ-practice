@@ -104,8 +104,8 @@ input[type=search]::placeholder{color:#9aa5b8;font-weight:500}
 .trow .pron{font-size:11.5px;color:var(--pri);font-weight:600;margin-top:1px;word-break:break-word}
 .trow .py{font-size:10.5px;color:var(--ink3);font-weight:600;margin-top:1px}
 
-.say{width:24px;height:24px;border:0;background:transparent;color:#9aa5b8;font-size:13px;cursor:pointer;
-  border-radius:7px;padding:0;line-height:24px;text-align:center}
+.say{width:28px;height:28px;border:0;background:transparent;color:#9aa5b8;font-size:13px;cursor:pointer;
+  border-radius:7px;padding:0;line-height:28px;text-align:center;flex:none}
 .say:hover{background:#eef2f9;color:var(--pri)}
 .say.playing{color:var(--pri);background:#e6eefc;animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.45}}
@@ -122,6 +122,9 @@ input[type=search]::placeholder{color:#9aa5b8;font-weight:500}
 .mtable .p{font-size:10.5px;color:var(--pri);font-weight:600;word-break:break-word}
 .mtable .py{font-size:10px;color:var(--ink3)}
 .mtable td.saycell{width:26px}
+.nrow{display:flex;align-items:flex-start;gap:4px}
+.nrow .n{flex:1;min-width:0}
+.nrow .say{width:20px;height:20px;line-height:20px;font-size:11px;border-radius:6px}
 .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 
 /* 언어 이름 앞 번호 · 미터 */

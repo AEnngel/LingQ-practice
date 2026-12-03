@@ -169,7 +169,7 @@ function renderCard(d) {
             const r = d.rows.find(x => x[0] === t && x[1] === p);
             const c = r[2][l.no - 1];
             const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? r[3] : r[4])}</div>` : '';
-            return `<td><div class="n">${esc(c[0])}</div>${c[1] ? `<div class="p">${esc(c[1])}</div>` : ''}${tone}</td>`;
+            return `<td><div class="nrow"><span class="n">${esc(c[0])}</span>${sayBtn(c[0], codeOf(l.no))}</div>${c[1] ? `<div class="p">${esc(c[1])}</div>` : ''}${tone}</td>`;
           }).join('');
           return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>${cells}</tr>`;
         }).join('')}</tbody>
