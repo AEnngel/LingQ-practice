@@ -1,0 +1,2640 @@
+{
+ "id": "int-1-3",
+ "level_key": "int",
+ "level": "중급자",
+ "level_en": "intermediate",
+ "level_en_name": "Intermediate",
+ "lesson": "1-3",
+ "title": "미용실에서",
+ "title_en": "At the Hairdresser",
+ "pdf": "중급자-1-3-미용실에서-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "Korean Listening Practice - At the Hairdresser in South Korea",
+   "dur": "2:38",
+   "url": "https://www.youtube.com/watch?v=1rSZNsyP9xA",
+   "badge": "자동 자막 확인",
+   "note": "한국어는 이미 아는 언어이므로 발음 칸에 로마자 표기, 뜻 칸에 영어역을 넣었습니다. 영상 자동 자막을 그대로 살렸습니다.",
+   "q": [
+    "여자가 미용사와 이야기하고 있습니다. 여자는 어떤 머리스타일을 해 달라고 하고 있습니까?",
+    "Yeoja-ga miyongsa-wa iyagi-hago itseumnida. Yeoja-neun eotteon meoriseutail-eul hae dallago hago itseumnikka?",
+    "A woman is talking to her hairstylist. What hairstyle is she asking for?"
+   ],
+   "lines": [
+    [
+     "미용사",
+     "안녕하세요, 어떻게 오셨어요?",
+     "Annyeonghaseyo, eotteoke osyeosseoyo?",
+     "Hello, how can I help you?"
+    ],
+    [
+     "손님",
+     "안녕하세요, 3시에 예약한 김은입니다.",
+     "Annyeonghaseyo, se-si-e yeyakhan Gim Eun-imnida.",
+     "Hello, I have a three o'clock reservation — Kim Eun."
+    ],
+    [
+     "미용사",
+     "아, 이쪽으로 오세요. 오늘은 어떻게 해 드릴까요?",
+     "A, ijjeok-euro oseyo. Oneul-eun eotteoke hae deurilkkayo?",
+     "Ah, come this way. What would you like today?"
+    ],
+    [
+     "손님",
+     "제 머리스타일을 조금 바꾸고 싶은데요.",
+     "Je meoriseutail-eul jogeum bakkugo sipeundeyo.",
+     "I'd like to change my hairstyle a little."
+    ],
+    [
+     "미용사",
+     "네, 길이는 어느 정도가 괜찮으세요?",
+     "Ne, girineun eoneu jeongdo-ga gwaenchaneuseyo?",
+     "Okay, what length would you like?"
+    ],
+    [
+     "손님",
+     "어깨 정도 길이요.",
+     "Eokkae jeongdo giri-yo.",
+     "About shoulder length."
+    ],
+    [
+     "미용사",
+     "알겠습니다. 그리고 앞머리는 어떻게 할까요?",
+     "Algetseumnida. Geurigo apmeori-neun eotteoke halkkayo?",
+     "All right. And what about your bangs?"
+    ],
+    [
+     "손님",
+     "앞머리는 그대로요.",
+     "Apmeori-neun geudaero-yo.",
+     "I'll keep the bangs."
+    ],
+    [
+     "미용사",
+     "앞으로 내려 드릴까요, 아니면 옆으로 넘겨 드릴까요?",
+     "Ap-euro naeryeo deurilkkayo, animyeon yeop-euro neomgyeo deurilkkayo?",
+     "Straight down, or parted to the side?"
+    ],
+    [
+     "손님",
+     "한쪽으로 넘겨 주세요.",
+     "Hanjjok-euro neomgyeo juseyo.",
+     "Parted to one side, please."
+    ],
+    [
+     "미용사",
+     "어느 방향으로 해 드릴까요?",
+     "Eoneu banghyang-euro hae deurilkkayo?",
+     "Which side?"
+    ],
+    [
+     "손님",
+     "가운데에서 조금 왼쪽으로요.",
+     "Gaunde-eseo jogeum oenjjok-euro-yo.",
+     "A little to the left from the middle."
+    ],
+    [
+     "미용사",
+     "알겠습니다. 먼저 머리부터 감겨 드릴게요. 이쪽으로 오세요.",
+     "Algetseumnida. Meonjeo meori-buteo gamgyeo deurilgeyo. Ijjok-euro oseyo.",
+     "Got it. We'll start with the shampoo, so come this way."
+    ]
+   ],
+   "ans": "정답은 ‘어깨 길이로 자르고, 앞머리는 그대로 두되 가운데에서 조금 왼쪽으로 넘긴다’입니다. 길이(어깨)와 앞머리 방향(왼쪽) 두 가지가 함께 답입니다.",
+   "tips": [
+    "‘~ㄴ데요/~는데요’ — 요청을 부드럽게 꺼내는 말끝. “바꾸고 싶은데요”처럼 씁니다.",
+    "‘한쪽으로 넘기다’ — 가르마를 한 방향으로 넘겨 정리하는 말. 미용실에서 그대로 통합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English",
+   "script": "로마자",
+   "src": "Learn English | Listening Practice - At the Hairdresser in the USA",
+   "dur": "2:08",
+   "url": "https://www.youtube.com/watch?v=TdCvxJcr4gs",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "A woman is talking to her hairstylist. How would she like to change her hair?",
+    "어 우먼 이즈 토킹 투 허 헤어스타일리스트. 하우 우드 시 라이크 투 체인지 허 헤어?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Stylist",
+     "Hi, may I help you?",
+     "하이, 메이 아이 헬프 유?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Customer",
+     "Hi, I've got a three o'clock reservation for Richie.",
+     "하이, 아이브 갓 어 쓰리 어클락 레저베이션 포 리치.",
+     "안녕하세요, 3시에 리치 이름으로 예약했어요."
+    ],
+    [
+     "Stylist",
+     "Ah yes, welcome Ms. Richie. Please come this way. What can I do for you today?",
+     "아 예스, 웰컴 미즈 리치. 플리즈 컴 디스 웨이. 왓 캔 아이 두 포 유 투데이?",
+     "아, 네, 리치 씨 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Customer",
+     "I'd like to change my hairstyle a little bit.",
+     "아이드 라이크 투 체인지 마이 헤어스타일 어 리틀 빗.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Stylist",
+     "Okay, what length would you like?",
+     "오케이, 왓 렝스 우드 유 라이크?",
+     "네, 길이는 어느 정도로 하시겠어요?"
+    ],
+    [
+     "Customer",
+     "About shoulder length.",
+     "어바웃 숄더 렝스.",
+     "어깨 정도 길이요."
+    ],
+    [
+     "Stylist",
+     "All right, and what about your bangs?",
+     "올라잇, 앤 왓 어바웃 유어 뱅스?",
+     "알겠습니다. 앞머리는 어떻게 할까요?"
+    ],
+    [
+     "Customer",
+     "Keep the bangs.",
+     "킵 더 뱅스.",
+     "앞머리는 그대로 두세요."
+    ],
+    [
+     "Stylist",
+     "Straight down or parted on the side?",
+     "스트레이트 다운 오어 파티드 온 더 사이드?",
+     "앞으로 내릴까요, 옆으로 가르마를 탈까요?"
+    ],
+    [
+     "Customer",
+     "To the side a bit.",
+     "투 더 사이드 어 빗.",
+     "옆으로 조금 넘겨 주세요."
+    ],
+    [
+     "Stylist",
+     "Which side?",
+     "위치 사이드?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Customer",
+     "Maybe a little left from the middle.",
+     "메이비 어 리틀 레프트 프롬 더 미들.",
+     "가운데에서 조금 왼쪽으로요."
+    ],
+    [
+     "Stylist",
+     "Got it. We'll start with the shampoo, so please come this way.",
+     "갓 잇. 윌 스타트 위드 더 샴푸, 소 플리즈 컴 디스 웨이.",
+     "알겠습니다. 먼저 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "She wants it cut to about shoulder length and her bangs kept, parted slightly to the left of the middle. 정답은 ‘어깨 길이 + 앞머리는 그대로, 가운데에서 조금 왼쪽으로’입니다.",
+   "tips": [
+    "bangs — 미국식 ‘앞머리’. 영국식은 fringe라서, 같은 대화의 영국·호주판에서는 fringe가 나옵니다.",
+    "I've got a ~ reservation — ‘~로 예약했어요’를 가장 가볍게 말하는 형태"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "German Listening Practice - At the Hairdresser in Germany",
+   "dur": "2:31",
+   "url": "https://www.youtube.com/watch?v=QaH54jrhbnU",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "자동 자막이 제공되지 않는 영상이라, 확인된 공통 대화 흐름에 맞춰 독일어 표준 표기로 정리했습니다.",
+   "q": [
+    "Eine Frau spricht mit ihrer Friseurin. Wie möchte sie ihre Haare verändern?",
+    "아이네 프라우 슈프리히트 미트 이러 프리조인. 비 묘히테 지 이레 하레 페어엔데른?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Friseurin",
+     "Guten Tag, kann ich Ihnen helfen?",
+     "구텐 탁, 칸 이히 이넨 헬펜?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Kundin",
+     "Guten Tag, ich habe einen Termin um drei auf den Namen Weber.",
+     "구텐 탁, 이히 하베 아이넨 테르민 움 드라이 아우프 덴 나멘 베버.",
+     "안녕하세요, 3시에 베버 이름으로 예약했어요."
+    ],
+    [
+     "Friseurin",
+     "Ah ja, guten Tag Frau Weber. Kommen Sie bitte mit. Was darf ich heute für Sie tun?",
+     "아 야, 구텐 탁 프라우 베버. 코멘 지 비테 미트. 바스 다르프 이히 호이테 퓌어 지 투엔?",
+     "아, 네, 베버 부인 안녕하세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Kundin",
+     "Ich möchte meinen Haarschnitt ein bisschen verändern.",
+     "이히 묘히테 마이넨 하르슈니트 아인 비스헨 페어엔데른.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Friseurin",
+     "In Ordnung. Welche Länge hätten Sie gern?",
+     "인 오르드눙. 벨헤 렝에 헤텐 지 게른?",
+     "알겠습니다. 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Kundin",
+     "Etwa bis zur Schulter.",
+     "에트바 비스 추어 슐터.",
+     "어깨 정도까지요."
+    ],
+    [
+     "Friseurin",
+     "Gut. Und was ist mit Ihrem Pony?",
+     "구트. 운트 바스 이스트 미트 이렘 포니?",
+     "좋습니다. 앞머리는 어떻게 할까요?"
+    ],
+    [
+     "Kundin",
+     "Den Pony möchte ich behalten.",
+     "덴 포니 묘히테 이히 베할텐.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Friseurin",
+     "Gerade nach unten oder seitlich gescheitelt?",
+     "게라데 나흐 운텐 오더 자이트리히 게샤이텔트?",
+     "곧게 내릴까요, 옆으로 가르마를 탈까요?"
+    ],
+    [
+     "Kundin",
+     "Ein bisschen zur Seite.",
+     "아인 비스헨 추어 자이테.",
+     "조금 옆으로요."
+    ],
+    [
+     "Friseurin",
+     "Auf welche Seite?",
+     "아우프 벨헤 자이테?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Kundin",
+     "Vielleicht ein bisschen links von der Mitte.",
+     "필라이히트 아인 비스헨 링크스 폰 데어 미테.",
+     "아마 가운데에서 조금 왼쪽으로요."
+    ],
+    [
+     "Friseurin",
+     "Verstanden. Wir fangen mit dem Waschen an, kommen Sie bitte hier entlang.",
+     "페어슈탄덴. 비어 팡엔 미트 뎀 바셴 안, 코멘 지 비테 히어 엔트랑.",
+     "알겠습니다. 먼저 머리를 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 옆으로 조금 넘긴다’입니다. 독일어판은 ‘Pony’(앞머리)와 ‘scheiteln’(가르마를 타다)이 핵심 단어입니다.",
+   "tips": [
+    "Ich möchte ~ — ‘~하고 싶습니다’를 정중하게 말하는 기본 형태",
+    "ein bisschen — ‘조금’. 길이·방향을 부드럽게 말할 때 거의 항상 붙습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español",
+   "script": "로마자",
+   "src": "Spanish Listening Practice - At the Hairdresser in Mexico",
+   "dur": "2:31",
+   "url": "https://www.youtube.com/watch?v=y1GyE0p3vr8",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "자동 자막이 제공되지 않는 영상이라, 확인된 공통 대화 흐름에 맞춰 멕시코 스페인어 표기로 정리했습니다. 앞머리는 멕시코식 ‘fleco’를 썼습니다.",
+   "q": [
+    "Una mujer está hablando con su estilista. ¿Cómo quiere cambiar su peinado?",
+    "우나 무헤르 에스타 아블란도 콘 수 에스틸리스타. 코모 키에레 캄비아르 수 페이나도?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Estilista",
+     "Buenas tardes, ¿en qué puedo ayudarle?",
+     "부에나스 타르데스, 엔 케 푸에도 아유다를레?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Clienta",
+     "Buenas tardes, tengo una cita a las tres a nombre de Ramos.",
+     "부에나스 타르데스, 텡고 우나 시타 아 라스 트레스 아 놈브레 데 라모스.",
+     "안녕하세요, 3시에 라모스 이름으로 예약했어요."
+    ],
+    [
+     "Estilista",
+     "Ah, sí, buenas tardes señora Ramos. Pase por aquí. ¿Qué le hacemos hoy?",
+     "아, 시, 부에나스 타르데스 세뇨라 라모스. 파세 포르 아키. 케 레 아세모스 오이?",
+     "아, 네, 라모스 부인 안녕하세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Clienta",
+     "Quiero cambiar un poco mi estilo de peinado.",
+     "키에로 캄비아르 운 포코 미 에스틸로 데 페이나도.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Estilista",
+     "Muy bien. ¿Qué largo le gustaría?",
+     "무이 비엔. 케 라르고 레 구스타리아?",
+     "좋습니다. 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Clienta",
+     "Más o menos a la altura de los hombros.",
+     "마스 오 메노스 아 라 알투라 데 로스 옴브로스.",
+     "어깨 정도 길이요."
+    ],
+    [
+     "Estilista",
+     "Bien. ¿Y el fleco?",
+     "비엔. 이 엘 플레코?",
+     "좋습니다. 앞머리는 어떻게 할까요?"
+    ],
+    [
+     "Clienta",
+     "El fleco lo quiero dejar.",
+     "엘 플레코 로 키에로 데하르.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Estilista",
+     "¿Recto hacia abajo o un poco de lado?",
+     "레크토 아시아 아바호 오 운 포코 데 라도?",
+     "곧게 내릴까요, 조금 옆으로 넘길까요?"
+    ],
+    [
+     "Clienta",
+     "Un poco de lado.",
+     "운 포코 데 라도.",
+     "조금 옆으로요."
+    ],
+    [
+     "Estilista",
+     "¿De qué lado?",
+     "데 케 라도?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Clienta",
+     "Tal vez un poco a la izquierda del centro.",
+     "탈 베스 운 포코 아 라 이스키에르다 델 센트로.",
+     "아마 가운데에서 조금 왼쪽으로요."
+    ],
+    [
+     "Estilista",
+     "Entendido. Empezamos con el lavado, pase por aquí, por favor.",
+     "엔텐디도. 엠페사모스 콘 엘 라바도, 파세 포르 아키, 포르 파보르.",
+     "알겠습니다. 먼저 머리를 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 조금 왼쪽으로 넘긴다’입니다. 멕시코 스페인어라서 앞머리를 ‘fleco’라고 합니다(스페인에서는 ‘flequillo’).",
+   "tips": [
+    "¿Qué largo le gustaría? — ‘길이는 어느 정도로 원하세요?’ 길이를 묻는 기본 표현",
+    "de lado — ‘옆으로’. 가르마 방향을 말할 때 그대로 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "Italian Listening Comprehension - At the Hairdresser in Italy",
+   "dur": "2:28",
+   "url": "https://www.youtube.com/watch?v=e87PV2nPn4w",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 그대로 살렸습니다(문장부호만 복원).",
+   "q": [
+    "Una donna parla con il suo parrucchiere. Come le piacerebbe cambiare pettinatura?",
+    "우나 도나 파를라 콘 일 수오 파루키에레. 코메 레 피아체레베 캄비아레 페티나투라?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Parrucchiera",
+     "Ciao, ti posso aiutare?",
+     "차오, 티 포소 아이우타레?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Cliente",
+     "Ciao, ho una prenotazione per le tre a nome Rossi.",
+     "차오, 오 우나 프레노타치오네 페르 레 트레 아 노메 로시.",
+     "안녕하세요, 3시에 로시 이름으로 예약했어요."
+    ],
+    [
+     "Parrucchiera",
+     "Sì, benvenuta. Per favore, accomodati da questa parte. Cosa posso fare per te oggi?",
+     "시, 벤베누타. 페르 파보레, 아코모다티 다 쿠에스타 파르테. 코사 포소 파레 페르 테 오지?",
+     "네, 어서 오세요. 이쪽으로 앉으세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Cliente",
+     "Vorrei cambiare un po' la pettinatura.",
+     "보레이 캄비아레 운 포 라 페티나투라.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Parrucchiera",
+     "Ok, che lunghezza ti piacerebbe?",
+     "오케이, 케 룬게차 티 피아체레베?",
+     "네, 길이는 어느 정도가 좋으세요?"
+    ],
+    [
+     "Cliente",
+     "Più o meno fino alle spalle.",
+     "피우 오 메노 피노 알레 스팔레.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Parrucchiera",
+     "Bene. E la frangetta?",
+     "베네. 에 라 프란제타?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Cliente",
+     "La frangetta la lascio giù.",
+     "라 프란제타 라 라쇼 주.",
+     "앞머리는 그대로 내려 둘게요."
+    ],
+    [
+     "Parrucchiera",
+     "Dritti o con la riga di lato?",
+     "드리티 오 콘 라 리가 디 라토?",
+     "곧게 내릴까요, 옆으로 가르마를 탈까요?"
+    ],
+    [
+     "Cliente",
+     "Di lato.",
+     "디 라토.",
+     "옆으로요."
+    ],
+    [
+     "Parrucchiera",
+     "Da che lato?",
+     "다 케 라토?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Cliente",
+     "Forse leggermente a sinistra dal centro.",
+     "포르세 레제르멘테 아 시니스트라 달 첸트로.",
+     "아마 가운데에서 조금 왼쪽으로요."
+    ],
+    [
+     "Parrucchiera",
+     "Capito. Iniziamo con lo shampoo, accomodati da questa parte per favore.",
+     "카피토. 이니차모 콘 로 샴푸, 아코모다티 다 쿠에스타 파르테 페르 파보레.",
+     "알겠습니다. 샴푸부터 시작할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 내려 두되 가운데에서 조금 왼쪽으로 넘긴다’입니다. 이탈리아어판은 ‘frangetta’(앞머리)와 ‘riga di lato’(옆 가르마)가 열쇠말입니다.",
+   "tips": [
+    "Vorrei ~ — ‘~하고 싶습니다’의 조건법. 미용실·가게에서 가장 무난한 요청 형태",
+    "accomodati — ‘앉으세요’. 미용실에서 의자로 안내할 때 쓰는 말"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português",
+   "script": "로마자",
+   "src": "Learn Brazilian Portuguese - At the Hairdresser in Brazil",
+   "dur": "2:21",
+   "url": "https://www.youtube.com/watch?v=sJXqDleQvCY",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 그대로 살렸습니다. ‘visual’은 영상 표현 그대로 두었습니다(영어로는 hair/style의 뜻).",
+   "q": [
+    "Uma mulher está conversando com o seu cabeleireiro. Como ela gostaria de mudar o seu visual?",
+    "우마 무예르 이스타 콘베르산두 콩 우 세우 카벨례이루. 코무 엘라 고스타리아 지 무다르 우 세우 비주아우?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Cabeleireira",
+     "Boa tarde, posso ajudar?",
+     "보아 타르지, 포수 아주다르?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Cliente",
+     "Oi, eu marquei às três, nome de Érika.",
+     "오이, 에우 마르케이 아스 트레스, 노미 지 에리카.",
+     "안녕하세요, 3시에 에리카 이름으로 예약했어요."
+    ],
+    [
+     "Cabeleireira",
+     "Ah, sim, tudo bem, dona Érika. Por aqui, por favor. O que a senhora quer fazer hoje?",
+     "아, 싱, 투두 벵, 도나 에리카. 포르 아키, 포르 파보르. 우 키 아 세뇨라 케르 파제르 오지?",
+     "아, 네, 에리카 사모님. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Cliente",
+     "Eu quero mudar um pouco o visual.",
+     "에우 케루 무다르 웅 포쿠 우 비주아우.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Cabeleireira",
+     "Muito bem. Qual o comprimento que a senhora gostaria?",
+     "무이투 벵. 콸 우 콤프리멘투 키 아 세뇨라 고스타리아?",
+     "좋습니다. 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Cliente",
+     "Na altura dos ombros.",
+     "나 아우투라 두스 옴브루스.",
+     "어깨 높이로요."
+    ],
+    [
+     "Cabeleireira",
+     "Tudo bem. E a franja?",
+     "투두 벵. 이 아 프란자?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Cliente",
+     "Pode deixar a franja.",
+     "포지 데이샤르 아 프란자.",
+     "앞머리는 그대로 두세요."
+    ],
+    [
+     "Cabeleireira",
+     "E a senhora prefere dividir o cabelo no meio ou de lado?",
+     "이 아 세뇨라 프레페리 지비지르 우 카벨루 누 메이우 오 지 라두?",
+     "가운데로 가르실까요, 옆으로 가르실까요?"
+    ],
+    [
+     "Cliente",
+     "Acho que é melhor de lado.",
+     "아슈 키 에 메료르 지 라두.",
+     "옆으로 가르는 게 좋을 것 같아요."
+    ],
+    [
+     "Cabeleireira",
+     "Para qual lado?",
+     "파라 콸 라두?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Cliente",
+     "Na esquerda.",
+     "나 이스케르다.",
+     "왼쪽으로요."
+    ],
+    [
+     "Cabeleireira",
+     "Tá bom, vamos lavar o cabelo primeiro. Vem aqui comigo, por favor.",
+     "타 봉, 바무스 라바르 우 카벨루 프리메이루. 벵 아키 코미구, 포르 파보르.",
+     "좋아요, 먼저 머리를 감을게요. 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨 높이로 자르고, 앞머리는 그대로 두되 옆으로(왼쪽으로) 가른다’입니다. 브라질판은 머리 모양을 ‘visual’이라고 말합니다.",
+   "tips": [
+    "visual — 브라질에서 ‘머리 모양·겉모습’을 뜻하는 말. ‘cabelo’ 대신 씁니다.",
+    "Tá bom — ‘좋아요’. 브라질 회화에서 가장 흔한 동의 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "Learn French - French Listening Comprehension - At the Hairdresser in France",
+   "dur": "2:17",
+   "url": "https://www.youtube.com/watch?v=VyiqIOFYkZk",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 살렸습니다. 자막이 ‘shampooing’을 흘려 적어 문맥으로 복원했습니다.",
+   "q": [
+    "Une femme discute avec son coiffeur. Comment veut-elle se faire coiffer ?",
+    "윈 팜 디스퀴트 아베크 송 쿠아푀르. 코망 뵈 틸 스 페르 쿠아페?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 하고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Coiffeuse",
+     "Bonjour, puis-je vous aider ?",
+     "봉주르, 퓌주 부제데?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Cliente",
+     "Bonjour, j'ai rendez-vous à trois heures, au nom de Richy.",
+     "봉주르, 제 랑데부 아 트루아 죄르, 오 농 드 리시.",
+     "안녕하세요, 3시에 리시 이름으로 예약했어요."
+    ],
+    [
+     "Coiffeuse",
+     "Ah oui, bonjour madame Richy. Par ici, s'il vous plaît. Qu'est-ce que je peux faire pour vous aujourd'hui ?",
+     "아 위, 봉주르 마담 리시. 파르 이시, 실 부 플레. 케스크 주 퓌 페르 푸르 부 오주르뒤이?",
+     "아, 네, 리시 부인 안녕하세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Cliente",
+     "Je voudrais changer un peu de style de coiffure.",
+     "주 부드레 샹제 앙 푀 드 스틸 드 쿠아퓌르.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Coiffeuse",
+     "D'accord. Quelle longueur voulez-vous ?",
+     "다코르. 켈 롱괴르 불레 부?",
+     "알겠습니다. 길이는 어느 정도로 하시겠어요?"
+    ],
+    [
+     "Cliente",
+     "À peu près aux épaules.",
+     "아 푀 프레 오 제폴.",
+     "어깨 정도요."
+    ],
+    [
+     "Coiffeuse",
+     "Très bien. Et votre frange ?",
+     "트레 비앙. 에 보트르 프랑주?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Cliente",
+     "On garde la frange.",
+     "옹 가르드 라 프랑주.",
+     "앞머리는 그대로 둘게요."
+    ],
+    [
+     "Coiffeuse",
+     "Droite ou un peu sur le côté ?",
+     "드루아트 우 앙 푀 쉬르 르 코테?",
+     "곧게 내릴까요, 조금 옆으로 넘길까요?"
+    ],
+    [
+     "Cliente",
+     "Un peu sur le côté.",
+     "앙 푀 쉬르 르 코테.",
+     "조금 옆으로요."
+    ],
+    [
+     "Coiffeuse",
+     "De quel côté ?",
+     "드 켈 코테?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Cliente",
+     "Un peu à gauche, s'il vous plaît.",
+     "앙 푀 아 고슈, 실 부 플레.",
+     "조금 왼쪽으로 해 주세요."
+    ],
+    [
+     "Coiffeuse",
+     "D'accord, on commence par le shampooing, par ici s'il vous plaît.",
+     "다코르, 옹 코망스 파르 르 샹푸앵, 파르 이시 실 부 플레.",
+     "알겠습니다, 샴푸부터 할게요. 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆(왼쪽)으로 넘긴다’입니다. 프랑스어판은 동작을 ‘on garde’(그대로 두자)로 함께 정합니다.",
+   "tips": [
+    "On garde ~ — ‘~은 그대로 두죠’. 미용실에서 손님과 미용사가 함께 정할 때 자주 씁니다.",
+    "frange — ‘앞머리’. 영국식 영어 fringe와 같은 단어입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "Dutch Listening - At the Hairdresser in the Netherlands",
+   "dur": "2:34",
+   "url": "https://www.youtube.com/watch?v=7mMl6Yhxl8Y",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 그대로 살렸습니다.",
+   "q": [
+    "Een vrouw is met haar kapster aan het praten. Hoe wil ze haar kapsel veranderen?",
+    "언 프라우 이스 메트 하르 캅스터 안 헷 프라텐. 후 빌 지 하르 캅설 페르안데런?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Kapster",
+     "Hallo, kan ik u helpen?",
+     "할로, 칸 이크 위 헬펜?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Klant",
+     "Hallo, ik heb een afspraak om drie uur onder de naam Van Houten.",
+     "할로, 이크 헵 언 아프스프라크 옴 드리 위르 온더 더 남 판 하우텐.",
+     "안녕하세요, 3시에 판 하우턴 이름으로 예약했어요."
+    ],
+    [
+     "Kapster",
+     "Ah oké, welkom mevrouw Van Houten. Komt u deze kant op. Wat kan ik vandaag voor u doen?",
+     "아 오케이, 벨콤 메프라우 판 하우텐. 콤트 위 데제 칸트 옵. 바트 칸 이크 판다흐 포르 위 둔?",
+     "아, 네, 판 하우턴 부인 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Klant",
+     "Ik zou graag een iets ander kapsel willen hebben.",
+     "이크 자우 흐라흐 언 이츠 안더르 캅설 빌런 헤번.",
+     "머리 모양을 조금 다르게 하고 싶어요."
+    ],
+    [
+     "Kapster",
+     "Oké, wat voor lengte zou u graag willen hebben?",
+     "오케이, 바트 포르 렝테 자우 위 흐라흐 빌런 헤번?",
+     "네, 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Klant",
+     "Ongeveer tot op de schouders.",
+     "온허베르 토트 옵 더 스하우더르스.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Kapster",
+     "In orde. En uw pony?",
+     "인 오르더. 엔 위 포니?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Klant",
+     "Die wil ik graag behouden.",
+     "디 빌 이크 흐라흐 베하우던.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Kapster",
+     "Recht naar beneden of schuin naar de zijkant?",
+     "레흐트 나르 베네던 오프 스휀 나르 더 자이칸트?",
+     "곧게 내릴까요, 옆으로 비스듬히 넘길까요?"
+    ],
+    [
+     "Klant",
+     "Een beetje schuin naar de zijkant.",
+     "언 베이처 스휀 나르 더 자이칸트.",
+     "조금 옆으로 비스듬히요."
+    ],
+    [
+     "Kapster",
+     "Welke kant?",
+     "벨커 칸트?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Klant",
+     "Misschien een beetje vanuit het midden naar links.",
+     "미스히언 언 베이처 판위트 헷 미던 나르 링크스.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Kapster",
+     "Begrepen. We beginnen met shamponeren, dus kom alstublieft deze kant op.",
+     "베흐레펀. 위 베힌넨 메트 샴포네런, 뒤스 콤 알스트위블리프트 데제 칸트 옵.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 옆으로(가운데에서 왼쪽으로) 넘긴다’입니다. 네덜란드어로 앞머리는 ‘pony’입니다.",
+   "tips": [
+    "Zou u graag ~ willen — ‘~하고 싶으세요’의 공손한 형태. 미용실·가게 응대의 기본",
+    "beetje — ‘조금’. 길이·방향·강도를 부드럽게 만드는 말"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "Norwegian Listening Practice - At the Hairdresser in Norway",
+   "dur": "2:25",
+   "url": "https://www.youtube.com/watch?v=ZYEqZncpAog",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "자동 자막이 제공되지 않는 영상이라, 확인된 공통 대화 흐름에 맞춰 노르웨이어 표기로 정리했습니다.",
+   "q": [
+    "En kvinne snakker med frisøren sin. Hvordan vil hun forandre sveisen?",
+    "엔 크빈네 스낙커르 메드 프리쇠렌 신. 부르단 빌 훈 포란드레 스베이센?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Frisør",
+     "Hei, kan jeg hjelpe deg?",
+     "하이, 칸 예 옐페 데이?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Kunde",
+     "Hei, jeg har en avtale klokka tre i navnet Larsen.",
+     "하이, 예 하르 엔 아브탈레 클로카 트레 이 나브네 라르센.",
+     "안녕하세요, 3시에 라르센 이름으로 예약했어요."
+    ],
+    [
+     "Frisør",
+     "Å ja, velkommen frøken Larsen. Kom denne veien. Hva kan jeg gjøre for deg i dag?",
+     "오 야, 벨코멘 프뢰켄 라르센. 콤 덴네 베이엔. 바 칸 예 예레 포르 데이 이 다그?",
+     "아, 네, 라르센 양 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Kunde",
+     "Jeg har lyst til å forandre sveisen litt.",
+     "예 하르 뤼스트 틸 오 포란드레 스베이센 리트.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Frisør",
+     "Greit. Hvor lang vil du ha den?",
+     "그레이트. 보르 랑 빌 두 하 덴?",
+     "좋아요. 길이는 얼마나 하시겠어요?"
+    ],
+    [
+     "Kunde",
+     "Omtrent til skuldrene.",
+     "옴트렌트 틸 스쿨드레네.",
+     "어깨 정도까지요."
+    ],
+    [
+     "Frisør",
+     "Greit. Og panneluggen?",
+     "그레이트. 오 판네루겐?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Kunde",
+     "Panneluggen vil jeg beholde.",
+     "판네루겐 빌 예 베홀데.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Frisør",
+     "Rett ned eller litt på skrå til siden?",
+     "레트 네드 엘레르 리트 오 스크로 틸 시덴?",
+     "곧게 내릴까요, 조금 옆으로 비스듬히요?"
+    ],
+    [
+     "Kunde",
+     "Litt til siden.",
+     "리트 틸 시덴.",
+     "조금 옆으로요."
+    ],
+    [
+     "Frisør",
+     "Hvilken side?",
+     "빌켄 시데?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Kunde",
+     "Kanskje litt til venstre for midten.",
+     "칸셰 리트 틸 벤스트레 포르 미텐.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Frisør",
+     "Skjønner. Vi begynner med sjamponering, så kom denne veien.",
+     "쇠네르. 비 베귄네르 메드 샴포네링, 소 콤 덴네 베이엔.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 옆으로(왼쪽으로) 넘긴다’입니다. 노르웨이어로 앞머리는 ‘pannelugg’입니다.",
+   "tips": [
+    "Jeg har lyst til å ~ — ‘~하고 싶어요’를 부드럽게 꺼내는 표현",
+    "pannelugg — ‘앞머리’. lugg 하나로도 앞머리를 뜻합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "Danish Listening Practice - At the Hairdresser in Denmark",
+   "dur": "2:15",
+   "url": "https://www.youtube.com/watch?v=Ye5Y03pOnCc",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "자동 자막이 제공되지 않는 영상이라, 확인된 공통 대화 흐름에 맞춰 덴마크어 표기로 정리했습니다.",
+   "q": [
+    "En kvinde taler med sin frisør. Hvordan vil hun ændre sin frisure?",
+    "엔 크빈데 탈레르 메드 신 프리쇠르. 부르단 빌 훈 엔드레 신 프리슈레?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Frisør",
+     "Hej, kan jeg hjælpe Dem?",
+     "하이, 칸 야 옐페 뎀?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Kunde",
+     "Hej, jeg har en aftale klokken tre i navnet Hansen.",
+     "하이, 야 하르 엔 아프탈레 클로켄 트레 이 나브네트 한센.",
+     "안녕하세요, 3시에 한센 이름으로 예약했어요."
+    ],
+    [
+     "Frisør",
+     "Nå ja, velkommen fru Hansen. Kom denne vej. Hvad kan jeg gøre for Dem i dag?",
+     "노 야, 벨코멘 프루 한센. 콤 덴네 베이. 바 칸 야 귀레 포르 뎀 이 다이?",
+     "아, 네, 한센 부인 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Kunde",
+     "Jeg kunne godt tænke mig at ændre min frisure lidt.",
+     "야 쿠네 고트 텡케 마이 아 엔드레 민 프리슈레 리트.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Frisør",
+     "Okay. Hvor lang skal den være?",
+     "오케이. 보르 랑 스칼 덴 베레?",
+     "네. 길이는 얼마나 하시겠어요?"
+    ],
+    [
+     "Kunde",
+     "Omkring til skuldrene.",
+     "옴크링 틸 스쿨드레네.",
+     "어깨 정도까지요."
+    ],
+    [
+     "Frisør",
+     "Fint. Og pandehåret?",
+     "핀트. 오 판네호레트?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Kunde",
+     "Pandehåret vil jeg gerne beholde.",
+     "판네호레트 빌 야 예르네 베홀레.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Frisør",
+     "Lige ned eller lidt til siden?",
+     "리예 네드 엘레르 리트 틸 시덴?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Kunde",
+     "Lidt til siden.",
+     "리트 틸 시덴.",
+     "조금 옆으로요."
+    ],
+    [
+     "Frisør",
+     "Hvilken side?",
+     "빌켄 시데?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Kunde",
+     "Måske lidt til venstre fra midten.",
+     "모스케 리트 틸 벤스트레 프라 미텐.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Frisør",
+     "Forstået. Vi starter med at vaske hår, så kom denne vej.",
+     "포르스토에트. 비 스타르테르 메드 아 바스케 호르, 소 콤 덴네 베이.",
+     "알겠습니다. 머리부터 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆으로 넘긴다’입니다. 덴마크어로 앞머리는 ‘pandehår’입니다.",
+   "tips": [
+    "Jeg kunne godt tænke mig at ~ — ‘~하고 싶어요’를 한 걸음 물러서서 말하는 형태",
+    "lidt til siden — ‘조금 옆으로’. 방향을 완곡하게 말할 때 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "Swedish Listening Practice - At the Hairdresser in Sweden",
+   "dur": "2:05",
+   "url": "https://www.youtube.com/watch?v=hBNM82Upm6Y",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "이 영상은 자동 자막이 영어·스웨덴어가 아니라 이탈리아어로 잘못 인식되어(자막 내용이 이탈리아어) 그대로 쓸 수 없었습니다. 확인된 공통 대화 흐름에 맞춰 스웨덴어 표준 표기로 복원했습니다.",
+   "q": [
+    "En kvinna pratar med sin frisör. Hur vill hon ändra sin frisyr?",
+    "엔 크빈나 프라타르 메드 신 프리쇠르. 후르 빌 훈 엔드라 신 프리쉬르?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Frisör",
+     "Hej, kan jag hjälpa dig?",
+     "헤이, 칸 야 옐파 데이?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Kund",
+     "Hej, jag har en tid klockan tre i namn Svensson.",
+     "헤이, 야 하르 엔 티드 클로칸 트레 이 남 스벤손.",
+     "안녕하세요, 3시에 스벤손 이름으로 예약했어요."
+    ],
+    [
+     "Frisör",
+     "Åh, välkommen fru Svensson. Kom den här vägen. Vad kan jag göra för dig i dag?",
+     "오, 벨코멘 프루 스벤손. 콤 덴 헤르 베이엔. 바 칸 야 귀라 푀르 데이 이 다그?",
+     "아, 스벤손 부인 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Kund",
+     "Jag skulle vilja ändra min frisyr lite grann.",
+     "야 스쿨레 빌야 엔드라 민 프리쉬르 리테 그란.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Frisör",
+     "Okej. Hur lång vill du ha den?",
+     "오케이. 후르 롱 빌 두 하 덴?",
+     "네. 길이는 얼마나 하시겠어요?"
+    ],
+    [
+     "Kund",
+     "Ungefär till axlarna.",
+     "운예파르 틸 악슬라르나.",
+     "어깨 정도까지요."
+    ],
+    [
+     "Frisör",
+     "Bra. Och luggen?",
+     "브라. 오 루겐?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Kund",
+     "Luggen vill jag behålla.",
+     "루겐 빌 야 베홀라.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Frisör",
+     "Rakt ner eller lite snett åt sidan?",
+     "락트 네르 엘레르 리테 스네트 오트 시단?",
+     "곧게 내릴까요, 조금 옆으로 비스듬히요?"
+    ],
+    [
+     "Kund",
+     "Lite åt sidan.",
+     "리테 오트 시단.",
+     "조금 옆으로요."
+    ],
+    [
+     "Frisör",
+     "Vilken sida?",
+     "빌켄 시다?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Kund",
+     "Kanske lite till vänster från mitten.",
+     "칸셰 리테 틸 벤스테르 프론 미텐.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Frisör",
+     "Förstår. Vi börjar med schamponering, så kom den här vägen.",
+     "푀르스토르. 비 뵈르야르 메드 샴포네링, 소 콤 덴 헤르 베이엔.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 옆으로(왼쪽으로) 넘긴다’입니다. 스웨덴어로 앞머리는 ‘lugg’입니다.",
+   "tips": [
+    "Jag skulle vilja ~ — ‘~하고 싶습니다’를 부드럽게 만드는 형태",
+    "åt sidan — ‘옆으로’. 방향을 말할 때 쓰는 기본 조합"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자(þ ð á é í ó ú ý)",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름(3시 예약 → 길이 → 앞머리 → 가르마 방향 → 샴푸)에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Kona er að tala við hárgreiðslumanninn sinn. Hvernig vill hún breyta hárgreiðslunni?",
+    "코나 에르 아드 탈라 비드 하우르그레이드슬루만닌 신. 크베르니그 빌 훈 브레이타 하우르그레이드슬룬니?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Hárgreiðslumaður",
+     "Halló, get ég hjálpað þér?",
+     "하들로, 예트 예 흐얄파드 띠에르?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Kúnni",
+     "Halló, ég er með tíma klukkan þrjú, undir nafninu Jónsdóttir.",
+     "하들로, 예 에르 메드 티마 클루칸 트리우, 운디르 나프니누 욘스도티르.",
+     "안녕하세요, 3시에 욘스도티르 이름으로 예약했어요."
+    ],
+    [
+     "Hárgreiðslumaður",
+     "Já, velkomin frú Jónsdóttir. Komdu þessa leið. Hvað má gera fyrir þig í dag?",
+     "야우, 벨코민 프루 욘스도티르. 콤뒤 데사 레이드. 크바드 마우 게라 피리르 티그 이 다그?",
+     "네, 욘스도티르 부인 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Kúnni",
+     "Mig langar að breyta hárgreiðslunni aðeins.",
+     "미그 랑가르 아드 브레이타 하우르그레이드슬룬니 아데인스.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Hárgreiðslumaður",
+     "Já, hve langt viltu hafa hárið?",
+     "야우, 크베 랑트 빌튀 하바 하리드?",
+     "네, 길이는 얼마나 하시겠어요?"
+    ],
+    [
+     "Kúnni",
+     "Um það bil niður að öxlum.",
+     "움 다드 빌 니뒤르 아드 외크슬룸.",
+     "어깨 정도까지요."
+    ],
+    [
+     "Hárgreiðslumaður",
+     "Fínt. Og hvað með framhárið?",
+     "핀트. 오 크바드 메드 프람하리드?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Kúnni",
+     "Ég vil halda framhárinu.",
+     "예 빌 할다 프람하리누.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Hárgreiðslumaður",
+     "Beint niður eða aðeins til hliðar?",
+     "베인트 니뒤르 에다 아데인스 틸 흘리다르?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Kúnni",
+     "Aðeins til hliðar.",
+     "아데인스 틸 흘리다르.",
+     "조금 옆으로요."
+    ],
+    [
+     "Hárgreiðslumaður",
+     "Hvorri hlið?",
+     "크보리 흘리드?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Kúnni",
+     "Kannski aðeins til vinstri frá miðju.",
+     "칸스키 아데인스 틸 빈스트리 프라 미뒤.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Hárgreiðslumaður",
+     "Skilið. Við byrjum á að þvo hárið, komdu þessa leið.",
+     "스킬리드. 비드 비르윰 아우 아드 트보 하리드, 콤뒤 데사 레이드.",
+     "알겠습니다. 머리부터 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆으로 넘긴다’입니다. 아이슬란드어로 앞머리는 ‘framhár’입니다.",
+   "tips": [
+    "Mig langar að ~ — ‘~하고 싶어요’의 기본 형태. 격식 없이 자연스럽습니다.",
+    "þessa leið — ‘이쪽으로’. 안내할 때 쓰는 정형 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자(ą ć ę ł ń ó ś ź ż)",
+   "src": "Learn Polish - Polish Listening - At the Hairdresser in Poland",
+   "dur": "2:29",
+   "url": "https://www.youtube.com/watch?v=Ip7ilFvOkDI",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 살렸습니다. 자막이 예약 시간을 ‘15’로 받아썼지만 흐름상 3시(trzecia)로 바로잡았습니다.",
+   "q": [
+    "Kobieta rozmawia ze swoją fryzjerką. Jak chce zmienić swoją fryzurę?",
+    "코비에타 로즈마비아 제 스보옹 프리제르콩. 야크 흐체 즈미에니치 스보옹 프리주렝?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Fryzjerka",
+     "Dzień dobry, w czym mogę pomóc?",
+     "젠 도브리, 브 침 모겡 포무츠?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Klientka",
+     "Dzień dobry, mam rezerwację na trzecią, nazwisko Beata.",
+     "젠 도브리, 맘 레제르바치옹 나 트셰치옹, 나즈비스코 베아타.",
+     "안녕하세요, 3시에 베아타 이름으로 예약했어요."
+    ],
+    [
+     "Fryzjerka",
+     "Ach tak, witam pani Beato. Proszę tędy. Co mogę dla pani dzisiaj zrobić?",
+     "아흐 탁, 비탐 파니 베아토. 프로셰 텡디. 초 모겡 들라 파니 지시아이 즈로비치?",
+     "아, 네, 베아타 씨 안녕하세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Klientka",
+     "Chciałabym trochę zmienić fryzurę.",
+     "흐차와붐 트로헹 즈미에니치 프리주렝.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Fryzjerka",
+     "Dobrze. Jaka długość?",
+     "도브제. 야카 드우고시치?",
+     "좋아요. 길이는 어느 정도요?"
+    ],
+    [
+     "Klientka",
+     "Mniej więcej do ramienia.",
+     "므니에이 비엔체이 도 라미에냐.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Fryzjerka",
+     "Dobrze. A co robimy z grzywką?",
+     "도브제. 아 초 로비미 즈 그지브콩?",
+     "좋아요. 앞머리는 어떻게 할까요?"
+    ],
+    [
+     "Klientka",
+     "Grzywka może zostać.",
+     "그지브카 모제 조스타치.",
+     "앞머리는 그대로 둬도 좋아요."
+    ],
+    [
+     "Fryzjerka",
+     "Prosto w dół czy trochę na bok?",
+     "프로스토 브 두우 치 트로헹 나 보크?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Klientka",
+     "Trochę na bok.",
+     "트로헹 나 보크.",
+     "조금 옆으로요."
+    ],
+    [
+     "Fryzjerka",
+     "Na który bok?",
+     "나 투리 보크?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Klientka",
+     "Chyba trochę w lewo od środka.",
+     "흐비바 트로헹 브 레보 오트 스로트카.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Fryzjerka",
+     "Rozumiem. Zaczniemy od mycia, więc proszę tędy.",
+     "로주미엠. 자치니에미 오트 미치아, 븐츠 프로셰 텡디.",
+     "알겠습니다. 머리부터 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆으로(왼쪽으로) 넘긴다’입니다. 폴란드어로 앞머리는 ‘grzywka’입니다.",
+   "tips": [
+    "Chciałabym ~ — ‘~하고 싶습니다’의 공손한 조건법. 여성 화자 형태",
+    "może zostać — ‘그대로 있어도 된다’. 함께 정할 때 자주 쓰는 말"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자(ä ö)",
+   "src": "Finnish Listening Practice - At the Hairdresser in Finland",
+   "dur": "2:45",
+   "url": "https://www.youtube.com/watch?v=diPXqvF38nM",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 그대로 살렸습니다.",
+   "q": [
+    "Nainen puhuu kampaajalleen. Miten hän haluaisi muuttaa hiuksiaan?",
+    "나이넨 푸후 카파알레엔. 미텐 한 하루아이시 무웃타 후크시아안?",
+    "여자가 미용사에게 말하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Kampaaja",
+     "Hei, voinko auttaa teitä?",
+     "헤이, 보인코 아우타 타 테이타?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Asiakas",
+     "Hei, minulla on varaus kello kolmelta nimellä Richie.",
+     "헤이, 미눌라 온 바라우스 켈로 콜멜타 니멜레 리시에.",
+     "안녕하세요, 3시에 리시 이름으로 예약했어요."
+    ],
+    [
+     "Kampaaja",
+     "Ah, aivan. Tervetuloa, neiti Richie. Tulkaa tänne päin. Mitä voin tehdä teille tänään?",
+     "아, 아이반. 테르베툴로아, 네이티 리시에. 툴카 타네 파인. 미타 보인 테다 테일레 타난?",
+     "아, 네. 리시 양 어서 오세요. 이쪽으로 오세요. 오늘 무엇을 해 드릴까요?"
+    ],
+    [
+     "Asiakas",
+     "Haluaisin muuttaa hiustyyliäni hiukan.",
+     "하루아이신 무웃타 후스튈리아니 히우칸.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Kampaaja",
+     "Okei. Mistä pituudesta pitäisitte?",
+     "오케이. 미스타 피투데스타 피타이시테?",
+     "네. 길이는 어느 정도가 좋으세요?"
+    ],
+    [
+     "Asiakas",
+     "Suunnilleen harteille ulottuva olisi hyvä.",
+     "수닐레엔 하르테일레 울로트투바 올리시 휘배.",
+     "대략 어깨까지 오는 길이가 좋아요."
+    ],
+    [
+     "Kampaaja",
+     "Selvä. Ja entäpä otsatukkanne?",
+     "셀배. 야 엔타파 오트사투칸네?",
+     "알겠습니다. 앞머리는요?"
+    ],
+    [
+     "Asiakas",
+     "Haluan pitää otsatukan.",
+     "하루안 피타 오트사투칸.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Kampaaja",
+     "Suoraan alas vai jakaus sivulle?",
+     "수오라안 알라스 바이 야카우스 시불레?",
+     "곧게 내릴까요, 옆으로 가르마를 탈까요?"
+    ],
+    [
+     "Asiakas",
+     "Sivulle hiukan.",
+     "시불레 히우칸.",
+     "옆으로 조금요."
+    ],
+    [
+     "Kampaaja",
+     "Kummalle puolelle?",
+     "쿠말레 푸올렐레?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Asiakas",
+     "Ehkä hiukan vasemmalle keskeltä.",
+     "에흐카 히우칸 바셈말레 케스켈타.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Kampaaja",
+     "Selvä. Aloitamme shampoolla, joten tulkaa tänne päin.",
+     "셀배. 알로이탐메 샴포올라, 요텐 툴카 타네 파인.",
+     "알겠습니다. 샴푸부터 시작할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 옆으로(왼쪽으로) 넘긴다’입니다. 핀란드어로 앞머리는 ‘otsatukka’입니다.",
+   "tips": [
+    "Haluaisin ~ — ‘~하고 싶습니다’의 조건법. 공손한 요청의 기본형",
+    "hiukan — ‘조금’. 길이·방향을 부드럽게 말할 때 붙입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자(á é í ó ú)",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성했습니다. 앞머리는 아일랜드어에서 쓰는 차용어 ‘frainse’로 옮겼습니다.",
+   "q": [
+    "Tá bean ag caint lena gruagaire. Conas is mian léi a cuid gruaige a athrú?",
+    "타 반 에그 칸트 레나 그루아게레. 코나스 이 미언 레이 어 키드 그루아게 어 아흐루?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Gruagaire",
+     "Dia duit, an féidir liom cabhrú leat?",
+     "디아 디트, 언 페디르 리엄 카우루 래트?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Aoi",
+     "Dia duit, tá coinne agam ag a trí a chlog, an t-ainm Ní Bhriain.",
+     "디아 디트, 타 코네 아검 에그 어 트리 어 흘로그, 언 탄임 니 브리언.",
+     "안녕하세요, 3시에 니 브리언 이름으로 예약했어요."
+    ],
+    [
+     "Gruagaire",
+     "Ó, tá, fáilte, a Ní Bhriain. Tar an bealach seo. Cad ba mhaith leat a dhéanamh inniu?",
+     "오, 타, 파일테, 어 니 브리언. 타르 언 발라흐 쇼. 카드 바 와이 래트 어 예너브 이뉴?",
+     "아, 네, 니 브리언 씨 어서 오세요. 이쪽으로 오세요. 오늘 무엇을 하시겠어요?"
+    ],
+    [
+     "Aoi",
+     "Ba mhaith liom mo chuid gruaige a athrú beagán.",
+     "바 와이 리엄 모 흐리드 그루아게 어 아흐루 뱌간.",
+     "머리를 조금 바꾸고 싶어요."
+    ],
+    [
+     "Gruagaire",
+     "Ceart go leor. Cén fad a bheadh uait?",
+     "케르트 고 로르. 켄 파드 어 뱌 우이트?",
+     "좋습니다. 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Aoi",
+     "Timpeall fad na nguaillí.",
+     "틴파울 파드 나 응우얼리.",
+     "어깨 길이 정도요."
+    ],
+    [
+     "Gruagaire",
+     "Maith go leor. Agus cad faoin bhfrainse?",
+     "마 고 로르. 아거스 카드 핀 언 브란셰?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Aoi",
+     "Coinnigh an fhrainse mar atá.",
+     "킨니 언 란셰 마르 아타.",
+     "앞머리는 그대로 둬 주세요."
+    ],
+    [
+     "Gruagaire",
+     "Díreach síos nó beagán ar leataobh?",
+     "디라흐 시스 노 뱌간 에르 래티브?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Aoi",
+     "Beagán ar leataobh.",
+     "뱌간 에르 래티브.",
+     "조금 옆으로요."
+    ],
+    [
+     "Gruagaire",
+     "Cén taobh?",
+     "켄 티브?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Aoi",
+     "B'fhéidir beagán ar chlé ón lár.",
+     "베디르 뱌간 에르 흘레 온 라르.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Gruagaire",
+     "Tuigim. Tosóimid leis an seampú, tar an bealach seo le do thoil.",
+     "티김. 토소이미드 레스 언 샴푸, 타르 언 발라흐 쇼 레 도 홀.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨 길이로 자르고, 앞머리는 그대로 두되 조금 옆(왼쪽)으로 넘긴다’입니다. 아일랜드어로 앞머리는 ‘frainse’라고 합니다.",
+   "tips": [
+    "Ba mhaith liom ~ — ‘~하고 싶습니다’의 기본 표현. 요청할 때 가장 무난합니다.",
+    "beagán ar leataobh — ‘조금 옆으로’. 방향을 완곡하게 말하는 조합"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "라틴어(고전)",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자 + 장모음 부호",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "고전 발음 기준으로 장모음(ā ē ī ō ū)을 표기했습니다. ‘v’는 한국어 발음 칸에서 영어식 ‘w’에 가깝게 적었습니다.",
+   "q": [
+    "Fēmina cum ōrnātrīce loquitur. Quō modō capillum mūtāre vult?",
+    "페미나 쿰 오르나트리케 로크위투르. 크보 모도 카필룸 무타레 울트?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Ōrnātrīx",
+     "Salvē, possum tē adiuvāre?",
+     "살웨, 포숨 테 아디우와레?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Cliēns",
+     "Salvē, cōnstitūtum habeō hōrā tertiā, nōmine Iūlia.",
+     "살웨, 콘스티투툼 하베오 호라 테르티아, 노미네 유리아.",
+     "안녕하세요, 3시에 율리아 이름으로 예약했어요."
+    ],
+    [
+     "Ōrnātrīx",
+     "Ah, ita, salva sīs, Iūlia. Hāc trānsī. Quid hodiē tibi faciendum est?",
+     "아, 이타, 살와 시스, 유리아. 하크 트란시. 크비드 호디에 티비 파키엔둠 에스트?",
+     "아, 네, 율리아 어서 오세요. 이쪽으로 오세요. 오늘 무엇을 해 드릴까요?"
+    ],
+    [
+     "Cliēns",
+     "Capillum paulum mūtāre volō.",
+     "카필룸 파울룸 무타레 워로.",
+     "머리를 조금 바꾸고 싶습니다."
+    ],
+    [
+     "Ōrnātrīx",
+     "Bene. Quam longum eum habēre vīs?",
+     "베네. 크밤 롱굼 에움 하베레 위스?",
+     "좋습니다. 길이는 얼마나 하시겠습니까?"
+    ],
+    [
+     "Cliēns",
+     "Fere ad umerōs.",
+     "페레 아드 우메로스.",
+     "거의 어깨까지요."
+    ],
+    [
+     "Ōrnātrīx",
+     "Bene. Et quid dē antiīs?",
+     "베네. 에트 크비드 데 안티이스?",
+     "좋습니다. 앞머리는요?"
+    ],
+    [
+     "Cliēns",
+     "Antiās servāre volō.",
+     "안티아스 세르와레 워로.",
+     "앞머리는 그대로 두고 싶습니다."
+    ],
+    [
+     "Ōrnātrīx",
+     "Rectā deorsum an paulum in latus?",
+     "렉타 데오르숨 안 파울룸 인 라투스?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Cliēns",
+     "Paulum in latus.",
+     "파울룸 인 라투스.",
+     "조금 옆으로요."
+    ],
+    [
+     "Ōrnātrīx",
+     "In utrum latus?",
+     "인 우트룸 라투스?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Cliēns",
+     "Fortasse paulum sinistrōrsum ā mediō.",
+     "포르타세 파울룸 시니스트로르숨 아 메디오.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Ōrnātrīx",
+     "Intellegō. Prīmum capillum lavābimus; hāc trānsī, quaesō.",
+     "인텔레고. 프리뭄 카필룸 라와비무스; 하크 트란시, 크와이소.",
+     "알겠습니다. 먼저 머리를 감겠습니다. 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆(왼쪽)으로 넘긴다’입니다. 라틴어로 앞머리(이마 위 머리카락)는 ‘antiae’입니다.",
+   "tips": [
+    "volō / servāre volō — ‘원합니다’와 ‘그대로 두고 싶습니다’. 후자가 이 대화의 핵심입니다.",
+    "hāc trānsī — ‘이쪽으로 지나가세요’. 라틴어 안내 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "'n Vrou praat met haar haarkapper. Hoe wil sy haar haarstyl verander?",
+    "언 프라우 프라트 메트 하르 하르카퍼. 후 빌 세이 하르 하르스테일 페르안데르?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Haarkapper",
+     "Hallo, kan ek u help?",
+     "할로, 칸 에크 위 헬프?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Klant",
+     "Hallo, ek het 'n afspraak om drie-uur onder die naam Van Wyk.",
+     "할로, 에크 헷 언 아프스프라크 옴 드리-위르 온더 디 남 판 베이크.",
+     "안녕하세요, 3시에 판 베이크 이름으로 예약했어요."
+    ],
+    [
+     "Haarkapper",
+     "Ag ja, welkom mevrou Van Wyk. Kom hierlangs. Wat kan ek vandag vir u doen?",
+     "아흐 야, 벨콤 메프라우 판 베이크. 콤 히어랑스. 바트 칸 에크 판다흐 피르 위 둔?",
+     "아, 네, 판 베이크 부인 어서 오세요. 이쪽으로 오세요. 오늘 무엇을 해 드릴까요?"
+    ],
+    [
+     "Klant",
+     "Ek wil graag my haarstyl 'n bietjie verander.",
+     "에크 빌 흐라흐 메이 하르스테일 언 비치 페르안데르.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Haarkapper",
+     "Goed. Watter lengte wil u hê?",
+     "후트. 바터 렝테 빌 위 헤?",
+     "좋습니다. 길이는 어느 정도로 하시겠어요?"
+    ],
+    [
+     "Klant",
+     "Omtrent tot by die skouers.",
+     "옴트렌트 토트 베이 디 스카우어스.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Haarkapper",
+     "Goed. En die ponie?",
+     "후트. 엔 디 포니?",
+     "좋습니다. 앞머리는요?"
+    ],
+    [
+     "Klant",
+     "Die ponie wil ek hou.",
+     "디 포니 빌 에크 하우.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Haarkapper",
+     "Reguit af of 'n bietjie opsy?",
+     "레휘트 아프 오프 언 비치 옵세이?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Klant",
+     "'n Bietjie opsy.",
+     "언 비치 옵세이.",
+     "조금 옆으로요."
+    ],
+    [
+     "Haarkapper",
+     "Watter kant toe?",
+     "바터 칸트 투?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Klant",
+     "Miskien 'n bietjie links van die middel.",
+     "미스킨 언 비치 링크스 판 디 미델.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Haarkapper",
+     "Verstaan. Ons begin met die skampoe, kom hierlangs asseblief.",
+     "페르스탄. 온스 베힌 메트 디 스캄푸, 콤 히어랑스 아세블리프.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆(왼쪽)으로 넘긴다’입니다. 아프리칸스어로 앞머리는 ‘ponie’입니다.",
+   "tips": [
+    "Ek wil graag ~ — ‘~하고 싶습니다’를 정중하게 만드는 조합",
+    "opsys — ‘옆으로’. 가르마 방향을 말할 때 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文(普通话)",
+   "script": "한자(간체) + 병음",
+   "src": "Chinese Listening Practice - At the Hairdresser in China",
+   "dur": "2:17",
+   "url": "https://www.youtube.com/watch?v=neuaMG328xs",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "자동 자막이 제공되지 않는 영상이라, 확인된 공통 대화 흐름에 맞춰 보통화 표기와 병음으로 정리했습니다.",
+   "q": [
+    "一个女人正在和理发师说话。她想怎么换发型？",
+    "Yí ge nǚrén zhèngzài hé lǐfàshī shuōhuà. Tā xiǎng zěnme huàn fàxíng?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "理发师",
+     "你好，请问有什么可以帮您？",
+     "Nǐ hǎo, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "顾客",
+     "你好，我预约了三点的，姓李。",
+     "Nǐ hǎo, wǒ yùyuē le sān diǎn de, xìng Lǐ.",
+     "안녕하세요, 3시에 예약했어요, 성은 리예요."
+    ],
+    [
+     "理发师",
+     "啊，李女士，欢迎欢迎，这边请。今天想怎么剪？",
+     "A, Lǐ nǚshì, huānyíng huānyíng, zhèbiān qǐng. Jīntiān xiǎng zěnme jiǎn?",
+     "아, 리 씨 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 잘라 드릴까요?"
+    ],
+    [
+     "顾客",
+     "我想稍微换一下发型。",
+     "Wǒ xiǎng shāowēi huàn yíxià fàxíng.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "理发师",
+     "好的，想剪多长？",
+     "Hǎo de, xiǎng jiǎn duō cháng?",
+     "네, 얼마나 자를까요?"
+    ],
+    [
+     "顾客",
+     "大概到肩膀。",
+     "Dàgài dào jiānbǎng.",
+     "대략 어깨까지요."
+    ],
+    [
+     "理发师",
+     "好的。那刘海呢？",
+     "Hǎo de. Nà liúhǎi ne?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "顾客",
+     "刘海保留。",
+     "Liúhǎi bǎoliú.",
+     "앞머리는 그대로 두세요."
+    ],
+    [
+     "理发师",
+     "是往下梳还是往旁边分？",
+     "Shì wǎng xià shū háishì wǎng pángbiān fēn?",
+     "앞으로 내릴까요, 옆으로 가르마를 탈까요?"
+    ],
+    [
+     "顾客",
+     "往旁边一点。",
+     "Wǎng pángbiān yìdiǎn.",
+     "옆으로 조금요."
+    ],
+    [
+     "理发师",
+     "分哪一边？",
+     "Fēn nǎ yíbiān?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "顾客",
+     "从中间往左一点吧。",
+     "Cóng zhōngjiān wǎng zuǒ yìdiǎn ba.",
+     "가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "理发师",
+     "好的，我们先洗头，这边请。",
+     "Hǎo de, wǒmen xiān xǐtóu, zhèbiān qǐng.",
+     "알겠습니다. 먼저 머리를 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 왼쪽으로 조금 넘긴다’입니다. 앞머리는 ‘刘海(liúhǎi)’입니다.",
+   "tips": [
+    "稍微 — ‘조금’. 길이나 정도를 부드럽게 말할 때 씁니다.",
+    "这边请 — ‘이쪽으로 오세요’. 가게·식당에서 가장 흔한 안내 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話",
+   "script": "한자(번체) + 월병(粵拼)",
+   "src": "Cantonese Listening Practice - At the Hairdresser in Hong Kong",
+   "dur": "2:09",
+   "url": "https://www.youtube.com/watch?v=nXi3mNNNBAY",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "자동 자막이 제공되지 않는 영상이라, 확인된 공통 대화 흐름에 맞춰 번체 한자와 월병(粵拼)으로 정리했습니다.",
+   "q": [
+    "有個女人同髮型師傾緊。佢想點換髮型？",
+    "jau5 go3 neoi5 jan4 tung4 faat3 jing4 si1 king1 gan2. keoi5 soeng2 dim2 wun6 faat3 jing4?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "髮型師",
+     "你好，有咩可以幫到你？",
+     "nei5 hou2, jau5 me1 ho2 ji5 bong1 dou3 nei5?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "客人",
+     "你好，我預約咗三點，姓陳。",
+     "nei5 hou2, ngo5 jyu6 joek3 zo2 saam1 dim2, sing3 can4.",
+     "안녕하세요, 3시에 예약했어요, 성은 첸이에요."
+    ],
+    [
+     "髮型師",
+     "啊，陳小姐，歡迎，呢邊請。今日想點剪？",
+     "aa3, can4 siu2 ze2, fun1 jing4, ni1 bin1 cing2. gam1 jat6 soeng2 dim2 zin2?",
+     "아, 첸 씨 어서 오세요, 이쪽으로 오세요. 오늘 어떻게 잘라 드릴까요?"
+    ],
+    [
+     "客人",
+     "我想換下髮型。",
+     "ngo5 soeng2 wun6 haa5 faat3 jing4.",
+     "머리 스타일을 바꾸고 싶어요."
+    ],
+    [
+     "髮型師",
+     "好，想剪幾長？",
+     "hou2, soeng2 zin2 gei2 coeng4?",
+     "네, 얼마나 자를까요?"
+    ],
+    [
+     "客人",
+     "大概到膊頭。",
+     "daai6 koi3 dou3 bok3 tau4.",
+     "대략 어깨까지요."
+    ],
+    [
+     "髮型師",
+     "好。噉瀏海呢？",
+     "hou2. gam2 lau4 hoi2 ne1?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "客人",
+     "瀏海留返。",
+     "lau4 hoi2 lau4 faan1.",
+     "앞머리는 그대로 둬 주세요."
+    ],
+    [
+     "髮型師",
+     "直落定係撥去側邊？",
+     "zik6 lok6 ding6 hai6 but6 heoi3 zak1 bin1?",
+     "곧게 내릴까요, 옆으로 넘길까요?"
+    ],
+    [
+     "客人",
+     "撥去側邊少少。",
+     "but6 heoi3 zak1 bin1 siu2 siu2.",
+     "옆으로 조금 넘겨 주세요."
+    ],
+    [
+     "髮型師",
+     "邊一邊？",
+     "bin1 jat1 bin1?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "客人",
+     "中間偏左少少。",
+     "zung1 gaan1 pin1 zo2 siu2 siu2.",
+     "가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "髮型師",
+     "明白。我哋先洗頭，呢邊請。",
+     "ming4 baak6. ngo5 dei6 sin1 sai2 tau4, ni1 bin1 cing2.",
+     "알겠습니다. 먼저 머리를 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 왼쪽으로 조금 넘긴다’입니다. 광둥어로 앞머리는 ‘瀏海(lau4 hoi2)’입니다.",
+   "tips": [
+    "少少 — ‘조금’. 광둥어 회화에서 가장 자주 붙는 정도 표현",
+    "留返 — ‘그대로 두다’. 원래 있던 것을 유지할 때 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠(스코틀랜드어)",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름에 맞춰 스코츠 표기로 새로 작성했습니다.",
+   "q": [
+    "A wumman is talkin tae her hairdresser. Hou wad she like tae change her hair?",
+    "어 우먼 이스 톡킨 테 허 헤어드레서. 후 와드 시 라이크 테 체인지 허 헤어?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Hairdresser",
+     "Hello, can A help ye?",
+     "헬로, 칸 아 헬프 이?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Customer",
+     "Hello, A've a thrie o'clock appyntment unner the name MacLeod.",
+     "헬로, 아브 어 트리 어클락 어포인트먼트 언너 더 남 맥클라우드.",
+     "안녕하세요, 3시에 맥클라우드 이름으로 예약했어요."
+    ],
+    [
+     "Hairdresser",
+     "Och aye, welcome Mrs MacLeod. Come awa this wey. Whit can A dae for ye the day?",
+     "오흐 아이, 웰컴 미시즈 맥클라우드. 콤 어와 디스 위. 휫 칸 아 데 포르 이 더 데이?",
+     "아, 네, 맥클라우드 부인 어서 오세요. 이쪽으로 오세요. 오늘 무엇을 해 드릴까요?"
+    ],
+    [
+     "Customer",
+     "A'd like tae change ma hairstyle a wee bit.",
+     "아드 라이크 테 체인지 마 헤어스타일 어 위 빗.",
+     "머리 스타일을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Hairdresser",
+     "Richt. Whit length wad ye like?",
+     "리흐트. 휫 렝스 와드 이 라이크?",
+     "알겠습니다. 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Customer",
+     "Aboot shouder length.",
+     "어부트 숄더 렝스.",
+     "어깨 정도 길이요."
+    ],
+    [
+     "Hairdresser",
+     "Fine. And whit aboot yer fringe?",
+     "파인. 안드 휫 어부트 여 프린지?",
+     "좋습니다. 앞머리는요?"
+    ],
+    [
+     "Customer",
+     "A'll keep the fringe.",
+     "알 킵 더 프린지.",
+     "앞머리는 그대로 둘게요."
+    ],
+    [
+     "Hairdresser",
+     "Straucht doon or a wee bit tae the side?",
+     "스트라우흐트 둔 오 어 위 빗 테 더 사이드?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Customer",
+     "A wee bit tae the side.",
+     "어 위 빗 테 더 사이드.",
+     "조금 옆으로요."
+    ],
+    [
+     "Hairdresser",
+     "Whilk side?",
+     "휠크 사이드?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Customer",
+     "Mibbe a wee bit tae the left o the middle.",
+     "미비 어 위 빗 테 더 레프트 오 더 미들.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Hairdresser",
+     "Got it. We'll stert wi the shampoo, sae come awa this wey.",
+     "갓 잇. 윌 스터트 위 더 샴푸, 세 콤 어와 디스 위.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 조금 옆(왼쪽)으로 넘긴다’입니다. Scots의 ‘A’는 영어 ‘I’, ‘wee’는 ‘조금’입니다.",
+   "tips": [
+    "A / ma — Scots의 ‘나는 / 내’. 영어 I, my에 해당합니다.",
+    "a wee bit — ‘조금’. 스코틀랜드 회화의 대표 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney & British Slang",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름에 맞춰 코크니 억양·슬랭으로 새로 작성했습니다. h 발음 탈락(‘ello, ’ow, ’elp)을 살렸습니다.",
+   "q": [
+    "A bird's 'aving a word wiv 'er 'airdresser. 'Ow does she wanna change 'er barnet?",
+    "어 버즈 애빙 어 워드 위드 어 에어드레서. 아우 더즈 시 워너 체인지 어 바닛?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리를 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "'Airdresser",
+     "'Ello, 'ow can I 'elp ya?",
+     "엘로, 아우 캔 아이 엘프 야?",
+     "안녕하세요, 뭘 도와드릴까요?"
+    ],
+    [
+     "Customer",
+     "'Ello, I've got a free o'clock appointment, name of Smith.",
+     "엘로, 아이브 갓 어 프리 어클락 어포인트먼트, 네임 오브 스미스.",
+     "안녕하세요, 3시에 스미스 이름으로 예약했어요."
+    ],
+    [
+     "'Airdresser",
+     "Ah, right you are, Mrs Smith. Come through this way. What can I do for ya today?",
+     "아, 라잇 유 아, 미시즈 스미스. 컴 스루 디스 웨이. 왓 캔 아이 두 포 야 투데이?",
+     "아, 네, 스미스 부인. 이쪽으로 오세요. 오늘 뭘 해 드릴까요?"
+    ],
+    [
+     "Customer",
+     "I wanna change me 'air a bit.",
+     "아이 워너 체인지 미 에어 어 빗.",
+     "머리를 조금 바꾸고 싶어요."
+    ],
+    [
+     "'Airdresser",
+     "No worries. 'Ow long d'ya want it?",
+     "노 워리스. 아우 롱 쥬 원트 잇?",
+     "그럼요. 길이는 얼마나 하시겠어요?"
+    ],
+    [
+     "Customer",
+     "About shoulder length, ta.",
+     "어바웃 숄더 렝스, 타.",
+     "어깨 정도로요, 고마워요."
+    ],
+    [
+     "'Airdresser",
+     "Right. What about yer fringe?",
+     "라잇. 왓 어바웃 여 프린지?",
+     "알겠어요. 앞머리는요?"
+    ],
+    [
+     "Customer",
+     "Keep the fringe.",
+     "킵 더 프린지.",
+     "앞머리는 그대로 두세요."
+    ],
+    [
+     "'Airdresser",
+     "Straight down or a bit to the side?",
+     "스트레이트 다운 오 어 빗 투 더 사이드?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Customer",
+     "Bit to the side.",
+     "빗 투 더 사이드.",
+     "조금 옆으로요."
+    ],
+    [
+     "'Airdresser",
+     "Which side?",
+     "위치 사이드?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Customer",
+     "Bit to the left of the middle, I reckon.",
+     "빗 투 더 레프트 오브 더 미들, 아이 레컨.",
+     "가운데에서 왼쪽으로 조금요, 아마."
+    ],
+    [
+     "'Airdresser",
+     "Gotcha. We'll start wiv the shampoo, so come this way, love.",
+     "가챠. 윌 스타트 위드 더 샴푸, 소 컴 디스 웨이, 러브.",
+     "알겠어요. 샴푸부터 할게요, 이쪽으로 와요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 왼쪽으로 조금 넘긴다’입니다. 코크니에서 머리는 ‘barnet’(Barnet Fair = hair)입니다.",
+   "tips": [
+    "barnet — 코크니 운율 슬랭으로 ‘머리카락’. Barnet Fair가 hair와 운을 맞춘 말입니다.",
+    "ta / love / gotcha — 코크니 회화의 핵심 슬랭(고맙다 / 상대를 부르는 말 / 알겠어)"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "Learn Russian - Russian Listening Comprehension - At the Hairdresser in Russia",
+   "dur": "2:33",
+   "url": "https://www.youtube.com/watch?v=t_5ooHmqcbs",
+   "badge": "자막 없음·오인식 · 흐름 복원",
+   "note": "이 영상에는 자동 자막이 없어(스크립트 패널 없음), 확인된 공통 대화 흐름에 맞춰 러시아어 표준 표기로 복원했습니다.",
+   "q": [
+    "Женщина разговаривает с парикмахером. Как она хочет изменить причёску?",
+    "줸시나 라즈가바리바옛 스 파리크마헤럼. 카크 아나 호쳇 이즈메니치 프리쵸스쿠?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Парикмахер",
+     "Здравствуйте, вам помочь?",
+     "즈드라스트부이테, 밤 파모치?",
+     "안녕하세요, 도와드릴까요?"
+    ],
+    [
+     "Клиентка",
+     "Здравствуйте, у меня запись на три часа, на имя Орлова.",
+     "즈드라스트부이테, 우 미냐 자피스 나 트리 차사, 나 임야 아를로바.",
+     "안녕하세요, 3시에 올로바 이름으로 예약했어요."
+    ],
+    [
+     "Парикмахер",
+     "Ах да, здравствуйте, госпожа Орлова. Проходите сюда, пожалуйста. Что будем делать сегодня?",
+     "아흐 다, 즈드라스트부이테, 가스파자 아를로바. 프라하디테 슈다, 파잘루스타. 슈토 부뎀 뎔라치 시뵤드냐?",
+     "아, 네, 올로바 씨 안녕하세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Клиентка",
+     "Я хотела бы немного изменить причёску.",
+     "야 하텔라 븨 니모가 이즈메니치 프리쵸스쿠.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Парикмахер",
+     "Хорошо. Какая длина вам нравится?",
+     "하라쇼. 카카야 들리나 밤 느라비차?",
+     "좋습니다. 길이는 어느 정도가 좋으세요?"
+    ],
+    [
+     "Клиентка",
+     "Примерно до плеч.",
+     "프리몌르나 다 플레치.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Парикмахер",
+     "Хорошо. А чёлка?",
+     "하라쇼. 아 쵸르카?",
+     "좋습니다. 앞머리는요?"
+    ],
+    [
+     "Клиентка",
+     "Чёлку я хочу оставить.",
+     "쵸르쿠 야 하추 아스타비치.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Парикмахер",
+     "Прямо вниз или немного набок?",
+     "프랴마 브니스 일리 니모가 나복?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Клиентка",
+     "Немного набок.",
+     "니모가 나복.",
+     "조금 옆으로요."
+    ],
+    [
+     "Парикмахер",
+     "На какую сторону?",
+     "나 카쿠유 스토라누?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Клиентка",
+     "Наверное, немного левее середины.",
+     "나베르나예, 니모가 레베예 세레디늬.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Парикмахер",
+     "Понятно. Начнём с мытья головы, проходите сюда, пожалуйста.",
+     "파냐트나. 나춈 스 믜탸 갈라븨, 프라하디테 슈다, 파잘루스타.",
+     "알겠습니다. 머리부터 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 왼쪽으로 조금 넘긴다’입니다. 러시아어로 앞머리는 ‘чёлка’입니다.",
+   "tips": [
+    "Я хотела бы ~ — ‘~하고 싶습니다’의 공손한 형태(여성 화자)",
+    "немного набок — ‘조금 옆으로’. 방향을 부드럽게 말하는 조합"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자(і ї є ґ)",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성했습니다. 우크라이나어 고유 문자 і ї є ґ 를 모두 사용했습니다.",
+   "q": [
+    "Жінка розмовляє з перукаркою. Як вона хоче змінити зачіску?",
+    "진카 로즈모울랴예 즈 페루카르코유. 야크 보나 호체 즈미니티 자치스쿠?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Перукарка",
+     "Добрий день, вам допомогти?",
+     "도브릐 덴, 밤 도포모흐티?",
+     "안녕하세요, 도와드릴까요?"
+    ],
+    [
+     "Клієнтка",
+     "Добрий день, у мене запис на третю годину, на ім'я Коваленко.",
+     "도브릐 덴, 우 메네 자피스 나 트레튜 호디누, 나 임야 코발렌코.",
+     "안녕하세요, 3시에 코발렌코 이름으로 예약했어요."
+    ],
+    [
+     "Перукарка",
+     "А, так, вітаю, пані Коваленко. Проходьте сюди, будь ласка. Що робимо сьогодні?",
+     "아, 탁, 비타유, 파니 코발렌코. 프로호디테 슈디, 부드 라스카. 슈초 로비모 쇼호드니?",
+     "아, 네, 코발렌코 부인 안녕하세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Клієнтка",
+     "Я хотіла б трохи змінити зачіску.",
+     "야 호틸라 브 트로히 즈미니티 자치스쿠.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Перукарка",
+     "Добре. Яка довжина вам до вподоби?",
+     "도브레. 야카 도우지나 밤 도 브포도비?",
+     "좋습니다. 길이는 어느 정도가 좋으세요?"
+    ],
+    [
+     "Клієнтка",
+     "Приблизно до плечей.",
+     "프리블리즈노 도 플레체이.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Перукарка",
+     "Гаразд. А чубчик?",
+     "하라즈드. 아 춥칙?",
+     "좋습니다. 앞머리는요?"
+    ],
+    [
+     "Клієнтка",
+     "Чубчик я хочу залишити.",
+     "춥칙 야 호추 잘리시티.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Перукарка",
+     "Прямо вниз чи трохи набік?",
+     "프랴모 브니즈 치 트로히 나빅?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Клієнтка",
+     "Трохи набік.",
+     "트로히 나빅.",
+     "조금 옆으로요."
+    ],
+    [
+     "Перукарка",
+     "На який бік?",
+     "나 야키 비크?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Клієнтка",
+     "Мабуть, трохи лівіше від середини.",
+     "마부티, 트로히 리비셰 비드 세레디니.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Перукарка",
+     "Зрозуміло. Почнемо з миття голови, проходьте сюда, будь ласка.",
+     "즈로주밀로. 포치네모 즈 미탸 홀로비, 프로호디테 슈디, 부드 라스카.",
+     "알겠습니다. 머리부터 감을게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 왼쪽으로 조금 넘긴다’입니다. 우크라이나어로 앞머리는 ‘чубчик’입니다.",
+   "tips": [
+    "Я хотіла б ~ — ‘~하고 싶습니다’의 공손한 형태(여성 화자)",
+    "трохи — ‘조금’. 길이·방향을 부드럽게 만들 때 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자(악센트 포함)",
+   "src": "재생목록에 없는 언어 — ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘At the Hairdresser’ 대화 흐름에 맞춰 새로 작성했습니다. 악센트 문자(ά έ ή ί ό ύ ώ)를 모두 살렸습니다.",
+   "q": [
+    "Μια γυναίκα μιλάει με την κομμώτριά της. Πώς θέλει να αλλάξει το χτένισμά της;",
+    "미아 기네카 밀라에 메 틴 코모트리아 티스. 포스 텔레이 나 알락시 토 흐테니스마 티스?",
+    "여자가 미용사와 이야기하고 있습니다. 그녀는 머리 모양을 어떻게 바꾸고 싶어 할까요?"
+   ],
+   "lines": [
+    [
+     "Κομμώτρια",
+     "Γεια σας, μπορώ να σας βοηθήσω;",
+     "야 사스, 보로 나 사스 보이티소?",
+     "안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Πελάτισσα",
+     "Γεια σας, έχω ραντεβού στις τρεις, στο όνομα Παπαδοπούλου.",
+     "야 사스, 에호 라데부 스티스 트리스, 스토 오노마 파파도풀루.",
+     "안녕하세요, 3시에 파파도풀루 이름으로 예약했어요."
+    ],
+    [
+     "Κομμώτρια",
+     "Α, ναι, καλώς ήρθατε κυρία Παπαδοπούλου. Περάστε από εδώ. Τι θα θέλατε σήμερα;",
+     "아, 네, 칼로스 이르타테 키리아 파파도풀루. 페라스테 아포 에도. 티 타 텔라테 시메라?",
+     "아, 네, 파파도풀루 부인 어서 오세요. 이쪽으로 오세요. 오늘 어떻게 해 드릴까요?"
+    ],
+    [
+     "Πελάτισσα",
+     "Θα ήθελα να αλλάξω λίγο το χτένισμά μου.",
+     "타 이텔라 나 알락소 리고 토 흐테니스마 무.",
+     "머리 모양을 조금 바꾸고 싶어요."
+    ],
+    [
+     "Κομμώτρια",
+     "Εντάξει. Τι μήκος θα θέλατε;",
+     "엔닥시. 티 미코스 타 텔라테?",
+     "좋습니다. 길이는 어느 정도로 원하세요?"
+    ],
+    [
+     "Πελάτισσα",
+     "Περίπου μέχρι τους ώμους.",
+     "페리푸 메흐리 투스 오무스.",
+     "대략 어깨까지요."
+    ],
+    [
+     "Κομμώτρια",
+     "Ωραία. Και η φράντζα;",
+     "오레아. 케 이 프란자?",
+     "좋아요. 앞머리는요?"
+    ],
+    [
+     "Πελάτισσα",
+     "Τη φράντζα θέλω να την κρατήσω.",
+     "티 프란자 텔로 나 틴 크라티소.",
+     "앞머리는 그대로 두고 싶어요."
+    ],
+    [
+     "Κομμώτρια",
+     "Ίσια κάτω ή λίγο στο πλάι;",
+     "이시아 카토 이 리고 스토 플라이?",
+     "곧게 내릴까요, 조금 옆으로요?"
+    ],
+    [
+     "Πελάτισσα",
+     "Λίγο στο πλάι.",
+     "리고 스토 플라이.",
+     "조금 옆으로요."
+    ],
+    [
+     "Κομμώτρια",
+     "Από ποια πλευρά;",
+     "아포 피아 플레브라?",
+     "어느 쪽으로요?"
+    ],
+    [
+     "Πελάτισσα",
+     "Μάλλον λίγο αριστερά από τη μέση.",
+     "말론 리고 아리스테라 아포 티 메시.",
+     "아마 가운데에서 왼쪽으로 조금요."
+    ],
+    [
+     "Κομμώτρια",
+     "Κατάλαβα. Ξεκινάμε με το λούσιμο, περάστε από εδώ παρακαλώ.",
+     "카타라바. 크세키나메 메 토 루시모, 페라스테 아포 에도 파라칼로.",
+     "알겠습니다. 샴푸부터 할게요, 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨까지 자르고, 앞머리는 그대로 두되 가운데에서 왼쪽으로 조금 넘긴다’입니다. 그리스어로 앞머리는 ‘φράντζα’입니다.",
+   "tips": [
+    "Θα ήθελα να ~ — ‘~하고 싶습니다’의 공손한 형태. 예약·주문의 기본형",
+    "λίγο — ‘조금’. 길이·방향을 완곡하게 만드는 말"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "Japanese Listening Comprehension - At the Hairdresser in Japan",
+   "dur": "3:00",
+   "url": "https://www.youtube.com/watch?v=XPGUpwnzux8",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 그대로 살렸습니다. 다른 언어판의 ‘앞머리를 그대로 둔다’와 달리 일본어판은 ‘前髪を作ってください’(앞머리를 잘라 주세요)라고 말합니다.",
+   "q": [
+    "女の人が美容院で美容師にどんな髪型にして欲しいか話しています。女の人はどの髪型にして欲しいと言っていますか。",
+    "오나노 히토가 비요인데 비요시니 돈나 가미가타니 시테 호시이카 하나시테이마스. 오나노 히토와 도노 가미가타니 시테 호시이토 잇테이마스카?",
+    "여자가 미용실에서 미용사에게 어떤 머리 모양을 해 달라고 이야기하고 있습니다. 여자는 어떤 머리 모양을 원한다고 말하고 있을까요?"
+   ],
+   "lines": [
+    [
+     "美容師",
+     "いらっしゃいませ。",
+     "이랏샤이마세.",
+     "어서 오세요."
+    ],
+    [
+     "客",
+     "3時に予約していた斎藤です。",
+     "산지니 요야쿠 시테이타 사이토오데스.",
+     "3시에 예약한 사이토입니다."
+    ],
+    [
+     "美容師",
+     "斎藤様、お待ちしておりました。どうぞこちらへ。今日はどうなさいますか。",
+     "사이토오사마, 오마치 시테 오리마시타. 도조 고치라에. 교오와 도 나사이마스카?",
+     "사이토 님, 기다리고 있었습니다. 이쪽으로 오세요. 오늘은 어떻게 해 드릴까요?"
+    ],
+    [
+     "客",
+     "今日は少し髪型を変えようかなと思ってるんです。",
+     "교오와 스코시 가미가타오 가에요오카나토 오못테룬데스.",
+     "오늘은 머리 모양을 조금 바꿔 볼까 생각하고 있어요."
+    ],
+    [
+     "美容師",
+     "長さはどれくらいにしましょうか。",
+     "나가사와 도레쿠라이니 시마쇼오카?",
+     "길이는 어느 정도로 할까요?"
+    ],
+    [
+     "客",
+     "肩につくぐらいでお願いします。",
+     "가타니 쓰쿠 구라이데 오네가이 시마스.",
+     "어깨에 닿을 정도로 부탁드립니다."
+    ],
+    [
+     "美容師",
+     "わかりました。前髪はどうなさいますか。",
+     "와카리마시타. 마에가미와 도 나사이마스카?",
+     "알겠습니다. 앞머리는 어떻게 할까요?"
+    ],
+    [
+     "客",
+     "前髪を作ってください。",
+     "마에가미오 쓰쿳테 쿠다사이.",
+     "앞머리를 만들어(잘라) 주세요."
+    ],
+    [
+     "美容師",
+     "下に下ろしますか、横に流しますか。",
+     "시타니 오로시마스카, 요코니 나가시마스카?",
+     "아래로 내릴까요, 옆으로 넘길까요?"
+    ],
+    [
+     "客",
+     "横に流してください。",
+     "요코니 나가시테 쿠다사이.",
+     "옆으로 넘겨 주세요."
+    ],
+    [
+     "美容師",
+     "分け目はどの辺にしますか。",
+     "와케메와 도노 헨니 시마스카?",
+     "가르마는 어느 쪽으로 할까요?"
+    ],
+    [
+     "客",
+     "えっと、真ん中より左側でお願いします。",
+     "엣토, 만나카요리 히다리가와데 오네가이 시마스.",
+     "음, 가운데보다 왼쪽으로 부탁드립니다."
+    ],
+    [
+     "美容師",
+     "わかりました。では最初にシャンプーをしますから、こちらへどうぞ。",
+     "와카리마시타. 데와 사이쇼니 샴푸오 시마스카라, 고치라에 도조.",
+     "알겠습니다. 그럼 먼저 샴푸를 할 테니 이쪽으로 오세요."
+    ]
+   ],
+   "ans": "정답은 ‘어깨에 닿을 정도 길이 + 앞머리는 옆으로 넘기고, 가운데보다 왼쪽으로 가르마’입니다. 일본어판은 앞머리를 ‘作る’(만들다)라고 말해 ‘앞머리를 내준다’는 뜻이 됩니다.",
+   "tips": [
+    "〜でお願いします — ‘~로 부탁드립니다’. 미용실·식당에서 가장 무난한 요청 형태",
+    "分け目 — ‘가르마’. 分け目はどの辺にしますか? 가 방향을 묻는 정형 표현"
+   ],
+   "pitch": [
+    "① いらっしゃいませ",
+    "い[L]ら[H]っ[H]しゃ[L]い[L]ま[L]せ[L]",
+    "② 3時",
+    "さ[L]ん[H]じ[L] 중고형",
+    "③ 斎藤様",
+    "さ[H]い[L]と[L]う[L]｜さ[L]ま[H] 머리 높은 형",
+    "④ 髪型",
+    "か[L]み[H]が[L]た[L] 중고형",
+    "⑤ 長さ",
+    "な[L]が[H]さ[H] 평판형",
+    "⑥ 肩につく",
+    "か[L]た[H]に[L]つ[L]く[L]",
+    "⑦ 前髪",
+    "ま[L]え[H]が[L]み[L] 중고형",
+    "⑧ 作って",
+    "つ[L]く[H]っ[L]て[L]",
+    "⑨ 横に流して",
+    "よ[L]こ[H]に[L]｜な[L]が[H]し[L]て[L]",
+    "⑩ 分け目",
+    "わ[L]け[H]め[L] 중고형",
+    "⑪ 真ん中より左側",
+    "ま[L]ん[H]な[L]か[L]｜ひ[L]だ[H]り[L]が[L]わ[L]",
+    "⑫ シャンプー",
+    "しゃ[L]ん[H]ぷ[HL]ー[L]",
+    "⑬ こちらへどうぞ",
+    "こ[L]ち[H]ら[L]へ[L]｜ど[HL]う[L]ぞ[L]"
+   ]
+  }
+ ]
+}

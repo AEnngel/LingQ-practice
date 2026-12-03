@@ -1,0 +1,2660 @@
+{
+ "id": "int-1-5",
+ "level_key": "int",
+ "level": "중급자",
+ "level_en": "intermediate",
+ "level_en_name": "Intermediate",
+ "lesson": "1-5",
+ "title": "옷 쇼핑하기",
+ "title_en": "Shopping for an Outfit",
+ "pdf": "중급자-1-5-옷-쇼핑하기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "Korean Listening Practice - Shopping for an Outfit in South Korea",
+   "dur": "2:39",
+   "url": "https://www.youtube.com/watch?v=eocAPyWeh7A",
+   "badge": "자동 자막 확인",
+   "note": "이미 아는 언어이므로 발음 칸에 로마자 표기, 뜻 칸에 영어역을 넣었습니다. 영상 자동 자막을 문장부호와 오인식만 바로잡아 살렸습니다.",
+   "q": [
+    "여자가 드레스를 입고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?",
+    "Yeojaga deureseu-reul ipgo jeomwon-gwa iyagi-hago itseumnida. Yeojaneun eotteon deureseu-reul sal geosimnikka?",
+    "A woman is trying on a dress and talking with a shop clerk. Which dress is she going to buy?"
+   ],
+   "lines": [
+    [
+     "점원",
+     "정말 잘 어울리시는 것 같아요. 치수도 딱 맞고요.",
+     "Jeongmal jal eoullyusineun geot gatayo. Chisu-do ttak matgoyo.",
+     "It looks very nice on you, and the size is just right."
+    ],
+    [
+     "손님",
+     "맞긴 한데 저는 보통 무늬가 없는 옷을 입어요.",
+     "Matgin hande jeoneun botong munui-ga eopneun os-eul ibeoyo.",
+     "It does fit, but I usually wear clothes without patterns."
+    ],
+    [
+     "손님",
+     "이런 종류의 무늬는 익숙하지 않아서요…",
+     "Ireon jongnyu-ui munui-neun iksuk-haji anaseoyo…",
+     "I'm not used to this kind of pattern…"
+    ],
+    [
+     "점원",
+     "음, 정말 잘 어울리시는데요.",
+     "Eum, jeongmal jal eoullyusineundeyo.",
+     "Well, I really think it looks good on you."
+    ],
+    [
+     "손님",
+     "그래도 이건 좀 용기가 있어야 입을 수 있을 것 같아요.",
+     "Geuraedo igeon jom yonggi-ga isseoya ibeul su isseul geot gatayo.",
+     "Still, I think it would take some courage to wear this."
+    ],
+    [
+     "점원",
+     "그럼 이 드레스는 어때요? 한쪽에만 무늬가 들어가 있어서 요란하게 느껴지지 않을 거예요.",
+     "Geureom i deureseu-neun eottaeyo? Hanjjok-eman munui-ga deureoga isseoseo yoranhage neukkyeojiji aneul geoyeyo.",
+     "Then how about this dress? The pattern is only on one side, so it won't feel too loud."
+    ],
+    [
+     "손님",
+     "그렇네요. 한 번 입어 볼게요.",
+     "Geureonnneyo. Han beon ibeo bolgeyo.",
+     "You're right. Let me try it on."
+    ],
+    [
+     "점원",
+     "자, 입어 보세요.",
+     "Ja, ibeo boseyo.",
+     "Here, go ahead and try it on."
+    ],
+    [
+     "점원",
+     "어떻게 생각하세요, 손님?",
+     "Eotteoke saenggak-haseyo, sonnim?",
+     "What do you think, ma'am?"
+    ],
+    [
+     "손님",
+     "아까 입어 본 옷보다 훨씬 저한테 맞는 것 같아요.",
+     "Akka ibeo bon otboda hwolssin jeohante matneun geot gatayo.",
+     "This one suits me much better than the one I tried before."
+    ],
+    [
+     "손님",
+     "이 디자인으로 긴 팔도 있나요?",
+     "I dijain-euro gin paldo innayo?",
+     "Do you have a long-sleeved version in this design?"
+    ],
+    [
+     "점원",
+     "네, 있어요.",
+     "Ne, isseoyo.",
+     "Yes, we do."
+    ],
+    [
+     "손님",
+     "그럼 그걸로 살게요.",
+     "Geureom geugeollo salgeyo.",
+     "Then I'll buy that one."
+    ]
+   ],
+   "ans": "정답은 ‘한쪽에만 무늬가 들어간 드레스(긴 팔 모델)’입니다. 무늬 없는 옷만 입어 왔지만, 무늬가 한쪽에만 있어 요란하지 않다는 점원의 권유로 입어 보고는 ‘아까 것보다 훨씬 잘 맞는다’며 긴 팔 디자인으로 사겠다고 합니다.",
+   "tips": [
+    "‘잘 어울리다’ — 옷이 사람에게 맞는다는 말. ‘어울리다’는 look good on someone, ‘치수가 맞다’는 fit.",
+    "‘용기가 있다’ vs ‘용기가 필요하다’ — 이 대화에서는 ‘용기가 있어야 입을 수 있다’로, 옷이 평소 취향과 다르다는 뜻을 담았습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English",
+   "script": "로마자",
+   "src": "Learn English | Listening Practice - Shopping for an Outfit in the USA",
+   "dur": "2:20",
+   "url": "https://www.youtube.com/watch?v=WiTiLfRx4G4",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막(스크립트 패널)을 확인해 문장부호만 다듬었습니다. 영상은 대화를 두 번 들려주고 정답을 확인합니다.",
+   "q": [
+    "A woman is trying on a dress and talking to a shop clerk. Which dress is she going to buy?",
+    "어 우먼 이즈 트라잉 온 어 드레스 앤 토킹 투 어 샵 클러크. 위치 드레스 이즈 시 고잉 투 바이?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Clerk",
+     "It looks very nice on you and it fits perfectly.",
+     "잇 룩스 베리 나이스 온 유 앤 잇 피츠 퍼펙틀리.",
+     "정말 잘 어울리시고, 치수도 딱 맞네요."
+    ],
+    [
+     "Customer",
+     "Yeah, it fits, but I usually wear plain colors.",
+     "예, 잇 피츠, 벗 아이 유주얼리 웨어 플레인 컬러스.",
+     "맞긴 한데 저는 보통 무늬 없는 색을 입어요."
+    ],
+    [
+     "Customer",
+     "I'm not used to this kind of a pattern.",
+     "아임 낫 유즈드 투 디스 카인드 오브 어 패턴.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Clerk",
+     "Well, I think you look great.",
+     "웰, 아이 띵크 유 룩 그레이트.",
+     "음, 정말 잘 어울리시는데요."
+    ],
+    [
+     "Customer",
+     "Still, it would take some courage for me to actually wear this.",
+     "스틸, 잇 우드 테이크 섬 커리지 포 미 투 액추얼리 웨어 디스.",
+     "그래도 이걸 실제로 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Clerk",
+     "What about this dress then? The pattern is much more reserved, so it won't feel as flashy.",
+     "왓 어바웃 디스 드레스 덴? 더 패턴 이즈 머치 모어 리저브드, 소 잇 원트 필 애즈 플래시.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 요란하게 느껴지지 않을 거예요."
+    ],
+    [
+     "Customer",
+     "You're right. Let me try that one on.",
+     "유어 라이트. 렛 미 트라이 댓 원 온.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Clerk",
+     "Go right ahead.",
+     "고 라이트 어헤드.",
+     "자, 입어 보세요."
+    ],
+    [
+     "Clerk",
+     "What do you think, ma'am?",
+     "왓 두 유 띵크, 맘?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Customer",
+     "This one suits me much more than the last.",
+     "디스 원 수츠 미 머치 모어 덴 더 라스트.",
+     "아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Customer",
+     "Do you have a long-sleeved version with this design?",
+     "두 유 해브 어 롱슬리브드 버전 위드 디스 디자인?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Clerk",
+     "Yes, we do.",
+     "예스, 위 두.",
+     "네, 있어요."
+    ],
+    [
+     "Customer",
+     "Thanks, I'll buy that.",
+     "땡스, 아일 바이 댓.",
+     "고맙습니다. 그걸로 살게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 훨씬 얌전한(reserved) 드레스의 긴 팔 버전’입니다. 처음 입어 본 무늬 드레스는 ‘용기가 필요하다’며 망설였고, 이어서 권유받은 옷을 입고는 ‘아까 것보다 훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "reserved — 사람에게 쓰면 ‘내성적인’, 무늬·색에는 ‘얌전한·튀지 않는’. 반대말은 flashy(요란한).",
+    "suits me — ‘나에게 맞는다(어울린다)’. fits는 ‘치수가 맞는다’로, 이 대화에서 두 단어가 나란히 쓰입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "German Listening Practice - Shopping for an Outfit in Germany",
+   "dur": "2:39",
+   "url": "https://www.youtube.com/watch?v=YwrX-4ZE8f4",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 확인했습니다. 자막의 ‘einfach geradeaus’(이쪽으로 오세요)는 상황에 맞게 ‘Bitte sehr’로 다듬었습니다.",
+   "q": [
+    "Eine Frau probiert ein Kleid an und spricht mit einem Verkaufsangestellten. Welches Kleid wird sie kaufen?",
+    "아이네 프라우 프로비르트 아인 클라이트 안 운트 슈프리히트 미트 아이넴 페어카우프스앙게슈텔텐. 벨헤스 클라이트 비르트 지 카우펜?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Verkäufer",
+     "Es steht Ihnen sehr gut und es passt perfekt.",
+     "에스 슈테트 이넨 제어 굿 운트 에스 파스트 페어펙트.",
+     "정말 잘 어울리시고, 치수도 딱 맞네요."
+    ],
+    [
+     "Kundin",
+     "Ja, es passt, aber normalerweise trage ich gedeckte Farben.",
+     "야, 에스 파스트, 아버 노르말러바이제 트라게 이히 게데크테 파르벤.",
+     "맞긴 한데 저는 보통 차분한 색을 입어요."
+    ],
+    [
+     "Kundin",
+     "Ich bin nicht an diese Art von Mustern gewöhnt.",
+     "이히 빈 니히트 안 디제 아르트 폰 무스턴 게뵌트.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Verkäufer",
+     "Na, ich denke, Sie sehen toll aus.",
+     "나, 이히 덴케, 지 제엔 톨 아우스.",
+     "음, 정말 잘 어울리시는데요."
+    ],
+    [
+     "Kundin",
+     "Ja, trotzdem müsste ich mich ganz schön überwinden, um das zu tragen.",
+     "야, 트로츠뎀 뮈스테 이히 미히 간츠 션 위버빈덴, 움 다스 추 트라겐.",
+     "그래도 이걸 입으려면 꽤 마음을 먹어야 할 것 같아요."
+    ],
+    [
+     "Verkäufer",
+     "Wie wäre es dann mit diesem Kleid? Das Muster ist konservativer, so dass es nicht so grell wirkt.",
+     "비 베어레 에스 단 미트 디젬 클라이트? 다스 무스터 이스트 콘제르바티버, 조 다스 에스 니히트 조 그렐 비르크트.",
+     "그럼 이 드레스는 어때요? 무늬가 더 얌전해서 요란해 보이지 않을 거예요."
+    ],
+    [
+     "Kundin",
+     "Sie haben recht, lassen Sie mich das mal anprobieren.",
+     "지 하벤 레히트, 라센 지 미히 다스 말 안프로비렌.",
+     "그렇네요. 한번 입어 볼게요."
+    ],
+    [
+     "Verkäufer",
+     "Bitte sehr.",
+     "비테 제어.",
+     "자, 입어 보세요."
+    ],
+    [
+     "Verkäufer",
+     "Was denken Sie?",
+     "바스 덴켄 지?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Kundin",
+     "Dieses hier steht mir viel besser als das andere.",
+     "디제스 히어 슈테트 미어 필 베서 알스 다스 안데레.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Kundin",
+     "Haben Sie eine Langarmversion mit diesem Design?",
+     "하벤 지 아이네 랑아름베르지온 미트 디젬 디자인?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Verkäufer",
+     "Ja, haben wir.",
+     "야, 하벤 비어.",
+     "네, 있어요."
+    ],
+    [
+     "Kundin",
+     "Danke sehr, das nehme ich.",
+     "당케 제어, 다스 네메 이히.",
+     "고맙습니다. 그걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(konservativer) 드레스의 긴 팔 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’며 사겠다고 합니다.",
+   "tips": [
+    "es steht Ihnen — ‘(옷이) 잘 어울립니다’. 격식체 siezen에서는 Ihnen, 친근한 duzen에서는 dir.",
+    "sich überwinden — ‘마음을 먹다·용기를 내다’. gedeckte Farben은 ‘차분한(눈에 띄지 않는) 색’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자",
+   "src": "Spanish Listening Practice - Shopping for an Outfit in Mexico",
+   "dur": "2:37",
+   "url": "https://www.youtube.com/watch?v=vB4s9Fxg2lI",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막(멕시코판)을 확인했습니다. 중남미에서는 ustedes, 스페인에서는 vosotros를 씁니다.",
+   "q": [
+    "Una mujer se está probando un vestido y está hablando con el empleado de la tienda. ¿Qué vestido va a comprar?",
+    "우나 무헤르 세 에스타 프로반도 운 베스티도 이 에스타 아블란도 콘 엘 엠플레아도 데 라 티엔다. 케 베스티도 바 아 콤프라르?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Empleado",
+     "Se le ve muy bien y le queda perfecto.",
+     "세 레 베 무이 비엔 이 레 케다 페르펙토.",
+     "정말 잘 어울리시고, 딱 맞네요."
+    ],
+    [
+     "Clienta",
+     "Sí me queda, pero yo usualmente me pongo colores simples.",
+     "시 메 케다, 페로 요 우수알멘테 메 폰고 콜로레스 심플레스.",
+     "맞긴 한데 저는 보통 단순한 색을 입어요."
+    ],
+    [
+     "Clienta",
+     "No estoy acostumbrada a este tipo de estampados.",
+     "노 에스토이 아코스툼브라다 아 에스테 티포 데 에스탐파도스.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Empleado",
+     "Pero yo creo que se le ve muy bien.",
+     "페로 요 크레오 케 세 레 베 무이 비엔.",
+     "그래도 정말 잘 어울리시는데요."
+    ],
+    [
+     "Clienta",
+     "Aun así tendrá que armarse de valor para ponerme esto.",
+     "아운 아시 텐드라 케 아르마르세 데 발로르 파라 포네르메 에스토.",
+     "그래도 이걸 입으려면 용기를 내야 할 것 같아요."
+    ],
+    [
+     "Empleado",
+     "¿Qué le parece este vestido entonces? El estampado es mucho más reservado, así que no se sentirá tan atrevido.",
+     "케 레 파레세 에스테 베스티도 엔톤세스? 엘 에스탐파도 에스 무초 마스 레세르바도, 아시 케 노 세 센티라 탄 아트레비도.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 요란하게 느껴지지 않을 거예요."
+    ],
+    [
+     "Clienta",
+     "Tiene razón, déjeme probarme ese.",
+     "티에네 라손, 데헤메 프로바르메 에세.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Empleado",
+     "Adelante.",
+     "아델란테.",
+     "자, 입어 보세요."
+    ],
+    [
+     "Empleado",
+     "¿Qué le parece, señora?",
+     "케 레 파레세, 세뇨라?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Clienta",
+     "Este me queda mucho mejor que la anterior.",
+     "에스테 메 케다 무초 메호르 케 라 아니리오르.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Clienta",
+     "¿Tiene uno con manga larga y el mismo diseño?",
+     "티에네 우노 콘 망가 라르가 이 엘 미스모 디세뇨?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Empleado",
+     "Sí, sí tenemos.",
+     "시, 시 테네모스.",
+     "네, 있어요."
+    ],
+    [
+     "Clienta",
+     "Gracias, me llevaré ese.",
+     "그라시아스, 메 예바레 에세.",
+     "고맙습니다. 그걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(reservado) 드레스에 긴 팔(manga larga)이 있는 모델’입니다. 처음 옷은 ‘용기를 내야 한다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "queda bien / me queda — ‘(옷이) 어울린다·맞는다’. 스페인어에서는 옷의 ‘맞음’에 quedar를 씁니다.",
+    "estampado — ‘무늬·프린트’. atrevido는 ‘대담한’, 여기서는 ‘(무늬가) 과감한·요란한’의 뜻."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "Italian Listening Comprehension - Shopping for an Outfit in Italy",
+   "dur": "2:27",
+   "url": "https://www.youtube.com/watch?v=2cr0q615mJI",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 확인했습니다. 대화 중 ‘Provare’(입어 보다)의 존칭 명령 ‘Me lo faccia provare’가 핵심 표현입니다.",
+   "q": [
+    "Una donna sta provando un abito e parlando con un commesso. Quale abito comprerà?",
+    "우나 돈나 스타 프로반도 운 아비토 에 파를란도 콘 운 콤메소. 콸레 아비토 콤프레라?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Commesso",
+     "Molto bene, su di lei è praticamente perfetto.",
+     "몰토 베네, 수 디 레이 에 프라티카멘테 페르페토.",
+     "정말 잘 어울리시고, 거의 완벽하게 맞네요."
+    ],
+    [
+     "Cliente",
+     "Sì, sta bene, ma di solito indosso tinte unite.",
+     "시, 스타 베네, 마 디 솔리토 인도소 틴테 우니테.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Cliente",
+     "Non sono abituata a questo tipo di fantasie.",
+     "논 소노 아비투아타 아 퀘스토 티포 디 판타지에.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Commesso",
+     "Beh, io penso che le stia benissimo.",
+     "베, 이오 펜소 케 레 스티아 베니시모.",
+     "음, 정말 잘 어울리시는데요."
+    ],
+    [
+     "Cliente",
+     "Ad ogni modo avrei bisogno di un gran coraggio per indossarlo veramente.",
+     "아도니 모도 아브레이 비소뇨 디 운 그란 코라조 페르 인도사를로 베라멘테.",
+     "그래도 이걸 정말 입으려면 큰 용기가 필요할 것 같아요."
+    ],
+    [
+     "Commesso",
+     "Che ne dice di questo abito? La fantasia è molto più modesta, così non sembrerà troppo sgargiante.",
+     "케 네 디체 디 퀘스토 아비토? 라 판타지아 에 몰토 피우 모데스타, 코시 논 셈브레라 트로포 스가르잔테.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 너무 요란해 보이지 않을 거예요."
+    ],
+    [
+     "Cliente",
+     "Ha ragione. Me lo faccia provare.",
+     "아 라조네. 메 로 파차 프로바레.",
+     "그렇네요. 한번 입어 보게 해 주세요."
+    ],
+    [
+     "Commesso",
+     "Prego.",
+     "프레고.",
+     "자, 입어 보세요."
+    ],
+    [
+     "Commesso",
+     "Cosa ne pensa, signora?",
+     "코사 네 펜사, 시뇨라?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Cliente",
+     "Questo mi sta molto meglio dell'altro.",
+     "퀘스토 미 스타 몰토 메요 델라르트로.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Cliente",
+     "Avete lo stesso modello con le maniche lunghe?",
+     "아베테 로 스테소 모델로 콘 레 마니케 룬게?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Commesso",
+     "Sì, ce l'abbiamo.",
+     "시, 체 라비아모.",
+     "네, 있어요."
+    ],
+    [
+     "Cliente",
+     "Grazie, prendo quello.",
+     "그라치에, 프렌도 퀠로.",
+     "고맙습니다. 그걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(modesta) 드레스의 긴 팔(maniche lunghe) 모델’입니다. 처음 옷은 ‘큰 용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’며 그걸로 사겠다고 합니다.",
+   "tips": [
+    "mi sta bene — ‘나에게 잘 맞는다·어울린다’. 사람에게는 stare, 옷의 치수에는 andare/calzare를 쓰기도 합니다.",
+    "fantasia — ‘(천의) 무늬’. sgargiante는 ‘요란한·화려한’. Le sta는 존칭 3인칭 여성형입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "Learn Brazilian Portuguese - Shopping for an Outfit in Brazil",
+   "dur": "2:27",
+   "url": "https://www.youtube.com/watch?v=6Fv7Y59gbtU",
+   "badge": "자동 자막 확인",
+   "note": "재생목록 1-5에는 브라질판만 있습니다. 이 페이지는 브라질판 자동 자막을 따랐고, 엔제 님이 학습하시는 유럽식과 갈리는 지점은 표현 메모에 적었습니다.",
+   "q": [
+    "Uma mulher está experimentando um vestido e conversando com o vendedor. Qual vestido ela vai comprar?",
+    "우마 무예르 이스타 이스페리멘탄두 웅 베스치두 이 콘베르산두 콤 우 벤데도르. 콰우 베스치두 엘라 바이 콤프라르?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Vendedor",
+     "Ficou ótimo na senhora e entrou certinho.",
+     "피코 오치무 나 세뇨라 이 엔트로 세르치뉴.",
+     "정말 잘 어울리시고, 딱 맞네요."
+    ],
+    [
+     "Cliente",
+     "É, entrou, mas eu normalmente uso cores mais neutras.",
+     "에, 엔트로, 마스 유 노르말멘테 우주 코레스 마이스 네우트라스.",
+     "맞긴 한데 저는 보통 차분한 색을 입어요."
+    ],
+    [
+     "Cliente",
+     "Não estou acostumada com esse tipo de estampa.",
+     "나웅 이스토우 아코스투마다 콤 이시 치푸 지 이스탐파.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Vendedor",
+     "Bom, mas eu acho que ficou ótimo na senhora.",
+     "봉, 마스 유 아슈 키 피코 오치무 나 세뇨라.",
+     "음, 그래도 정말 잘 어울리시는데요."
+    ],
+    [
+     "Cliente",
+     "Você acha? Mesmo assim não sei se eu teria coragem de usar.",
+     "보세 아샤? 메즈무 아싱 나웅 세이 시 유 테리아 코라젱 지 우자르.",
+     "그래요? 그래도 이걸 입을 용기가 있을지 모르겠어요."
+    ],
+    [
+     "Vendedor",
+     "E que tal esse vestido então? A estampa é muito mais discreta, então não vai chamar tanta atenção.",
+     "이 케 타우 이시 베스치두 엔타웅? 아 이스탐파 에 무이투 마이스 지스크레타, 엔타웅 나웅 바이 샤마르 탄타 아텐사웅.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 은은해서 그렇게 눈에 띄지 않을 거예요."
+    ],
+    [
+     "Cliente",
+     "É mesmo, deixa eu experimentar.",
+     "에 메즈무, 데이샤 유 이스페리멘타르.",
+     "그렇네요. 한번 입어 볼게요."
+    ],
+    [
+     "Vendedor",
+     "Então, lógico.",
+     "엔타웅, 로지쿠.",
+     "자, 그러세요."
+    ],
+    [
+     "Vendedor",
+     "E o que a senhora achou?",
+     "이 유 키 아 세뇨라 아쇼우?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Cliente",
+     "Esse daqui combina muito mais comigo.",
+     "에시 다키 콤비나 무이투 마이스 코미구.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Cliente",
+     "Você tem esse mesmo modelo com manga comprida?",
+     "보세 텡 이시 메즈무 모델루 콤 망가 콤프리다?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Vendedor",
+     "Sim, temos.",
+     "싱, 테무스.",
+     "네, 있어요."
+    ],
+    [
+     "Cliente",
+     "Obrigada, vou levar.",
+     "오브리가다, 보우 레바르.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 은은한(discreta) 드레스의 긴 팔(manga comprida) 모델’입니다. 처음 옷은 ‘용기가 있을지 모르겠다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’며 사겠다고 합니다.",
+   "tips": [
+    "ficou ótimo na senhora — ‘(옷이) 손님께 잘 어울립니다’. senhora는 격식 있는 ‘손님·아주머니’ 호칭.",
+    "estampa — ‘무늬·프린트’. 브라질식은 무늬를 estampa, 유럽식은 padrão라 하고, 손님을 부를 때 브라질은 você, 유럽은 o senhor/a senhora를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "French Listening Comprehension - Shopping for an Outfit in France",
+   "dur": "2:22",
+   "url": "https://www.youtube.com/watch?v=f0SCg0Inqhk",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 확인해 문장부호만 다듬었습니다. ‘Je vous en prie’는 ‘자, 그러세요’와 ‘천만에요’ 두 뜻으로 쓰입니다.",
+   "q": [
+    "Une femme essaie une robe et discute avec le vendeur. Quelle robe va-t-elle acheter ?",
+    "윈 팜 에세 윈 로브 에 디스퀴트 아베크 르 방되르. 켈 로브 바 텔 아슈테?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Vendeur",
+     "Elle vous met en valeur et vous va très bien.",
+     "엘 부 메 앙 발뢰 에 부 바 트레 비앙.",
+     "정말 잘 어울리시네요."
+    ],
+    [
+     "Cliente",
+     "Oui, elle me va, mais j'ai l'habitude de porter des couleurs unies.",
+     "위, 엘 므 바, 메 제 라비튀드 드 포르테 데 쿨뢰 유니.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Cliente",
+     "Je n'ai pas l'habitude de ce genre de motif.",
+     "즈 네 파 라비튀드 드 스 장르 드 모티프.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Vendeur",
+     "Eh bien, je trouve que cela vous va bien.",
+     "에 비앙, 즈 트루브 크 슬라 부 바 비앙.",
+     "음, 정말 잘 어울린다고 생각해요."
+    ],
+    [
+     "Cliente",
+     "Ah oui ? Je pense qu'il me faudrait un peu plus de courage pour porter ça.",
+     "아 위? 즈 팡스 킬 므 포드레 앙 푸 플뤼 드 쿠라주 푸르 포르테 사.",
+     "그래요? 이걸 입으려면 용기가 조금 더 필요할 것 같아요."
+    ],
+    [
+     "Vendeur",
+     "Et pourquoi pas cette robe ? Le motif est plutôt discret, donc ce sera moins voyant.",
+     "에 푸르콰 파 세트 로브? 르 모티프 에 플루토 디스크레, 동크 스 스라 무앵 부아양.",
+     "그럼 이 드레스는 어때요? 무늬가 꽤 얌전해서 덜 눈에 띌 거예요."
+    ],
+    [
+     "Cliente",
+     "Vous avez raison, je vais essayer celle-ci.",
+     "부 자베 레종, 즈 베 에세이에 셀시.",
+     "그렇네요. 이걸 한번 입어 볼게요."
+    ],
+    [
+     "Vendeur",
+     "Je vous en prie.",
+     "즈 부 장 프리.",
+     "자, 그러세요."
+    ],
+    [
+     "Vendeur",
+     "Qu'en pensez-vous ?",
+     "캉 팡세 부?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Cliente",
+     "Celle-ci me va mieux que l'autre.",
+     "셀시 므 바 미외 크 로트르.",
+     "이게 아까 것보다 잘 맞네요."
+    ],
+    [
+     "Cliente",
+     "Est-ce que vous avez la même avec des manches longues ?",
+     "에스크 부 자베 라 멤 아베크 데 망슈 롱그?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Vendeur",
+     "Oui, tout à fait.",
+     "위, 투 타 페.",
+     "네, 있어요."
+    ],
+    [
+     "Cliente",
+     "Très bien, je la prends.",
+     "트레 비앙, 즈 라 프랑.",
+     "좋아요. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(discret) 드레스의 긴 팔(manches longues) 모델’입니다. 처음 옷은 ‘용기가 더 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘더 잘 맞는다’며 사겠다고 합니다.",
+   "tips": [
+    "vous va bien — ‘(옷이) 잘 어울립니다’. 사람에게는 aller, 치수에는 être à la taille로 나눠 씁니다.",
+    "motif — ‘(천의) 무늬’. discret은 ‘얌전한·눈에 띄지 않는’, voyant은 ‘눈에 띄는·요란한’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "Dutch Listening - Shopping for an Outfit in the Netherlands",
+   "dur": "2:32",
+   "url": "https://www.youtube.com/watch?v=8JKeJOJDrG0",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 표준 네덜란드어 표기로 복원했습니다.",
+   "q": [
+    "Een vrouw past een jurk en praat met een verkoper. Welke jurk gaat ze kopen?",
+    "엔 브라우 파스트 엔 위르크 엔 프라트 메트 엔 베르코퍼. 벨커 위르크 하트 제 카우펜?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Verkoper",
+     "Hij staat u erg goed en hij past perfect.",
+     "하이 스타트 위 에르흐 후트 엔 하이 파스트 페르펙트.",
+     "정말 잘 어울리시고, 딱 맞네요."
+    ],
+    [
+     "Klant",
+     "Ja, hij past, maar ik draag meestal effen kleuren.",
+     "야, 하이 파스트, 마르 익 드라흐 메이스탈 에펜 클뢰렌.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Klant",
+     "Ik ben niet gewend aan dit soort motieven.",
+     "익 벤 니트 헤벤트 안 디트 소르트 모티븐.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Verkoper",
+     "Nou, ik vind dat u er geweldig uitziet.",
+     "나우, 익 빈트 다트 위 에르 헤벨디흐 외이트지트.",
+     "음, 정말 잘 어울리신다고 생각해요."
+    ],
+    [
+     "Klant",
+     "Toch zou ik wel wat moed nodig hebben om dit te dragen.",
+     "토흐 자우 익 벨 바트 무트 노디흐 헤벤 옴 디트 테 드라헌.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Verkoper",
+     "Wat dacht u dan van deze jurk? Het motief is veel ingetogener, dus hij valt niet zo op.",
+     "바트 다흐트 위 단 반 데제 위르크? 헤트 모티프 이스 펠 인헤토허너, 뒤스 하이 팔트 니트 조 옵.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 눈에 띄지 않아요."
+    ],
+    [
+     "Klant",
+     "U hebt gelijk. Laat me die eens passen.",
+     "위 헵트 헐레이크. 라트 므 디 엔스 파센.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Verkoper",
+     "Gaat u gang.",
+     "하트 위 항.",
+     "자, 그러세요."
+    ],
+    [
+     "Verkoper",
+     "Wat vindt u ervan, mevrouw?",
+     "바트 빈트 위 에르반, 므프라우?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Klant",
+     "Deze zit me veel beter dan de vorige.",
+     "데제 지트 므 펠 베터 단 드 보리허.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Klant",
+     "Hebt u hetzelfde model met lange mouwen?",
+     "헵트 위 헤트젤프데 모델 메트 랑어 마우언?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Verkoper",
+     "Ja, die hebben we.",
+     "야, 디 헤벤 므.",
+     "네, 있어요."
+    ],
+    [
+     "Klant",
+     "Dank u, ik neem deze.",
+     "당크 위, 익 네임 데제.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(ingetogen) 드레스의 긴 팔(lange mouwen) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "staat u goed — ‘(옷이) 잘 어울립니다’. 격식체 u에 맞춘 동사형(hebt, vindt)이 쓰였습니다.",
+    "valt op — ‘눈에 띄다’. 여기서는 부정문 ‘valt niet zo op’(그렇게 눈에 띄지 않는다)으로 나옵니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "Norwegian Listening Practice - Shopping for an Outfit in Norway",
+   "dur": "2:24",
+   "url": "https://www.youtube.com/watch?v=gj9LKKPae5I",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 표준 노르웨이어(bokmål) 표기로 복원했습니다.",
+   "q": [
+    "En kvinne prøver en kjole og snakker med en selger. Hvilken kjole kommer hun til å kjøpe?",
+    "엔 크비네 프뢰베르 엔 쇼레 오 스낙케르 메 엔 셀레르. 빌켄 쇼레 코메르 훌 오 쇼펜?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Selger",
+     "Den kler deg veldig godt, og den passer perfekt.",
+     "덴 클레르 데이 벨리 고트, 오 덴 파세르 페르펙트.",
+     "정말 잘 어울리고, 딱 맞네요."
+    ],
+    [
+     "Kunde",
+     "Ja, den passer, men jeg bruker vanligvis ensfargede klær.",
+     "야, 덴 파세르, 멘 예이 브뤼케르 반리비세 엔스파르게데 클레르.",
+     "맞긴 한데 저는 보통 단색 옷을 입어요."
+    ],
+    [
+     "Kunde",
+     "Jeg er ikke vant til denne typen mønster.",
+     "예이 에르 이케 반트 틸 덴네 튀펜 뫼른스테르.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Selger",
+     "Vel, jeg synes du ser flott ut.",
+     "벨, 예이 쉬네스 뒤 세르 플로트 우트.",
+     "음, 정말 멋져 보인다고 생각해요."
+    ],
+    [
+     "Kunde",
+     "Likevel tror jeg at jeg trenger litt mot for å bruke den.",
+     "리케벨 트로르 예이 아트 예이 트렝에르 리트 모트 포르 오 브뤼케 덴.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Selger",
+     "Hva med denne kjolen da? Mønsteret er mye mer dempet, så den blir ikke så prangende.",
+     "바 메 덴네 쇼렌 다? 뫼른스테레트 에르 뮈에 메르 뎀페트, 소 덴 블리르 이케 소 프랑엔데.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 요란하지 않아요."
+    ],
+    [
+     "Kunde",
+     "Du har rett. La meg prøve den.",
+     "뒤 하르 레트. 라 메이 프뢰베 덴.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Selger",
+     "Vær så god.",
+     "베르 소 구드.",
+     "자, 그러세요."
+    ],
+    [
+     "Selger",
+     "Hva synes du?",
+     "바 쉬네스 뒤?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Kunde",
+     "Denne sitter mye bedre på meg enn den forrige.",
+     "덴네 시테르 뮈에 베드레 포 메이 엔 덴 포리게.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Kunde",
+     "Har dere samme modell med lange ermer?",
+     "하르 데레 삼메 모델 메 랑에 에르메르?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Selger",
+     "Ja, det har vi.",
+     "야, 데 하르 비.",
+     "네, 있어요."
+    ],
+    [
+     "Kunde",
+     "Takk, jeg tar den.",
+     "탁, 예이 타르 덴.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(dempet) 드레스의 긴 팔(lange ermer) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "kler deg — ‘(옷이) 너에게 어울린다’. sitter bra는 ‘(옷이 몸에) 맞는다’로, 두 동사가 짝을 이룹니다.",
+    "Vær så god — ‘자, 그러세요’(권할 때)와 ‘천만에요’ 두 뜻. 가게에서 물건을 건넬 때도 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "Danish Listening Practice - Shopping for an Outfit in Denmark",
+   "dur": "2:30",
+   "url": "https://www.youtube.com/watch?v=EsM72hsMIL4",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 표준 덴마크어 표기로 복원했습니다.",
+   "q": [
+    "En kvinde prøver en kjole og taler med en ekspedient. Hvilken kjole vil hun købe?",
+    "엔 크빈데 프뢰베르 엔 쿄레 오 탈레르 메 엔 에크스페디엔트. 빌켄 쿄레 빌 훈 쾨베?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Ekspedient",
+     "Den klæder Dem rigtig godt, og den passer perfekt.",
+     "덴 클레데르 뎀 리티 고트, 오 덴 파세르 페르펙트.",
+     "정말 잘 어울리시고, 딱 맞네요."
+    ],
+    [
+     "Kunde",
+     "Ja, den passer, men jeg bruger normalt ensfarvet tøj.",
+     "야, 덴 파세르, 멘 예이 브루어 노르말트 엔스파르베트 토이.",
+     "맞긴 한데 저는 보통 단색 옷을 입어요."
+    ],
+    [
+     "Kunde",
+     "Jeg er ikke vant til den slags mønster.",
+     "예이 에르 이케 반트 틸 덴 슬락스 뫼른스테르.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Ekspedient",
+     "Nå, jeg synes, De ser godt ud.",
+     "노, 예이 쉬네스, 디 세르 고트 우드.",
+     "음, 정말 잘 어울리신다고 생각해요."
+    ],
+    [
+     "Kunde",
+     "Alligevel tror jeg, at jeg skulle have lidt mod til at gå med den.",
+     "알리헤벨 트로르 예이, 아트 예이 슐레 하베 리트 모트 틸 아트 고 메 덴.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Ekspedient",
+     "Hvad så med denne kjole? Mønstret er meget mere dæmpet, så den virker ikke så skrigende.",
+     "바 소 메 덴네 쿄레? 뫼른스트레트 에르 메겟 메레 뎀페트, 소 덴 비르케르 이케 소 스크리엔데.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 요란해 보이지 않아요."
+    ],
+    [
+     "Kunde",
+     "De har ret. Lad mig prøve den.",
+     "디 하르 레트. 라드 마이 프뢰베 덴.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Ekspedient",
+     "Værsgo.",
+     "베르스고.",
+     "자, 그러세요."
+    ],
+    [
+     "Ekspedient",
+     "Hvad synes De, frue?",
+     "바 쉬네스 디, 프루?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Kunde",
+     "Den her sidder meget bedre end den anden.",
+     "덴 헤르 시데르 메겟 베드레 엔 덴 안덴.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Kunde",
+     "Har De samme model med lange ærmer?",
+     "하르 디 삼메 모델 메 랑에 에르메르?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Ekspedient",
+     "Ja, det har vi.",
+     "야, 데 하르 비.",
+     "네, 있어요."
+    ],
+    [
+     "Kunde",
+     "Tak, jeg tager den.",
+     "탁, 예이 타어 덴.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(dæmpet) 드레스의 긴 팔(lange ærmer) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "klæder Dem — ‘(옷이) 손님께 어울립니다’. 격식체 De에 맞춰 Dem·De·synes 형태가 쓰였습니다.",
+    "sidder godt — ‘(옷이 몸에) 잘 맞는다’. gå med tøj는 ‘옷을 입고 다니다’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "Swedish Listening Practice - Shopping for an Outfit in Sweden",
+   "dur": "2:15",
+   "url": "https://www.youtube.com/watch?v=05F9-7rloZs",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 표준 스웨덴어 표기로 복원했습니다.",
+   "q": [
+    "En kvinna provar en klänning och pratar med en expedit. Vilken klänning kommer hon att köpa?",
+    "엔 크비나 프로바르 엔 클레닝 오 프라타르 메 엔 에크스페디트. 빌켄 클레닝 코메르 훈 아트 셰파?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Expedit",
+     "Den klär dig väldigt bra och den sitter perfekt.",
+     "덴 클레르 데이 베일디트 브라 오 덴 시테르 페르펙트.",
+     "정말 잘 어울리고, 딱 맞네요."
+    ],
+    [
+     "Kund",
+     "Ja, den sitter bra, men jag brukar ha enfärgat.",
+     "야, 덴 시테르 브라, 멘 야 브루카 하 엔페르가트.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Kund",
+     "Jag är inte van vid den här typen av mönster.",
+     "야 에르 인테 반 비드 덴 헤르 튀펜 아브 뫼른스테르.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Expedit",
+     "Jag tycker att du ser jättefin ut.",
+     "야 튀케르 아트 뒤 세르 예테핀 우트.",
+     "정말 잘 어울린다고 생각해요."
+    ],
+    [
+     "Kund",
+     "Ändå tror jag att jag skulle behöva lite mod för att bära den.",
+     "엔도 트로르 야 아트 야 슐레 베회바 리테 모드 푀르 아트 베라 덴.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Expedit",
+     "Vad sägs om den här klänningen då? Mönstret är mycket mer dämpat, så den känns inte så skrikig.",
+     "바드 섹스 옴 덴 헤르 클레닝엔 도? 뫼른스트레트 에르 뮈켓 메르 뎀파트, 소 덴 셴스 인테 소 스크리키.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 요란하지 않아요."
+    ],
+    [
+     "Kund",
+     "Du har rätt. Låt mig prova den.",
+     "뒤 하르 레트. 로트 메이 프로바 덴.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Expedit",
+     "Varsågod.",
+     "바르소구드.",
+     "자, 그러세요."
+    ],
+    [
+     "Expedit",
+     "Vad tycker du?",
+     "바드 튀케르 뒤?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Kund",
+     "Den här sitter mycket bättre än den förra.",
+     "덴 헤르 시테르 뮈켓 베트레 엔 덴 포라.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Kund",
+     "Har ni samma modell med långa ärmar?",
+     "하르 니 삼마 모델 메 랑아 에르마르?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Expedit",
+     "Ja, det har vi.",
+     "야, 데 하르 비.",
+     "네, 있어요."
+    ],
+    [
+     "Kund",
+     "Tack, jag tar den.",
+     "탁, 야 타르 덴.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(dämpad) 드레스의 긴 팔(långa ärmar) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "klär dig — ‘(옷이) 너에게 어울린다’. sitter bra는 옷이 몸에 맞는다는 뜻. 둘을 함께 쓰면 ‘어울리고 맞는다’.",
+    "Varsågod — ‘자, 그러세요’. 덴마크어 ‘Værsgo’, 노르웨이어 ‘Vær så god’와 같은 말입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자 (þ ð)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 같은 대화를 아이슬란드어 표준 표기로 새로 작성했습니다. þ·ð 발음 표기에 주의했습니다.",
+   "q": [
+    "Kona er að máta kjól og talar við sölumann. Hvaða kjól ætlar hún að kaupa?",
+    "코나 에르 아드 마우타 쿄울 오 탈라르 비드 뵐뤼만. 크바다 쿄울 아이틀라르 훈 아드 쾨이파?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Sölumaður",
+     "Hann fer þér mjög vel og passar fullkomlega.",
+     "한 페르 뗴르 뮈외그 벨 오 파사르 풀코믈레가.",
+     "정말 잘 어울리고, 완벽하게 맞네요."
+    ],
+    [
+     "Kona",
+     "Já, hann passar, en ég klæðist venjulega einlitum fötum.",
+     "야우, 한 파사르, 엔 예 클라이디스트 베뉴레가 에인리툼 푀툼.",
+     "맞긴 한데 저는 보통 단색 옷을 입어요."
+    ],
+    [
+     "Kona",
+     "Ég er ekki vön þessari tegund af mynstri.",
+     "예 에르 에키 뵌 뗴사리 테군드 아프 민스트리.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Sölumaður",
+     "Jæja, mér finnst þér standa sig frábærlega.",
+     "자이야, 미르 핀스트 뗴르 스탄다 시 프라우바이르레가.",
+     "음, 정말 잘 어울린다고 생각해요."
+    ],
+    [
+     "Kona",
+     "Samt sem áður held ég að ég þyrfti smá hugrekki til að klæðast þessu.",
+     "삼트 셈 아우뒤르 헬드 예 아드 예 띠르프티 스마우 휘그레키 틸 아드 클라이다스트 뗴수.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Sölumaður",
+     "Hvað með þennan kjól þá? Mynstrið er miklu daufara, svo hann verður ekki svo áberandi.",
+     "크바드 메 뗸난 쿄울 다우? 민스트리드 에르 미클뤼 도이파라, 소 한 베르뒤르 에키 소 아우베란디.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 은은해서 그렇게 눈에 띄지 않아요."
+    ],
+    [
+     "Kona",
+     "Þú hefur rétt fyrir þér. Leyfðu mér að prófa hann.",
+     "투 헤뷔르 레트 피리르 뗴르. 레이브뒤 미르 아드 프로바 한.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Sölumaður",
+     "Gjörðu svo vel.",
+     "교르뒤 소 벨.",
+     "자, 그러세요."
+    ],
+    [
+     "Sölumaður",
+     "Hvað finnst þér?",
+     "크바드 핀스트 뗴르?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Kona",
+     "Þessi fer mér miklu betur en hinn.",
+     "뗴시 페르 미르 미클뤼 베튀르 엔 힌.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Kona",
+     "Ertu með sömu gerð í löngum ermum?",
+     "에르튀 메 되뮈 예르드 이 뢰응움 에르뮘?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Sölumaður",
+     "Já, við erum með það.",
+     "야우, 비드 에륌 메 다드.",
+     "네, 있어요."
+    ],
+    [
+     "Kona",
+     "Takk, ég tek þennan.",
+     "탁, 예 테크 뗸난.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 은은한(daufara) 드레스의 긴 팔(löngum ermum) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "fer þér vel — ‘(옷이) 너에게 잘 어울린다’. fer mér betur는 ‘나에게 더 잘 맞는다’.",
+    "þ (thorn)는 ‘th’의 무성음, ð (eth)는 유성음입니다. klæðast는 ‘(옷을) 입다’의 격식 동사."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자 (ą ę ł ś ć ż ź)",
+   "src": "Learn Polish - Polish Listening - Shopping for an Outfit in Poland",
+   "dur": "2:42",
+   "url": "https://www.youtube.com/watch?v=NNavgkTYTCw",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 표준 폴란드어 표기로 복원했습니다.",
+   "q": [
+    "Kobieta przymierza sukienkę i rozmawia ze sprzedawcą. Którą sukienkę kupi?",
+    "코비에타 프시미에자 수키엔켕 이 로즈마비아 제 스프셰다프총. 크투롱 수키엔켕 쿠피?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Sprzedawca",
+     "Bardzo Pani w nim do twarzy i leży idealnie.",
+     "바르조 파니 브 님 도 트바지 이 레지 이데알니에.",
+     "정말 잘 어울리시고, 완벽하게 맞네요."
+    ],
+    [
+     "Klientka",
+     "Tak, leży dobrze, ale zwykle noszę jednolite kolory.",
+     "타크, 레지 도브제, 알레 즈비클레 노셰 예드놀리테 콜로리.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Klientka",
+     "Nie jestem przyzwyczajona do takich wzorów.",
+     "니에 예스템 프시즈비차요나 도 타키흐 브조루프.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Sprzedawca",
+     "Cóż, uważam, że wygląda Pani świetnie.",
+     "추시, 우바잠, 제 비글론다 파니 시비엣니에.",
+     "음, 정말 멋져 보이신다고 생각해요."
+    ],
+    [
+     "Klientka",
+     "Mimo to chyba potrzebowałabym trochę odwagi, żeby to założyć.",
+     "미모 토 흐비바 포트셰보바와빔 트로헹 오드바기, 제비 토 자워지치.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Sprzedawca",
+     "A co powie Pani o tej sukience? Wzór jest dużo spokojniejszy, więc nie będzie taki krzykliwy.",
+     "아 초 포비에 파니 오 테이 수키엔체? 브주르 예스트 두조 스포코이니에이시, 비엥츠 니에 벵지에 타키 크시클리비.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 요란하지 않아요."
+    ],
+    [
+     "Klientka",
+     "Ma Pani rację. Proszę pozwolić mi ją przymierzyć.",
+     "마 파니 라쳉. 프로셰 포즈볼리치 미 봉 프시미에시치.",
+     "그렇네요. 한번 입어 보게 해 주세요."
+    ],
+    [
+     "Sprzedawca",
+     "Proszę bardzo.",
+     "프로셰 바르조.",
+     "자, 그러세요."
+    ],
+    [
+     "Sprzedawca",
+     "Co Pani myśli?",
+     "초 파니 미실리?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Klientka",
+     "Ta leży na mnie dużo lepiej niż poprzednia.",
+     "타 레지 나 므니에 두조 레피에이 니시 포프셰드니아.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Klientka",
+     "Czy jest ten sam model z długim rękawem?",
+     "치 예스트 텐 삼 모델 즈 드우김 렝카벰?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Sprzedawca",
+     "Tak, mamy.",
+     "타크, 마미.",
+     "네, 있어요."
+    ],
+    [
+     "Klientka",
+     "Dziękuję, wezmę tę.",
+     "진쿠예, 베즈멩 텡.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(spokojniejszy) 드레스의 긴 팔(długi rękaw) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "leży dobrze — ‘(옷이) 잘 맞는다’. 잘 어울린다는 말은 ‘jest Pani w tym do twarzy’.",
+    "Pani — 격식 있는 여성 호칭. 동사도 3인칭 단수로 맞춥니다(Pani myśli, powie Pani)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자 (ä ö)",
+   "src": "Finnish Listening Practice - Shopping for an Outfit in Finland",
+   "dur": "2:54",
+   "url": "https://www.youtube.com/watch?v=C289mcT3cSg",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 표준 핀란드어 표기로 복원했습니다.",
+   "q": [
+    "Nainen sovittaa mekkoa ja puhuu myyjän kanssa. Minkä mekon hän aikoo ostaa?",
+    "나이넨 소비탓 메코아 야 푸후 므이얀 캔사. 민캐 메콘 핸 아이코 오스타?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Myyjä",
+     "Se pukee teitä oikein hyvin ja istuu täydellisesti.",
+     "세 푸케 테이테 오이케인 휘빈 야 이스투 테위델리세스티.",
+     "정말 잘 어울리시고, 완벽하게 맞네요."
+    ],
+    [
+     "Asiakas",
+     "Niin, se istuu, mutta käytän yleensä yksivärisiä vaatteita.",
+     "닌, 세 이스투, 무타 캐위탠 윌렌새 익시베리새 바테이타.",
+     "맞긴 한데 저는 보통 단색 옷을 입어요."
+    ],
+    [
+     "Asiakas",
+     "En ole tottunut tällaisiin kuvioihin.",
+     "엔 올레 토투눗 텔라이신 쿠비오힌.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Myyjä",
+     "No, minusta te näytätte hienolta.",
+     "노, 미누스타 테 내위탯테 히에놀타.",
+     "음, 정말 멋져 보이신다고 생각해요."
+    ],
+    [
+     "Asiakas",
+     "Silti minulta vaadittaisiin vähän rohkeutta käyttää tätä.",
+     "실티 미눌타 바디타이신 배핸 로케우타 캐위태 태태.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Myyjä",
+     "Entä tämä mekko sitten? Kuvio on paljon hillitympi, joten se ei näytä niin räikeältä.",
+     "엔태 태매 메코 시텐? 쿠비오 온 팔욘 힐리튐피, 요텐 세 에이 내위태 닌 래이케앨타.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란해 보이지 않아요."
+    ],
+    [
+     "Asiakas",
+     "Olette oikeassa. Saanko kokeilla sitä?",
+     "올레테 오이케아사. 산코 코켈라 시태?",
+     "그렇네요. 한번 입어 봐도 될까요?"
+    ],
+    [
+     "Myyjä",
+     "Olkaa hyvä.",
+     "올카 휘배.",
+     "자, 그러세요."
+    ],
+    [
+     "Myyjä",
+     "Mitä mieltä olette?",
+     "미태 미엘타 올레테?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Asiakas",
+     "Tämä istuu minulle paljon paremmin kuin edellinen.",
+     "태매 이스투 미눌레 팔욘 파렘민 쿠인 에델리넨.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Asiakas",
+     "Onko teillä samaa mallia pitkillä hihoilla?",
+     "온코 테일래 사마 말리아 피트킬래 히호일라?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Myyjä",
+     "Kyllä on.",
+     "퀼래 온.",
+     "네, 있어요."
+    ],
+    [
+     "Asiakas",
+     "Kiitos, otan tämän.",
+     "키토스, 오탄 태만.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(hillitty) 드레스의 긴 팔(pitkät hihat) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "istuu hyvin — ‘(옷이) 잘 맞는다’. pukee teitä는 ‘손님께 어울린다’로, 두 동사가 짝을 이룹니다.",
+    "räikeä — ‘요란한·야한’. hillitty는 ‘얌전한·절제된’. 장모음과 겹자음(aa·kk)을 또박또박 발음합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자 (á é í ó ú)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 같은 대화를 아일랜드어 표준 표기(코노트 방언 기준)로 새로 작성했습니다.",
+   "q": [
+    "Tá bean ag triail gúna agus ag caint le díoltóir. Cén gúna a cheannóidh sí?",
+    "타 뱐 에그 트리얼 구나 아구스 에그 칸트 레 디올토르. 켄 구나 어 햐노이 시?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Díoltóir",
+     "Tá sé go hálainn ort agus oireann sé go foirfe duit.",
+     "타 셰 고 할린 오르트 아구스 에런 셰 고 퍼르페 두트.",
+     "정말 잘 어울리고, 완벽하게 맞네요."
+    ],
+    [
+     "Custaiméir",
+     "Sea, oireann sé, ach is gnách liom dathanna simplí a chaitheamh.",
+     "샤, 에런 셰, 아흐 이스 그나흐 름 다한나 심플리 어 하허브.",
+     "맞긴 한데 저는 보통 단순한 색을 입어요."
+    ],
+    [
+     "Custaiméir",
+     "Níl mé i dtaithí ar an gcineál seo patrúin.",
+     "닐 메 이 다히 아르 언 긴알 셔 파트룬.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Díoltóir",
+     "Bhuel, is dóigh liom go bhfuil cuma iontach ort.",
+     "벨, 이스 도이 름 고 빌 쿠마 인타흐 오르트.",
+     "음, 정말 멋져 보인다고 생각해요."
+    ],
+    [
+     "Custaiméir",
+     "Fós féin, bheadh beagán misnigh uaim chun é seo a chaitheamh.",
+     "포스 헤인, 뱌 베간 미스니 우임 훈 에 셔 어 하허브.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Díoltóir",
+     "Cad faoin gúna seo mar sin? Tá an patrún i bhfad níos ciúine, mar sin ní bheidh sé chomh gléineach.",
+     "카드 핀 구나 셔 마르 신? 타 언 파트룬 이 바드 니스 큐너, 마르 신 니 베 셰 호 글레나흐.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요."
+    ],
+    [
+     "Custaiméir",
+     "Tá an ceart agat. Lig dom é a thriail.",
+     "타 언 캬르트 아갓. 리그 돔 에 어 흐리얼.",
+     "그렇네요. 한번 입어 볼게요."
+    ],
+    [
+     "Díoltóir",
+     "Ar aghaidh leat.",
+     "에르 아갇 래트.",
+     "자, 그러세요."
+    ],
+    [
+     "Díoltóir",
+     "Cad a cheapann tú?",
+     "카드 어 캬판 투?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "Custaiméir",
+     "Oireann an ceann seo i bhfad níos fearr dom ná an ceann deireanach.",
+     "에런 언 캰 셔 이 바드 니스 파르 돔 나 언 캰 데러나흐.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Custaiméir",
+     "An bhfuil an tsamhail chéanna agaibh le muinchillí fada?",
+     "언 빌 언 타할 햐나 아긴 레 뮌힐리 파다?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Díoltóir",
+     "Tá, tá sé againn.",
+     "타, 타 셰 아긴.",
+     "네, 있어요."
+    ],
+    [
+     "Custaiméir",
+     "Go raibh maith agat, tógfaidh mé é sin.",
+     "고 라 마 아갓, 토그히 메 에 신.",
+     "고맙습니다. 그걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(ciúin) 드레스의 긴 팔(muinchillí fada) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "oireann sé duit — ‘(옷이) 너에게 맞는다·어울린다’. is gnách liom은 ‘나는 ~하는 것이 보통이다’.",
+    "아일랜드어는 동사가 문장 맨 앞에 옵니다(Tá … / Oireann …). 장음 á é í ó ú를 또렷하게 발음합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Latīna (Classica)",
+   "script": "로마자 + 장모음(ā ē ī ō ū)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 고전 라틴어 표기(장모음 부호 포함)로 새로 작성했습니다. 발음은 복원음(Classical pronunciation) 기준입니다.",
+   "q": [
+    "Fēmina stolam induit et cum caupōne colloquitur. Quam stolam emet?",
+    "페미나 스톨람 인두이트 에트 쿰 카우포네 콜로퀴투르. 캄 스톨람 에메트?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Caupō",
+     "Tibi valdē decōrum est et aptissimē sedet.",
+     "티비 발데 데코룸 에스트 에트 압티시메 세데트.",
+     "정말 잘 어울리고, 더없이 잘 맞습니다."
+    ],
+    [
+     "Fēmina",
+     "Ita, sedet, sed ego plērumque colōrēs simplices gerō.",
+     "이타, 세데트, 세드 에고 플레룸쿠에 콜로레스 심플리케스 게로.",
+     "맞긴 합니다만 저는 대개 단색을 입습니다."
+    ],
+    [
+     "Fēmina",
+     "Tālī exemplō nōn assuēvī.",
+     "탈리 엑셈플로 논 아수에비.",
+     "이런 무늬에는 익숙하지 않습니다."
+    ],
+    [
+     "Caupō",
+     "Atquī, meā sententiā, optimē appārēs.",
+     "아트퀴, 메아 센텐티아, 옵티메 아파레스.",
+     "그래도 제 생각에는 아주 잘 어울립니다."
+    ],
+    [
+     "Fēmina",
+     "Tamen paululum audāciae mihi opus esset, ut hōc induar.",
+     "타멘 파울룸 아우다키아에 미히 오푸스 에세트, 우트 호크 인두아르.",
+     "그래도 이것을 입으려면 조금 용기가 필요할 것 같습니다."
+    ],
+    [
+     "Caupō",
+     "Quid dē hāc stolā igitur? Exemplum multō modestius est, itaque nōn tam superbum vidēbitur.",
+     "퀴드 데 하크 스톨라 이기투르? 엑셈플룸 물토 모데스티우스 에스트, 이타쿠에 논 탐 수페르붐 비데비투르.",
+     "그럼 이 드레스는 어떻습니까? 무늬가 훨씬 얌전하여 그렇게 요란해 보이지 않을 것입니다."
+    ],
+    [
+     "Fēmina",
+     "Rēctē dīcis. Sine mē illam experīrī.",
+     "렉테 디키스. 시네 메 일람 엑스페리리.",
+     "맞는 말씀입니다. 한번 입어 보게 해 주십시오."
+    ],
+    [
+     "Caupō",
+     "Age vērō.",
+     "아게 베로.",
+     "자, 그러시지요."
+    ],
+    [
+     "Caupō",
+     "Quid tibi vidētur, domina?",
+     "퀴드 티비 비데투르, 도미나?",
+     "어떻게 생각하십니까, 손님?"
+    ],
+    [
+     "Fēmina",
+     "Haec multō melius mihi convenit quam illa prior.",
+     "하크 물토 멜리우스 미히 콘베니트 캄 일라 프리오르.",
+     "이것이 앞의 것보다 훨씬 잘 맞습니다."
+    ],
+    [
+     "Fēmina",
+     "Estne vōbīs idem genus cum manīcīs longīs?",
+     "에스트네 보비스 이뎀 게누스 쿰 마니키스 롱기스?",
+     "이 디자인으로 긴 소매도 있습니까?"
+    ],
+    [
+     "Caupō",
+     "Est.",
+     "에스트.",
+     "있습니다."
+    ],
+    [
+     "Fēmina",
+     "Grātiās tibi agō, illam emam.",
+     "그라티아스 티비 아고, 일람 에맘.",
+     "고맙습니다. 그것으로 사겠습니다."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(modestius) 드레스의 긴 소매(manīcae longae) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "decōrum est — ‘(옷이) 어울린다’. sedet은 ‘(옷이 몸에) 맞는다’. 장모음 ā·ē·ī·ō·ū는 두 박자로 길게 읽습니다.",
+    "domina — ‘손님·여주인’의 격식 호칭. Sine mē … experīrī는 ‘제가 한번 해 보게 하십시오’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 같은 대화를 아프리칸스어 표준 표기로 새로 작성했습니다.",
+   "q": [
+    "'n Vrou pas 'n rok aan en praat met 'n winkelassistent. Watter rok gaan sy koop?",
+    "언 프라우 파스 언 록 안 엔 프라트 멧 언 빙컬아시스텐트. 바터 록 한 시 코프?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Assistent",
+     "Dit lyk baie mooi aan u en dit pas perfek.",
+     "딧 레이크 바이어 모이 안 위 엔 딧 파스 페르펙.",
+     "정말 잘 어울리시고, 딱 맞네요."
+    ],
+    [
+     "Klant",
+     "Ja, dit pas, maar ek dra gewoonlik soliede kleure.",
+     "야, 딧 파스, 마르 엑 드라 허붠러크 솔리더 클뢰러.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Klant",
+     "Ek is nie gewoond aan hierdie soort patroon nie.",
+     "엑 이스 니 허분 안 히르디 소르트 파트룬 니.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Assistent",
+     "Wel, ek dink u lyk wonderlik.",
+     "벨, 엑 딩크 위 레이크 분덜럭.",
+     "음, 정말 멋져 보이신다고 생각해요."
+    ],
+    [
+     "Klant",
+     "Tog sal ek bietjie moed nodig hê om dit te dra.",
+     "톹 살 엑 비키 무드 노디히 헤 옴 딧 테 드라.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Assistent",
+     "Hoe pas hierdie rok dan? Die patroon is baie meer beskeie, so dit sal nie so opvallend voel nie.",
+     "후 파스 히르디 록 단? 디 파트룬 이스 바이어 메르 베스케이어, 소 딧 살 니 소 옵팔런트 풀 니.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 눈에 띄지 않아요."
+    ],
+    [
+     "Klant",
+     "U is reg. Laat my daardie een probeer.",
+     "위 이스 렉. 라트 메이 다르디 언 프루버.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Assistent",
+     "Gaan gerus aan.",
+     "한 허뤼스 안.",
+     "자, 그러세요."
+    ],
+    [
+     "Assistent",
+     "Wat dink u, mevrou?",
+     "바트 딩크 위, 메프로우?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Klant",
+     "Hierdie een pas my baie beter as die vorige.",
+     "히르디 언 파스 메이 바이어 베터 아스 디 보리허.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Klant",
+     "Het u dieselfde model met lang moue?",
+     "헷 위 디셀프더 모델 멧 랑 모우어?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Assistent",
+     "Ja, ons het.",
+     "야, 온스 헷.",
+     "네, 있어요."
+    ],
+    [
+     "Klant",
+     "Dankie, ek vat hierdie een.",
+     "당키, 엑 팟 히르디 언.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(beskeie) 드레스의 긴 팔(lang moue) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "Dit lyk mooi aan u — ‘손님께 잘 어울립니다’. pas my는 ‘나에게 맞는다’.",
+    "아프리칸스어는 네덜란드어에서 갈라져 나와 철자가 단순해졌습니다(gewoonlik, nie … nie 이중 부정)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "普通话",
+   "script": "간체자 + 병음·성조",
+   "src": "Chinese Listening Practice - Shopping for an Outfit in China",
+   "dur": "2:22",
+   "url": "https://www.youtube.com/watch?v=9cGCJlTFac0",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 중국어가 아니라 다른 언어(네덜란드어 계열)로 오인식되어 그대로 쓸 수 없었습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 보통화 표준 표기로 복원하고 간체자·병음·성조를 함께 적었습니다.",
+   "q": [
+    "一位女士正在试穿一条连衣裙，和店员说话。她会买哪条裙子？",
+    "Yí wèi nǚshì zhèngzài shìchuān yì tiáo liányīqún, hé diànyuán shuōhuà. Tā huì mǎi nǎ tiáo qúnzi?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "店员",
+     "这条裙子您穿着很好看，尺寸也正合适。",
+     "Zhè tiáo qúnzi nín chuānzhe hěn hǎokàn, chǐcùn yě zhèng héshì.",
+     "정말 잘 어울리시고, 사이즈도 딱 맞네요."
+    ],
+    [
+     "顾客",
+     "合身是合身，不过我平时穿纯色的。",
+     "Héshēn shì héshēn, búguò wǒ píngshí chuān chúnsè de.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "顾客",
+     "我不太习惯这种花纹。",
+     "Wǒ bú tài xíguàn zhè zhǒng huāwén.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "店员",
+     "可是我觉得您穿着真的很漂亮。",
+     "Kěshì wǒ juéde nín chuānzhe zhēn de hěn piàoliang.",
+     "그래도 정말 잘 어울리신다고 생각해요."
+    ],
+    [
+     "顾客",
+     "话是这么说，可穿这件还是需要点勇气。",
+     "Huà shì zhème shuō, kě chuān zhè jiàn háishì xūyào diǎn yǒngqì.",
+     "그래도 이걸 입으려면 용기가 좀 필요해요."
+    ],
+    [
+     "店员",
+     "那这条裙子怎么样？花纹低调多了，不会显得那么扎眼。",
+     "Nà zhè tiáo qúnzi zěnmeyàng? Huāwén dīdiào duō le, bú huì xiǎnde nàme zhāyǎn.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란해 보이지 않아요."
+    ],
+    [
+     "顾客",
+     "说得对。让我试一下这条。",
+     "Shuō de duì. Ràng wǒ shì yíxià zhè tiáo.",
+     "그렇네요. 이거 한번 입어 볼게요."
+    ],
+    [
+     "店员",
+     "请便。",
+     "Qǐng biàn.",
+     "자, 그러세요."
+    ],
+    [
+     "店员",
+     "您觉得怎么样？",
+     "Nín juéde zěnmeyàng?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "顾客",
+     "这条比刚才那条合适多了。",
+     "Zhè tiáo bǐ gāngcái nà tiáo héshì duō le.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "顾客",
+     "这个款式有长袖的吗？",
+     "Zhège kuǎnshì yǒu chángxiù de ma?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "店员",
+     "有的。",
+     "Yǒu de.",
+     "네, 있어요."
+    ],
+    [
+     "顾客",
+     "谢谢，我就要这条。",
+     "Xièxie, wǒ jiù yào zhè tiáo.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(低调) 드레스의 긴 팔(长袖) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "穿着好看 — ‘(옷이) 입었을 때 잘 어울린다’. 合适는 ‘(치수가) 맞다’.",
+    "花纹(huāwén) — ‘무늬’. 低调(dīdiào)는 ‘얌전한·과하지 않은’, 扎眼(zhāyǎn)은 ‘눈에 확 띄는’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話",
+   "script": "번체자 + 월병( Jyutping )",
+   "src": "Cantonese Listening Practice - Shopping for an Outfit in Hong Kong",
+   "dur": "2:22",
+   "url": "https://www.youtube.com/watch?v=Ho-zDmBwbQQ",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "이 영상의 자동 자막 스크립트를 직접 확인하지 못했습니다(유튜브 접근 차단). 확인된 다른 언어판의 실제 대사 흐름에 맞춰 홍콩 광둥어 표준 표기와 월병으로 복원했습니다.",
+   "q": [
+    "一位女士喺度試穿一條裙，同店員講緊嘢。佢會買邊條裙？",
+    "jat1 wai2 neoi5 si6 hai2 dou6 si3 cyun1 jat1 tiu4 kwan4, tung4 dim3 jyun4 gong2 gan2 je5. keoi5 wui5 maai5 bin1 tiu4 kwan4?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "店員",
+     "呢條裙好襯你，尺寸都啱啱好。",
+     "ni1 tiu2 kwan4 hou2 can3 nei5, cek3 cyun3 dou1 ngaam1 ngaam1 hou2.",
+     "정말 잘 어울리고, 사이즈도 딱 맞네요."
+    ],
+    [
+     "顧客",
+     "啱係啱，不過我平時着淨色嘅。",
+     "ngaam1 hai6 ngaam1, bat1 gwo3 ngo5 ping4 si4 zoek3 zing6 sik1 ge3.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "顧客",
+     "唔慣呢種花紋。",
+     "m4 gwaan3 nei1 zung2 faa1 man4.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "店員",
+     "但係我覺得你着得真係好靚。",
+     "daan6 hai6 ngo5 gok3 dak1 nei5 zoek3 dak1 zan1 hai6 hou2 leng3.",
+     "그래도 정말 잘 어울린다고 생각해요."
+    ],
+    [
+     "顧客",
+     "話雖如此，着呢件都要啲勇氣。",
+     "waa6 seoi1 jyu4 ci2, zoek3 nei1 gin6 dou1 jiu3 di1 jung5 hei3.",
+     "그래도 이걸 입으려면 용기가 좀 필요해요."
+    ],
+    [
+     "店員",
+     "咁呢條裙又點呀？花紋低調好多，唔會咁搶眼。",
+     "gam2 nei1 tiu2 kwan4 jau6 dim2 aa3? faa1 man4 dai1 tiu4 hou2 do1, m4 wui5 gam2 coeng2 ngaan5.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요."
+    ],
+    [
+     "顧客",
+     "講得啱。俾我試下呢條。",
+     "gong2 dak1 ngaam1. bei2 ngo5 si3 haa5 nei1 tiu2.",
+     "그렇네요. 이거 한번 입어 볼게요."
+    ],
+    [
+     "店員",
+     "隨便。",
+     "ceoi4 bin2.",
+     "자, 그러세요."
+    ],
+    [
+     "店員",
+     "你覺得點呀？",
+     "nei5 gok3 dak1 dim2 aa3?",
+     "어떻게 생각하세요?"
+    ],
+    [
+     "顧客",
+     "呢條好過頭先嗰條好多。",
+     "nei1 tiu2 hou2 gwo3 tau4 sin1 go2 tiu2 hou2 do1.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "顧客",
+     "呢個款有冇長袖㗎？",
+     "nei1 go3 fun2 jau5 mou5 coeng4 zau6 gaa3?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "店員",
+     "有呀。",
+     "jau5 aa3.",
+     "네, 있어요."
+    ],
+    [
+     "顧客",
+     "唔該，我就要呢條。",
+     "m4 goi1, ngo5 zau6 jiu3 nei1 tiu2.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(低調) 드레스의 긴 팔(長袖) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "好襯你 — ‘너에게 잘 어울린다’. 啱(ngaam1)은 ‘맞다’라는 뜻으로, 啱係啱은 ‘맞긴 맞다’.",
+    "광둥어는 6성(월병 숫자 1~6). 着(zoek3)은 ‘입다’, 靚(leng3)은 ‘예쁘다·예쁘게 어울리다’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 같은 대화를 스코츠(Scots) 표준 표기로 새로 작성했습니다. 영어와 달리 ae·ui·ch 표기가 특징입니다.",
+   "q": [
+    "A wumman is tryin on a frock an talkin tae a shop assistant. Whilk frock will she buy?",
+    "어 우먼 이즈 트라이인 온 어 프록 안 토킨 테 어 샵 어시스턴트. 휠크 프록 윌 시 바이?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Assistant",
+     "It luiks braw on ye an it fits perfae.",
+     "잇 룩스 브라우 온 이 안 잇 피츠 퍼패.",
+     "정말 잘 어울리고, 딱 맞네요."
+    ],
+    [
+     "Customer",
+     "Aye, it fits, but A uisually wear plain colours.",
+     "아이, 잇 피츠, 벗 아 유주얼리 웨어 플레인 컬러스.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Customer",
+     "A'm no uised tae this kin o pattern.",
+     "암 노 유즈드 테 디스 킨 오 패턴.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Assistant",
+     "Weel, A think ye luik grand.",
+     "윌, 아 띵크 이 룩 그랜드.",
+     "음, 정말 잘 어울린다고 생각해요."
+    ],
+    [
+     "Customer",
+     "Still, it'd tak a bit o couragement tae actually wear it.",
+     "스틸, 잇드 탁 어 빗 오 커리지먼트 테 액추얼리 웨어 잇.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Assistant",
+     "Whit aboot this frock then? The pattern's muckle mair douce, sae it winna feel sae flashy.",
+     "휫 어부트 디스 프록 덴? 더 패턴스 무클 메어 두스, 세 잇 위나 필 세 플래시.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요."
+    ],
+    [
+     "Customer",
+     "Ye're richt. Let me try that ane on.",
+     "이어 릭트. 렛 미 트라이 댓 언 온.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Assistant",
+     "Gang richt ahead.",
+     "강 릭트 어헤드.",
+     "자, 그러세요."
+    ],
+    [
+     "Assistant",
+     "Whit dae ye think, mem?",
+     "휫 데 이 띵크, 멤?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Customer",
+     "This ane suits me muckle better than the last.",
+     "디스 언 수츠 미 무클 베터 덴 더 라스트.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Customer",
+     "Hae ye a lang-sleeved version wi this design?",
+     "헤 이 어 랭슬리브드 버전 위 디스 디자인?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Assistant",
+     "Aye, we dae.",
+     "아이, 위 데.",
+     "네, 있어요."
+    ],
+    [
+     "Customer",
+     "Ta, A'll buy that.",
+     "타, 알 바이 댓.",
+     "고맙습니다. 그걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(douce) 드레스의 긴 팔(lang-sleeved) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "braw·grand — ‘멋진·근사한’. douce는 ‘얌전한·차분한’. muckle은 ‘아주·많이’.",
+    "스코츠는 게일어가 아니라 게르만계 스코틀랜드어입니다. 스코틀랜드 게일어(Gàidhlig)와 다릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney",
+   "script": "로마자 (슬랭)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어(방언)로, 같은 대화를 런던 코크니 억양·슬랭 표기로 새로 작성했습니다. 표기는 발음을 살린 비표준 철자입니다.",
+   "q": [
+    "A woman's tryin' on a frock an' talkin' to a shop assistant. Which frock's she gonna buy?",
+    "어 우먼즈 트라인 온 어 프록 언 토킨 투 어 샵 어시스턴트. 위치 프록스 시 거너 바이?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Shop assistant",
+     "Looks a right treat on ya, fits you lovely.",
+     "룩스 어 라이트 트리트 온 야, 피츠 유 러블리.",
+     "정말 잘 어울리고, 딱 맞네요."
+    ],
+    [
+     "Customer",
+     "Yeah, it fits, but I normally wear plain colours, me.",
+     "예, 잇 피츠, 벗 아이 노멀리 웨어 플레인 컬러스, 미.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Customer",
+     "I ain't used to this sort of pattern, know what I mean?",
+     "아이 에인트 유즈드 투 디스 소트 오브 패턴, 노 왓 아이 민?",
+     "이런 무늬에는 익숙하지 않아서요, 무슨 말인지 아시겠죠?"
+    ],
+    [
+     "Shop assistant",
+     "Well, I reckon you look a proper picture.",
+     "웰, 아이 레컨 유 룩 어 프로퍼 픽처.",
+     "음, 정말 잘 어울리신다고 생각해요."
+    ],
+    [
+     "Customer",
+     "Still, it'd take a bit of bottle to actually wear it, wouldn't it?",
+     "스틸, 잇드 테이크 어 빗 오브 보틀 투 액추얼리 웨어 잇, 우든트 잇?",
+     "그래도 이걸 입으려면 용기가 좀 필요하지 않겠어요?"
+    ],
+    [
+     "Shop assistant",
+     "What about this frock then? Pattern's much more subtle, so it won't look all flash.",
+     "왓 어바웃 디스 프록 덴? 패턴스 머치 모어 서틀, 소 잇 원트 룩 올 플래시.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 은은해서 요란해 보이지 않아요."
+    ],
+    [
+     "Customer",
+     "You're right. Let me 'ave a go wiv that one.",
+     "유어 라이트. 렛 미 해브 어 고 위드 댓 원.",
+     "그렇네요. 그거 한번 입어 볼게요."
+    ],
+    [
+     "Shop assistant",
+     "Go on then, 'elp yourself.",
+     "고 온 덴, 엘프 유어셀프.",
+     "자, 그러세요, 마음대로 해 보세요."
+    ],
+    [
+     "Shop assistant",
+     "What d'you reckon, love?",
+     "왓 두 유 레컨, 러브?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Customer",
+     "This one's a much better fit than the last.",
+     "디스 원즈 어 머치 베터 핏 덴 더 라스트.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Customer",
+     "Got one of these wiv long sleeves?",
+     "갓 원 오브 디즈 위드 롱 슬리브스?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Shop assistant",
+     "Yeah, we 'ave.",
+     "예, 위 해브.",
+     "네, 있어요."
+    ],
+    [
+     "Customer",
+     "Ta, I'll 'ave that one.",
+     "타, 아일 해브 댓 원.",
+     "고맙습니다. 그걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 은은한(subtle) 드레스의 긴 팔(long sleeves) 모델’입니다. 처음 옷은 ‘용기가 필요하다(bottle)’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "a right treat — ‘아주 멋진 것’. bottle은 코크니 슬랭으로 ‘용기·배짱’(bottle and glass → arse에서 온 운율 슬랭).",
+    "코크니는 h 발음을 빼고('ave, 'elp), th를 f/v로 바꾸는 것이 특징입니다. ta는 ‘고마워’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "Learn Russian | Listening Practice - Shopping for an Outfit in Russia",
+   "dur": "2:39",
+   "url": "https://www.youtube.com/watch?v=kSJGGfFVgqQ",
+   "badge": "자막 미수집 · 흐름 복원",
+   "note": "영상 자동 자막 스크립트 접근이 유튜브에서 차단되어 직접 받지 못했습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 러시아어 표준 표기로 복원했습니다.",
+   "q": [
+    "Женщина примеряет платье и разговаривает с продавцом. Какое платье она купит?",
+    "줸시나 프리메랴예트 플라티예 이 라즈고바리바예트 스 프라다브촘. 카코예 플라티예 아나 쿠핏?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Продавец",
+     "Вам очень идёт, и размер прямо впору.",
+     "밤 오첸 이됴트, 이 라즈메르 프랴마 프포루.",
+     "정말 잘 어울리시고, 사이즈도 딱 맞네요."
+    ],
+    [
+     "Покупательница",
+     "Да, сидит хорошо, но я обычно ношу однотонное.",
+     "다, 시딧 하라쇼, 노 야 오비치나 나슈 아드나톤나예.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Покупательница",
+     "Я не привыкла к таким узорам.",
+     "야 니 프리빅라 크 타킴 우조람.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Продавец",
+     "Ну, по-моему, вам очень красиво.",
+     "누, 빠모에무, 밤 오첸 크라시바.",
+     "음, 제 생각에는 아주 잘 어울립니다."
+    ],
+    [
+     "Покупательница",
+     "Всё равно, чтобы это надеть, нужно немного смелости.",
+     "프쇼 라브노, 슈토비 에따 나데트, 누즈나 니모가 스멜라스티.",
+     "그래도 이걸 입으려면 용기가 좀 필요해요."
+    ],
+    [
+     "Продавец",
+     "Тогда как вам это платье? Узор гораздо скромнее, так что оно не будет таким броским.",
+     "타그다 캌 밤 에따 플라티예? 우조르 가라즈다 스크람녜예, 탁 슈토 아노 니 부뎃 타킴 브로스킴.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요."
+    ],
+    [
+     "Покупательница",
+     "Вы правы. Дайте мне его примерить.",
+     "비 프라비. 다이쩨 므녜 예보 프리메리티.",
+     "그렇네요. 한번 입어 보게 해 주세요."
+    ],
+    [
+     "Продавец",
+     "Пожалуйста.",
+     "빠좔루스따.",
+     "자, 그러세요."
+    ],
+    [
+     "Продавец",
+     "Как вам, мадам?",
+     "캌 밤, 마담?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Покупательница",
+     "Это сидит на мне гораздо лучше, чем предыдущее.",
+     "에따 시딧 나 므녜 가라즈다 루치셰, 쳄 프레디두슈췌예.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Покупательница",
+     "У вас есть такая же модель с длинными рукавами?",
+     "우 바스 예스티 타카야 줴 모델 스 들린니미 루카바미?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Продавец",
+     "Да, есть.",
+     "다, 예스티.",
+     "네, 있어요."
+    ],
+    [
+     "Покупательница",
+     "Спасибо, я возьму его.",
+     "스파시바, 야 바즈무 예보.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(скромный) 드레스의 긴 팔(длинные рукава) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "вам идёт — ‘(옷이) 잘 어울립니다’. сидит хорошо는 ‘(옷이 몸에) 잘 맞는다’.",
+    "узор — ‘무늬’. скромный는 ‘얌전한·수수한’. 강세 없는 о는 ‘а’로, 어말 -го는 ‘ва’로 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자 (і ї є ґ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 같은 대화를 우크라이나어 표준 표기로 새로 작성했습니다. 러시아어와 달리 ‘и’는 ‘이’에 가까운 소리입니다.",
+   "q": [
+    "Жінка приміряє сукню і розмовляє з продавцем. Яку сукню вона купить?",
+    "진카 프리미랴예 수크뉴 이 로즈모블랴예 즈 프라다브쳄. 야쿠 수크뉴 보나 쿠피티?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Продавець",
+     "Вам дуже личить, і розмір саме до ладу.",
+     "밤 두줴 리치트, 이 로즈미르 사메 도 라두.",
+     "정말 잘 어울리시고, 사이즈도 딱 맞네요."
+    ],
+    [
+     "Покупець",
+     "Так, сидить добре, але я зазвичай ношу однотонне.",
+     "탁, 시디트 도브레, 알레 야 자즈비차이 노슈 오드노톤네.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Покупець",
+     "Я не звикла до таких візерунків.",
+     "야 네 즈비클라 도 타키흐 비제룬키우.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Продавець",
+     "Ну, на мою думку, вам дуже гарно.",
+     "누, 나 모유 둠쿠, 밤 두줴 하르노.",
+     "음, 제 생각에는 아주 잘 어울립니다."
+    ],
+    [
+     "Покупець",
+     "Усе ж, щоб це вдягнути, потрібно трохи сміливості.",
+     "우세 주, 숍 체 브댜흐누티, 포트립노 트로히 스밀리보스티.",
+     "그래도 이걸 입으려면 용기가 좀 필요해요."
+    ],
+    [
+     "Продавець",
+     "Тоді як вам ця сукня? Візерунок значно стриманіший, тож вона не буде такою кричущою.",
+     "토디 야크 вам 챠 수크냐? 비제루노크 나치노 스트리마니시위, 토주 보나 네 부데 타코유 크리추쇼유.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요."
+    ],
+    [
+     "Покупець",
+     "Ви маєте рацію. Дайте мені її приміряти.",
+     "비 마예테 라치유. 다이테 메니 이이 프리먀라티.",
+     "그렇네요. 한번 입어 보게 해 주세요."
+    ],
+    [
+     "Продавець",
+     "Будь ласка.",
+     "부드 라스카.",
+     "자, 그러세요."
+    ],
+    [
+     "Продавець",
+     "Як вам, пані?",
+     "야크 вам, 파니?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Покупець",
+     "Ця сидить на мені значно краще, ніж попередня.",
+     "챠 시디트 나 메니 나치노 크라슈체, 니주 포페레드냐.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Покупець",
+     "У вас є така сама модель із довгими рукавами?",
+     "우 바스 예 타카 사마 모델 이즈 도우히미 루카바미?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Продавець",
+     "Так, є.",
+     "탁, 예.",
+     "네, 있어요."
+    ],
+    [
+     "Покупець",
+     "Дякую, я її візьму.",
+     "댜쿠유, 야 이이 비즈무.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(стриманий) 드레스의 긴 팔(довгі рукави) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "личить — ‘(옷이) 어울린다’. сидить добре는 ‘(옷이 몸에) 잘 맞는다’.",
+    "і·ї·є·ґ 는 러시아어에 없는 글자입니다. ї는 ‘이’, є는 ‘예’, ґ는 된소리 ‘ㄱ’에 가깝습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자 (ά έ ή ί ό ύ ώ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어로, 같은 대화를 그리스어 표준 표기(단조)로 새로 작성했습니다. ά έ ή ί ό ύ ώ 강세 부호를 모두 표기했습니다.",
+   "q": [
+    "Μια γυναίκα δοκιμάζει ένα φόρεμα και μιλάει με έναν πωλητή. Ποιο φόρεμα θα αγοράσει;",
+    "미아 이네카 도키마지 에나 포레마 케 밀라에 메 에난 폴리티. 피오 포레마 타 아고라시?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "Πωλητής",
+     "Σας πηγαίνει πάρα πολύ και εφαρμόζει τέλεια.",
+     "사스 피가이니 파라 폴리 케 에파르모지 텔리아.",
+     "정말 잘 어울리시고, 완벽하게 맞네요."
+    ],
+    [
+     "Πελάτισσα",
+     "Ναι, εφαρμόζει, αλλά συνήθως φοράω μονόχρωμα.",
+     "네, 에파르모지, 알라 시니토스 포라오 모노크로마.",
+     "맞긴 한데 저는 보통 단색을 입어요."
+    ],
+    [
+     "Πελάτισσα",
+     "Δεν είμαι συνηθισμένη σε τέτοια σχέδια.",
+     "덴 이메 시니티스메니 세 테티아 스헤디아.",
+     "이런 무늬에는 익숙하지 않아서요."
+    ],
+    [
+     "Πωλητής",
+     "Λοιπόν, εγώ νομίζω ότι σας πηγαίνει εξαιρετικά.",
+     "리폰, 에고 노미조 오티 사스 피가이니 엑세레티카.",
+     "음, 정말 잘 어울린다고 생각해요."
+    ],
+    [
+     "Πελάτισσα",
+     "Παρ' όλα αυτά, θα χρειαζόμουν λίγο θάρρος για να το φορέσω.",
+     "파르 올라 아프타, 타 흐리아조문 리고 타르로스 야 나 토 포레소.",
+     "그래도 이걸 입으려면 용기가 좀 필요할 것 같아요."
+    ],
+    [
+     "Πωλητής",
+     "Τι λέτε για αυτό το φόρεμα τότε; Το σχέδιο είναι πολύ πιο διακριτικό, οπότε δεν θα φαίνεται τόσο φανταχτερό.",
+     "티 레테 야 아프토 토 포레마 토테? 토 스헤디오 이네 폴리 피오 디아크리티코, 오포테 덴 타 페네테 토소 판타흐테로.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란해 보이지 않아요."
+    ],
+    [
+     "Πελάτισσα",
+     "Έχετε δίκιο. Αφήστε με να το δοκιμάσω.",
+     "에헤테 디키오. 아피스테 메 나 토 도키마소.",
+     "그렇네요. 한번 입어 보게 해 주세요."
+    ],
+    [
+     "Πωλητής",
+     "Παρακαλώ.",
+     "파라칼로.",
+     "자, 그러세요."
+    ],
+    [
+     "Πωλητής",
+     "Πώς σας φαίνεται, κυρία μου;",
+     "포스 사스 페네테, 키리아 무?",
+     "어떻게 생각하세요, 손님?"
+    ],
+    [
+     "Πελάτισσα",
+     "Αυτό μου πηγαίνει πολύ καλύτερα από το προηγούμενο.",
+     "아프토 무 피가이니 폴리 칼리테라 아포 토 프로이구메노.",
+     "이게 아까 것보다 훨씬 잘 맞네요."
+    ],
+    [
+     "Πελάτισσα",
+     "Έχετε το ίδιο σχέδιο με μακριά μανίκια;",
+     "에헤테 토 이디오 스헤디오 메 마크리아 마니키아?",
+     "이 디자인으로 긴 팔도 있나요?"
+    ],
+    [
+     "Πωλητής",
+     "Ναι, το έχουμε.",
+     "네, 토 에후메.",
+     "네, 있어요."
+    ],
+    [
+     "Πελάτισσα",
+     "Ευχαριστώ, θα πάρω αυτό.",
+     "에프하리스토, 타 파로 아프토.",
+     "고맙습니다. 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘무늬가 얌전한(διακριτικό) 드레스의 긴 팔(μακριά μανίκια) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
+   "tips": [
+    "Σας πηγαίνει — ‘(옷이) 손님께 어울립니다’. μου πηγαίνει καλύτερα는 ‘나에게 더 잘 맞는다’.",
+    "σχέδιο — ‘무늬·디자인’. διακριτικό는 ‘은은한·눈에 띄지 않는’, φανταχτερό는 ‘요란한’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "Japanese Listening Comprehension - Shopping for an Outfit in Japan",
+   "dur": "2:58",
+   "url": "https://www.youtube.com/watch?v=8U0e5ZimduU",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막(스크립트 패널)을 확인해 문장부호만 다듬었습니다. 이 영상은 다른 판과 달리 ‘무늬가 전체에 들어가 있지 않은’ 옷을 권합니다.",
+   "q": [
+    "お店で女の人が洋服を試着して店員と話しています。女の人はどの洋服を買いますか。",
+    "오미세데 온나노 히토가 요오후쿠오 시챠쿠시테 텐인토 하나시테 이마스. 온나노 히토와 도노 요오후쿠오 카이마스카.",
+    "가게에서 여자가 옷을 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 옷을 살 것입니까?"
+   ],
+   "lines": [
+    [
+     "店員",
+     "お客様、とてもお似合いですね。サイズもぴったりですね。",
+     "오캬쿠사마, 토테모 오니아이데스네. 사이즈모 핏타리데스네.",
+     "손님, 정말 잘 어울리시네요. 사이즈도 딱 맞고요."
+    ],
+    [
+     "客",
+     "うーん、でもいつも無地ばかり。",
+     "운-, 데모 이츠모 무지바카리.",
+     "음, 그런데 저는 늘 무지(단색)만 입어서요."
+    ],
+    [
+     "客",
+     "柄の入ったものは着なれていないのよね。",
+     "가라노 이잇타 모노와 키나레테이나이노요네.",
+     "무늬가 들어간 건 입어 익숙하지가 않아서요."
+    ],
+    [
+     "店員",
+     "そうですか。でもとてもお似合いですよ。",
+     "소오데스카. 데모 토테모 오니아이데스요.",
+     "그래요? 그래도 정말 잘 어울리시는데요."
+    ],
+    [
+     "客",
+     "ちょっと勇気がいるわね。",
+     "춋토 유우키가 이르와네.",
+     "조금 용기가 나야겠네요."
+    ],
+    [
+     "店員",
+     "じゃあお客様、こちらはいかがですか。こちらは全体に柄が入っていませんので、あまり派手じゃないと思います。",
+     "쟈아 오캬쿠사마, 코치라와 이카가데스카. 코치라와 젠타이니 가라가 하잇테이마센노데, 아마리 하데쟈 나이토 오모이마스.",
+     "그럼 손님, 이건 어떠세요? 이건 전체에 무늬가 들어가 있지 않아서 그렇게 요란하지 않다고 생각해요."
+    ],
+    [
+     "客",
+     "あら、そうね。こっちも試着してみようかしら。",
+     "아라, 소오네. 콧치모 시챠쿠시테 미요오카시라.",
+     "어머, 그러네요. 이쪽도 한번 입어 볼까 봐요."
+    ],
+    [
+     "店員",
+     "はい、どうぞ。来てみてください。",
+     "하이, 도오조. 키테 미테 쿠다사이.",
+     "네, 그러세요. 입어 보세요."
+    ],
+    [
+     "店員",
+     "お客様、いかがですか。",
+     "오캬쿠사마, 이카가데스카.",
+     "손님, 어떠세요?"
+    ],
+    [
+     "客",
+     "そうね、こっちの方が合うような気がするわ。",
+     "소오네, 콧치노 호오가 아우 요오나 키가 스루와.",
+     "그러네요, 이쪽이 더 맞는 것 같은 기분이 들어요."
+    ],
+    [
+     "客",
+     "だけど、これで長袖はあるかしら。",
+     "다케도, 코레데 나가소데와 아루카시라.",
+     "그런데 이걸로 긴 소매도 있을까요?"
+    ],
+    [
+     "店員",
+     "長袖もございます。どうぞ。",
+     "나가소데모 고자이마스. 도오조.",
+     "긴 소매도 있습니다. 여기 있습니다."
+    ],
+    [
+     "客",
+     "じゃあ、これにするわ。",
+     "쟈아, 코레니 스루와.",
+     "그럼 이걸로 할게요."
+    ]
+   ],
+   "ans": "정답은 ‘전체에 무늬가 들어가지 않은 드레스의 긴 소매(長袖) 모델’입니다. 무지 옷만 입어 왔지만, 무늬가 전체에 들어가지 않아 요란하지 않다는 권유로 입어 보고는 ‘이쪽이 더 맞는 것 같다’며 긴 소매로 사겠다고 합니다.",
+   "tips": [
+    "お似合いですね — ‘잘 어울리시네요’. 似合う는 옷·색이 사람에게 어울린다는 뜻, ぴったり는 ‘딱 맞음’.",
+    "無地(むじ) — ‘무지·단색’. 柄(がら)는 ‘무늬’, 長袖(ながそで)는 ‘긴 소매’. ございます는 です의 격식형입니다."
+   ],
+   "pitch": [
+    "① とてもお似合いで",
+    "すね",
+    "と[L]て[L]も[L]｜お[L]に[L]あ[H]い",
+    "[H]で[L]す[L]ね[L] おにあい=평판형",
+    "② いつも無地ばかりい[L]つ[L]も[L]｜む[H]じ[L]｜ば[L]か",
+    "[H]り[H] むじ=1형(頭高)",
+    "③ 柄の入ったものはが[L]ら[H]の[L]｜は[L]い[H]っ[L]た",
+    "[L]｜も[L]の[L]は[L]",
+    "④ 着なれていないの",
+    "よね",
+    "き[L]な[H]れ[L]て[L]い[L]な[L]い[L]",
+    "｜の[L]よ[L]ね[H]",
+    "⑤ ちょっと勇気がい",
+    "るわね",
+    "ち[L]ょ[H]っ[L]と[L]｜ゆ[H]う[H]き",
+    "[L]が[L]｜い[L]る[H]｜わ[L]ね[H] ゆ",
+    "うき=1형",
+    "⑥ こちらはいかがで",
+    "すか",
+    "こ[L]ち[H]ら[L]は[L]｜い[L]か[H]",
+    "が[L]で[L]す[L]か[L] 의문은 끝을 올",
+    "림",
+    "⑦ 試着してみようか",
+    "しら",
+    "し[L]ち[L]ゃ[H]く[L]｜し[L]て[L]",
+    "｜み[L]よ[H]う[L]｜か[L]し[L]ら",
+    "[L]",
+    "⑧ はい、どうぞ",
+    "は[L]い[H]｜ど[H]う[H]ぞ[L] どう",
+    "ぞ=1형",
+    "⑨ お客様、いかがで",
+    "すか",
+    "お[L]きゃ[L]く[H]さ[L]ま[L]｜い",
+    "[L]か[H]が[L]で[L]す[L]か[L]",
+    "⑩ こっちの方が合う",
+    "ような",
+    "こ[L]っ[H]ち[L]｜の[L]｜ほ[L]う",
+    "[H]が[L]｜あ[H]う[L]｜よ[L]う[L]",
+    "な[L] あう=1형",
+    "⑪ 長袖はあるかしらな[L]が[L]そ[H]で[L]｜は[L]｜あ[L]",
+    "る[H]｜か[L]し[L]ら[L]",
+    "⑫ 長袖もございますな[L]が[L]そ[H]で[L]も[L]｜ご[L]ざ",
+    "[L]い[H]ま[H]す[L]",
+    "⑬ これにするわ",
+    "こ[L]れ[L]｜に[L]す[H]る[L]｜わ",
+    "[H]"
+   ]
+  }
+ ]
+}

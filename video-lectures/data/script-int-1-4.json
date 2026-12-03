@@ -1,0 +1,2491 @@
+{
+ "id": "int-1-4",
+ "level_key": "int",
+ "level": "중급자",
+ "level_en": "intermediate",
+ "level_en_name": "Intermediate",
+ "lesson": "1-4",
+ "title": "구인 공고 읽기",
+ "title_en": "Reading Job Postings",
+ "pdf": "중급자-1-4-구인-공고-읽기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "Korean Listening Practice - Reading Korean Job Postings",
+   "dur": "3:06",
+   "url": "https://www.youtube.com/watch?v=WCFvurrLx10",
+   "badge": "자동 자막 확인",
+   "note": "한국어는 이미 아는 언어이므로 발음 칸에 로마자 표기, 뜻 칸에 영어역을 넣었습니다. 영상 자동 자막을 문장부호와 오인식만 바로잡아 살렸습니다.",
+   "q": [
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?",
+    "Namhaksaeng-gwa yeohaksaeng-i guin gwanggo-reul bomyeonseo iyagi-hago itseumnida. Yeohaksaeng-eun eotteon jigeop-e jiwon-hal geosimnikka?",
+    "A male and female student are looking at job advertisements. Which job is the female student going to apply for?"
+   ],
+   "lines": [
+    [
+     "여학생",
+     "이것 봐. 이 일 어떻게 생각해? 시급이 꽤 높아.",
+     "Igeot bwa. I il eotteoke saenggak-hae? Sigeup-i kkwae nopa.",
+     "Look at this. What do you think about this job? The hourly pay is pretty high."
+    ],
+    [
+     "남학생",
+     "물론 시급은 좋긴 한데, 신문 배달일을 진짜 할 수 있겠어?",
+     "Mullon sigeup-eun jo-kin hande, sinmun baedaril-eul jinjja hal su itgetseo?",
+     "Sure, the pay looks good, but could you really do a newspaper delivery route?"
+    ],
+    [
+     "여학생",
+     "그럼, 나 자전거 잘 타거든. 근데 일찍 일어나야 하는 게 걱정이네.",
+     "Geureom, na jajeongeo jal tageodeun. Geunde iljjik ireonaya haneun ge geokjeong-ine.",
+     "Of course, I'm good at riding a bike. But I'm worried about having to get up early."
+    ],
+    [
+     "남학생",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 근무하고 저녁에 시작하는 일이야.",
+     "Igeon eottae? Sigeup-eun geureoke nopji aneunde, ilju-il-e duse beon geunmu-hago jeonyeok-e sijak-haneun ir-iya.",
+     "What about this one? The pay isn't as high, but you can work two or three days a week and start in the evening."
+    ],
+    [
+     "여학생",
+     "아, 이거 슈퍼마켓 계산원이네. 학교 마치고 일할 수 있어서 좋겠다.",
+     "A, igeo syupeomaket gyesanwon-ine. Hakgyo machigo ilhal su isseoseo jotgetda.",
+     "Oh, this one is a supermarket cashier. It would be good to work after school."
+    ],
+    [
+     "남학생",
+     "커피숍에서 일하는 이 일도 괜찮겠다.",
+     "Keopisyop-eseo ilhaneun i il-do gwaenchan-getda.",
+     "This one at a coffee shop might be good, too."
+    ],
+    [
+     "여학생",
+     "그러게, 나 이 커피숍 좋아하는데. 그리고 학교 가는 길에 있어.",
+     "Geureoge, na i keopisyop joahaneunde. Geurigo hakgyo ganeun gil-e isseo.",
+     "Yeah, I love that place. And it's on my way to school."
+    ],
+    [
+     "남학생",
+     "나쁘지 않은데. 그렇지?",
+     "Nappeuji aneunde. Geureochi?",
+     "Not bad, huh?"
+    ],
+    [
+     "여학생",
+     "음, 어떤 걸 지원해야 될까.",
+     "Eum, eotteon geol jiwon-haeya doelkka.",
+     "Hmm, which one should I apply for?"
+    ],
+    [
+     "남학생",
+     "이 둘 중에 어떤 걸로 할 거야? 커피숍이랑 신문 배달하는 일 중에서.",
+     "I dul jung-e eotteon geollo hal geoya? Keopisyop-irang sinmun baedal-haneun il jung-eseo.",
+     "Which of these two are you thinking of? The coffee shop or the newspaper delivery route?"
+    ],
+    [
+     "여학생",
+     "신문 배달하는 일이 시급이 정말 좋으니까.",
+     "Sinmun baedal-haneun il-i sigeup-i jeongmal joeunikka.",
+     "Well, the pay for the newspaper route is really good."
+    ],
+    [
+     "여학생",
+     "그래, 결정했어. 아침에 일찍 일어나면 되지 뭐.",
+     "Geurae, gyeoljeong-haesseo. Achim-e iljjik ireonamyeon doeji mwo.",
+     "Okay, my mind's made up. I guess I'll just have to get up early."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달’입니다. 시급이 가장 높고, 자전거를 잘 타지만 일찍 일어나야 하는 점이 걸림돌이었고, 결국 그것을 감수하기로 합니다.",
+   "tips": [
+    "‘시급이 높다’ — 구인 광고를 볼 때 가장 먼저 따지는 말. ‘시급’은 hourly pay, ‘월급’은 monthly salary.",
+    "‘지원하다’ — 구인 공고에 서류를 내는 것. ‘어떤 걸 지원해야 될까’가 이 대화의 핵심 문장입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English",
+   "script": "로마자",
+   "src": "Learn English | Listening Practice - Reading English Job Postings",
+   "dur": "2:48",
+   "url": "https://www.youtube.com/watch?v=7NrLMfXi1rw",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 확인했고, 고정 댓글에 시청자가 정리한 대화 전문과 대조해 문장부호를 살렸습니다. 영상은 대화를 두 번 들려주고 정답을 확인합니다.",
+   "q": [
+    "A male and female student are looking at job advertisements. Which job is the female student going to apply for?",
+    "어 메일 앤 피메일 스튜던트 아 루킹 앳 잡 애드버타이즈먼츠. 위치 잡 이즈 더 피메일 스튜던트 고잉 투 어플라이 포?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Female",
+     "Hey, what do you think about this job? The hourly pay is pretty high.",
+     "헤이, 왓 두 유 띵크 어바웃 디스 잡? 디 아울리 페이 이즈 프리티 하이.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Male",
+     "Sure, the pay looks great, but could you really do a newspaper delivery route?",
+     "슈어, 더 페이 룩스 그레이트, 벗 쿠드 유 리얼리 두 어 뉴스페이퍼 딜리버리 루트?",
+     "물론 시급은 좋아 보이는데, 신문 배달을 진짜 할 수 있겠어?"
+    ],
+    [
+     "Female",
+     "Of course! I'm good at riding bikes. But I'm worried about waking up early.",
+     "오브 코스! 아임 굿 앳 라이딩 바익스. 벗 아임 워리드 어바웃 웨이킹 업 얼리.",
+     "그럼! 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Male",
+     "What about this one? The pay isn't as high, but you can work two or three days a week and start working from the evening.",
+     "왓 어바웃 디스 원? 더 페이 이즌트 애즈 하이, 벗 유 캔 웍 투 오어 쓰리 데이즈 어 위크 앤 스타트 워킹 프롬 디 이브닝.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Female",
+     "Oh, this one? A supermarket cashier, huh? Well, it would be good to work after school.",
+     "오, 디스 원? 어 수퍼마켓 캐시어, 허? 웰, 잇 우드 비 굿 투 웍 애프터 스쿨.",
+     "아, 이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Male",
+     "This one for a coffee shop must be good, too.",
+     "디스 원 포 어 커피 샵 마스트 비 굿, 투.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Female",
+     "Oh yeah, I love that place! And it's on my way to school.",
+     "오 예, 아이 러브 댓 플레이스! 앤 잇츠 온 마이 웨이 투 스쿨.",
+     "아 좋아, 나 저 카페 좋아해! 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Male",
+     "Not bad, huh?",
+     "낫 배드, 허?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Female",
+     "Hmm, which one should I apply to?",
+     "흠, 위치 원 슈드 아이 어플라이 투?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Male",
+     "Which two is it between? The coffee shop and the newspaper delivery route?",
+     "위치 투 이즈 잇 비트윈? 더 커피 샵 앤 더 뉴스페이퍼 딜리버리 루트?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Female",
+     "Yeah, the pay for the newspaper route is really nice.",
+     "예, 더 페이 포 더 뉴스페이퍼 루트 이즈 리얼리 나이스.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Female",
+     "Okay! My mind's made up. I guess I'll just have to get up early.",
+     "오케이! 마이 마인즈 메이드 업. 아이 게스 아일 저스트 해브 투 겟 업 얼리.",
+     "좋아! 결정했어. 아침에 일찍 일어나면 되지 뭐."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(newspaper delivery route)’입니다. 세 후보 중 시급이 가장 높고, 자전거를 잘 타지만 일찍 일어나야 하는 점을 결국 받아들입니다.",
+   "tips": [
+    "hourly pay / pay — ‘시급’. 광고에서 ‘$X an hour’로 표시됩니다. route는 ‘배달 구역·코스’.",
+    "My mind's made up — ‘마음 정했어’. apply to a job은 ‘지원하다’, apply for a job도 같은 뜻으로 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "German Listening Practice - Reading German Job Postings",
+   "dur": "3:20",
+   "url": "https://www.youtube.com/watch?v=t9VTl7qO4jQ",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인해 오인식(‘was hälfte’→was hältst, ‘zeitungs auslieferer’→Zeitungsausträgerin)만 바로잡았습니다.",
+   "q": [
+    "Ein Student und eine Studentin schauen sich Jobangebote an. Für welchen Job wird die Studentin sich bewerben?",
+    "아인 슈투덴트 운트 아이네 슈투덴틴 샤우엔 지히 잡안게보테 안. 퓌어 벨헨 잡 비어트 디 슈투덴틴 지히 베베르벤?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Studentin",
+     "Hey, was hältst du von diesem Job? Der Stundenlohn ist ziemlich hoch.",
+     "헤이, 바스 헬트스트 두 폰 디젬 잡? 데어 슈툰덴론 이스트 치밀리히 호흐.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Student",
+     "Klar, der Lohn ist klasse. Aber könntest du wirklich Zeitungsausträgerin sein?",
+     "클라어, 데어 론 이스트 클라세. 아버 쾬테스트 두 비어클리히 차이퉁스아우스트레거린 자인?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Studentin",
+     "Aber klar doch! Ich bin gut im Fahrradfahren. Aber das frühe Aufstehen macht mir Sorgen.",
+     "아버 클라어 도흐! 이히 빈 구트 임 파어라트파렌. 아버 다스 프뤼에 아우프슈테엔 마흐트 미어 조르겐.",
+     "그럼! 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Student",
+     "Wie wäre es damit? Der Lohn ist zwar nicht so hoch, aber du kannst zwei oder drei Tage die Woche arbeiten und fängst abends an.",
+     "비 뵈레 에스 다미트? 데어 론 이스트 차바어 니히트 조 호흐, 아버 두 칸스트 츠바이 오더 드라이 타게 디 보헤 아르바이텐 운트 펭스트 아벤츠 안.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Studentin",
+     "Dieser hier als Kassiererin im Supermarkt? Na ja, es wäre gut, nach der Schule zu arbeiten.",
+     "디저 히어 알스 카시에러린 임 주퍼마르크트? 나 야, 에스 뵈레 구트, 나흐 데어 슐레 추 아르바이텐.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Student",
+     "Dieser hier in einem Coffeeshop wäre eventuell auch gut.",
+     "디저 히어 인 아이넴 코피숍 뵈레 에벤투엘 아우흐 구트.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Studentin",
+     "Oh ja, da gehe ich gern hin. Und es ist auf dem Weg zur Schule.",
+     "오 야, 다 게에 이히 게른 힌. 운트 에스 이스트 아우프 뎀 베크 추어 슐레.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Student",
+     "Nicht schlecht, was?",
+     "니히트 슐레히트, 바스?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Studentin",
+     "Für welchen soll ich mich bewerben?",
+     "퓌어 벨헨 졸 이히 미히 베베르벤?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Student",
+     "Welche zwei sind in der näheren Auswahl? Der Job im Coffeeshop und der als Zeitungslieferantin?",
+     "벨헤 츠바이 진트 인 데어 네에렌 아우스발? 데어 잡 임 코피숍 운트 데어 알스 차이퉁슬리퍼란틴?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Studentin",
+     "Ja, das Gehalt für den Zeitungsdienst ist echt gut.",
+     "야, 다스 게할트 퓌어 덴 차이퉁스딘스트 이스트 에히트 구트.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Studentin",
+     "Okay, ich habe mich entschieden. Ich glaube, ich muss wohl einfach früh aufstehen.",
+     "오케이, 이히 하베 미히 엔트시덴. 이히 글라우베, 이히 무스 볼 아인파흐 프뤼 아우프슈테엔.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(Zeitungsdienst)’입니다. Stundenlohn(시급)이 가장 높은 후보이고, früh aufstehen(일찍 일어나기)이 마지막 걸림돌입니다.",
+   "tips": [
+    "sich bewerben um/bei — ‘지원하다’. Für welchen Job wird die Studentin sich bewerben? 이 질문의 동사입니다.",
+    "Zeitungsausträger(in) / Zeitungsdienst — ‘신문 배달원 / 신문 배달 일’. 앞의 zwei oder drei Tage die Woche가 ‘주 2~3일’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español",
+   "script": "로마자",
+   "src": "Spanish Listening Practice - Reading Mexican Job Postings",
+   "dur": "3:14",
+   "url": "https://www.youtube.com/watch?v=sySDwbqr86U",
+   "badge": "자동 자막 확인",
+   "note": "영상의 ‘스크립트’ 패널을 직접 확인했습니다. 영상 속 질문은 estudiante femenino(여학생)로 되어 있어, 표준 표기인 la estudiante로 다듬었습니다.",
+   "q": [
+    "Una pareja de estudiantes está viendo anuncios de empleo. ¿A cuál trabajo aplicará la estudiante?",
+    "우나 파레하 데 에스투디안테스 에스타 비엔도 아눈시오스 데 엠플레오. 아 쿠알 트라바호 아플리카라 라 에스투디안테?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Estudiante",
+     "Oye, ¿qué opinas de ese trabajo? El salario por hora es bastante alto.",
+     "오예, 케 오피나스 데 에세 트라바호? 엘 살라리오 포르 오라 에스 바스탄테 알토.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Estudiante",
+     "Claro, el salario se ve genial, pero ¿en realidad podrías hacer la ruta de entrega de periódicos?",
+     "클라로, 엘 살라리오 세 베 헤니알, 페로 엔 레알리다드 포드리아스 아세르 라 루타 데 엔트레가 데 페리오디코스?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Estudiante",
+     "Claro, yo soy buena andando en bicicleta. Pero me preocupa levantarme temprano.",
+     "클라로, 요 소이 부에나 안단도 엔 비시클레타. 페로 메 프레오쿠파 레반타르메 템프라노.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Estudiante",
+     "¿Cómo ves este? La paga no es tan buena, pero puedes trabajar dos o tres días a la semana y empezar en la tarde.",
+     "코모 베스 에스테? 라 파가 노 에스 탄 부에나, 페로 푸에데스 트라바하르 도스 오 트레스 디아스 아 라 세마나 이 엠페사르 엔 라 타르데.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Estudiante",
+     "Mira este, cajera de supermercado. Bueno, sería bueno trabajar después de la escuela.",
+     "미라 에스테, 카헤라 데 수퍼메르카도. 부에노, 세리아 부에노 트라바하르 데스푸에스 데 라 에스쿠엘라.",
+     "이거 봐, 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Estudiante",
+     "Este en una cafetería sería bueno también.",
+     "에스테 엔 우나 카페테리아 세리아 부에노 탐비엔.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Estudiante",
+     "Ay, sí, amo ese lugar, y me queda camino a la escuela.",
+     "아이, 시, 아모 에세 루가르, 이 메 케다 카미노 아 라 에스쿠엘라.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Estudiante",
+     "No está mal, ¿no?",
+     "노 에스타 말, 노?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Estudiante",
+     "¿Cuál debería aplicar?",
+     "쿠알 데베리아 아플리카르?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Estudiante",
+     "¿Entre cuáles dos estás? ¿La cafetería o la ruta de entrega de periódicos?",
+     "엔트레 쿠알레스 도스 에스타스? 라 카페테리아 오 라 루타 데 엔트레가 데 페리오디코스?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Estudiante",
+     "Sí, la paga de la ruta de entrega de periódicos es muy buena.",
+     "시, 라 파가 데 라 루타 데 엔트레가 데 페리오디코스 에스 무이 부에나.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Estudiante",
+     "Está bien, ya me decidí. Creo que solo me tendré que levantar temprano.",
+     "에스타 비엔, 야 메 데시디. 크레오 케 솔로 메 텐드레 케 레반타르 템프라노.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(la ruta de entrega de periódicos)’입니다. paga(보수)가 가장 좋은 후보이고, levantarse temprano(일찍 일어나기)를 감수하기로 합니다.",
+   "tips": [
+    "la paga / el salario por hora — ‘보수 / 시급’. 멕시코 회화에서는 la paga가 흔합니다.",
+    "¿Cómo ves este? — ‘이건 어때?’ 후보를 하나씩 짚을 때 쓰는 말. ¿Cuál debería aplicar?가 지원을 묻는 문장."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "Italian Listening Comprehension - Reading Italian Job Postings",
+   "dur": "3:17",
+   "url": "https://www.youtube.com/watch?v=UhlWsU8XAdw",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인했습니다. ‘in moto’(오토바이)는 다른 언어판의 bicycle·자전거에 해당하는 이탈리아식 표현 그대로 살렸습니다.",
+   "q": [
+    "Uno studente e una studentessa stanno guardando degli annunci di lavoro. Per quale lavoro farà domanda la studentessa?",
+    "우노 스투덴테 에 우나 스투덴테사 스타노 과르단도 델리 아눈치 디 라보로. 페르 콸레 라보로 파라 돈다 라 스투덴테사?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Studentessa",
+     "Ehi, che ne pensi di questo lavoro? La paga oraria è piuttosto alta.",
+     "에이, 케 네 펜시 디 쿠에스토 라보로? 라 파가 오라리아 에 피우토스토 알타.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Studente",
+     "Certo, la paga sembra ottima, ma saresti veramente in grado di fare un giro di consegna dei giornali?",
+     "체르토, 라 파가 셈브라 오티마, 마 사레스티 베라멘테 인 그라도 디 파레 운 지로 디 콘세냐 데이 조르날리?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Studentessa",
+     "Certo, sono brava ad andare in bici. Ma sono preoccupata per la sveglia presto.",
+     "체르토, 소노 브라바 아 안다레 인 비치. 마 소노 프레오쿠파타 페르 라 스베리아 프레스토.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Studente",
+     "Che ne dici di questo? La paga non è altrettanto alta, ma puoi lavorare due o tre giorni a settimana e iniziare la sera.",
+     "케 네 디치 디 쿠에스토? 라 파가 논 에 알트레탄토 알타, 마 푸오이 라보라레 두에 오 트레 조르니 아 세티마나 에 이니치아레 라 세라.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Studentessa",
+     "Ah, questo? Cassiera di supermercato, eh. Sarebbe adatto per lavorare dopo la scuola.",
+     "아, 쿠에스토? 카시에라 디 수퍼메르카토, 에. 사레베 아다토 페르 라보라레 도포 라 스쿠올라.",
+     "아, 이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Studente",
+     "Anche questo per un bar potrebbe andar bene.",
+     "안케 쿠에스토 페르 운 바르 포트레베 안다르 베네.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Studentessa",
+     "Ah sì, adoro quel posto, ed è sulla strada per andare a scuola.",
+     "아 시, 아도로 쿠엘 포스토, 에드 에 술라 스트라다 페르 안다레 아 스쿠올라.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Studente",
+     "Niente male, no?",
+     "니엔테 말레, 노?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Studentessa",
+     "Per quale dovrei fare domanda?",
+     "페르 콸레 도브레이 파레 도만다?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Studente",
+     "Tra quali due sei indecisa? Il bar o il giro di consegna dei giornali?",
+     "트라 콸리 두에 세이 인데치사? 일 바르 오 일 지로 디 콘세냐 데이 조르날리?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Studentessa",
+     "Sì, la paga per il giro dei giornali è molto buona.",
+     "시, 라 파가 페르 일 지로 데이 조르날리 에 몰토 부오나.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Studentessa",
+     "Ok, mi sono decisa. Immagino che dovrò solo alzarmi presto.",
+     "오케이, 미 소노 데치사. 이마지노 케 도브로 솔로 알차르미 프레스토.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(il giro di consegna dei giornali)’입니다. 영상에서는 ‘sono brava ad andare in moto’(오토바이를 잘 탄다)라고 말해, 다른 언어판의 ‘자전거’와 다릅니다.",
+   "tips": [
+    "fare domanda (per un lavoro) — ‘(일에) 지원하다’. Per quale dovrei fare domanda?가 핵심 질문입니다.",
+    "la paga oraria — ‘시급’. giro di consegna는 ‘배달 코스’. 이탈리아에서는 신문 배달이 스쿠터로 이뤄지는 경우가 많습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português europeu",
+   "script": "로마자",
+   "src": "Learn Portuguese | Listening Practice - Reading Portuguese Job Postings (Europe)",
+   "dur": "2:52",
+   "url": "https://www.youtube.com/watch?v=eHoZlVnZ67A",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "유럽식판은 자동 자막이 없어, 확인된 공통 대화 흐름에 맞춰 유럽식 표준 표기로 복원했습니다. 브라질식판(같은 주제·별도 영상)은 ‘você’와 ‘cafeteria’를 쓰므로 차이를 위 메모에 함께 적었습니다.",
+   "q": [
+    "Dois estudantes, um rapaz e uma rapariga, estão a ver anúncios de emprego. A que emprego se vai candidatar a estudante?",
+    "도이스 이스투당트스, 웅 라파스 이 우마 라파리가, 이스탕 아 베르 아눈시우스 드 엠프레구. 아 케 엠프레구 스 바이 칸디다타르 아 이스투당트?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Estudante",
+     "Olha, o que achas deste emprego? O salário por hora é bastante alto.",
+     "올랴, 우 케 아샤스 데스트 엠프레구? 우 살라리우 푸르 오라 에 바스탕트 알투.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Estudante",
+     "Claro, o salário parece ótimo, mas conseguias mesmo fazer uma rota de entrega de jornais?",
+     "클라루, 우 살라리우 파레세 오티무, 마스 콘세기아스 메스무 파제르 우마 호타 드 엔트레가 드 조르나이스?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Estudante",
+     "Claro que sim, sou boa a andar de bicicleta. Mas preocupa-me ter de me levantar cedo.",
+     "클라루 케 싱, 소우 보아 아 안다르 드 비시클레타. 마스 프레오쿠파메 테르 드 메 레반타르 세두.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Estudante",
+     "E este? O salário não é tão alto, mas podes trabalhar dois ou três dias por semana e começar ao fim da tarde.",
+     "이 에스트? 우 살라리우 낭 에 타웅 알투, 마스 포데스 트라발랴르 도이스 오 트레이스 디아스 푸르 세마나 이 코메사르 아우 핑 다 타르드.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Estudante",
+     "Ah, este? Caixa de supermercado, hmm. Seria bom poder trabalhar depois das aulas.",
+     "아, 에스트? 카이샤 드 수페르메르카두, 흠. 세리아 봉 푸데르 트라발랴르 데포이스 다스 아울라스.",
+     "아, 이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Estudante",
+     "Este de um café também deve ser bom.",
+     "에스트 드 웅 카페 탐벵 데베 세르 봉.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Estudante",
+     "Ah, sim, adoro esse sítio! E fica a caminho da escola.",
+     "아, 싱, 아도루 에세 시티우! 이 피카 아 카미뉴 다 이스콜라.",
+     "아 좋아, 나 저 카페 좋아해! 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Estudante",
+     "Nada mal, hein?",
+     "나다 말, 에잉?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Estudante",
+     "Hmm, a que emprego me devo candidatar?",
+     "흠, 아 케 엠프레구 메 데부 칸디다타르?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Estudante",
+     "Entre quais dois estás indecisa? O café e a rota de entrega de jornais?",
+     "엔트레 콰이스 도이스 이스타스 인데시자? 우 카페 이 아 호타 드 엔트레가 드 조르나이스?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Estudante",
+     "Sim, o salário da rota de jornais é muito bom.",
+     "싱, 우 살라리우 다 호타 드 조르나이스 에 무이투 봉.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Estudante",
+     "Está bem, já me decidi. Acho que só tenho de me levantar cedo.",
+     "이스타 벵, 자 메 데시디. 아슈 케 소 텡유 드 메 레반타르 세두.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(a rota de entrega de jornais)’입니다. 유럽식 포르투갈어판이라 시급이 좋은 배달 일을 고르고, 일찍 일어나는 것을 감수합니다.",
+   "tips": [
+    "유럽식 tu·achas·podes·estás·rapariga·sítio, 브라질식 você·acha·pode·está·moça·lugar. ‘카페’도 유럽 café, 브라질 cafeteria.",
+    "candidatar-se a um emprego — ‘(일에) 지원하다’. 진행형은 유럽 ‘estou a trabalhar’, 브라질 ‘estou trabalhando’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "French Listening Comprehension - Reading French Job Postings",
+   "dur": "2:48",
+   "url": "https://www.youtube.com/watch?v=Az351m2PeqU",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인해 오인식(‘ça sur la paix’→ça semble, ‘or voilà’→alors voilà)만 바로잡았습니다.",
+   "q": [
+    "Deux étudiants, un garçon et une fille, regardent des petites annonces de jobs. À quel travail l'étudiante va-t-elle postuler ?",
+    "되 제튀디앙, 앙 가르송 에 윈 피유, 르가르드 데 프티트 아논스 드 조브. 아 켈 트라바유 레튀디앙트 바 텔 포스튈레?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Étudiante",
+     "Et toi, tu penses quoi de ce job ? Le taux horaire est assez élevé.",
+     "에 투아, 튀 퐁스 쿠아 드 스 조브? 르 토 오레르 에 타세 엘레베.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Étudiant",
+     "C'est vrai, ça semble génial, mais tu penses vraiment pouvoir faire de la livraison de journaux ?",
+     "세 브레, 사 셍블 제니알, 메 튀 퐁스 브레망 푸부아르 페르 드 라 리브레종 드 주르노?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Étudiante",
+     "Bien sûr, je suis bonne en vélo. Mais ça m'embête de me lever tôt.",
+     "비앙 쉬르, 주 스위 본 앙 벨로. 메 사 망베트 드 므 르베 토.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Étudiant",
+     "Et celui-là ? C'est pas aussi bien payé, mais tu peux travailler deux ou trois jours par semaine et commencer le soir.",
+     "에 슬뤼아? 세 파 오시 비앙 페예, 메 튀 푸 트라바예 되 우 트루아 주르 파르 스멘 에 코망세 르 수아르.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Étudiante",
+     "Ah, celui-là ? Caissière, ouais, ça peut être bien de bosser après les cours.",
+     "아, 슬뤼아? 케시에르, 우에, 사 푸 에트르 비앙 드 보세 아프레 레 쿠르.",
+     "아, 이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Étudiant",
+     "Celui pour le café a l'air pas mal aussi.",
+     "슬뤼 푸르 르 카페 아 레르 파 말 오시.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Étudiante",
+     "Ah ouais, j'adore cet endroit, et c'est sur mon chemin.",
+     "아 우에, 자도르 세 탕드루아, 에 세 쉬르 몽 슈맹.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Étudiant",
+     "Pas mal, hein ?",
+     "파 말, 앵?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Étudiante",
+     "Alors, auquel je postule ?",
+     "알로르, 오켈 주 포스튈?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Étudiant",
+     "Tu hésites entre quoi et quoi ? Le café et les livraisons ?",
+     "튀 에지트 앙트르 쿠아 에 쿠아? 르 카페 에 레 리브레종?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Étudiante",
+     "Ouais, le salaire pour la livraison de journaux est vraiment bien.",
+     "우에, 르 살레르 푸르 라 리브레종 드 주르노 에 브레망 비앙.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Étudiante",
+     "Ok, j'ai choisi. Je vais juste devoir me lever tôt.",
+     "오케이, 제 슈아지. 주 베 쥐스트 드부아르 므 르베 토.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(la livraison de journaux)’입니다. taux horaire(시급)가 높고, se lever tôt(일찍 일어나기)이 걸림돌이었다가 결국 받아들입니다.",
+   "tips": [
+    "postuler à un job — ‘일에 지원하다’. 불어 회화에서는 bosser(일하다)도 자주 나옵니다.",
+    "ça m'embête de ~ — ‘~하는 게 영 거슬린다·귀찮다’. 걱정보다 가벼운 불만을 나타냅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "Dutch Listening - Reading Dutch Job Postings",
+   "dur": "3:00",
+   "url": "https://www.youtube.com/watch?v=DQN62_JFZMk",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인했습니다. 도입부 영어 안내가 네덜란드어로 오인식된 부분은 표준 문장으로 되살렸습니다.",
+   "q": [
+    "Een mannelijke en een vrouwelijke student kijken naar vacatures. Naar welke baan gaat de studente solliciteren?",
+    "언 마너레이커 엔 언 프라우얼레이커 스튜덴트 카이컨 나르 바카튀르스. 나르 벨커 반 하트 더 스튜덴터 솔리시테런?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Studente",
+     "Hey, wat vind je van deze baan? Het uurloon is erg hoog.",
+     "헤이, 바트 빈트 예 판 데제 반? 헷 위를론 이스 에르흐 호흐.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Student",
+     "Natuurlijk, het salaris ziet er goed uit, maar kun je echt kranten bezorgen?",
+     "나튀를레이크, 헷 살라리스 지트 에르 훋 아윗, 마르 쿤 예 에흐트 크란텐 버조르헌?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Studente",
+     "Uiteraard, ik ben erg goed in fietsen. Ik maak me alleen zorgen om het vroege opstaan.",
+     "아위테라르트, 익 벤 에르흐 훋 인 피트선. 익 마크 메 알레인 조르헌 옴 헷 프루허 오프스탄.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Student",
+     "En deze? Het salaris is niet zo hoog, maar je kunt twee of drie dagen per week werken en 's avonds beginnen.",
+     "엔 데제? 헷 살라리스 이스 니트 조 호흐, 마르 예 쿤트 트베 오프 드리 다헌 페르 베이크 베르컨 엔 스 아본츠 버히넌.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Studente",
+     "Deze? Supermarkt-kassière, hè. Het zou goed zijn om na school te werken.",
+     "데제? 수퍼마르크트 카시에러, 헤. 헷 자우 훋 잔 옴 나 스홀 트 베르컨.",
+     "아, 이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Student",
+     "Deze bij een koffietent is misschien ook best goed.",
+     "데제 베이 에인 코피텐트 이스 미스스히인 오크 베스트 훋.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Studente",
+     "Oh ja, dat vind ik een leuke tent, en het is op weg naar school.",
+     "오 야, 다트 빈트 익 언 뢰커 텐트, 엔 헷 이스 옵 베흐 나르 스홀.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Student",
+     "Niet slecht, hè?",
+     "니트 슬레흐트, 헤?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Studente",
+     "Op welke moet ik solliciteren?",
+     "옵 벨커 뭇 익 솔리시테런?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Student",
+     "Tussen welke twee gaat het? De koffietent en de krantenwijk?",
+     "튀선 벨커 트베 하트 헷? 더 코피텐트 엔 더 크란텐베이크?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Studente",
+     "Ja, het salaris van de krantenwijk is erg goed.",
+     "야, 헷 살라리스 판 더 크란텐베이크 이스 에르흐 훋.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Studente",
+     "Oké, ik ben eruit. Ik moet gewoon zorgen dat ik vroeg opsta.",
+     "오케이, 익 벤 에라위트. 익 뭇 허본 조르헌 다트 익 프루흐 옵스타.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(de krantenwijk)’입니다. uurloon(시급)이 가장 좋은 후보이고, vroeg opstaan(일찍 일어나기)을 감수하기로 합니다.",
+   "tips": [
+    "solliciteren (naar/op een baan) — ‘지원하다’. vacature는 ‘구인 공고’.",
+    "krantenwijk — ‘신문 배달 구역’이라는 네덜란드 특유의 말. kranten bezorgen은 ‘신문을 배달하다’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "Norwegian Listening Practice - Reading Norwegian Job Postings",
+   "dur": "2:59",
+   "url": "https://www.youtube.com/watch?v=a2ri-13O32g",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인해 오인식(‘kaffebarn’→kaffebaren, ‘kasse dame’→kassedame)만 바로잡았습니다.",
+   "q": [
+    "En mannlig og en kvinnelig student ser på stillingsannonser. Hvilken jobb skal den kvinnelige studenten søke?",
+    "엔 만리 오 엔 크빈넬리 스튀덴트 세르 포 스틸링산논세르. 빌켄 요브 스칼 덴 크빈넬리에 스튀덴텐 쇠케?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Kvinnelig student",
+     "Hva tenker du om denne jobben? Den har en ganske høy timelønn.",
+     "바 텡케르 두 옴 덴네 요벤? 덴 하르 엔 간스케 회이 티멜뢴.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Mannlig student",
+     "Ja, lønnen ser bra ut, men kunne du virkelig levere aviser?",
+     "야, 뢰넨 세르 브라 우트, 멘 쿠네 두 비르켈리 레베레 아비세르?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Kvinnelig student",
+     "Selvsagt, jeg er flink på sykkel. Men jeg vet ikke om jeg kan stå opp så tidlig.",
+     "셀브사크트, 예 에르 플링크 포 쉬켈. 멘 예 베트 이케 옴 예 칸 스토 오프 소 티들리.",
+     "그럼, 나 자전거 잘 타. 근데 그렇게 일찍 일어날 수 있을지 모르겠어."
+    ],
+    [
+     "Mannlig student",
+     "Hva med denne? Lønnen er ikke like høy, men du kan jobbe to eller tre dager i uka og om kvelden.",
+     "바 메 덴네? 뢰넨 에르 이케 리케 회이, 멘 두 칸 요베 토 엘레르 트레 다게르 이 우카 오 옴 크벨덴.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 일하는 거야."
+    ],
+    [
+     "Kvinnelig student",
+     "Denne som kassedame? Tja, det ville være bra å jobbe etter skolen.",
+     "덴네 솜 카세다메? 샤, 데 빌레 베레 브라 오 요베 에테르 스콜렌.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Mannlig student",
+     "Denne her på kaffebar kunne være bra.",
+     "덴네 헤르 포 카페바르 쿠네 베레 브라.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Kvinnelig student",
+     "Å ja, jeg elsker det stedet, og det er på veien til skolen.",
+     "오 야, 예 엘스케르 데 스테데, 오 데 에르 포 베이엔 틸 스콜렌.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Mannlig student",
+     "Ikke så verst, ikke sant?",
+     "이케 소 베르스트, 이케 산트?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Kvinnelig student",
+     "Hvilken skal jeg søke på?",
+     "빌켄 스칼 예 쇠케 포?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Mannlig student",
+     "Hvilke to er valget mellom? Kaffebaren og avisene?",
+     "빌케 토 에르 발게트 멜롬? 카페바렌 오 아비세네?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Kvinnelig student",
+     "Ja, lønnen til avisene er veldig grei.",
+     "야, 뢰넨 틸 아비세네 에르 벨디 그라이.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Kvinnelig student",
+     "OK, jeg har bestemt meg. Jeg må vel bare stå opp tidlig.",
+     "오케이, 예 하르 베스템트 메이. 예 모 벨 바레 스토 오프 티들리.",
+     "좋아, 결정했어. 아침에 일찍 일어나면 되겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(avisene)’입니다. timelønn(시급)이 좋아 최종 후보로 남고, stå opp tidlig(일찍 일어나기)을 받아들입니다.",
+   "tips": [
+    "søke (på) en jobb — ‘일에 지원하다’. stillingsannonse는 ‘구인 광고’.",
+    "kassedame — ‘(슈퍼마켓) 계산원’, 주로 여성 계산원을 가리키는 말. kasse는 계산대."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "Learn Danish - Reading Danish Job Postings",
+   "dur": "3:08",
+   "url": "https://www.youtube.com/watch?v=_LubBe_BIKc",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막 트랙이 없어(플레이어 응답에서 자막 0개 확인), 확인된 공통 대화 흐름에 맞춰 덴마크어 표준 표기로 복원했습니다.",
+   "q": [
+    "En mandlig og en kvindelig studerende ser på jobannoncer. Hvilket job vil den kvindelige studerende søge?",
+    "엔 만리 오 엔 크빈넬리 스투데렌데 세르 포 요반논세르. 빌케트 요브 빌 덴 크빈넬리에 스투데렌데 쇠게?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Kvindelig studerende",
+     "Hvad synes du om det her job? Timelønnen er ret høj.",
+     "바 시네스 두 옴 데 헤르 요브? 티멜뢰넨 에르 레트 회이.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Mandlig studerende",
+     "Ja, lønnen ser god ud, men kunne du virkelig dele aviser ud?",
+     "야, 뢰넨 세르 고 우드, 멘 쿠네 두 비르켈리 델레 아비세르 우드?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Kvindelig studerende",
+     "Selvfølgelig, jeg er god til at cykle. Men jeg er lidt bekymret for at skulle tidligt op.",
+     "셀프퓔리, 야 에르 고 틸 아트 쥐클레. 멘 야 에르 리트 베큄레트 포 아트 스쿨레 티들리 오프.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나야 하는 게 좀 걱정이야."
+    ],
+    [
+     "Mandlig studerende",
+     "Hvad med det her? Lønnen er ikke lige så høj, men du kan arbejde to eller tre dage om ugen og starte om aftenen.",
+     "바 메 데 헤르? 뢰넨 에르 이케 리에 소 회이, 멘 두 칸 아르바이데 토 엘레르 트레 다게 옴 우엔 오 스타르테 옴 아프테넨.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Kvindelig studerende",
+     "Det her? Kassedame i et supermarked, hmm. Det ville være godt at arbejde efter skole.",
+     "데 헤르? 카세다메 이 엣 수퍼마르케드, 흠. 데 빌레 베레 고트 아트 아르바이데 에프테르 스콜레.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Mandlig studerende",
+     "Det her på en café kunne også være godt.",
+     "데 헤르 포 엔 카페 쿠네 오소 베레 고트.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Kvindelig studerende",
+     "Åh ja, jeg elsker det sted, og det er på vej til skole.",
+     "오 야, 야 엘스케르 데 스테드, 오 데 에르 포 바이 틸 스콜레.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Mandlig studerende",
+     "Ikke dårligt, hvad?",
+     "이케 달리트, 바드?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Kvindelig studerende",
+     "Hvilket skal jeg søge?",
+     "빌케트 스칼 야 쇠게?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Mandlig studerende",
+     "Hvilke to er det imellem? Caféen og avisruten?",
+     "빌케 토 에르 데 이멜렘? 카페엔 오 아비스루텐?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Kvindelig studerende",
+     "Ja, lønnen for avisruten er virkelig god.",
+     "야, 뢰넨 포 아비스루텐 에르 비르켈리 고.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Kvindelig studerende",
+     "Okay, jeg har besluttet mig. Jeg må bare tidligt op.",
+     "오케이, 야 하르 베슬루테트 마이. 야 모 바레 티들리 오프.",
+     "좋아, 결정했어. 아침에 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(avisruten)’입니다. timeløn(시급)이 좋아 최종 후보가 되고, tidligt op(일찍 일어나기)을 감수합니다.",
+   "tips": [
+    "søge (et job) — ‘지원하다’. jobannonce는 ‘구인 광고’, stilling은 ‘자리·직’.",
+    "avisrute — ‘신문 배달 코스’. 덴마크에서는 rute(코스)를 붙여 배달 구역을 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "Swedish Listening Practice - Reading Swedish Job Postings",
+   "dur": "2:49",
+   "url": "https://www.youtube.com/watch?v=74i_WNFDt2A",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인해 오인식(‘dela ut timingen’→tidningen, ‘Platsjournalen’→jobbannonser)만 바로잡았습니다.",
+   "q": [
+    "En manlig och en kvinnlig student tittar på jobbannonser. Vilket jobb ska den kvinnliga studenten söka?",
+    "엔 만리 오크 엔 크빈리 스튀덴트 티타르 포 요반논세르. 빌케트 요브 스카 덴 크빈리야 스튀덴텐 쇠카?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Kvinnlig student",
+     "Hörru, vad tror du om det här jobbet? Timlönen är ganska hög.",
+     "회루, 바드 트루르 두 옴 데 헤르 요베트? 팀뢰넨 에르 간스카 회그.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Manlig student",
+     "Visst, lönen verkar bra, men klarar du verkligen av att dela ut tidningen?",
+     "비스트, 뢰넨 베르카르 브라, 멘 클라라르 두 베르클리겐 아브 아트 델라 우트 티드닝엔?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 해낼 수 있겠어?"
+    ],
+    [
+     "Kvinnlig student",
+     "Det är klart, jag är bra på att cykla. Men jag oroar mig över att behöva gå upp tidigt.",
+     "데 에 클라르트, 야 에 브라 포 아트 쉬클라. 멘 야 오로아르 메이 외베르 아트 베회바 고 우프 티딕트.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나야 하는 게 걱정이야."
+    ],
+    [
+     "Manlig student",
+     "Den här då? Lönen är inte hög, men du kan arbeta två eller tre dagar i veckan och du börjar arbetet på kvällen.",
+     "덴 헤르 도? 뢰넨 에르 인테 회그, 멘 두 칸 아르베타 트보 엘레르 트레 다가르 이 베칸 오 두 뵈르야르 아르베테트 포 크벨렌.",
+     "이건 어때? 시급은 높지 않은데, 일주일에 두세 번, 저녁에 일을 시작하는 거야."
+    ],
+    [
+     "Kvinnlig student",
+     "Den här som snabbköpskassörska? Ja, det skulle vara bra att jobba efter skolan.",
+     "덴 헤르 솜 스납셰프스카쇠르스카? 야, 데 스쿨레 바라 브라 아트 요바 에프테르 스콜란.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Manlig student",
+     "Den här på ett café kanske också skulle vara bra.",
+     "덴 헤르 포 엣 카페 칸셰 오소 스쿨레 바라 브라.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Kvinnlig student",
+     "Åh ja, jag älskar det stället, och det ligger på vägen till skolan.",
+     "오 야, 야 엘스카르 데 스텔레트, 오 데 리게르 포 베겐 틸 스콜란.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Manlig student",
+     "Inte illa va?",
+     "인테 일라 바?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Kvinnlig student",
+     "Vilket ska jag söka?",
+     "빌케트 스카 야 쇠카?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Manlig student",
+     "Vilka två står det emellan? Kaféet eller att dela ut tidningen?",
+     "빌카 트보 스토르 데 에멜란? 카페에트 엘레르 아트 델라 우트 티드닝엔?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Kvinnlig student",
+     "Alltså, lönen för att dela ut tidningen är bra.",
+     "알트소, 뢰넨 푀르 아트 델라 우트 티드닝엔 에 브라.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Kvinnlig student",
+     "Okej, jag har bestämt mig. Jag antar att jag får gå upp tidigt.",
+     "오케이, 야 하르 베스템트 메이. 야 안타르 아트 야 포르 고 우프 티딕트.",
+     "좋아, 결정했어. 아침에 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(att dela ut tidningen)’입니다. timlön(시급)이 좋고, gå upp tidigt(일찍 일어나기)를 결국 받아들입니다.",
+   "tips": [
+    "söka ett jobb — ‘지원하다’. jobbannons는 ‘구인 광고’.",
+    "snabbköpskassörska — ‘슈퍼마켓 계산원(여성형)’. snabbköp은 스웨덴식 ‘슈퍼마켓’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자 (þ ð æ ö)",
+   "src": "(재생목록에 없음) Reading Icelandic Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 아이슬란드어로 새로 작성했습니다. 문자 þ(무성 th)·ð(유성 th)·æ·ö를 모두 살렸습니다.",
+   "q": [
+    "Karl- og kvennemi eru að skoða atvinnuauglýsingar. Hvaða vinnu ætlar kvenneminn að sækja um?",
+    "카를 오 크벤네미 에루 아드 스코다 아트빈나위글리싱가르. 크바다 빈뉴 아이틀라르 크벤네민 아드 사이크야 윔?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Kvennemi",
+     "Hvað finnst þér um þessa vinnu? Tímakaupið er frekar hátt.",
+     "크바드 핀스트 셰르 윔 페사 빈뉴? 티마카위피드 에르 프레카르 하우트.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Karlnemi",
+     "Já, kaupið lítur vel út, en gætirðu virkilega dreift dagblöðum?",
+     "야우, 카위피드 리투르 벨 우트, 엔 가이티르두 비르킬레가 드레이프트 다그블뢰둠?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Kvennemi",
+     "Auðvitað, ég er góð á hjóli. En ég hef áhyggjur af því að þurfa að vakna snemma.",
+     "외드비타드, 예 에르 고우드 아우 욜리. 엔 예 헤브 아흐그주르 아프 크비 아드 투르바 아드 바크나 스넴마.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나야 하는 게 걱정이야."
+    ],
+    [
+     "Karlnemi",
+     "Hvað með þessa? Kaupið er ekki eins hátt, en þú getur unnið tvo eða þrjá daga í viku og byrjar á kvöldin.",
+     "크바드 메드 페사? 카위피드 에르 에키 에인스 하우트, 엔 투 게투르 운니드 트보 에다 트랴우 다가 이 비퀴 오 비르야르 아우 크뵐딘.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번, 저녁에 시작하는 일이야."
+    ],
+    [
+     "Kvennemi",
+     "Þessa? Kassadama í stórmarkaði, hmm. Það væri gott að vinna eftir skóla.",
+     "페사? 카사다마 이 스토르마르카디, 흠. 타드 바이리 고트 아드 빈나 에프티르 스코울라.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Karlnemi",
+     "Þessi á kaffihúsi gæti líka verið góð.",
+     "페시 아우 카피후시 가이티 리카 베리드 고우드.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Kvennemi",
+     "Ó já, mér þykir þessi staður æðislegur, og hann er á leiðinni í skólann.",
+     "오우 야우, 미에르 티키르 페시 스타두르 아이디슬레귀르, 오 한 에르 아우 레이딘니 이 스코울란.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Karlnemi",
+     "Ekki slæmt, ha?",
+     "에키 슬라임트, 하?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Kvennemi",
+     "Hverri á ég að sækja um?",
+     "크베리 아우 예 아드 사이크야 윔?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Karlnemi",
+     "Milli hverra tveggja ertu að velja? Kaffihúsið og dagblaðaúthlutunina?",
+     "밀리 크베라 트베갸 에르투 아드 벨야? 카피후시드 오 다그블라다우트흘뤼튀니나?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Kvennemi",
+     "Já, kaupið fyrir dagblaðaúthlutunina er mjög gott.",
+     "야우, 카위피드 피리르 다그블라다우트흘뤼튀니나 에르 묘그 고트.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Kvennemi",
+     "Allt í lagi, ég er búin að ákveða mig. Ég verð bara að vakna snemma.",
+     "알트 이 라기, 예 에르 부인 아드 아우크베다 메이. 예 베르드 바라 아드 바크나 스넴마.",
+     "좋아, 결정했어. 아침에 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(dagblaðaúthlutun)’입니다. tímakaup(시급)이 좋은 후보이고, vakna snemma(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "sækja um (vinnu) — ‘(일을) 지원하다’. atvinnuauglýsing은 ‘구인 광고’.",
+    "dreifa dagblöðum — ‘신문을 배달하다’. dreifa는 ‘나눠 주다·배포하다’라는 뜻의 동사입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자 (ą ć ę ł ń ó ś ź ż)",
+   "src": "Learn Polish - Polish Listening - Reading Polish Job Postings",
+   "dur": "3:06",
+   "url": "https://www.youtube.com/watch?v=UKAUQ9NRJMM",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인해 오인식(‘klasa wygląda dobrze’→stawka, ‘zdecydowany’→zdecydowałam się)만 바로잡았습니다. ą ć ę ł ń ó ś ź ż를 모두 살렸습니다.",
+   "q": [
+    "Studenci, chłopak i dziewczyna, przeglądają ogłoszenia o pracę. O jaką pracę będzie się ubiegać studentka?",
+    "스투덴치, 흐워팍 이 지에브치나, 프제글론다용 오그워셰니아 오 프라쳉. 오 야콩 프라쳉 벵지에 시엥 우비에가치 스투덴트카?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Studentka",
+     "Co myślisz o tej pracy? Stawka za godzinę jest całkiem wysoka.",
+     "초 미실리시 오 테이 프라치? 스타프카 자 고진에 예스트 차우키엠 비소카.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Student",
+     "No, stawka wygląda dobrze, ale czy na pewno możesz zająć się dostawą gazet?",
+     "노, 스타프카 비그론다 도브제, 알레 치 나 페브노 모제시 자욘치 시에 도스타봉 가제트?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Studentka",
+     "Pewnie, dobrze jeżdżę na rowerze. Ale martwię się o wstawanie wcześnie rano.",
+     "페브니에, 도브제 예주제 나 로베제. 알레 마르트비엥 시에 오 프스타바니에 프체시니에 라노.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Student",
+     "Co powiesz na to? Nie płacą zbyt dużo, ale możesz pracować wieczorami dwa lub trzy dni w tygodniu.",
+     "초 포비에시 나 토? 니에 프와촌 즈비트 두조, 알레 모제시 프라초바치 비에초라미 드바 룹 트시 드니 브 티고드니우.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 저녁에 일할 수 있어."
+    ],
+    [
+     "Studentka",
+     "Ta? Kasjerka w supermarkecie. Dobrze by było pracować po szkole.",
+     "타? 카시에르카 브 수페르마르케치에. 도브제 비 보워 프라초바치 포 슈콜레.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하기 좋겠다."
+    ],
+    [
+     "Student",
+     "Ta praca w kawiarni może też być dobra.",
+     "타 프라차 브 카비아르니 모제 테시 비치 도브라.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Studentka",
+     "Uwielbiam to miejsce, i jest po drodze do mojej szkoły.",
+     "우비엘비암 토 미에이스체, 이 예스트 포 드로제 도 모예이 슈콜리.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Student",
+     "Nieźle, prawda?",
+     "니에즐레, 프라브다?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Studentka",
+     "Gdzie powinnam złożyć podanie?",
+     "그제 포빈남 즈워지치 포다니에?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Student",
+     "Nad którymi się zastanawiasz? Nad kawiarnią i dostawą gazet?",
+     "나드 크투리미 시에 자스타나비아시? 나드 카비아르니옹 이 도스타봉 가제트?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Studentka",
+     "Tak, stawka za dostawę gazet jest naprawdę dobra.",
+     "탁, 스타프카 자 도스타베 가제트 예스트 나프라브됭 도브라.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Studentka",
+     "Dobra, zdecydowałam się. Wygląda na to, że będę musiała wstawać wcześnie rano.",
+     "도브라, 즈데치도바와움 시에. 비그론다 나 토, 제 벵데 무시아와 프스타바치 프체시니에 라노.",
+     "좋아, 결정했어. 아침에 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(dostawa gazet)’입니다. stawka(시급)가 좋아 최종 선택이 되고, wstawanie wcześnie rano(일찍 일어나기)를 감수합니다.",
+   "tips": [
+    "składać podanie (o pracę) — ‘(일자리에) 지원서를 내다’. ogłoszenie o pracę는 ‘구인 광고’.",
+    "zastanawiać się nad ~ — ‘~을 두고 고민하다’. Nad którymi się zastanawiasz?가 ‘둘 중에 고민이야?’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자 (ä ö)",
+   "src": "Finnish Listening Practice - Reading Finnish Job Postings",
+   "dur": "3:37",
+   "url": "https://www.youtube.com/watch?v=1Acxfnqvx1g",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막을 확인해 오인식(‘koulumatkani’·‘kaippa’)만 표준 표기로 다듬었습니다.",
+   "q": [
+    "Mies- ja naisopiskelija katsovat työpaikkailmoituksia. Mihin työpaikkaan naisopiskelija aikoo hakea?",
+    "미에스- 야 나이소피스켈리야 캇초바트 튀외패이칼일모이툭시아. 미힌 튀외패이칸 나이소피스켈리야 아이코 하케아?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Naisopiskelija",
+     "Hei, mitä olet mieltä tästä työstä? Tuntipalkka on melko korkea.",
+     "헤이, 미타 올레트 미엘태 태스태 튀외스태? 툰티팔카 온 멜코 코르케아.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Miesopiskelija",
+     "Toki, palkka näyttää hyvältä, mutta pystyisitkö oikeasti selviytymään sanomalehtien jakelureitistä?",
+     "토키, 팔카 나윗태 휘발태, 무타 뷔스튀싯쾨 오이케아스티 셀비튀트뮈애안 사노말레티엔 야켈루레이티스태?",
+     "시급은 좋아 보이는데, 신문 배달 코스를 정말 해낼 수 있겠어?"
+    ],
+    [
+     "Naisopiskelija",
+     "Tottakai, olen hyvä ajamaan polkupyörällä. Mutta olen hiukan huolissani aikaisesta heräämisestä.",
+     "토타카이, 올렌 휘배 아야만 폴쿠퓌외랠래. 무타 올렌 히우칸 훌리사니 아이카이스타 헤래미세스태.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 좀 걱정이야."
+    ],
+    [
+     "Miesopiskelija",
+     "Entäpä tämä? Palkka ei ole niin korkea, mutta voit tehdä töitä kahtena tai kolmena päivänä viikossa ja aloittaa työt illalla.",
+     "엔태패 태매? 팔카 에이 올레 니인 코르케아, 무타 보이트 테대 튀외태 카흐테나 타이 콜메나 패이배내 비코사 야 알로잍타 튀엿 일랄라.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있어."
+    ],
+    [
+     "Naisopiskelija",
+     "Ai tämäkö? Supermarketin kassa vai? No, olisi hyvä työskennellä koulun jälkeen.",
+     "아이 태매쾨? 수퍼마르케틴 카사 바이? 노, 올리시 휘배 튀외스켄넬래 쿨룬 얠켄.",
+     "이거? 슈퍼마켓 계산대구나. 학교 끝나고 일하면 좋겠다."
+    ],
+    [
+     "Miesopiskelija",
+     "Tämä kahvikaupan paikka saattaisi olla myös hyvä.",
+     "태매 카흐비카우판 패이카 사탙이시 올라 뮈외스 휘배.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Naisopiskelija",
+     "Ai joo, minä rakastan tuota paikkaa, ja se on koulumatkani varrella.",
+     "아이 요오, 미내 라카스탄 투오타 패이카, 야 세 온 쿨루맡카니 바렐라.",
+     "아 좋아, 나 저 카페 정말 좋아해. 우리 학교 가는 길에 있어."
+    ],
+    [
+     "Miesopiskelija",
+     "Ei huono, vai mitä?",
+     "에이 후오노, 바이 미태?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Naisopiskelija",
+     "Mihin minun pitäisi hakea?",
+     "미힌 미눈 피태이시 하케아?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Miesopiskelija",
+     "Minkä kahden paikan välillä mietit? Kahvikaupan ja sanomalehtityön välilläkö?",
+     "민캐 카흐덴 패이칸 밸릴래 미엣잍? 카흐비카우판 야 사노말레티튀엔 밸릴래쾨?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Naisopiskelija",
+     "Niin, palkka sanomalehtireitistä on todella hyvä.",
+     "니인, 팔카 사노말레티레이티스태 온 토델라 휘배.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Naisopiskelija",
+     "Okei, tein päätöksen. Kai minun vain täytyy herätä aikaisin.",
+     "오케이, 테인 패애퇴크센. 카이 미눈 바인 태튀이 헤래태 아이카이신.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(sanomalehtien jakelureitti)’입니다. tuntipalkka(시급)가 좋아 최종 후보가 되고, aikainen herääminen(일찍 일어나기)을 받아들입니다.",
+   "tips": [
+    "hakea (työtä) — ‘(일을) 지원하다’. työpaikkailmoitus는 ‘구인 광고’.",
+    "selviytyä jostakin — ‘~을 해내다·견뎌내다’. pystyisitkö selviytymään? 이 ‘해낼 수 있겠어?’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자 (á é í ó ú)",
+   "src": "(재생목록에 없음) Reading Irish Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 아일랜드어로 새로 작성했습니다. 장음 부호(á é í ó ú)를 모두 살렸습니다.",
+   "q": [
+    "Tá mac léinn fireann agus mac léinn baineann ag féachaint ar fhógraí poist. Cén post a mbeidh an mac léinn baineann ag déanamh iarratais air?",
+    "타 막 렌 피런 아거스 막 렌 반난 어 페어헌트 어르 오그리 포스타. 켄 포스트 어 멜 막 렌 반난 어 데너브 이어러티스 어르?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Mac léinn baineann",
+     "Féach air seo. Cad a cheapann tú faoin jab seo? Tá an pá san uair sách ard.",
+     "페아흐 어르 셔. 카드 어 캬판 투 푼 잡 셔? 타 언 파 산 우어 사흐 아르드.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Mac léinn fireann",
+     "Ceart go leor, tá an pá go maith, ach an bhféadfá bealach seachadta nuachtán a dhéanamh i ndáiríre?",
+     "캬르트 구 러, 타 언 파 구 마, 아흐 언 베어더 베알라흐 샤허트다 누어흐탄 어 예너브 이 네어리러?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Mac léinn baineann",
+     "Ar ndóigh, táim go maith ar an rothar. Ach tá imní orm faoi éirí go luath.",
+     "어르 노이, 타임 구 마 어르 언 로허르. 아흐 타 임니 오름 페 에리 구 루어.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Mac léinn fireann",
+     "Cad faoi seo? Níl an pá chomh hard, ach is féidir leat obair dhá nó trí lá sa tseachtain agus tosú tráthnóna.",
+     "카드 페 셔? 닐 언 파 호우 아르드, 아흐 이스 페디르 래트 오버르 가 노 트리 라 사 셔흐틴 아거스 토수 트라흐노너.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 오후 늦게 시작할 수 있어."
+    ],
+    [
+     "Mac léinn baineann",
+     "Seo? Airgeadóir ollmhargaí, hmm. Bheadh sé go maith obair tar éis na scoile.",
+     "셔? 아르게더르 올와르기, 흠. 베어흐 셰 구 마 오버르 타르 에스 너 스콜레.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하면 좋겠다."
+    ],
+    [
+     "Mac léinn fireann",
+     "Bheadh an ceann seo i gcaifé go maith freisin.",
+     "베어흐 언 캰 셔 이 가페 구 마 프레신.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Mac léinn baineann",
+     "Ó sea, is breá liom an áit sin, agus tá sé ar mo bhealach chun na scoile.",
+     "오 샤, 이스 브라 름 언 아트 신, 아거스 타 셰 어르 무 벨라흐 훈 너 스콜레.",
+     "아 좋아, 나 저 카페 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Mac léinn fireann",
+     "Níl sé dona, an bhfuil?",
+     "닐 셰 도너, 언 윌?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Mac léinn baineann",
+     "Hmm, cén ceann ar chóir dom iarratas a dhéanamh air?",
+     "흠, 켄 캰 어르 코르 돔 이어러터스 어 예너브 어르?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Mac léinn fireann",
+     "Idir cé acu den dá cheann atá tú? An caifé nó an bealach seachadta nuachtán?",
+     "이디르 케 아쿠 덴 다 캰 어타 투? 언 카페 노 언 베알라흐 샤허트다 누어흐탄?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Mac léinn baineann",
+     "Sea, tá an pá don bhealach nuachtán an-mhaith.",
+     "샤, 타 언 파 돈 벨라흐 누어흐탄 안 와.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Mac léinn baineann",
+     "Ceart go leor, tá mé socraithe. Is dócha go gcaithfidh mé éirí go luath.",
+     "캬르트 구 러, 타 메 소크리헤. 이스 도허 구 가히 메 에리 구 루어.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(bealach seachadta nuachtán)’입니다. pá(시급·보수)가 좋아 최종 후보가 되고, éirí go luath(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "iarratas a dhéanamh ar phost — ‘일에 지원하다’. fógra poist는 ‘구인 광고’.",
+    "is breá liom ~ — ‘~을 정말 좋아한다’. 아일랜드어에는 ‘have’ 동사가 없어 tá … agam으로 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자 + 장모음(ā ē ī ō ū)",
+   "src": "(재생목록에 없음) Reading Latin Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 고전 라틴어로 새로 작성했습니다. 장모음(ā ē ī ō ū)을 모두 표기했고, ‘슈퍼마켓·카페’는 고전어에 없어 taberna magna·thermopōlium으로 옮겼습니다.",
+   "q": [
+    "Discipulus et discipula tabulās operārum legunt. Quod officium discipula petitura est?",
+    "디스키풀루스 에트 디스키풀라 타불라스 오페라룸 레군트. 크보드 오피키움 디스키풀라 페티투라 에스트?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Discipula",
+     "Vidē hanc tabulam. Quid putās dē hōc officiō? Mercēs hōrāria satis magna est.",
+     "비데 한크 타불람. 크비드 푸타스 데 혹 오피키오? 메르케스 호라리아 사티스 마그나 에스트.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Discipulus",
+     "Vērō, mercēs bona vidētur, sed potesne vērē acta diurna distribuere?",
+     "베로, 메르케스 보나 비데투르, 세드 포테스네 베레 악타 디우르나 디스트리부에레?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Discipula",
+     "Certe! Birotā bene vehor. Sed mē sollicitat quod māne surgendum est.",
+     "케르테! 비로타 베네 베호르. 세드 메 솔리키탙 크보드 마네 수르겐둠 에스트.",
+     "그럼! 나 자전거 잘 탄다. 근데 아침에 일찍 일어나야 하는 게 걸린다."
+    ],
+    [
+     "Discipulus",
+     "Quid dē hāc? Mercēs nōn tam magna est, sed duōbus vel tribus diēbus in septimānā labōrāre potes et vespere incipis.",
+     "크비드 데 학? 메르케스 논 탐 마그나 에스트, 세드 두오부스 벨 트리부스 디에부스 인 셉티마나 라보라레 포테스 에트 베스페레 인키피스.",
+     "이건 어때? 시급은 그렇게 크지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있다."
+    ],
+    [
+     "Discipula",
+     "Hanc? Ministra in tabernā magnā, hui. Bonum esset post scholam labōrāre.",
+     "한크? 미니스트라 인 타베르나 마그나, 후이. 보눔 에셋 포스트 스콜람 라보라레.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일하면 좋겠다."
+    ],
+    [
+     "Discipulus",
+     "Hoc in thermopōliō fortasse quoque bonum esset.",
+     "혹 인 테르모폴리오 포르탓세 크보크 보눔 에셋.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Discipula",
+     "Ō ita, illum locum amō, et in viā ad scholam est.",
+     "오 이타, 일룸 로쿰 아모, 에트 인 비아 아드 스콜람 에스트.",
+     "아 좋아, 나 저 카페 좋아한다. 그리고 학교 가는 길에 있다."
+    ],
+    [
+     "Discipulus",
+     "Nōn male, annōn?",
+     "논 말레, 안논?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Discipula",
+     "Hem, quod officium petam?",
+     "헴, 크보드 오피키움 페탐?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Discipulus",
+     "Inter quōs duōs dubitās? Thermopōlium et acta diurna?",
+     "인테르 크보스 두오스 두비타스? 테르모폴리움 에트 악타 디우르나?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Discipula",
+     "Ita, mercēs actōrum diurnōrum valdē bona est.",
+     "이타, 메르케스 악토룸 디우르노룸 발데 보나 에스트.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Discipula",
+     "Age, cōnstituī. Crās māne surgendum erit.",
+     "아게, 콘스티투이. 크라스 마네 수르겐둠 에리트.",
+     "좋아, 결정했다. 내일 아침에 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(acta diurna distribuere)’입니다. mercēs hōrāria(시급)가 좋고, māne surgere(아침에 일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "merx·mercēs — ‘보수·품삯’. 고전 라틴어에서 ‘임금’은 mercēs, ‘시급’은 mercēs hōrāria입니다.",
+    "acta diurna — ‘신문’(직역: 날마다의 기록). distribuere는 ‘나눠 주다·배달하다’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "(재생목록에 없음) Reading Afrikaans Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 아프리칸스어로 새로 작성했습니다.",
+   "q": [
+    "’n Manlike en ’n vroulike student kyk na werksadvertensies. Vir watter werk gaan die student aansoek doen?",
+    "엔 마늘리케 엔 엔 프라울리케 스튀던트 카이크 나 베르크스아트베르텐시스. 피르 바터 베르크 한 디 스튀던트 안수크 둔?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Vroulike student",
+     "Kyk hier. Wat dink jy van hierdie werk? Die uurloon is redelik hoog.",
+     "카이크 히르. 바트 딩크 유 판 히르디 베르크? 디 위를론 이스 레더릭 호흐.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Manlike student",
+     "Natuurlik, die loon lyk goed, maar kan jy regtig ’n koerantroete doen?",
+     "나튀를릭, 디 론 레이크 훗, 마르 칸 유 렉틱 엔 쿠란트루터 둔?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Vroulike student",
+     "Natuurlik, ek is goed met ’n fiets. Maar ek is bekommerd daaroor dat ek vroeg moet opstaan.",
+     "나튀를릭, 엑 이스 훗 멧 엔 피츠. 마르 엑 이스 버코머르트 다로르 다트 엑 프루흐 뭇 옵스탄.",
+     "그럼, 나 자전거 잘 타. 근데 일찍 일어나야 하는 게 걱정이야."
+    ],
+    [
+     "Manlike student",
+     "Wat van hierdie een? Die loon is nie so hoog nie, maar jy kan twee of drie dae per week werk en saans begin.",
+     "바트 판 히르디 언? 디 론 이스 니 소 호흐 니, 마르 유 칸 트베 오프 드리 다이 페르 베이크 베르크 엔 산스 버힌.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있어."
+    ],
+    [
+     "Vroulike student",
+     "Hierdie een? Kassier by ’n supermark, hm. Dit sal goed wees om ná skool te werk.",
+     "히르디 언? 카시르 베이 엔 수퍼마르크, 흠. 딧 살 훗 베이스 옴 나 스콜 트 베르크.",
+     "이거? 슈퍼마켓 계산원이네. 학교 끝나고 일하면 좋겠다."
+    ],
+    [
+     "Manlike student",
+     "Hierdie een by ’n koffiewinkel sal dalk ook goed wees.",
+     "히르디 언 베이 엔 코피빙켈 살 달크 오크 훗 베이스.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Vroulike student",
+     "O ja, ek hou baie van daardie plek, en dit is op pad skool toe.",
+     "오 야, 엑 호 바이 판 다르디 플렉, 엔 딧 이스 옵 파트 스콜 투.",
+     "아 좋아, 나 저 카페 정말 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Manlike student",
+     "Nie sleg nie, nè?",
+     "니 슬레흐 니, 네?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Vroulike student",
+     "Hm, vir watter een moet ek aansoek doen?",
+     "흠, 피르 바터 언 뭇 엑 안수크 둔?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Manlike student",
+     "Tussen watter twee is dit? Die koffiewinkel en die koerantroete?",
+     "튀선 바터 트베 이스 딧? 디 코피빙켈 엔 디 쿠란트루터?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Vroulike student",
+     "Ja, die loon vir die koerantroete is regtig goed.",
+     "야, 디 론 피르 디 쿠란트루터 이스 렉틱 훗.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Vroulike student",
+     "Goed, ek het besluit. Ek sal maar vroeg moet opstaan.",
+     "훗, 엑 헷 버슬뤼트. 엑 살 마르 프루흐 뭇 옵스탄.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(koerantroete)’입니다. uurloon(시급)이 좋아 최종 후보가 되고, vroeg opstaan(일찍 일어나기)을 받아들입니다.",
+   "tips": [
+    "aansoek doen (vir ’n werk) — ‘(일에) 지원하다’. werksadvertensie는 ‘구인 광고’.",
+    "koerantroete — ‘신문 배달 코스’. 네덜란드어 krantenwijk와 같은 구조의 말입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "普通话",
+   "script": "간체자 + 병음·성조",
+   "src": "Chinese Listening Practice - Reading Chinese Job Postings",
+   "dur": "2:54",
+   "url": "https://www.youtube.com/watch?v=bdmtR2mTCtg",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막 트랙이 없어(스크립트 패널 없음), 확인된 공통 대화 흐름에 맞춰 보통화 표준 표기로 복원했습니다. 간체자와 병음·성조를 함께 적었습니다.",
+   "q": [
+    "一个男学生和一个女学生在看招聘广告。女学生要申请哪个工作？",
+    "Yīgè nán xuéshēng hé yīgè nǚ xuéshēng zài kàn zhāopìn guǎnggào. Nǚ xuéshēng yào shēnqǐng nǎge gōngzuò?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "女学生",
+     "你看这个工作怎么样？时薪挺高的。",
+     "Nǐ kàn zhège gōngzuò zěnmeyàng? Shíxīn tǐng gāo de.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "男学生",
+     "时薪是不错，可是你真的能送报纸吗？",
+     "Shíxīn shì búcuò, kěshì nǐ zhēnde néng sòng bàozhǐ ma?",
+     "시급은 좋은데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "女学生",
+     "当然能。我骑车骑得很好。可是我怕起不来那么早。",
+     "Dāngrán néng. Wǒ qí chē qí de hěn hǎo. Kěshì wǒ pà qǐ bù lái nàme zǎo.",
+     "그럼 할 수 있지. 나 자전거 잘 타. 근데 그렇게 일찍 일어날 자신이 없어."
+    ],
+    [
+     "男学生",
+     "那这个呢？工资没那么高，不过一星期只用上两三天班，而且是晚上开始。",
+     "Nà zhège ne? Gōngzī méi nàme gāo, búguò yī xīngqī zhǐ yòng shàng liǎng sān tiān bān, érqiě shì wǎnshang kāishǐ.",
+     "이건 어때? 월급은 그렇게 높지 않은데, 일주일에 두세 번만 나가면 되고 저녁에 시작이야."
+    ],
+    [
+     "女学生",
+     "这个啊？超市收银员。放学以后能上班，挺好的。",
+     "Zhège a? Chāoshì shōuyínyuán. Fàngxué yǐhòu néng shàngbān, tǐng hǎo de.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일할 수 있어서 좋다."
+    ],
+    [
+     "男学生",
+     "这个咖啡店的也不错。",
+     "Zhège kāfēidiàn de yě búcuò.",
+     "이 카페 자리도 괜찮은데."
+    ],
+    [
+     "女学生",
+     "嗯，我很喜欢那家店，而且就在我上学的路上。",
+     "Ńg, wǒ hěn xǐhuan nà jiā diàn, érqiě jiù zài wǒ shàngxué de lùshang.",
+     "응, 나 저 가게 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "男学生",
+     "不错吧？",
+     "Búcuò ba?",
+     "나쁘지 않지?"
+    ],
+    [
+     "女学生",
+     "嗯……那我该申请哪个呢？",
+     "Ńg…… nà wǒ gāi shēnqǐng nǎge ne?",
+     "음…… 그럼 어디에 지원해야 하나."
+    ],
+    [
+     "男学生",
+     "你在犹豫哪两个？咖啡店和送报纸？",
+     "Nǐ zài yóuyù nǎ liǎng gè? Kāfēidiàn hé sòng bàozhǐ?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "女学生",
+     "对，送报纸的工资真的很高。",
+     "Duì, sòng bàozhǐ de gōngzī zhēnde hěn gāo.",
+     "응, 신문 배달이 시급이 정말 높으니까."
+    ],
+    [
+     "女学生",
+     "好吧，我决定了。那就只好早起了。",
+     "Hǎo ba, wǒ juédìng le. Nà jiù zhǐhǎo zǎo qǐ le.",
+     "좋아, 결정했어. 그럼 일찍 일어나야지."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(送报纸)’입니다. 时薪(시급)이 높고, 早起(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "招聘广告(zhāopìn guǎnggào) — ‘구인 광고’. 申请(shēnqǐng)은 ‘(일자리에) 지원하다’.",
+    "时薪(shíxīn)·工资(gōngzī) — ‘시급·임금’. 送报纸(sòng bàozhǐ)는 ‘신문을 배달하다’."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話",
+   "script": "번체자 + 월병(Jyutping)",
+   "src": "Cantonese Listening Practice - Reading Cantonese Job Postings",
+   "dur": "2:56",
+   "url": "https://www.youtube.com/watch?v=bYaz2vNUXIU",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막 트랙이 없어, 확인된 공통 대화 흐름에 맞춰 홍콩식 광둥어로 복원했습니다. 번체자와 월병(Jyutping) 성조 숫자를 함께 적었습니다.",
+   "q": [
+    "一個男學生同一個女學生喺度睇招聘廣告。女學生會申請邊份工？",
+    "jat1 go3 naam4 hok6 saang1 tung4 jat1 go3 neoi5 hok6 saang1 hai2 dou6 tai2 ziu1 ping2 gwong2 gou3. neoi5 hok6 saang1 wui5 san1 cing2 bin1 fan6 gung1?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "女學生",
+     "你睇下呢份工點呀？時薪幾高㗎。",
+     "nei5 tai2 haa5 ni1 fan6 gung1 dim2 aa3? si4 san1 gei2 gou1 gaa3.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "男學生",
+     "時薪係幾好，不過你真係送得到報紙咩？",
+     "si4 san1 hai6 gei2 hou2, bat1 gwo3 nei5 zan1 hai6 sung3 dak1 dou3 bou3 zi2 me1?",
+     "시급은 좋은데, 신문 배달을 정말 해낼 수 있겠어?"
+    ],
+    [
+     "女學生",
+     "梗係得啦，我踩單車好叻㗎。不過我驚起唔到身咁早。",
+     "gang2 hai6 dak1 laa1, ngo5 caai2 daan1 ce1 hou2 lek1 gaa3. bat1 gwo3 ngo5 geng1 hei2 m4 dou2 san1 gam3 zou2.",
+     "당연히 되지, 나 자전거 잘 타. 근데 그렇게 일찍 일어날 자신이 없어."
+    ],
+    [
+     "男學生",
+     "噉呢份呢？人工冇咁高，不過一星期返兩三日，夜晚先開工。",
+     "gam2 ni1 fan6 ne1? jan4 gung1 mou5 gam3 gou1, bat1 gwo3 jat1 sing1 kei4 faan1 loeng5 saam1 jat6, je6 maan5 sin1 hoi1 gung1.",
+     "이건 어때? 월급은 그렇게 높지 않은데, 일주일에 두세 번, 밤에 시작이야."
+    ],
+    [
+     "女學生",
+     "呢份呀？超級市場收銀員。放學之後可以做，幾好呀。",
+     "ni1 fan6 aa3? ciu1 kap1 si5 coeng4 sau1 ngan2 jyun4. fong3 hok6 zi1 hau6 ho2 ji5 zou6, gei2 hou2 aa3.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 할 수 있어서 좋다."
+    ],
+    [
+     "男學生",
+     "呢間咖啡店嗰份都唔錯。",
+     "ni1 gaan1 gaa3 fe1 dim3 go2 fan6 dou1 m4 co3.",
+     "이 카페 자리도 괜찮은데."
+    ],
+    [
+     "女學生",
+     "係呀，我好鍾意嗰間舖，而且喺我返學條路上面。",
+     "hai6 aa3, ngo5 hou2 zung1 ji3 go2 gaan1 pou3, ji4 ce2 hai2 ngo5 faan1 hok6 tiu4 lou6 soeng6 min6.",
+     "응, 나 저 가게 좋아해. 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "男學生",
+     "唔錯啦，係咪？",
+     "m4 co3 laa1, hai6 mai6?",
+     "나쁘지 않지?"
+    ],
+    [
+     "女學生",
+     "嗯……噉我應該申請邊份？",
+     "m4…… gam2 ngo5 jing1 goi1 san1 cing2 bin1 fan6?",
+     "음…… 그럼 어디에 지원해야 하나."
+    ],
+    [
+     "男學生",
+     "你係咪喺咖啡店同送報紙之間揀緊？",
+     "nei5 hai6 mai6 hai2 gaa3 fe1 dim3 tung4 sung3 bou3 zi2 zi1 gaan1 gaan2 gan2?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "女學生",
+     "係呀，送報紙份人工真係好好。",
+     "hai6 aa3, sung3 bou3 zi2 fan6 jan4 gung1 zan1 hai6 hou2 hou2.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "女學生",
+     "好啦，我決定咗。唯有早啲起身囉。",
+     "hou2 laa1, ngo5 kyut3 ding6 zo2. wai4 jau5 zou2 di1 hei2 san1 lo1.",
+     "좋아, 결정했어. 그럼 일찍 일어나는 수밖에."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(送報紙)’입니다. 時薪(시급)이 높고, 早起(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "申請(san1 cing2) — ‘지원하다’. 見工(gin3 gung1)은 ‘면접 보다’. 招聘廣告(ziu1 ping2 gwong2 gou3)는 ‘구인 광고’.",
+    "幾高(gei2 gou1) — ‘꽤 높다’. 冇咁高(mou5 gam3 gou1)은 ‘그렇게 높지 않다’. 廣東話는 唔·冇·咗·㗎 같은 방언자와 어기조사를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "(재생목록에 없음) Reading Scots Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 스코츠로 새로 작성했습니다. 스코츠는 영어의 방언이 아니라 별도의 게르만계 언어로 다룹니다.",
+   "q": [
+    "A male an a female student are lookin at job adverts. Whit job is the female student gaun tae apply fur?",
+    "어 메일 언 어 피메일 스튜던트 아 루킨 앳 잡 애드버츠. 휫 잡 이즈 더 피메일 스튜던트 간 테 어플라이 퍼?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Female student",
+     "Hey, whit dae ye think o this job? The oorly pay is gey heich.",
+     "헤이, 휫 데 예 싱크 오 디스 잡? 더 우얼리 페이 이스 게이 히흐.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Male student",
+     "Aye, the pay looks braw, but could ye really dae a newspaper delivery route?",
+     "아이, 더 페이 룩스 브라우, 벗 쿠드 예 리얼리 데 어 뉴스페이퍼 딜리버리 룻?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Female student",
+     "Course I could! I'm guid on a bike. But I'm worriet aboot gettin up early.",
+     "쿠어스 아이 쿠드! 아임 귀드 온 어 바이크. 벗 아임 워리트 어부트 게틴 업 얼리.",
+     "그럼! 나 자전거 잘 타. 근데 일찍 일어나는 게 걱정이야."
+    ],
+    [
+     "Male student",
+     "Whit aboot this yin? The pay's no as heich, but ye can work twa or three days a week an start in the evenin.",
+     "휫 어부트 디스 인? 더 페이스 노 애즈 히흐, 벗 예 칸 워크 트와 오어 스리 데이즈 어 위크 안 스타트 인 디 이브닌.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있어."
+    ],
+    [
+     "Female student",
+     "This yin? A supermarket cashier, eh? Weel, it would be guid tae work efter schuil.",
+     "디스 인? 어 수퍼마켓 캐시어, 에? 위일, 잇 우드 비 귀드 테 워크 에프터 스쿨.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일하면 좋겠다."
+    ],
+    [
+     "Male student",
+     "This yin at a coffee shop micht be guid tae.",
+     "디스 인 앳 어 커피 숍 미흐트 비 귀드 테.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Female student",
+     "Och aye, I love that place! An it's on ma wye tae the schuil.",
+     "오흐 아이, 아이 러브 댓 플레이스! 안 잇츠 온 마 와이 테 더 스쿨.",
+     "아 좋아, 나 저 카페 좋아해! 그리고 학교 가는 길에 있어."
+    ],
+    [
+     "Male student",
+     "No bad, eh?",
+     "노 배드, 에?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Female student",
+     "Hmm, whilk yin should I apply fur?",
+     "흠, 휠크 인 슈드 아이 어플라이 퍼?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Male student",
+     "Whilk twa is it atween? The coffee shop an the newspaper route?",
+     "휠크 트와 이즈 잇 어트윈? 더 커피 숍 안 더 뉴스페이퍼 룻?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Female student",
+     "Aye, the pay fur the newspaper route is gey guid.",
+     "아이, 더 페이 퍼 더 뉴스페이퍼 룻 이스 게이 귀드.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Female student",
+     "Right, ma mind's made up. A suppose A'll jist hae tae get up early.",
+     "라이트, 마 마인즈 메이드 업. 어 서포즈 알 지스트 헤 테 게트 업 얼리.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(newspaper route)’입니다. pay(시급)가 좋아 최종 후보가 되고, gettin up early(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "gey — ‘꽤·아주’를 뜻하는 스코츠 강조 부사. heich는 ‘높은’, braw는 ‘좋은’.",
+    "whilk — ‘어느’. 스코츠는 영어와 같은 게르만계지만 whilk·yin·twa·guid처럼 고유 어휘를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney slang",
+   "script": "로마자",
+   "src": "(재생목록에 없음) Reading Cockney Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 런던 코크니 말투로 새로 작성했습니다. 운율 맞춤 표현은 대화에 나온 것만 썼습니다.",
+   "q": [
+    "A male and a female student are 'aving a butchers at some job adverts. Which job's the female student gonna apply for?",
+    "어 메일 앤 어 피메일 스튜던트 아 해빙 어 부처스 앳 섬 잡 애드버츠. 위치 잡스 더 피메일 스튜던트 거너 어플라이 포?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Female",
+     "Oi, what d'you reckon to this 'ere job? The hourly's pretty decent.",
+     "오이, 왓 듀 레컨 투 디스 히어 잡? 디 아울리스 프리티 디슨트.",
+     "이 일 어떻게 생각해? 시급이 꽤 괜찮아."
+    ],
+    [
+     "Male",
+     "Yeah, the dosh looks alright, but could you really do a newspaper delivery round?",
+     "예, 더 도시 룩스 올라잇, 벗 쿠드 유 리얼리 두 어 뉴스페이퍼 딜리버리 라운드?",
+     "돈은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Female",
+     "Course I could! I'm mustard on a bike. Mind you, I ain't keen on getting up at sparrow's.",
+     "코스 아이 쿠드! 아임 머스터드 온 어 바이크. 마인드 유, 아이 에인트 킨 온 게팅 업 앳 스패로우즈.",
+     "그럼! 나 자전거 잘 타. 근데 새벽에 일어나는 건 싫어."
+    ],
+    [
+     "Male",
+     "What about this one? The money ain't as good, but it's two or three days a week and you start in the evening.",
+     "왓 어바웃 디스 원? 더 머니 에인트 애즈 굿, 벗 잇츠 투 오어 스리 데이즈 어 위크 앤 유 스타트 인 디 이브닝.",
+     "이건 어때? 돈은 덜 하지만, 일주일에 두세 번이고 저녁에 시작이야."
+    ],
+    [
+     "Female",
+     "This one? A supermarket cashier, eh? That'd be alright after school.",
+     "디스 원? 어 수퍼마켓 캐시어, 에? 댓 우드 비 올라잇 애프터 스쿨.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 하기 괜찮겠다."
+    ],
+    [
+     "Male",
+     "This one in a caff might be a bit of alright an' all.",
+     "디스 원 인 어 캐프 마이트 비 어 빗 오브 올라잇 언 올.",
+     "이 카페 자리도 꽤 괜찮을걸."
+    ],
+    [
+     "Female",
+     "Yeah, I love that gaff! And it's on me way to school.",
+     "예, 아이 러브 댓 개프! 앤 잇츠 온 미 웨이 투 스쿨.",
+     "맞아, 나 저 가게 좋아해! 그리고 학교 가는 길이야."
+    ],
+    [
+     "Male",
+     "Not 'alf bad, eh?",
+     "낫 하프 배드, 에?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Female",
+     "Hmm, which one should I 'ave a go at?",
+     "흠, 위치 원 슈드 아이 해브 어 고 앳?",
+     "음, 어디에 한번 해볼까."
+    ],
+    [
+     "Male",
+     "Which two's it between? The caff and the newspaper round?",
+     "위치 투즈 잇 비트윈? 더 캐프 앤 더 뉴스페이퍼 라운드?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Female",
+     "Yeah, the money on the newspaper round's proper good.",
+     "예, 더 머니 온 더 뉴스페이퍼 라운즈 프라퍼 굿.",
+     "응, 신문 배달이 돈이 정말 좋으니까."
+    ],
+    [
+     "Female",
+     "Right, me mind's made up. Reckon I'll just 'ave to get up early.",
+     "라잇, 미 마인즈 메이드 업. 레컨 아일 저스트 해브 투 게트 업 얼리.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(newspaper round)’입니다. 코크니에서는 돈을 dosh, 보는 것(butchers)을 butchers hook, 새벽을 sparrow's(참새의 첫 울음)라고 돌려 말합니다.",
+   "tips": [
+    "butchers ← butcher's hook → look(보다). dosh는 ‘돈’, gaff는 ‘가게·집’, caff는 ‘카페’.",
+    "getting up at sparrow's — ‘참새가 울 때(새벽녘) 일어나기’. 코크니는 운율 맞춤(rhyming slang)으로 단어를 돌려 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "Learn Russian - Russian Listening Comprehension - Reading Russian Job Postings",
+   "dur": "2:55",
+   "url": "https://www.youtube.com/watch?v=iz2VpOsQpqs",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상은 자막이 없어, 확인된 공통 대화 흐름에 맞춰 러시아어 표준 표기로 복원했습니다. 키릴 문자와 ё를 그대로 살렸습니다.",
+   "q": [
+    "Студент и студентка смотрят объявления о работе. На какую работу будет подавать заявку студентка?",
+    "스투덴트 이 스투덴트카 스모트랴트 오브야브레니야 오 라보테. 나 카쿠유 라보투 부데트 파다바트 자야프쿠 스투덴트카?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Студентка",
+     "Смотри, что ты думаешь об этой работе? Почасовая оплата довольно высокая.",
+     "스마트리, 슈토 트이 두마예시 업 에타이 라보테? 파차소바야 아플라타 다볼노 비소카야.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Студент",
+     "Конечно, оплата хорошая, но ты правда сможешь развозить газеты?",
+     "카네슈나, 아플라타 하로샤야, 노 트이 프라브다 스모제시 라즈바지트 가제트이?",
+     "시급은 좋은데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Студентка",
+     "Конечно! Я хорошо езжу на велосипеде. Но меня беспокоит, что придётся рано вставать.",
+     "카네슈나! 야 하라쇼 예주 나 베라시페데. 노 미냐 베스파코이트, 슈토 프리됫샤 라나 프스타바트.",
+     "그럼! 나 자전거 잘 타. 근데 일찍 일어나야 하는 게 걸려."
+    ],
+    [
+     "Студент",
+     "А вот эта? Оплата не такая высокая, но можно работать два-три дня в неделю и начинать вечером.",
+     "아 보트 에타? 아플라타 니 타카야 비소카야, 노 모즈나 라보타트 드바-트리 드냐 브 니델류 이 나치나트 베체람.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있어."
+    ],
+    [
+     "Студентка",
+     "Эта? Кассир в супермаркете, да? Хорошо бы работать после школы.",
+     "에타? 카시르 브 수페르마르케테, 다? 하라쇼 브이 라보타트 포슬레 슈콜이.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일하면 좋겠다."
+    ],
+    [
+     "Студент",
+     "Эта в кофейне тоже неплохая.",
+     "에타 브 카페이네 토제 니플라하야.",
+     "이 카페 자리도 나쁘지 않은데."
+    ],
+    [
+     "Студентка",
+     "О да, я люблю это место, и оно по пути в школу.",
+     "오 다, 야 류블류 에타 메스타, 이 아노 파 푸티 브 슈콜루.",
+     "아 맞아, 나 저 곳 좋아해. 그리고 학교 가는 길이야."
+    ],
+    [
+     "Студент",
+     "Неплохо, да?",
+     "니플라하, 다?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Студентка",
+     "Хм, на какую же мне подать заявку?",
+     "흠, 나 카쿠유 제 므네 파다트 자야프쿠?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Студент",
+     "Между какими двумя? Кофейня или развозка газет?",
+     "메주 카키미 드붐야? 카페이냐 이리 라즈보스카 가제트?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Студентка",
+     "Да, оплата за развозку газет действительно хорошая.",
+     "다, 아플라타 자 라즈보스쿠 가제트 데이스트비텔노 하로샤야.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Студентка",
+     "Ладно, я решила. Придётся просто рано вставать.",
+     "라드나, 야 레쉴라. 프리됫샤 프로스타 라나 프스타바트.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(развозка газет)’입니다. почасовая оплата(시급)가 좋고, рано вставать(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "подать заявку — ‘지원서를 내다’. объявление о работе는 ‘구인 광고’.",
+    "придётся + 동사원형 — ‘~해야만 한다(어쩔 수 없다)’. ё는 항상 강세를 받습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자 (і ї є ґ)",
+   "src": "(재생목록에 없음) Reading Ukrainian Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 우크라이나어로 새로 작성했습니다. і ї є ґ를 모두 살렸습니다.",
+   "q": [
+    "Студент і студентка розглядають оголошення про роботу. На яку роботу подаватиме заявку студентка?",
+    "스투덴트 이 스투덴트카 로즈흘랴다유트 오홀로셴냐 프로 로보투. 나 야쿠 로보투 포다바티메 자야우쿠 스투덴트카?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Студентка",
+     "Дивись, що ти думаєш про цю роботу? Погодинна оплата досить висока.",
+     "드비시, 슈초 티 두마예시 프로 츄 로보투? 포호딘나 오플라타 도싯 비소카.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Студент",
+     "Звісно, оплата гарна, але ти справді зможеш розвозити газети?",
+     "즈비스노, 오플라타 하르나, 알레 티 스프라우디 즈모제시 로즈보지티 하제티?",
+     "시급은 좋은데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Студентка",
+     "Звісно! Я добре їжджу на велосипеді. Але мене турбує, що доведеться рано вставати.",
+     "즈비스노! 야 도브레 이즈주 나 벨로시페디. 알레 메네 투르부예, 슈초 도베데치샤 라노 브스타바티.",
+     "그럼! 나 자전거 잘 타. 근데 일찍 일어나야 하는 게 걸려."
+    ],
+    [
+     "Студент",
+     "А ось ця? Оплата не така висока, але можна працювати два-три дні на тиждень і починати ввечері.",
+     "아 오스 차? 오플라타 네 타카 비소카, 알레 모즈나 프라츄바티 드바-트리 드니 나 티즈덴 이 포치나티 브베체리.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있어."
+    ],
+    [
+     "Студентка",
+     "Ця? Касир у супермаркеті, так? Добре було б працювати після школи.",
+     "차? 카시르 우 수페르마르케티, 타크? 도브레 불로 프라츄바티 피슬랴 슈콜리.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일하면 좋겠다."
+    ],
+    [
+     "Студент",
+     "Ця в кав'ярні теж непогана.",
+     "차 브 카우야르니 테즈 네포하나.",
+     "이 카페 자리도 나쁘지 않은데."
+    ],
+    [
+     "Студентка",
+     "О так, я люблю це місце, і воно по дорозі до школи.",
+     "오 타크, 야 류블류 체 미스체, 이 보노 포 도로지 도 슈콜리.",
+     "아 맞아, 나 저 곳 좋아해. 그리고 학교 가는 길이야."
+    ],
+    [
+     "Студент",
+     "Непогано, так?",
+     "네포하노, 타크?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Студентка",
+     "Хм, на яку ж мені подати заявку?",
+     "흠, 나 야쿠 주 메니 포다티 자야우쿠?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Студент",
+     "Між якими двома? Кав'ярня чи розвезення газет?",
+     "미즈 야키미 두마? 카우야르냐 치 로즈베젠냐 하제트?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Студентка",
+     "Так, оплата за розвезення газет справді гарна.",
+     "타크, 오플라타 자 로즈베젠냐 하제트 스프라우디 하르나.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Студентка",
+     "Гаразд, я вирішила. Доведеться просто рано вставати.",
+     "하라즈드, 야 비리쉴라. 도베데치샤 프로스토 라노 브스타바티.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(розвезення газет)’입니다. оплата(보수)가 좋고, рано вставати(일찍 일어나기)를 받아들입니다.",
+   "tips": [
+    "подати заявку — ‘지원서를 내다’. оголошення про роботу는 ‘구인 광고’.",
+    "우크라이나어 고유 문자 і ї є ґ — 러시아어의 и·е·ё·г에 해당하지만 발음과 쓰임이 다릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자",
+   "src": "(재생목록에 없음) Reading Greek Job Postings",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라, 확인된 1-4 대화 흐름에 맞춰 그리스어로 새로 작성했습니다. 강세 부호(ά έ ή ί ό ύ ώ)를 모두 표기했습니다.",
+   "q": [
+    "Ένας φοιτητής και μια φοιτήτρια κοιτάζουν αγγελίες εργασίας. Για ποια δουλειά θα κάνει αίτηση η φοιτήτρια;",
+    "에나스 피티티스 케 미아 피티트리아 키타준 앙겔리에스 에르가시아스. 야 피아 둘리아 타 카니 에티시 이 피티트리아?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "Φοιτήτρια",
+     "Κοίτα, τι λες γι' αυτή τη δουλειά; Η ωρομίσθια αμοιβή είναι αρκετά υψηλή.",
+     "키타, 티 레스 얍 아프티 티 둘리아? 이 오로미스티아 아미비 이네 아르케타 입실리.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아."
+    ],
+    [
+     "Φοιτητής",
+     "Σίγουρα, η αμοιβή φαίνεται καλή, αλλά θα μπορούσες στ' αλήθεια να κάνεις διανομή εφημερίδων;",
+     "시구라, 이 아미비 페네테 칼리, 알라 타 보루세스 스트 알리티아 나 카니스 디아노미 에피메리돈?",
+     "시급은 좋아 보이는데, 신문 배달을 정말 할 수 있겠어?"
+    ],
+    [
+     "Φοιτήτρια",
+     "Φυσικά! Είμαι καλή με το ποδήλατο. Αλλά με ανησυχεί το πρωινό ξύπνημα.",
+     "피시카! 이메 칼리 메 토 포디라토. 알라 메 아니시키 토 프로이노 크시프니마.",
+     "그럼! 나 자전거 잘 타. 근데 아침에 일찍 깨는 게 걱정이야."
+    ],
+    [
+     "Φοιτητής",
+     "Τι λες για αυτή; Η αμοιβή δεν είναι τόσο υψηλή, αλλά μπορείς να δουλεύεις δύο ή τρεις μέρες την εβδομάδα και να ξεκινάς το βράδυ.",
+     "티 레스 야 아프티? 이 아미비 덴 이네 토소 입실리, 알라 보리스 나 둘레비스 디오 이 트리스 메레스 틴 에브도마다 케 나 크시키나스 토 브라디.",
+     "이건 어때? 시급은 그렇게 높지 않은데, 일주일에 두세 번 일하고 저녁에 시작할 수 있어."
+    ],
+    [
+     "Φοιτήτρια",
+     "Αυτή; Ταμίας σούπερ μάρκετ, ε; Θα ήταν καλά να δουλεύω μετά το σχολείο.",
+     "아프티? 타미아스 수퍼 마르케트, 에? 타 이탄 칼라 나 둘레보 메타 토 스콜리오.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일하면 좋겠다."
+    ],
+    [
+     "Φοιτητής",
+     "Αυτή σε ένα καφέ θα ήταν επίσης καλή.",
+     "아프티 세 에나 카페 타 이탄 에피시스 칼리.",
+     "이 카페 자리도 괜찮을 것 같은데."
+    ],
+    [
+     "Φοιτήτρια",
+     "Α, ναι, λατρεύω αυτό το μέρος, και είναι στον δρόμο για το σχολείο.",
+     "아, 네, 라트레보 아프토 토 메로스, 케 이네 스톤 드로모 야 토 스콜리오.",
+     "아 맞아, 나 저 곳 정말 좋아해. 그리고 학교 가는 길이야."
+    ],
+    [
+     "Φοιτητής",
+     "Δεν είναι άσχημα, έτσι δεν είναι;",
+     "덴 이네 아스히마, 에치 덴 이네?",
+     "나쁘지 않지?"
+    ],
+    [
+     "Φοιτήτρια",
+     "Χμ, σε ποια να κάνω αίτηση;",
+     "흠, 세 피아 나 카노 에티시?",
+     "음, 어디에 지원해야 하나."
+    ],
+    [
+     "Φοιτητής",
+     "Μεταξύ ποιων δύο είσαι; Το καφέ ή η διανομή εφημερίδων;",
+     "메탁시 피온 디오 이세? 토 카페 이 디아노미 에피메리돈?",
+     "둘 중에 고민이야? 카페랑 신문 배달?"
+    ],
+    [
+     "Φοιτήτρια",
+     "Ναι, η αμοιβή για τη διανομή εφημερίδων είναι πολύ καλή.",
+     "네, 이 아미비 야 티 디아노미 에피메리돈 이네 폴리 칼리.",
+     "응, 신문 배달이 시급이 정말 좋으니까."
+    ],
+    [
+     "Φοιτήτρια",
+     "Εντάξει, αποφάσισα. Θα πρέπει απλώς να ξυπνήσω νωρίς.",
+     "엔닥시, 아포파시사. 타 프레피 아플로스 나 크시프니소 노리스.",
+     "좋아, 결정했어. 그냥 일찍 일어나야겠네."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(διανομή εφημερίδων)’입니다. ωρομίσθια αμοιβή(시급)가 좋고, πρωινό ξύπνημα(아침 일찍 깨기)를 받아들입니다.",
+   "tips": [
+    "κάνω αίτηση (για δουλειά) — ‘(일에) 지원하다’. αγγελία εργασίας는 ‘구인 광고’.",
+    "Ωρομίσθιος/ωρομίσθια — ‘시간제의, 시급의’. 토노스(΄)가 붙은 ά έ ή ί ό ύ ώ를 그대로 살렸습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "Japanese Listening Comprehension - Reading Japanese Job Postings",
+   "dur": "3:29",
+   "url": "https://www.youtube.com/watch?v=RcYzIodIAbY",
+   "badge": "자동 자막 확인",
+   "note": "영상 자동 자막을 그대로 살렸습니다. 다른 언어판과 달리 일본어판은 ‘レジ係り’와 ‘カフェの店員’을 차례로 언급하고, 대화 전체의 고저 악센트를 아래에 표기했습니다.",
+   "q": [
+    "男の学生と女の学生がアルバイトの求人広告を見ながら話しています。女の学生はどの仕事に応募しますか。",
+    "오토코노 가쿠세-토 오나노 가쿠세-가 아루바이토노 큐-진 코-코쿠오 미나가라 하나시테이마스. 오나노 가쿠세-와 도노 시고토니 오-보 시마스카?",
+    "남학생과 여학생이 아르바이트 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 일에 지원할 것입니까?"
+   ],
+   "lines": [
+    [
+     "女の学生",
+     "見て見て。これ、時給が高くていいと思わない？",
+     "미테 미테. 코레, 지큐-가 타카쿠테 이이토 오모와나이?",
+     "이것 봐. 이거 시급이 높아서 좋지 않아?"
+    ],
+    [
+     "男の学生",
+     "あ、本当だ。この時給いいね。あ、でもこれ、新聞配達だよ。できるの？",
+     "아, 혼토-다. 코노 지큐- 이이네. 아, 데모 코레, 신분 핫타츠다요. 데키루노?",
+     "아, 정말이네. 이 시급 좋다. 아, 그런데 이거 신문 배달이야. 할 수 있겠어?"
+    ],
+    [
+     "女の学生",
+     "できるわよ。私、体力あるし。でも、早起きできるかちょっと心配なんだよね。",
+     "데키루와요. 와타시, 타이료쿠 아루시. 데모, 하야오키 데키루카 촛토 신파이난다요네.",
+     "할 수 있지. 나 체력도 있으니까. 근데 일찍 일어날 수 있을지 좀 걱정이야."
+    ],
+    [
+     "男の学生",
+     "じゃあ、これは？時給はまあまあだけど、週に2日から3日で、勤務時間は夕方からでいいって書いてあるよ。",
+     "자아, 코레와? 지큐-와 마아마아다케도, 슈-니 후츠카카라 밋카데, 킨무 지칸와 유-가타카라데 이이테 아루요.",
+     "그럼 이건 어때? 시급은 그럭저럭인데, 일주일에 2~3일이고 근무 시간은 저녁부터여도 된다고 적혀 있어."
+    ],
+    [
+     "女の学生",
+     "どれ？あ、本当だ。スーパーのレジ係りね。これなら学校の帰りにできるからいいね。",
+     "도레? 아, 혼토-다. 스-파-노 레지가카리네. 코레나라 갓코-노 카에리니 데키루카라 이이네.",
+     "어느 거? 아, 정말이네. 슈퍼 계산원이구나. 이건 학교 끝나고 할 수 있어서 좋다."
+    ],
+    [
+     "男の学生",
+     "こっちのカフェの店員も良さそうだよ。",
+     "콧치노 카페노 텐인모 요사소-다요.",
+     "이쪽 카페 점원도 좋을 것 같아."
+    ],
+    [
+     "女の学生",
+     "あ、いいね。このカフェ、おしゃれだし、学校に行く途中だしね。",
+     "아, 이이네. 코노 카페, 오샤레다시, 갓코-니 이쿠 도츄-다시네.",
+     "아, 좋네. 이 카페 예쁘고, 학교 가는 길이기도 하고."
+    ],
+    [
+     "男の学生",
+     "そうだよ。",
+     "소-다요.",
+     "그러니까."
+    ],
+    [
+     "女の学生",
+     "ああ、でもどうしよう。迷うな。",
+     "아아, 데모 도-시요-. 마요우나.",
+     "아아, 그런데 어떡하지. 고민되네."
+    ],
+    [
+     "男の学生",
+     "新聞配達と迷ってるの？",
+     "신분 핫타츠토 마욧테루노?",
+     "신문 배달이랑 고민 중이야?"
+    ],
+    [
+     "女の学生",
+     "そう、時給がいいからね。",
+     "소-, 지큐-가 이이카라네.",
+     "응, 시급이 좋으니까."
+    ],
+    [
+     "女の学生",
+     "決めた。私、早起き頑張ってみるわ。",
+     "키메타. 와타시, 하야오키 간밧테 미루와.",
+     "정했어. 나 일찍 일어나는 거 해볼게."
+    ]
+   ],
+   "ans": "정답은 ‘신문 배달(新聞配達)’입니다. 時給(시급)이 높고, 早起き(일찍 일어나기)를 받아들입니다. 레지係り(계산원)와 カフェ(카페)는 후보로만 남습니다.",
+   "tips": [
+    "時給(じきゅう)·求人広告(きゅうじんこうこく) — ‘시급·구인 광고’. 応募(おうぼ)する는 ‘지원하다’.",
+    "〜って書いてある — ‘~라고 적혀 있다’. 광고문을 읽어 주는 장면에서 자주 나오는 형태입니다."
+   ],
+   "pitch": [
+    "① 時給が高くて",
+    "じ[L]きゅ[H]う[H]が[L]｜た[L]か[H]く[L]て[L]",
+    "② 新聞配達",
+    "し[L]ん[H]ぶ[H]ん[H]｜は[L]い[H]た[H]つ[H] 둘 다 평판",
+    "형",
+    "③ 早起き",
+    "は[L]や[H]お[H]き[L] 3형(끝을 내림)",
+    "④ 週に2日から3日",
+    "しゅ[L]う[H]に[L]｜ふ[L]つ[H]か[L]｜か[L]ら[L]｜み",
+    "[L]っ[H]か[L]",
+    "⑤ レジ係り",
+    "れ[L]じ[H]｜が[L]か[H]り[H] 평판형",
+    "⑥ カフェの店員",
+    "か[L]ふぇ[H]の[L]｜て[L]ん[H]い[H]ん[H] 평판형",
+    "⑦ おしゃれだし",
+    "お[L]しゃ[H]れ[L]だ[L]し[L] 2형",
+    "⑧ 迷うな",
+    "ま[L]よ[H]う[L]な[L] 2형",
+    "⑨ どうしよう",
+    "ど[HL]う[L]し[L]よ[HL]う[L]",
+    "⑩ 決めた",
+    "き[L]め[H]た[H] 평판형",
+    "⑪ 頑張ってみるわ",
+    "が[L]ん[H]ば[H]っ[L]て[L]｜み[L]る[H]わ[L]",
+    "⑫ 応募しますか",
+    "お[L]う[H]ぼ[H]｜し[L]ま[H]す[H]か[L] 질문 억양은",
+    "끝을 올림"
+   ]
+  }
+ ]
+}
