@@ -192,6 +192,7 @@
       return '<div class="sent" data-row="' + i + '" role="button" tabindex="0">' +
         '<div class="no">' + esc(ln[0]) + '</div>' +
         '<div class="en">' + esc(ln[1]) + '</div>' +
+        (ln[4] ? '<div class="py">' + esc(ln[4]) + '</div>' : '') +
         (open
           ? '<div class="pron">' + esc(ln[2]) + '</div><div class="ko">' + esc(ln[3]) + '</div>'
           : '<button class="btn sm" data-show="' + i + '">발음·뜻 보기</button>') +
@@ -199,8 +200,7 @@
         '</div>';
     }).join('') + '</div>';
     return h;
-  }
-  function tailCards(L) {
+  }  function tailCards(L) {
     var h = '';
     if (L.ans) {
       h += '<div class="card"><h2>정답 · 요점</h2><p class="desc">' + esc(L.ans) + '</p></div>';
