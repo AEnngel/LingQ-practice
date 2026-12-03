@@ -1,0 +1,2147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LingQ 미니 스토리 연습장 v16 — 1a~23a · 67편 · 30개 언어</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --primary: #2563eb;
+    --primary-light: #eff6ff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --stress: #dc2626;
+    --tone: #059669;
+    --star: #d97706;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding-bottom: 70px;
+  }
+  header {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 12px 7px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-inner { max-width: 980px; margin: 0 auto; }
+  .title-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+  h1 { font-size: 1.02rem; font-weight: 800; color: var(--primary); }
+  h1 .ver { font-size: 0.72rem; font-weight: 700; color: #fff; background: var(--primary); border-radius: 6px; padding: 1px 6px; margin-left: 4px; vertical-align: 2px; }
+  h1 .range { font-size: 0.7rem; font-weight: 700; color: var(--muted); margin-left: 3px; }
+  .tabs { display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
+  .tab-btn {
+    flex: 0 0 auto;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  main { max-width: 980px; margin: 14px auto; padding: 0 12px; }
+  .storybar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+  }
+  .storybar .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .storybar label.key { font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+  #story-meta { font-size: 0.74rem; color: var(--muted); margin-top: 3px; display: block; line-height: 1.45; max-height: 2.9em; overflow: hidden; }
+  .controls {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  select, button {
+    font-family: inherit;
+    font-size: 0.85rem;
+    padding: 6px 9px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text);
+    cursor: pointer;
+  }
+  select { font-weight: 600; max-width: 100%; }
+  #lang-select { min-width: 200px; max-width: 100%; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 600; }
+  .btn-stop { background: #fee2e2; color: #7f1d1d; border-color: #fecaca; font-weight: 700; }
+  .btn-toggle.active { background: #fef3c7; border-color: #f59e0b; color: #92400e; font-weight: 600; }
+  .speed { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+  .speed .lbl { font-size: 0.75rem; color: var(--muted); font-weight: 700; margin-right: 2px; white-space: nowrap; }
+  .speed button { padding: 5px 8px; font-size: 0.78rem; white-space: nowrap; }
+  .btn-row { display: flex; gap: 6px; flex-wrap: wrap; width: 100%; }
+  .btn-row button { white-space: nowrap; }
+  .speed button.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 700; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(15,23,42,0.04);
+  }
+  .card-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+  .star-btn { padding: 4px 9px; font-size: 0.82rem; border-radius: 999px; }
+  .star-btn.on { background: #fffbeb; border-color: var(--star); color: var(--star); font-weight: 700; }
+  .label-chip {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #92400e;
+    background: #fef3c7;
+    border-radius: 999px;
+    padding: 2px 9px;
+    margin-bottom: 6px;
+  }
+  .label-chip.q { color: #1e40af; background: #dbeafe; }
+  .label-chip.a { color: #166534; background: #dcfce7; }
+  .orig-text { font-size: 1.4rem; font-weight: 700; margin-bottom: 10px; word-break: keep-all; overflow-wrap: anywhere; }
+  .trad-text { font-size: 0.95rem; color: #475569; margin: -4px 0 10px; }
+  .box { background: var(--bg); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .box-label { font-size: 0.74rem; font-weight: 700; color: var(--muted); margin-bottom: 3px; }
+  .pron-text, .nat-text, .ko-text { font-size: 0.98rem; }
+  .py-text { font-size: 0.98rem; font-weight: 600; letter-spacing: .01em; color: #0f766e; word-break: break-word; }
+  .fill-chip { display: inline-block; font-size: 0.68rem; font-weight: 800; color: #7c3aed; background: #f5f3ff;
+    border: 1px solid #ddd6fe; border-radius: 6px; padding: 1px 6px; vertical-align: 3px; margin-left: 6px; }
+  .hidden-blur { filter: blur(5px); cursor: pointer; user-select: none; }
+  .tag-stress { color: var(--stress); font-weight: 700; font-size: 0.85em; }
+  .tag-tone { color: var(--tone); font-weight: 700; font-size: 0.85em; }
+  table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.9rem; }
+  th, td { border-bottom: 1px solid var(--border); padding: 7px 6px; text-align: left; vertical-align: top; }
+  th { font-size: 0.76rem; color: var(--muted); font-weight: 700; background: var(--bg); position: sticky; top: 0; }
+  td:first-child { font-weight: 700; }
+  .legend { margin-top: 10px; padding: 9px 11px; border-radius: 10px; background: #f0fdf4; border: 1px solid #bbf7d0; font-size: 0.76rem; color: #14532d; line-height: 1.55; }
+  .legend b { color: #166534; }
+  .pill-list { display: flex; flex-wrap: nowrap; gap: 5px; margin-bottom: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; }
+  .pill-list::-webkit-scrollbar { display: none; }
+  .pill { flex: 0 0 auto; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--border); background: #fff; font-size: 0.78rem; }
+  .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 700; }
+  .pill.playing { background: #fde68a; border-color: #f59e0b; color: #78350f; font-weight: 800; }
+  .nav-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 12px; }
+  .quiz-opt {
+    display: block; width: 100%; text-align: left;
+    padding: 11px 13px; margin-top: 7px;
+    border: 1px solid var(--border); border-radius: 10px; background: #fff; font-size: 0.94rem;
+  }
+  .quiz-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; font-weight: 700; }
+  .quiz-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+  .quiz-audio { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 8px; }
+  .q-blank { font-size: 1.35rem; font-weight: 700; margin-bottom: 8px; }
+  .q-blank .blank { color: var(--primary); border-bottom: 3px solid var(--primary); padding: 0 14px; }
+  .q-feedback { margin-top: 10px; font-weight: 700; font-size: 0.95rem; min-height: 1.4em; }
+  .q-feedback.ok { color: #15803d; }
+  .q-feedback.no { color: #b91c1c; }
+  .q-score { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+  /* ----- 퀴즈·듣기: 단어별 한국어 발음 칩 ----- */
+  .wchips { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 9px; }
+  .wchip {
+    display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px; max-width: 100%;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 999px;
+    padding: 3px 9px; font-size: 0.8rem; line-height: 1.4;
+  }
+  .wchip b { font-weight: 800; word-break: break-word; }
+  .wchip .wp { color: var(--primary); font-weight: 700; }
+  .wchip .wm { color: #475569; font-weight: 600; }
+  .wchip .wm::before { content: '· '; color: #94a3b8; }
+  .q-hint-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 7px; }
+  .q-hint-row button { padding: 4px 9px; font-size: 0.78rem; }
+  .quiz-opt .opt-pron { display: block; margin-top: 2px; font-size: 0.78rem; font-weight: 600; color: var(--primary); }
+  /* ----- 단어 테스트 ----- */
+  .word-q { text-align: center; margin: 4px 0 14px; }
+  .word-orig { font-size: 1.95rem; font-weight: 800; line-height: 1.25; word-break: break-word; overflow-wrap: anywhere; }
+  .word-pron { margin-top: 5px; font-size: 1rem; font-weight: 700; color: var(--primary); word-break: break-word; }
+  .word-ask { margin-top: 6px; font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+  .word-ex { margin: 10px 0 12px; padding: 10px 12px; border: 1px solid #dbeafe; background: #f8fbff; border-radius: 12px; text-align: left; }
+  .word-ex .we-lbl { font-size: 0.7rem; font-weight: 800; color: #1d4ed8; margin-bottom: 3px; }
+  .word-ex .we-s { font-size: 1.02rem; font-weight: 700; line-height: 1.45; word-break: break-word; }
+  .word-ex .we-p { margin-top: 4px; font-size: 0.86rem; font-weight: 700; color: var(--primary); }
+  .word-ex .we-k { margin-top: 3px; font-size: 0.84rem; color: #475569; }
+  .word-badge { display: inline-block; margin-bottom: 6px; font-size: 0.72rem; font-weight: 800; color: #1e40af; background: #dbeafe; border-radius: 999px; padding: 2px 9px; }
+  .star-sec-title { font-size: 0.84rem; font-weight: 800; color: var(--muted); margin: 16px 0 7px; }
+  .star-item .wr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+  .star-item .wr .w { font-size: 1.02rem; font-weight: 800; }
+  .star-item .wr .p { color: var(--primary); font-weight: 700; font-size: 0.86rem; }
+  .compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+  .star-item { border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 9px; background: #fff; }
+  .star-item .meta { font-size: 0.76rem; color: var(--muted); font-weight: 700; margin-bottom: 3px; }
+  .star-item .o { font-size: 1.02rem; font-weight: 700; }
+  .star-item .k { font-size: 0.88rem; color: #475569; margin-top: 2px; }
+  .star-item .acts { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  .star-item .acts button { padding: 5px 10px; font-size: 0.8rem; }
+  .empty { color: var(--muted); font-size: 0.9rem; padding: 18px; text-align: center; }
+  .hidden { display: none !important; }
+  .loading { padding: 30px; text-align: center; color: var(--muted); font-size: 0.95rem; }
+  .errmark { color: #b91c1c; font-weight: 700; }
+  .note { font-size: 0.78rem; color: var(--muted); margin-top: 8px; }
+  .chip-line { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0 10px; }
+  .chip { font-size: 0.72rem; font-weight: 700; border-radius: 999px; padding: 2px 8px; background: var(--primary-light); color: var(--primary); }
+  .chip.warn { background: #fef2f2; color: #b91c1c; }
+  @media (max-width: 520px) {
+    .orig-text { font-size: 1.22rem; }
+    .controls { padding: 10px; }
+    h1 { font-size: 0.95rem; }
+  }
+</style>
+</head>
+<body>
+<!-- ===== 통합 상단 내비게이션 ===== -->
+<style>
+  /* 통합 상단 내비게이션 (미니스토리 · 26개 언어 퀴즈 · 감정 단어 78) */
+  .gnav{position:sticky;top:0;z-index:9000;display:flex;align-items:stretch;justify-content:center;gap:4px;
+    padding:calc(5px + env(safe-area-inset-top)) 6px 5px;background:#1b2a4a;
+    box-shadow:0 2px 8px rgba(10,18,35,.22);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;}
+  .gnav a{flex:1 1 0;min-width:0;max-width:200px;height:30px;display:flex;align-items:center;justify-content:center;gap:4px;
+    padding:0 6px;border-radius:8px;color:#c8d4e6;font-size:11.5px;font-weight:700;line-height:1;
+    letter-spacing:-.02em;text-decoration:none;white-space:nowrap;
+    -webkit-tap-highlight-color:transparent;transition:background .15s ease,color .15s ease;}
+  .gnav a .gi{flex:none;font-size:13px;line-height:1;}
+  .gnav a .gt{overflow:hidden;text-overflow:ellipsis;}
+  .gnav a[aria-current="page"]{background:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.28);}
+  @media (hover:hover){.gnav a:hover:not([aria-current]){background:rgba(255,255,255,.12);color:#fff;}}
+  @media (max-width:359px){.gnav a{font-size:10.5px;gap:3px;padding:0 4px;}.gnav a .gi{font-size:12px;}}
+</style>
+<style>
+  /* 통합 바 높이만큼 기존 스티키 헤더를 아래로 내려 겹침을 막는다 */
+  .gnav ~ header { top: var(--gnav-h, 40px); }
+</style>
+<link rel="stylesheet" href="./assets/gnav.css?v=1">
+<nav class="gnav" aria-label="학습 도구 이동">
+  <a href="./" aria-current="page"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
+  <a href="./26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
+  <a href="./rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
+  <a href="./us-sports-quiz/"><span class="gi">🏀</span><span class="gt">미국 스포츠</span></a>
+  <a href="./parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="./video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+</nav>
+<script>
+(function(){
+  var n=document.querySelector('.gnav'); if(!n) return;
+  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
+  set();
+  window.addEventListener('resize', set);
+  window.addEventListener('orientationchange', set);
+  if (window.visualViewport) { window.visualViewport.addEventListener('resize', set); }
+})();
+</script>
+<header>
+  <div class="header-inner">
+    <div class="title-row">
+      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v16</span> <span class="range">1a~23a · 67편</span></h1>
+      <div class="tabs">
+        <button class="tab-btn active" data-mode="card">카드 학습</button>
+        <button class="tab-btn" data-mode="quiz">퀴즈</button>
+        <button class="tab-btn" data-mode="compare">언어 비교</button>
+        <button class="tab-btn" data-mode="stars">★ 복습함 <span id="star-count"></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="storybar">
+    <div class="row">
+      <label class="key" for="story-select">회차</label>
+      <select id="story-select" onchange="selectStory(this.value, true)"></select>
+      <span class="chip" id="story-chip">불러오는 중…</span>
+    </div>
+    <span id="story-meta"></span>
+  </div>
+
+  <!-- 카드 학습 -->
+  <section id="mode-card">
+    <div class="controls">
+      <select id="lang-select" onchange="selectLang(this.value)"></select>
+      <div class="speed" id="speed-pills">
+        <span class="lbl">배속</span>
+        <button data-speed="0.7" onclick="setSpeed(0.7)">0.7x 느리게</button>
+        <button data-speed="1" class="active" onclick="setSpeed(1)">1.0x 보통</button>
+        <button data-speed="1.25" onclick="setSpeed(1.25)">1.25x</button>
+        <button data-speed="1.5" onclick="setSpeed(1.5)">1.5x 빠르게</button>
+        <button data-speed="2" title="언어별 기본 속도 × 2.0 (브라우저 한도 2.0에서 멈춤)" onclick="setSpeed(2)">2.0x</button>
+      </div>
+      <div class="btn-row" style="justify-content:flex-start;">
+        <button class="btn-primary" onclick="speakSentence()">🔊 듣기</button>
+        <button id="btn-playall" onclick="togglePlayAll()" title="이 회차·이 언어의 문장을 처음부터 끝까지">▶️ 전체 듣기</button>
+        <button id="btn-playpart" onclick="togglePlayPart()" title="이번 편을 a → b → c 순서로, 지금 회차부터 끊김 없이">🔁 이번 편 이어 듣기</button>
+        <button id="btn-playcourse" onclick="togglePlayCourse()" title="지금 회차부터 마지막 23a까지 자동으로 넘기며 연속 재생">🎧 전체 회차 이어 듣기</button>
+        <button id="btn-playrand" onclick="togglePlayRand()" title="문장마다 언어를 무작위로 바꿔 가며 들려줍니다">🎲 언어 섞어 듣기</button>
+        <button id="btn-playlangs" onclick="togglePlayLangs()" title="지금 회차를 30개 언어로 하나씩 차례로 들려줍니다">🌐 이 회차 전 언어 듣기</button>
+        <button onclick="showVoiceDiag()">🩺 소리 진단</button>
+      </div>
+      <div class="btn-row">
+        <button id="toggle-pron" class="btn-toggle" onclick="toggleHide('pron')">발음 가리기</button>
+        <button id="toggle-ko" class="btn-toggle" onclick="toggleHide('ko')">해석 가리기</button>
+        <button id="toggle-tbl" class="btn-toggle" onclick="toggleHide('tbl')">단어표 가리기</button>
+      </div>
+    </div>
+    <div class="pill-list" id="sent-pills"></div>
+    <div class="card" id="card-body"><div class="loading">회차 데이터를 불러오는 중…</div></div>
+    <div class="nav-row">
+      <button onclick="prevSent()">← 이전 문장</button>
+      <span id="sent-counter" style="font-weight:700; color:var(--muted);"></span>
+      <button onclick="nextSent()">다음 문장 →</button>
+    </div>
+  </section>
+
+  <!-- 퀴즈 -->
+  <section id="mode-quiz" class="hidden">
+    <div class="controls">
+      <select id="quiz-type" onchange="newQuiz()">
+        <option value="meaning">4지선다 — 뜻 맞추기</option>
+        <option value="cloze">소리 듣고 빈칸 채우기</option>
+        <option value="word">단어 테스트 — 단어 뜻 맞추기</option>
+      </select>
+      <select id="quiz-scope" onchange="newQuiz()" title="문제를 어느 회차에서 낼지 고릅니다">
+        <option value="chapter">출제 범위: 현재 챕터만</option>
+        <option value="all">출제 범위: 전체 챕터 랜덤</option>
+      </select>
+      <select id="quiz-lang-select" onchange="newQuiz()"></select>
+      <button class="btn-primary" onclick="newQuiz()">새 문제</button>
+      <span class="q-score" id="quiz-score"></span>
+    </div>
+    <div class="btn-row" id="quiz-type-chips" style="margin:0 0 9px;">
+      <button class="btn-toggle" data-qtype="meaning" onclick="setQuizType('meaning')">📖 뜻 맞추기</button>
+      <button class="btn-toggle" data-qtype="cloze" onclick="setQuizType('cloze')">🔊 빈칸 채우기</button>
+      <button class="btn-toggle" data-qtype="word" onclick="setQuizType('word')">🔤 단어 테스트</button>
+    </div>
+    <div class="card" id="quiz-body"><div class="empty">언어를 고르고 새 문제를 눌러 주세요.</div></div>
+  </section>
+
+  <!-- 언어 비교 -->
+  <section id="mode-compare" class="hidden">
+    <div class="controls">
+      <select id="cmp-1" onchange="renderCompare()"></select>
+      <select id="cmp-2" onchange="renderCompare()"></select>
+      <select id="cmp-3" onchange="renderCompare()"></select>
+    </div>
+    <div class="pill-list" id="cmp-pills"></div>
+    <div class="compare-grid" id="compare-grid"></div>
+  </section>
+
+  <!-- 별표 복습함 -->
+  <section id="mode-stars" class="hidden">
+    <div class="controls">
+      <span style="font-size:0.86rem; color:var(--muted); font-weight:700;">★ 표시한 문장·단어를 모아 둡니다 (이 기기에 저장)</span>
+      <button onclick="exportStars()">내보내기</button>
+      <button class="btn-stop" onclick="clearStars()">전체 비우기</button>
+    </div>
+    <div id="stars-body"></div>
+  </section>
+</main>
+
+<script>
+/* =========================================================
+   LingQ 미니 스토리 연습장 v14
+   - 회차(1a~23a, 67편) 드롭다운 + stories/{id}.json 동적 로딩
+   - 배속 0.7/1.0/1.25/1.5/2.0 (카드·연속·비교·퀴즈 모두)
+   - 이어 듣기 3종: 전체 듣기 / 이번 편(a→b→c) / 전체 회차(지금 → 23a)
+   - 퀴즈 출제 범위: 현재 챕터만 / 전체 챕터 랜덤
+   - 아이슬란드·아일랜드·웨일스·아프리칸스·라틴어 + 스코츠·셔틀랜드·오크니·스코틀랜드 게일어까지 9개 언어 audio/*.mp3 우선 재생
+   - 언어 비교 카드마다 🔊 듣기
+   - 퀴즈: 뜻 4지선다 / 소리 듣고 빈칸, 오답 1회 재시도·정답 시 자동 다음 문제
+   - v15: 퀴즈·듣기 화면에 단어별 한국어 발음 칩(🔤)·뜻 힌트(💡)·빈칸 보기 발음 병기
+   - v15: 단어 테스트 — 회차·언어의 words로 뜻 4지선다·단어 듣기·오답은 ★ 복습함+다시 풀기
+   - v16: 중국어·광둥어 카드에 알파벳 성조 표기(한어병음·월병음) 줄 추가, '보충' 표시를 글자에서 배지로
+   - ★ 복습함(localStorage)
+   - 중국어 간체·번체 병기 + 성조 범례
+   ========================================================= */
+var ORDINALS = ["첫째","둘째","셋째","넷째","다섯째","여섯째","일곱째","여덟째","아홉째","열째",
+  "열한째","열두째","열셋째","열넷째","열다섯째","열여섯째","열일곱째","열여덟째","열아홉째","스무째",
+  "스물한째","스물둘째","스물셋째","스물넷째","스물다섯째","스물여섯째","스물일곱째","스물여덟째","스물아홉째","서른째",
+  "서른한째","서른두째","서른셋째","서른넷째","서른다섯째","서른여섯째","서른일곱째","서른여덟째","서른아홉째","마흔째"];
+
+var MANIFEST = [];
+var STORY = null;
+var storyId = '';
+var curLangCode = 'en';
+var curSentIdx = 0;
+var cmpSentIdx = 0;
+var speed = 1;
+var hideState = { pron: false, ko: false, tbl: false };
+var STARS = {};
+var LANGNAMES = {};
+var seq = { active: false, mode: '', ids: [], si: 0, idx: 0, token: 0, watch: null, lang: '' };
+var quizState = { lang: '', type: 'clue', correct: null, sent: null, answered: false, attempts: 0, right: 0, total: 0, timer: null, clozeWord: null };
+/* 단어 테스트(v15) — 회차·언어의 words 데이터로 뜻 4지선다 */
+var wordState = { key: '', pool: [], queue: [], cur: null, prev: null, langObj: null, opts: [], answered: false, attempts: 0, right: 0, total: 0, timer: null };
+var wordPoolCache = {};
+var wordSeq = 0;
+var WSTARS = {};            /* 단어 ★ 복습함 — { '1a|en': [ {w,p,m,tts,name} ] } */
+var QSHOW = { pron: true }; /* 퀴즈 화면 단어 발음 칩 표시 여부 */
+
+/* ---------- 저장소 ---------- */
+function lsGet(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+function loadPrefs() {
+  speed = Number(lsGet('lq12_speed', 1)) || 1;
+  hideState = lsGet('lq12_hide', hideState) || hideState;
+  STARS = lsGet('lq12_stars', {}) || {};
+  LANGNAMES = lsGet('lq12_names', {}) || {};
+  WSTARS = lsGet('lq12_wstars', {}) || {};
+  QSHOW.pron = lsGet('lq12_qpron', true) !== false;
+}
+function savePrefs() { lsSet('lq12_speed', speed); lsSet('lq12_hide', hideState); }
+
+/* ---------- 유틸 ---------- */
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function formatTags(str) {
+  return esc(str)
+    .replace(/\[(강|장|강·장)\]/g, '<span class="tag-stress">[$1]</span>')
+    .replace(/\[(높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)\]/g, '<span class="tag-tone">[$1]</span>');
+}
+function makeNaturalPron(str) {
+  var s = String(str);
+  s = s.replace(/\s+어(?=\s|\[|<|$)/g, '어');
+  s = s.replace(/\s+앤(?=\s|\[|<|$)/g, '앤');
+  s = s.replace(/\s+투(?=\s|\[|<|$)/g, '투');
+  s = s.replace(/\s+인(?=\s|\[|<|$)/g, '인');
+  s = s.replace(/\s+앳(?=\s|\[|<|$)/g, '앳');
+  s = s.replace(/\s+포(?=\s|\[|<|$)/g, '포');
+  s = s.replace(/\s+프롬(?=\s|\[|<|$)/g, '프롬');
+  s = s.replace(/\s+오브(?=\s|\[|<|$)/g, '오브');
+  s = s.replace(/\s+어브(?=\s|\[|<|$)/g, '어브');
+  s = s.replace(/\s+더(?=\s|\[|<|$)/g, '더');
+  s = s.replace(/([가-힣]{1,2})\s+([가-힣]{1,2})(?=\s|\[|<|$)/g, '$1$2');
+  s = s.replace(/([가-힣]{1,2})\s+([가-힣]{1,2})(?=\s|\[|<|$)/g, '$1$2');
+  return s;
+}
+function byCode(code) {
+  if (!STORY) return null;
+  for (var i = 0; i < STORY.langs.length; i++) if (STORY.langs[i].code === code) return STORY.langs[i];
+  return null;
+}
+function curLang() {
+  var l = byCode(curLangCode);
+  if (!l && STORY && STORY.langs.length) l = STORY.langs[0];
+  return l;
+}
+function ordinal(i) { return ORDINALS[i] || (i + 1) + '번째'; }
+
+/* ---------- 화면 모드 ---------- */
+function setMode(mode, btn) {
+  var btns = document.querySelectorAll('.tab-btn');
+  for (var i = 0; i < btns.length; i++) btns[i].classList.toggle('active', btns[i].getAttribute('data-mode') === mode);
+  var modes = ['card', 'quiz', 'compare', 'stars'];
+  for (var m = 0; m < modes.length; m++) {
+    document.getElementById('mode-' + modes[m]).classList.toggle('hidden', modes[m] !== mode);
+  }
+  stopAll();
+  if (mode === 'quiz') newQuiz();
+  if (mode === 'compare') renderCompare();
+  if (mode === 'stars') renderStars();
+}
+function bindTabs() {
+  var btns = document.querySelectorAll('.tab-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () { setMode(this.getAttribute('data-mode')); });
+  }
+}
+
+/* ---------- 회차/언어 ---------- */
+function buildStorySelect() {
+  var html = '';
+  var group = null;
+  for (var i = 0; i < MANIFEST.length; i++) {
+    var s = MANIFEST[i];
+    if (s.num !== group) {
+      if (group !== null) html += '</optgroup>';
+      html += '<optgroup label="' + s.num + '편">';
+      group = s.num;
+    }
+    html += '<option value="' + s.id + '">' + s.id + ' · ' + esc(s.title) + '</option>';
+  }
+  if (group !== null) html += '</optgroup>';
+  document.getElementById('story-select').innerHTML = html;
+}
+
+var storyCache = {};
+function fetchStory(id) {
+  id = String(id);
+  if (storyCache[id]) return Promise.resolve(storyCache[id]);
+  return fetch('stories/' + id + '.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (d) { storyCache[id] = d; return d; });
+}
+
+/* 회차 데이터를 화면에 적용 — 이어 듣기 중 회차가 바뀔 때도 재생을 끊지 않는다 */
+function applyStory(data, wantLang, sentIdx) {
+  STORY = data;
+  storyId = data.id;
+  for (var li = 0; li < data.langs.length; li++) LANGNAMES[data.langs[li].code] = data.langs[li].name;
+  lsSet('lq12_names', LANGNAMES);
+  var meta = MANIFEST.filter(function (m) { return m.id === data.id; })[0] || {};
+  document.getElementById('story-chip').textContent = data.id + ' · ' + (meta.langs || data.langs.length) + '개 언어 · ' + (meta.words || 0).toLocaleString() + '단어';
+  document.getElementById('story-meta').textContent = data.subtitle || '';
+  document.getElementById('story-select').value = data.id;
+  var codes = data.langs.map(function (l) { return l.code; });
+  curLangCode = (wantLang && codes.indexOf(wantLang) !== -1) ? wantLang : (codes.indexOf('en') !== -1 ? 'en' : codes[0]);
+  initSelects();
+  var len = (byCode(curLangCode) || { sents: [] }).sents.length || 1;
+  curSentIdx = (typeof sentIdx === 'number' && sentIdx > 0) ? Math.min(sentIdx, len - 1) : 0;
+  cmpSentIdx = 0;
+  renderCard();
+  if (document.getElementById('mode-compare') && !document.getElementById('mode-compare').classList.contains('hidden')) renderCompare();
+  if (document.getElementById('mode-stars') && !document.getElementById('mode-stars').classList.contains('hidden')) renderStars();
+}
+
+function selectStory(id, keepLang) {
+  if (!id) return;
+  stopAll();
+  storyId = id;
+  document.getElementById('story-select').value = id;
+  document.getElementById('story-chip').textContent = '불러오는 중…';
+  document.getElementById('story-meta').textContent = '';
+  document.getElementById('card-body').innerHTML = '<div class="loading">stories/' + esc(id) + '.json 불러오는 중…</div>';
+  lsSet('lq12_story', id);
+  fetchStory(id)
+    .then(function (data) { applyStory(data, keepLang ? curLangCode : null, 0); })
+    .catch(function (err) {
+      document.getElementById('story-chip').textContent = '불러오기 실패';
+      document.getElementById('card-body').innerHTML = '<div class="loading"><span class="errmark">회차 파일을 불러오지 못했습니다.</span><br>' +
+        'stories/' + esc(id) + '.json · ' + esc(err.message) + '<br><br>' +
+        '<button onclick="selectStory(\'' + esc(id) + '\')">다시 시도</button></div>';
+    });
+}
+
+function initSelects() {
+  var langs = STORY.langs;
+  var html = '';
+  for (var i = 0; i < langs.length; i++) {
+    html += '<option value="' + langs[i].code + '">' + (i + 1) + '. ' + esc(langs[i].name) + ' (' + esc(langs[i].native) + ')</option>';
+  }
+  document.getElementById('lang-select').innerHTML = html;
+  document.getElementById('quiz-lang-select').innerHTML = html;
+  document.getElementById('lang-select').value = curLangCode;
+  document.getElementById('quiz-lang-select').value = quizState.lang && byCode(quizState.lang) ? quizState.lang : curLangCode;
+  var picks = ['en', 'de', 'ko'];
+  var ids = ['cmp-1', 'cmp-2', 'cmp-3'];
+  for (var j = 0; j < 3; j++) {
+    var el = document.getElementById(ids[j]);
+    var prev = el.value;
+    el.innerHTML = html;
+    var code = (prev && byCode(prev)) ? prev : (byCode(picks[j]) ? picks[j] : langs[Math.min(j, langs.length - 1)].code);
+    el.value = code;
+  }
+}
+
+function selectLang(code) {
+  stopAll();
+  curLangCode = code;
+  curSentIdx = 0;
+  renderCard();
+}
+
+/* ---------- 카드 ---------- */
+function starKey() { return storyId + '|' + curLangCode; }
+function starList() {
+  if (!STARS[starKey()]) STARS[starKey()] = [];
+  return STARS[starKey()];
+}
+function isStarred(i) { return starList().indexOf(i) !== -1; }
+function toggleStar() {
+  var list = starList();
+  var at = list.indexOf(curSentIdx);
+  if (at === -1) list.push(curSentIdx); else list.splice(at, 1);
+  lsSet('lq12_stars', STARS);
+  updateStarCount();
+  renderCard();
+}
+function updateStarCount() {
+  var n = 0;
+  for (var k in STARS) if (STARS.hasOwnProperty(k)) n += STARS[k].length;
+  n += wordStarCount();
+  document.getElementById('star-count').textContent = n ? '(' + n + ')' : '';
+}
+
+function toggleHide(key) {
+  hideState[key] = !hideState[key];
+  document.getElementById('toggle-' + key).classList.toggle('active', hideState[key]);
+  savePrefs();
+  renderCard();
+}
+
+function renderCard() {
+  if (!STORY) return;
+  var lang = curLang();
+  if (!lang) return;
+  if (curSentIdx >= lang.sents.length) curSentIdx = 0;
+  var s = lang.sents[curSentIdx];
+
+  var pills = '';
+  for (var i = 0; i < lang.sents.length; i++) {
+    var cls = 'pill' + (i === curSentIdx ? ' active' : '') + (seq.active && i === seq.idx ? ' playing' : '');
+    pills += '<button class="' + cls + '" onclick="setSent(' + i + ')">' + ordinal(i) + '</button>';
+  }
+  document.getElementById('sent-pills').innerHTML = pills;
+  var ap = document.querySelector('#sent-pills .pill.active');
+  if (ap && ap.scrollIntoView) { try { ap.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {} }
+  document.getElementById('sent-counter').textContent =
+    ordinal(curSentIdx) + ' (' + (curSentIdx + 1) + ' / ' + lang.sents.length + ')' +
+    (seq.active ? (seq.mode === 'playpart' ? ' · ▶ 이번 편 이어 듣기' : (seq.mode === 'playcourse' ? ' · ▶ 전체 회차 이어 듣기' : ' · ▶ 연속 재생 중')) : '');
+
+  var isKo = lang.code === 'ko';
+  var isZh = lang.code === 'zh';
+  var isYue = lang.code === 'yue';
+  var hasTw = isZh && s.tw && s.tw.length === s.w.length;
+  var labelChip = '';
+  if (s.lb) {
+    var cls2 = s.lb === '질문' ? 'q' : (s.lb === '답' ? 'a' : '');
+    labelChip = '<span class="label-chip ' + cls2 + '">' + esc(s.lb) + '</span>';
+  }
+
+  var rows = '';
+  if (hasTw) {
+    for (var r = 0; r < s.w.length; r++) {
+      rows += '<tr><td>' + esc(s.w[r][0]) + '<div style="font-weight:600;color:#475569;">' + esc(s.tw[r] || '') + '</div></td><td>' + formatTags(s.w[r][1]) + '</td><td>' + esc(s.w[r][2]) + '</td></tr>';
+    }
+  } else {
+    for (var r2 = 0; r2 < s.w.length; r2++) {
+      rows += '<tr><td>' + esc(s.w[r2][0]) + '</td><td>' + formatTags(s.w[r2][1]) + '</td><td>' + esc(s.w[r2][2]) + '</td></tr>';
+    }
+  }
+  var th = isKo
+    ? '<tr><th>어휘</th><th>품사</th><th>뜻 · 쓰임</th></tr>'
+    : (hasTw ? '<tr><th>간체 · 번체</th><th>한글 발음</th><th>단어별 해석</th></tr>'
+             : '<tr><th>원어 단어</th><th>한글 발음</th><th>단어별 해석</th></tr>');
+
+  var legend = '';
+  if (isZh || isYue) {
+    legend = '<div class="legend">' +
+      '<b>보통화 성조(1~4성 + 경성=0성)</b> 1성 [높평] · 2성 [올림] · 3성 [낮꺾] · 4성 [내림] · 경성(0성) [경성]<br>' +
+      '<b>광둥어 성조(1~9성)</b> 1성 [높평] · 2성 [높상] · 3성 [중평] · 4성 [낮내] · 5성 [낮상] · 6성 [낮평] · 7·8·9성은 입성이라 1·3·6성 높이로 짧게 끊어 발음' +
+      '</div>';
+  }
+
+  var trad = (isZh && s.o2) ? '<div class="trad-text">번체: ' + esc(s.o2) + '</div>' : '';
+  var fillChip = s.fill ? '<span class="fill-chip">보충</span>' : '';
+  var pyBox = (s.py && (isZh || isYue))
+    ? '<div class="box">' +
+        '<div class="box-label">' + (isZh ? '한어병음 — 알파벳 성조 표기 (클릭 시 표시/숨김)' : '월병음 Jyutping — 알파벳 성조 숫자 (클릭 시 표시/숨김)') + '</div>' +
+        '<div class="py-text ' + (hideState.pron ? 'hidden-blur' : '') + '" onclick="this.classList.toggle(\'hidden-blur\')">' + esc(s.py) + '</div>' +
+      '</div>'
+    : '';
+
+  document.getElementById('card-body').innerHTML =
+    '<div class="card-top">' +
+      '<span>' + esc(STORY.id) + ' · ' + esc(lang.name) + ' (' + esc(lang.native) + ')</span>' +
+      '<span>' + ordinal(curSentIdx) + ' 문장 · <span id="tts-voice-info">' + esc(voiceStatusBase(lang)) + '</span>' +
+      ' <button class="star-btn ' + (isStarred(curSentIdx) ? 'on' : '') + '" onclick="toggleStar()">' + (isStarred(curSentIdx) ? '★ 저장됨' : '☆ 별표') + '</button></span>' +
+    '</div>' +
+    labelChip +
+    '<div class="orig-text">' + esc(s.o) + fillChip + '</div>' +
+    trad +
+    pyBox +
+    (isKo ? '' :
+      '<div class="box">' +
+        '<div class="box-label">순수 한글 발음 — 끊어읽기/강세 (클릭 시 표시/숨김)</div>' +
+        '<div class="pron-text ' + (hideState.pron ? 'hidden-blur' : '') + '" onclick="this.classList.toggle(\'hidden-blur\')">' + formatTags(s.p) + '</div>' +
+      '</div>' +
+      '<div class="box">' +
+        '<div class="box-label">자연스러운 연음 발음 (클릭 시 표시/숨김)</div>' +
+        '<div class="nat-text ' + (hideState.pron ? 'hidden-blur' : '') + '" onclick="this.classList.toggle(\'hidden-blur\')">' + formatTags(makeNaturalPron(s.p)) + '</div>' +
+      '</div>') +
+    (isKo ? '' :
+      '<div class="box">' +
+        '<div class="box-label">전체 해석 (클릭 시 표시/숨김)</div>' +
+        '<div class="ko-text ' + (hideState.ko ? 'hidden-blur' : '') + '" onclick="this.classList.toggle(\'hidden-blur\')">' + esc(s.k) + '</div>' +
+      '</div>') +
+    '<table class="' + (hideState.tbl ? 'hidden-blur' : '') + '" onclick="this.classList.remove(\'hidden-blur\')">' +
+      '<thead>' + th + '</thead><tbody>' + rows + '</tbody></table>' +
+    legend;
+
+  refreshVoiceStatus();
+  updateStarCount();
+}
+
+function setSent(i) {
+  stopAll();
+  curSentIdx = i;
+  renderCard();
+}
+function prevSent() {
+  var len = curLang().sents.length;
+  setSent((curSentIdx - 1 + len) % len);
+}
+function nextSent() {
+  var len = curLang().sents.length;
+  setSent((curSentIdx + 1) % len);
+}
+
+/* ---------- 이어 듣기 (전체 / 이번 편 a→b→c / 전체 회차 → 23a) ---------- */
+var SEQ_LABEL = { playall: '▶️ 전체 듣기', playpart: '🔁 이번 편 이어 듣기', playcourse: '🎧 전체 회차 이어 듣기',
+  playrand: '🎲 언어 섞어 듣기', playlangs: '🌐 이 회차 전 언어 듣기' };
+function curManifestIndex() {
+  for (var i = 0; i < MANIFEST.length; i++) if (MANIFEST[i].id === storyId) return i;
+  return 0;
+}
+function partStoryIds() {
+  var idx = curManifestIndex();
+  var num = MANIFEST[idx] ? MANIFEST[idx].num : null;
+  var ids = [];
+  for (var i = idx; i < MANIFEST.length; i++) {
+    if (num !== null && MANIFEST[i].num !== num) break;
+    ids.push(MANIFEST[i].id);
+  }
+  return ids.length ? ids : [storyId];
+}
+function courseStoryIds() {
+  var idx = curManifestIndex();
+  var ids = [];
+  for (var i = idx; i < MANIFEST.length; i++) ids.push(MANIFEST[i].id);
+  return ids.length ? ids : [storyId];
+}
+function updateSeqButtons() {
+  for (var mode in SEQ_LABEL) {
+    if (!SEQ_LABEL.hasOwnProperty(mode)) continue;
+    var b = document.getElementById('btn-' + mode);
+    if (!b) continue;
+    var on = seq.active && seq.mode === mode;
+    b.textContent = on ? '⏹️ 중지' : SEQ_LABEL[mode];
+    b.classList.toggle('btn-stop', on);
+    b.classList.toggle('btn-primary', false);
+  }
+}
+function togglePlayAll() { if (seq.active && seq.mode === 'playall') { stopAll(); return; } startSeq('playall'); }
+function togglePlayPart() { if (seq.active && seq.mode === 'playpart') { stopAll(); return; } startSeq('playpart'); }
+function togglePlayCourse() { if (seq.active && seq.mode === 'playcourse') { stopAll(); return; } startSeq('playcourse'); }
+/* 🎲 여러 언어를 섞어서 · 🌐 이 회차 전 언어 듣기 (엔젤 님 요청, 26년12월02일) */
+function togglePlayRand() { if (seq.active && seq.mode === 'playrand') { stopAll(); return; } startSeq('playrand'); }
+function togglePlayLangs() { if (seq.active && seq.mode === 'playlangs') { stopAll(); return; } startSeq('playlangs'); }
+
+function startSeq(mode) {
+  if (!STORY || !curLang()) return;
+  var ids;
+  if (mode === 'playpart') ids = partStoryIds();
+  else if (mode === 'playcourse') ids = courseStoryIds();
+  else ids = [storyId];
+  if (!ids.length) return;
+  var fromSent = curSentIdx;
+  var fromLang = curLangCode;
+  stopAll();
+  if (!storyCache[storyId]) storyCache[storyId] = STORY;
+  seq.active = true;
+  seq.mode = mode;
+  seq.ids = ids;
+  seq.si = 0;
+  seq.idx = fromSent;
+  seq.lang = fromLang;
+  seq.langIdx = 0;
+  seq.langStart = fromLang;
+  seq.lastLang = null;
+  seq.token++;
+  updateSeqButtons();
+  if (mode === 'playrand') { stepSeqRand(seq.token); return; }
+  if (mode === 'playlangs') { seq.idx = 0; stepSeqLangs(seq.token); return; }
+  stepSeq(seq.token);
+}
+
+function seqGoStory(sid, token, cb) {
+  if (STORY && storyId === sid) { cb(); return; }
+  fetchStory(sid)
+    .then(function (data) {
+      if (!seq.active || token !== seq.token) return;
+      applyStory(data, seq.lang, 0);
+      cb();
+    })
+    .catch(function () {
+      if (!seq.active || token !== seq.token) return;
+      seq.si++;
+      seq.idx = 0;
+      stepSeq(token);
+    });
+}
+
+function stepSeq(token) {
+  if (!seq.active || token !== seq.token) return;
+  if (seq.si >= seq.ids.length) { stopAll(); return; }
+  var sid = seq.ids[seq.si];
+  if (!STORY || storyId !== sid) {
+    seqGoStory(sid, token, function () { if (seq.active && token === seq.token) stepSeq(token); });
+    return;
+  }
+  var lang = byCode(seq.lang);
+  if (!lang) { seq.si++; seq.idx = 0; stepSeq(token); return; }
+  if (seq.idx >= lang.sents.length) { seq.si++; seq.idx = 0; stepSeq(token); return; }
+  curLangCode = seq.lang;
+  curSentIdx = seq.idx;
+  renderCard();
+  var s = lang.sents[seq.idx];
+  var advanced = false;
+  var goNext = function () {
+    if (advanced || !seq.active || token !== seq.token) return;
+    advanced = true;
+    if (seq.watch) { clearTimeout(seq.watch); seq.watch = null; }
+    seq.idx++;
+    stepSeq(token);
+  };
+  var ok = speakText(s.o, lang, speed, 'tts-voice-info', goNext);
+  if (!ok) {
+    setVoiceStatus('이 언어 음성을 재생할 수 없어 이어 듣기를 멈췄습니다', lang, 'tts-voice-info');
+    stopAll();
+    return;
+  }
+  // onend가 오지 않는 기기(음성 목록 0개·정책 차단·mp3 로드 실패)에서도 멈추지 않도록 안전장치
+  var est = Math.max(7000, String(s.o).length * 160 / Math.max(0.5, speed));
+  if (seq.watch) clearTimeout(seq.watch);
+  seq.watch = setTimeout(goNext, est);
+}
+
+/* 이어 듣기 중 한 문장을 그 언어·차례로 바꿔 화면에 반영한다 */
+function playLangAt(code, idx) {
+  curLangCode = code;
+  curSentIdx = idx;
+  var sel = document.getElementById('lang-select');
+  if (sel) sel.value = code;
+  renderCard();
+}
+function seqWatchdog(lang, s, goNext) {
+  var est = Math.max(7000, String(s.o).length * 160 / Math.max(0.5, speed));
+  if (seq.watch) clearTimeout(seq.watch);
+  seq.watch = setTimeout(goNext, est);
+}
+
+/* 🎲 언어 섞어 듣기 — 문장마다 다른 언어로 바꿔 들려준다 */
+function stepSeqRand(token) {
+  if (!seq.active || token !== seq.token) return;
+  var langs = STORY.langs.filter(function (l) { return l.sents && l.sents.length; });
+  if (!langs.length) { stopAll(); return; }
+  var maxLen = 0;
+  for (var i = 0; i < langs.length; i++) if (langs[i].sents.length > maxLen) maxLen = langs[i].sents.length;
+  if (seq.idx >= maxLen) { stopAll(); return; }
+  var pool = [];
+  for (var j = 0; j < langs.length; j++) {
+    if (langs[j].code === seq.lastLang) continue;
+    if (!langs[j].sents[seq.idx]) continue;
+    pool.push(langs[j]);
+  }
+  if (!pool.length) for (var k = 0; k < langs.length; k++) if (langs[k].sents[seq.idx]) pool.push(langs[k]);
+  var lang = pool[Math.floor(Math.random() * pool.length)];
+  if (!lang) { stopAll(); return; }
+  seq.lastLang = lang.code;
+  playLangAt(lang.code, seq.idx);
+  setVoiceStatus('🎲 ' + lang.name + ' · ' + ordinal(seq.idx) + ' — 언어를 섞어 듣는 중 (⏹️ 중지)', lang, 'tts-voice-info');
+  var s = lang.sents[seq.idx];
+  var advanced = false;
+  var goNext = function () {
+    if (advanced || !seq.active || token !== seq.token) return;
+    advanced = true;
+    if (seq.watch) { clearTimeout(seq.watch); seq.watch = null; }
+    seq.idx++;
+    stepSeqRand(token);
+  };
+  var ok = speakText(s.o, lang, speed, 'tts-voice-info', goNext);
+  if (!ok) { setVoiceStatus('이 언어 음성을 재생할 수 없어 이어 듣기를 멈찐습니다', lang, 'tts-voice-info'); stopAll(); return; }
+  seqWatchdog(lang, s, goNext);
+}
+
+/* 🌐 이 회차 전 언어 듣기 — 지금 언어부터 30개 언어를 하나씩 차례로 */
+function stepSeqLangs(token) {
+  if (!seq.active || token !== seq.token) return;
+  var all = STORY.langs.filter(function (l) { return l.sents && l.sents.length; });
+  if (!all.length) { stopAll(); return; }
+  if (!seq.langOrder || !seq.langOrder.length) {
+    var start = 0;
+    for (var i = 0; i < all.length; i++) if (all[i].code === seq.langStart) start = i;
+    seq.langOrder = all.slice(start).concat(all.slice(0, start));
+  }
+  var order = seq.langOrder;
+  if (seq.langIdx >= order.length) { stopAll(); return; }
+  var lang = order[seq.langIdx];
+  if (seq.idx >= lang.sents.length) { seq.langIdx++; seq.idx = 0; stepSeqLangs(token); return; }
+  playLangAt(lang.code, seq.idx);
+  setVoiceStatus('🌐 ' + (seq.langIdx + 1) + '/' + order.length + ' · ' + lang.name + ' — 전 언어 듣는 중 (⏹️ 중지)', lang, 'tts-voice-info');
+  var s = lang.sents[seq.idx];
+  var advanced = false;
+  var goNext = function () {
+    if (advanced || !seq.active || token !== seq.token) return;
+    advanced = true;
+    if (seq.watch) { clearTimeout(seq.watch); seq.watch = null; }
+    seq.idx++;
+    stepSeqLangs(token);
+  };
+  var ok = speakText(s.o, lang, speed, 'tts-voice-info', goNext);
+  if (!ok) { setVoiceStatus('이 언어 음성을 재생할 수 없어 이어 듣기를 멈찐습니다', lang, 'tts-voice-info'); stopAll(); return; }
+  seqWatchdog(lang, s, goNext);
+}
+
+function stopAll() {
+  seq.active = false;
+  seq.token++;
+  if (seq.watch) { clearTimeout(seq.watch); seq.watch = null; }
+  if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+  stopAudio();
+  if (speakTimer) { clearTimeout(speakTimer); speakTimer = null; }
+  speakToken++;
+  updateSeqButtons();
+  var counter = document.getElementById('sent-counter');
+  if (counter && STORY && curLang()) counter.textContent = ordinal(curSentIdx) + ' (' + (curSentIdx + 1) + ' / ' + curLang().sents.length + ')';
+}
+
+/* ---------- 배속 ---------- */
+function setSpeed(v) {
+  speed = Number(v) || 1;
+  var btns = document.querySelectorAll('#speed-pills button');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', Number(btns[i].getAttribute('data-speed')) === speed);
+  }
+  savePrefs();
+}
+
+/* ---------- 녹음 음원(mp3) — 아이슬란드·아일랜드·웨일스·아프리칸스·라틴 + 스코츠·셔틀랜드·오크니·게일어 ---------- */
+var AUDIO_CODES = { is: 1, ga: 1, cy: 1, af: 1, la: 1, sco: 1, shet: 1, ork: 1, gd: 1 };
+var audioIndex = null;
+var audioEl = null;
+var audioCount = 0;
+function normSpeechText(t) {
+  return String(t == null ? '' : t).replace(/^\([^)]*\)\s*/, '').replace(/\s+/g, ' ').trim();
+}
+/* 파이썬 생성기(tools/gen_audio.py)와 같은 FNV-1a 32bit(UTF-8) 해시 */
+function fnv1a(str) {
+  var h = 0x811C9DC5 >>> 0;
+  if (window.TextEncoder) {
+    var b = new TextEncoder().encode(str);
+    for (var i = 0; i < b.length; i++) { h = (h ^ b[i]) >>> 0; h = Math.imul(h, 0x01000193) >>> 0; }
+  } else {
+    for (var j = 0; j < str.length; j++) { h = (h ^ str.charCodeAt(j)) >>> 0; h = Math.imul(h, 0x01000193) >>> 0; }
+  }
+  var hex = (h >>> 0).toString(16);
+  while (hex.length < 8) hex = '0' + hex;
+  return hex;
+}
+function loadAudioIndex() {
+  fetch('audio/index.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) {
+      if (!j || !j.hashes) return;
+      audioIndex = {};
+      for (var code in j.hashes) {
+        if (!j.hashes.hasOwnProperty(code)) continue;
+        var set = {}, arr = j.hashes[code] || [];
+        for (var i = 0; i < arr.length; i++) set[arr[i]] = 1;
+        audioIndex[code] = set;
+        audioCount += arr.length;
+      }
+      refreshVoiceStatus();
+    })
+    .catch(function () {});
+}
+function audioUrlFor(text, lang) {
+  if (!lang || !AUDIO_CODES[lang.code] || !audioIndex) return null;
+  var set = audioIndex[lang.code];
+  if (!set) return null;
+  var h = fnv1a(normSpeechText(buildNaturalSpeechText(text, lang.code)));
+  return set[h] ? ('audio/' + lang.code + '/' + h + '.mp3') : null;
+}
+function stopAudio() {
+  if (!audioEl) return;
+  var a = audioEl;
+  audioEl = null;
+  try { a.onended = null; a.onerror = null; a.pause(); } catch (e) {}
+}
+function playAudioUrl(url, rate, onEnd, onFail) {
+  stopAudio();
+  var a = new Audio();
+  audioEl = a;
+  var settled = false;
+  var finish = function (ok) {
+    if (settled) return;
+    settled = true;
+    if (audioEl === a) audioEl = null;
+    if (ok) { if (onEnd) onEnd(); } else if (onFail) onFail();
+  };
+  a.onended = function () { finish(true); };
+  a.onerror = function () { finish(false); };
+  a.preload = 'auto';
+  a.src = url;
+  try { a.playbackRate = rate; } catch (e) {}
+  var p = a.play();
+  if (p && p.then) {
+    p.then(function () { try { a.playbackRate = rate; } catch (e) {} })
+      .catch(function () { finish(false); });
+  }
+}
+
+/* ---------- TTS ---------- */
+var cachedVoices = [];
+var lastVoiceError = '';
+var speakTimer = null;
+var speakToken = 0;
+var MSG_NO_VOICE = '기기에 해당 언어 음성이 없음 (설정 > 손쉬운 사용 > 말하기 콘텐츠 > 음성에서 추가)';
+var VOICE_GOOD_WORDS = ['enhanced', 'premium', 'siri', 'natural', 'neural', 'online', 'google'];
+var VOICE_BAD_WORDS = ['compact', 'eloquence', 'espeak', 'pico'];
+var VOICE_ROBOT_NAMES = ['sandy', 'shelley', 'eddy', 'flo', 'grandma', 'grandpa', 'reed', 'rocko',
+  'albert', 'bad news', 'bahh', 'bells', 'boing', 'bubbles', 'cellos', 'good news', 'jester', 'organ',
+  'superstar', 'trinoids', 'whisper', 'wobble', 'zarvox', 'fred', 'junior', 'ralph', 'kathy', 'karen'];
+var UK_VOICE_NAMES = ['daniel', 'oliver', 'arthur', 'kate', 'serena', 'martha', 'stephanie', 'libby', 'sonia', 'ryan', 'maisie', 'google uk english'];
+var LANG_ALIASES = { 'nb': ['no'], 'no': ['nb'] };
+/* 기기에 해당 언어 음성이 없을 때 빌려 읽을 음성 (라틴어·게일어·스코츠 계열) */
+var TTS_FALLBACKS = { 'la': ['it-IT'], 'gd': ['ga-IE', 'en-GB'], 'sco': ['en-GB'], 'shet': ['en-GB'], 'ork': ['en-GB'] };
+
+function voiceNameTokens(name) {
+  return String(name || '').toLowerCase().replace(/[^a-z]+/g, ' ').trim().split(' ').filter(Boolean);
+}
+function isRobotVoiceName(name) {
+  var tokens = voiceNameTokens(name);
+  if (!tokens.length) return false;
+  var joined = ' ' + tokens.join(' ') + ' ';
+  for (var i = 0; i < VOICE_ROBOT_NAMES.length; i++) {
+    var key = VOICE_ROBOT_NAMES[i];
+    if (key.indexOf(' ') !== -1) { if (joined.indexOf(' ' + key + ' ') !== -1) return true; }
+    else if (tokens.indexOf(key) !== -1) return true;
+  }
+  return false;
+}
+function voiceQualityScore(name) {
+  var n = String(name || '').toLowerCase();
+  var score = 0;
+  if (isRobotVoiceName(n)) score -= 100;
+  for (var i = 0; i < VOICE_GOOD_WORDS.length; i++) if (n.indexOf(VOICE_GOOD_WORDS[i]) !== -1) score += 10;
+  for (var j = 0; j < VOICE_BAD_WORDS.length; j++) if (n.indexOf(VOICE_BAD_WORDS[j]) !== -1) score -= 30;
+  return score;
+}
+function nameIsUk(name) {
+  var n = String(name || '').toLowerCase();
+  for (var i = 0; i < UK_VOICE_NAMES.length; i++) if (n.indexOf(UK_VOICE_NAMES[i]) !== -1) return true;
+  return false;
+}
+function getAllVoices() {
+  if (!('speechSynthesis' in window)) return [];
+  var list = window.speechSynthesis.getVoices() || [];
+  if (list.length) { cachedVoices = list; return list; }
+  return cachedVoices || [];
+}
+function loadVoices() {
+  if (!('speechSynthesis' in window)) return;
+  var list = window.speechSynthesis.getVoices() || [];
+  if (list.length) cachedVoices = list;
+  refreshVoiceStatus();
+  refreshQuizVoiceStatus();
+}
+function initVoices() {
+  if (!('speechSynthesis' in window)) return;
+  loadVoices();
+  window.speechSynthesis.onvoiceschanged = loadVoices;
+  if (window.speechSynthesis.addEventListener) window.speechSynthesis.addEventListener('voiceschanged', loadVoices);
+  setTimeout(loadVoices, 300);
+  setTimeout(loadVoices, 1500);
+}
+function voiceStatusBase(lang) {
+  if (!lang) return '';
+  return 'TTS ' + lang.tts + (lang.ttsNote ? (' · ' + lang.ttsNote) : '');
+}
+function setVoiceStatus(msg, langObj, statusElId) {
+  var statusEl = document.getElementById(statusElId || 'tts-voice-info');
+  if (!statusEl) return;
+  var lang = langObj || curLang();
+  var note = (lang && lang.ttsNote) ? (' · ' + lang.ttsNote) : '';
+  statusEl.textContent = msg + note;
+}
+function refreshVoiceStatus() {
+  var lang = curLang();
+  if (!lang) return;
+  var statusEl = document.getElementById('tts-voice-info');
+  if (!statusEl) return;
+  var curS = lang.sents ? lang.sents[curSentIdx] : null;
+  var aUrl = curS ? audioUrlFor(curS.o, lang) : null;
+  if (aUrl) {
+    statusEl.textContent = '♪ mp3 음원';
+    statusEl.setAttribute('title', aUrl);
+    return;
+  }
+  var base = voiceStatusBase(lang);
+  if (!('speechSynthesis' in window)) { statusEl.textContent = base; return; }
+  var info = getVoiceMatchInfo(lang.tts);
+  if (info.totalVoices === 0) { statusEl.textContent = base; return; }
+  if (info.voice) {
+    statusEl.textContent = base;
+    statusEl.setAttribute('title', '선택 음성: ' + info.voice.name + ' [' + info.voice.lang + ']');
+  } else {
+    statusEl.textContent = MSG_NO_VOICE + (lang.ttsNote ? (' · ' + lang.ttsNote) : '');
+  }
+}
+function refreshQuizVoiceStatus() {
+  var statusEl = document.getElementById('quiz-tts-voice-info');
+  if (!statusEl) return;
+  var sel = document.getElementById('quiz-lang-select');
+  var lang = byCode(sel ? sel.value : quizState.lang);
+  if (!lang) return;
+  var qLang = quizState.langObj || lang;
+  if (quizState.sent && audioUrlFor(quizState.sent.o, qLang)) { statusEl.textContent = '♪ mp3 음원'; return; }
+  var base = voiceStatusBase(lang);
+  if (!('speechSynthesis' in window)) { statusEl.textContent = base; return; }
+  var info = getVoiceMatchInfo(lang.tts);
+  if (info.totalVoices === 0) { statusEl.textContent = base; return; }
+  if (info.voice) { statusEl.textContent = base; statusEl.setAttribute('title', '선택 음성: ' + info.voice.name + ' [' + info.voice.lang + ']'); }
+  else { statusEl.textContent = MSG_NO_VOICE + (lang.ttsNote ? (' · ' + lang.ttsNote) : ''); }
+}
+function getVoiceMatchInfo(langCode) {
+  var empty = { voice: null, matched: false, totalVoices: 0, sameLangList: [] };
+  if (!('speechSynthesis' in window)) return empty;
+  var voices = getAllVoices();
+  if (!voices.length) return empty;
+  var target = String(langCode || '').toLowerCase().replace(/_/g, '-');
+  var prefix = target.split('-')[0];
+  var aliasPrefixes = LANG_ALIASES[prefix] || [];
+  var best = null, bestScore = -100000, sameLangList = [];
+  for (var i = 0; i < voices.length; i++) {
+    var v = voices[i];
+    var vLang = String(v.lang || '').toLowerCase().replace(/_/g, '-');
+    var vPrefix = vLang.split('-')[0];
+    var vName = String(v.name || '').toLowerCase();
+    var langScore = 0;
+    if (vLang === target) langScore = 100;
+    else if (target === 'en-gb' && vPrefix === 'en' && nameIsUk(vName)) langScore = 95;
+    else if (vPrefix === prefix || aliasPrefixes.indexOf(vPrefix) !== -1) langScore = 40;
+    if (!langScore) continue;
+    sameLangList.push(v);
+    var score = langScore + voiceQualityScore(vName);
+    if (score > bestScore) { bestScore = score; best = v; }
+  }
+  return { voice: best, matched: Boolean(best), totalVoices: voices.length, sameLangList: sameLangList };
+}
+function buildNaturalSpeechText(text, code) {
+  var t = String(text || '').trim();
+  var stripped = t.replace(/^\([^)]*\)\s*/, '');
+  if (!stripped) stripped = t.replace(/^\(([^)]*)\)\s*$/, '$1'); // 괄호만 있는 문장은 괄호를 벗겨 읽는다
+  t = stripped;
+  if (code === 'sco' || code === 'shet' || code === 'ork') {
+    t = t.replace(/\bA\b/g, 'I').replace(/\bme\b/g, 'my').replace(/\btae\b/g, 'to')
+         .replace(/\bwark\b/g, 'work').replace(/\bcaur\b/g, 'car').replace(/\bfae\b/g, 'from');
+  }
+  return t;
+}
+function baseSpeechRate(lang) {
+  var baseRate = 0.93;
+  if (!lang) return baseRate;
+  if (lang.code === 'zh' || lang.code === 'yue' || lang.code === 'ja') baseRate = 0.9;
+  if (lang.code === 'es' || lang.code === 'it' || lang.code === 'pt' || lang.code === 'fr') baseRate = 0.95;
+  return baseRate;
+}
+/* 녹음 mp3가 있으면 <audio>로, 없으면 speechSynthesis로 재생한다 */
+function speakText(text, lang, rate, statusElId, onEnd) {
+  if (!lang) return false;
+  var statusId = statusElId || 'tts-voice-info';
+  var mult = (typeof rate === 'number' && rate > 0) ? rate : 1;
+  lastVoiceError = '';
+  if (speakTimer) { clearTimeout(speakTimer); speakTimer = null; }
+  var myToken = ++speakToken;
+  if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+  stopAudio();
+
+  var url = audioUrlFor(text, lang);
+  if (url) {
+    setVoiceStatus('♪ 녹음 음원(mp3) 재생', lang, statusId);
+    playAudioUrl(url, Math.min(2.0, Math.max(0.5, mult)), function () {
+      if (myToken !== speakToken) return;
+      if (onEnd) onEnd();
+    }, function () {
+      if (myToken !== speakToken) return;
+      speakSynth(text, lang, mult, statusId, onEnd, myToken);
+    });
+    return true;
+  }
+  return speakSynth(text, lang, mult, statusId, onEnd, myToken);
+}
+
+function speakSynth(text, lang, mult, statusId, onEnd, myToken) {
+  if (!('speechSynthesis' in window)) {
+    alert('현재 뷰어에서는 음성 합성을 지원하지 않습니다. PC 브라우저나 모바일 웹 브라우저(Chrome·Safari 등)에서 열어주세요.');
+    return false;
+  }
+  var synth = window.speechSynthesis;
+  var ttsCode = lang.tts;
+  var info = getVoiceMatchInfo(ttsCode);
+  // 고전 라틴어 → 이탈리아어, 게일어 → 아일랜드어/영국식, 스코츠 계열 → 영국식 음성으로 읽는다
+  var fallbacks = TTS_FALLBACKS[lang.code] || [];
+  for (var fi = 0; fi < fallbacks.length && !info.voice; fi++) {
+    ttsCode = fallbacks[fi];
+    info = getVoiceMatchInfo(ttsCode);
+  }
+  var rawText = buildNaturalSpeechText(text, lang.code);
+  if (info.totalVoices > 0 && !info.voice) {
+    setVoiceStatus(MSG_NO_VOICE, lang, statusId);
+    return false;
+  }
+  var useRate = Math.min(2.0, Math.max(0.4, baseSpeechRate(lang) * mult));
+
+  function fire() {
+    if (myToken !== speakToken) return;
+    if (!('speechSynthesis' in window)) return;
+    if (info.totalVoices === 0) {
+      var lateInfo = getVoiceMatchInfo(ttsCode);
+      if (lateInfo.totalVoices > 0) info = lateInfo;
+      if (info.totalVoices > 0 && !info.voice) { setVoiceStatus(MSG_NO_VOICE, lang, statusId); return; }
+    }
+    var u = new SpeechSynthesisUtterance(rawText);
+    u.lang = ttsCode;
+    if (info.voice) u.voice = info.voice;
+    u.rate = useRate;
+    u.pitch = 1.0;
+    u.onerror = function (ev) {
+      var err = ev && ev.error ? String(ev.error) : '재생 오류';
+      if (err === 'canceled' || err === 'interrupted') return;
+      lastVoiceError = err;
+      setVoiceStatus('TTS 오류(' + err + ')', lang, statusId);
+    };
+    if (onEnd) {
+      u.onend = function () { if (myToken === speakToken) onEnd(); };
+    }
+    if (info.totalVoices === 0) setVoiceStatus('목소리 목록 0개 — 기본 음성으로 시도', lang, statusId);
+    else setVoiceStatus('음성: ' + info.voice.name + ' [' + info.voice.lang + '] (전체 ' + info.totalVoices + '개)', lang, statusId);
+    synth.speak(u);
+  }
+
+  if (synth.speaking || synth.pending) {
+    synth.cancel();
+    if (synth.paused) synth.resume();
+    speakTimer = setTimeout(function () { speakTimer = null; fire(); }, 80);
+  } else {
+    fire();
+  }
+  return true;
+}
+function speakSentence() {
+  var lang = curLang();
+  if (!lang) return;
+  var s = lang.sents[Math.min(curSentIdx, lang.sents.length - 1)];
+  speakText(s.o, lang, speed, 'tts-voice-info');
+}
+function showVoiceDiag() {
+  var lang = curLang();
+  var voices = ('speechSynthesis' in window) ? (window.speechSynthesis.getVoices() || cachedVoices || []) : [];
+  var info = getVoiceMatchInfo(lang.tts);
+  var sameSummary = info.sameLangList.slice(0, 5).map(function (v) { return v.name + ' (' + v.lang + ')'; }).join(', ') || '없음';
+  var allSample = voices.slice(0, 8).map(function (v) { return v.name + ' [' + v.lang + ']'; }).join(' / ') || '목록 비어 있음';
+  alert('[음성 엔진 진단]\n- 회차: ' + storyId + '\n- 현재 언어: ' + lang.name + ' (' + lang.tts + ')\n' +
+    '- speechSynthesis 지원: ' + (('speechSynthesis' in window) ? '예' : '아니오') + '\n' +
+    '- 기기 전체 목소리: ' + voices.length + '개\n' +
+    '- 녹음 mp3: ' + (audioCount ? (audioCount + '개 파일 · 이 언어 ' + ((audioIndex && audioIndex[lang.code]) ? Object.keys(audioIndex[lang.code]).length : 0) + '개') : '없음') + '\n' +
+    '- 이 문장 mp3: ' + (audioUrlFor((lang.sents[curSentIdx] || {}).o, lang) || '없음(기기 음성으로 시도)') + '\n' +
+    '- 선택된 목소리: ' + (info.voice ? (info.voice.name + ' [' + info.voice.lang + ']') : '없음(이 언어 음성 미설치 — 재생하지 않음)') + '\n' +
+    '- 일치 언어군: ' + sameSummary + '\n- 기기 목소리 샘플: ' + allSample + '\n' +
+    (lastVoiceError ? ('- 최근 오류: ' + lastVoiceError + '\n') : '') +
+    '\n※ 목소리가 0개이거나 해당 언어 목소리가 없으면 기기 설정(손쉬운 사용 > 말하기 콘텐츠 > 음성)을 확인해 주세요.');
+}
+
+/* ---------- 퀴즈 ---------- */
+function quizLang() {
+  var sel = document.getElementById('quiz-lang-select');
+  var l = byCode(sel && sel.value ? sel.value : '');
+  return l || curLang();
+}
+function rnd(n) { return Math.floor(Math.random() * n); }
+function cleanWord(w) {
+  return String(w || '').replace(/^[.,!?;:。"'“”‘’()\[\]…·、，？！；：「」『』（）\-]+/, '')
+    .replace(/[.,!?;:。"'“”‘’()\[\]…·、，？！；：「」『』（）\-]+$/, '').trim();
+}
+function isNumberWord(w) { return /^[0-9０-９一二三四五六七八九十百千]+$/.test(cleanWord(w)); }
+function badBlankRow(row) {
+  var wd = String(row[0] || ''), mn = String(row[2] || '');
+  if (/[:：]$/.test(wd)) return true;
+  if (mn.indexOf('번호') !== -1) return true;
+  if (isNumberWord(wd)) return true;
+  if (/^(one|two|three|four|five|six|seven|eight|nine|ten|first|second|third|fourth|fifth|sixth|seventh|eighth)$/i.test(cleanWord(wd))) return true;
+  return false;
+}
+function shuffle(a) {
+  for (var i = a.length - 1; i > 0; i--) { var j = rnd(i + 1); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function quizType() {
+  var el = document.getElementById('quiz-type');
+  return el ? el.value : 'meaning';
+}
+/* 퀴즈 유형 빠른 단추 — 단어 테스트를 어느 회차에서든 바로 열 수 있게 */
+function setQuizType(t) {
+  var el = document.getElementById('quiz-type');
+  if (el) el.value = t;
+  syncQuizTypeChips(t);
+  newQuiz();
+}
+function syncQuizTypeChips(t) {
+  var chips = document.querySelectorAll('#quiz-type-chips [data-qtype]');
+  for (var i = 0; i < chips.length; i++) {
+    chips[i].className = 'btn-toggle' + (chips[i].getAttribute('data-qtype') === t ? ' active' : '');
+  }
+}
+var quizPoolCache = {};
+var quizSeq = 0;
+function quizScope() {
+  var el = document.getElementById('quiz-scope');
+  return el ? el.value : 'chapter';
+}
+/* 전체 챕터 랜덤 — 회차 14편을 무작위로 받아 현재 언어 문장을 모은다(한 번만) */
+function buildQuizPool(langCode, cb) {
+  var ids = shuffle(MANIFEST.map(function (m) { return m.id; })).slice(0, 14);
+  if (storyId && ids.indexOf(storyId) === -1) ids.unshift(storyId);
+  var items = [];
+  var left = ids.length;
+  if (!left) { cb(items); return; }
+  ids.forEach(function (id) {
+    fetchStory(id)
+      .then(function (d) {
+        var l = null;
+        for (var i = 0; i < d.langs.length; i++) if (d.langs[i].code === langCode) l = d.langs[i];
+        if (l) for (var k = 0; k < l.sents.length; k++) items.push({ s: l.sents[k], sid: id, lang: l });
+      })
+      .catch(function () {})
+      .then(function () { if (--left === 0) cb(items); });
+  });
+}
+
+function newQuiz() {
+  if (!STORY) return;
+  if (quizState.timer) { clearTimeout(quizState.timer); quizState.timer = null; }
+  if (wordState.timer) { clearTimeout(wordState.timer); wordState.timer = null; }
+  var lang = quizLang();
+  if (!lang || !lang.sents.length) return;
+  var type = quizType();
+  syncQuizTypeChips(type);
+  quizState.lang = lang.code;
+  quizState.type = type;
+  quizState.answered = false;
+  quizState.attempts = 0;
+  if (type === 'word') { newWordQuiz(lang); return; }
+  var mySeq = ++quizSeq;
+  if (quizScope() === 'all' && !(quizPoolCache[lang.code] && quizPoolCache[lang.code].length)) {
+    document.getElementById('quiz-body').innerHTML = '<div class="empty">전체 회차에서 문제를 고르는 중… 처음 한 번만 불러옵니다.</div>';
+    buildQuizPool(lang.code, function (items) {
+      if (mySeq !== quizSeq) return;
+      if (items.length) quizPoolCache[lang.code] = items;
+      renderQuizBody(lang, type, items);
+    });
+    return;
+  }
+  var items = [];
+  if (quizScope() === 'all') items = quizPoolCache[lang.code];
+  else for (var i0 = 0; i0 < lang.sents.length; i0++) items.push({ s: lang.sents[i0], sid: storyId, lang: lang });
+  renderQuizBody(lang, type, items);
+}
+
+function renderQuizBody(lang, type, items) {
+  var body = document.getElementById('quiz-body');
+  if (!items || !items.length) {
+    body.innerHTML = '<div class="empty">문제를 만들 문장을 찾지 못했습니다. 출제 범위를 ‘현재 챕터만’으로 바꾸면 바로 출제됩니다.</div>';
+    return;
+  }
+
+  var qi = rnd(items.length);
+  if (type === 'cloze') {
+    // 빈칸으로 쓸 수 있는 낱말 찾기 (문장 안에 그대로 등장하는 것)
+    var tries = 0, picked = null, sent = null, core2 = '', fromSid = storyId;
+    while (tries++ < 120 && !picked) {
+      var it = items[rnd(items.length)];
+      var cand = it.s;
+      var idxs = [];
+      for (var i = 0; i < cand.w.length; i++) {
+        var core = cleanWord(cand.w[i][0]);
+        if (core.length >= 2 && !badBlankRow(cand.w[i]) && cand.o.indexOf(core) !== -1) idxs.push({ i: i, n: core.length });
+      }
+      if (idxs.length) {
+        // 핵심 낱말 위주로 — 긴 낱말 절반 안에서 고른다
+        idxs.sort(function (a, b) { return b.n - a.n; });
+        var keep = idxs.slice(0, Math.max(1, Math.ceil(idxs.length / 2)));
+        picked = cand.w[keep[rnd(keep.length)].i]; sent = cand; fromSid = it.sid;
+      }
+    }
+    if (!picked) { body.innerHTML = '<div class="empty">이 언어에서는 빈칸 문제를 만들 수 없습니다. 다른 언어를 골라 주세요.</div>'; return; }
+    core2 = cleanWord(picked[0]);
+    quizState.correct = core2;
+    quizState.sent = sent;
+    quizState.langObj = lang;
+    quizState.sid = fromSid;
+    quizState.clozeWord = picked;
+    var shown = sent.o.replace(core2, '____');
+    // 보기: 정답 + 같은 언어의 다른 낱말 3개 (문장부호·번호 낱말은 뺀다)
+    var pool = [], seen = {};
+    seen[core2.toLowerCase()] = 1;
+    for (var s2 = 0; s2 < items.length && pool.length < 80; s2++) {
+      var ss = items[s2].s;
+      for (var k = 0; k < ss.w.length; k++) {
+        var ww = cleanWord(ss.w[k][0]);
+        if (ww.length < 2 || badBlankRow(ss.w[k])) continue;
+        if (seen[ww.toLowerCase()]) continue;
+        seen[ww.toLowerCase()] = 1;
+        pool.push({ t: ww, pron: String(ss.w[k][1] || '') });
+      }
+    }
+    var opts = [{ t: core2, pron: String(picked[1] || ''), ok: true }];
+    var guard = 0;
+    while (opts.length < 4 && guard++ < 200 && pool.length) opts.push(pool.splice(rnd(pool.length), 1)[0]);
+    opts = shuffle(opts);
+    var optsHtml = '';
+    for (var j = 0; j < opts.length; j++) {
+      optsHtml += '<button class="quiz-opt" onclick="checkQuiz(this, ' + (opts[j].ok ? 'true' : 'false') + ')">' + esc(opts[j].t) +
+        (lang.code !== 'ko' && opts[j].pron ? '<span class="opt-pron">' + formatTags(opts[j].pron) + '</span>' : '') + '</button>';
+    }
+    body.innerHTML =
+      '<div class="card-top"><span>' + esc(fromSid) + ' · ' + esc(lang.name) + ' 빈칸 듣기</span>' +
+      '<span>' + (quizScope() === 'all' ? '<span class="chip">출제 ' + esc(fromSid) + ' · 전체 랜덤</span> ' : '') + '<span id="quiz-tts-voice-info">' + esc(voiceStatusBase(lang)) + '</span></span></div>' +
+      '<div class="card-top" style="margin-bottom:6px;"><span>소리를 듣고 빈칸에 들어갈 낱말을 고르세요</span></div>' +
+      '<div class="q-blank">' + esc(shown).replace('____', '<span class="blank">____</span>') + '</div>' +
+      quizHintRowHtml() +
+      '<div id="quiz-word-wrap"></div>' +
+      '<div class="quiz-audio">' +
+        '<button class="btn-primary" onclick="quizSpeak()">🔊 다시 듣기</button>' +
+        '<button onclick="quizSpeak(0.7)">🐢 느리게</button>' +
+      '</div>' + optsHtml +
+      '<div class="q-feedback" id="q-feedback"></div>';
+  } else {
+    var correct = items[qi].s;
+    var fromSid2 = items[qi].sid;
+    var pool2 = [], seenK = {};
+    seenK[correct.k] = 1;
+    for (var m = 0; m < items.length && pool2.length < 150; m++) {
+      if (items[m].s === correct) continue;
+      if (seenK[items[m].s.k]) continue;
+      seenK[items[m].s.k] = 1;
+      pool2.push(items[m].s);
+    }
+    shuffle(pool2);
+    var options = shuffle([correct, pool2[0], pool2[1], pool2[2]]);
+    var html = '';
+    for (var n = 0; n < options.length; n++) {
+      if (!options[n]) continue;
+      html += '<button class="quiz-opt" onclick="checkQuiz(this, ' + (options[n] === correct ? 'true' : 'false') + ')">' + esc(options[n].k) + '</button>';
+    }
+    quizState.correct = correct.k;
+    quizState.sent = correct;
+    quizState.langObj = lang;
+    quizState.sid = fromSid2;
+    body.innerHTML =
+      '<div class="card-top"><span>' + esc(fromSid2) + ' · ' + esc(lang.name) + ' 뜻 맞추기</span>' +
+      '<span>' + (quizScope() === 'all' ? '<span class="chip">출제 ' + esc(fromSid2) + ' · 전체 랜덤</span>' : (ordinal(qi) + ' 문장')) +
+      ' · <span id="quiz-tts-voice-info">' + esc(voiceStatusBase(lang)) + '</span></span></div>' +
+      (correct.lb ? '<span class="label-chip ' + (correct.lb === '질문' ? 'q' : 'a') + '">' + esc(correct.lb) + '</span>' : '') +
+      '<div class="orig-text">' + esc(correct.o) + '</div>' +
+      (correct.p ? '<div style="color:var(--muted); margin-bottom:10px;">발음: ' + formatTags(correct.p) + '</div>' : '') +
+      quizHintRowHtml() +
+      '<div id="quiz-word-wrap"></div>' +
+      '<div class="quiz-audio">' +
+        '<button class="btn-primary" onclick="quizSpeak()">🔊 다시 듣기</button>' +
+        '<button onclick="quizSpeak(0.7)">🐢 느리게</button>' +
+      '</div>' + html +
+      '<div class="q-feedback" id="q-feedback"></div>';
+  }
+  updateQuizScore();
+  quizSpeak();
+  refreshQuizVoiceStatus();
+  renderQuizChips();
+}
+function quizSpeak(mult) {
+  var lang = quizState.langObj || quizLang();
+  if (!lang || !quizState.sent) return;
+  speakText(quizState.sent.o, lang, speed * (mult === 0.7 ? 0.7 : 1), 'quiz-tts-voice-info');
+}
+function checkQuiz(btn, isCorrect) {
+  if (quizState.answered) return;
+  var opts = document.querySelectorAll('#quiz-body .quiz-opt');
+  var fb = document.getElementById('q-feedback');
+
+  if (isCorrect) {
+    // 정답: 모든 보기 잠그고 정답 표시 → 잠시 뒤 다음 문제
+    quizState.answered = true;
+    for (var i = 0; i < opts.length; i++) {
+      opts[i].disabled = true;
+      var oc = opts[i].getAttribute('onclick') || '';
+      if (opts[i] !== btn && oc.indexOf('true') !== -1) opts[i].classList.add('correct');
+    }
+    btn.classList.add('correct');
+    quizState.total++;
+    if (quizState.attempts === 0) quizState.right++;
+    if (fb) {
+      fb.className = 'q-feedback ok';
+      fb.textContent = '정답입니다! ' + (quizState.type === 'cloze' && quizState.clozeWord ? ('‘' + quizState.correct + '’ — ' + quizState.clozeWord[2]) : '');
+    }
+    updateQuizScore();
+    renderQuizChips();
+    quizState.timer = setTimeout(function () {
+      quizState.timer = null;
+      if (document.getElementById('mode-quiz').classList.contains('hidden')) return;
+      newQuiz();
+    }, 900);
+    return;
+  }
+
+  // 오답: 첫 번째는 다시 고를 수 있게, 두 번째 오답에서 정답 공개 후 넘어간다 (v11에서 엔젤 님이 만든 방식 유지)
+  quizState.attempts++;
+  btn.classList.add('wrong');
+  btn.disabled = true;
+  if (quizState.attempts === 1) {
+    if (fb) { fb.className = 'q-feedback'; fb.textContent = '다시 한 번 골라 보세요.'; }
+    return;
+  }
+  quizState.answered = true;
+  for (var j = 0; j < opts.length; j++) {
+    opts[j].disabled = true;
+    var oc2 = opts[j].getAttribute('onclick') || '';
+    if (oc2.indexOf('true') !== -1) opts[j].classList.add('correct');
+  }
+  quizState.total++;
+  if (fb) {
+    fb.className = 'q-feedback no';
+    fb.textContent = '아쉬워요. 정답: ' + quizState.correct + (quizState.type === 'cloze' && quizState.clozeWord ? (' (' + quizState.clozeWord[2] + ')') : '');
+  }
+  updateQuizScore();
+  renderQuizChips();
+  quizState.timer = setTimeout(function () {
+    quizState.timer = null;
+    if (document.getElementById('mode-quiz').classList.contains('hidden')) return;
+    newQuiz();
+  }, 1500);
+}
+function updateQuizScore() {
+  var el = document.getElementById('quiz-score');
+  if (!el) return;
+  if (quizState.type === 'word') {
+    el.textContent = wordState.total ? ('정답 ' + wordState.right + ' / ' + wordState.total) : '';
+    return;
+  }
+  el.textContent = quizState.total ? ('정답 ' + quizState.right + ' / ' + quizState.total) : '';
+}
+
+/* ---------- v15: 퀴즈·듣기 단어별 한국어 발음 칩 ---------- */
+function wordPronLabel(lang) { return (lang && lang.code === 'ko') ? '품사' : '발음'; }
+
+/* 단어 행(word, 발음, 뜻)을 칩으로 — showMeaning=false 이면 뜻은 감춘다 */
+function chipsHtmlForWords(rows, lang, showMeaning, skipWord) {
+  if (!rows || !rows.length) return '';
+  var out = '';
+  for (var i = 0; i < rows.length; i++) {
+    var w = rows[i];
+    if (!w || !w[0]) continue;
+    if (skipWord && cleanWord(w[0]).toLowerCase() === skipWord.toLowerCase()) continue;
+    out += '<span class="wchip"><b>' + esc(w[0]) + '</b>' +
+      (w[1] ? '<span class="wp">' + formatTags(w[1]) + '</span>' : '') +
+      (showMeaning && w[2] ? '<span class="wm">' + esc(w[2]) + '</span>' : '') +
+      '</span>';
+  }
+  return out ? '<div class="wchips">' + out + '</div>' : '';
+}
+
+function quizHintRowHtml() {
+  return '<div class="q-hint-row">' +
+    '<button id="btn-q-pron" class="btn-toggle active" onclick="toggleQuizPron()">🔤 단어 발음 숨기기</button>' +
+    '<button id="btn-q-mean" class="btn-toggle" onclick="toggleQuizMeaning()">💡 뜻 힌트</button>' +
+    '</div>';
+}
+
+function renderQuizChips() {
+  var wrap = document.getElementById('quiz-word-wrap');
+  var btnP = document.getElementById('btn-q-pron');
+  var btnM = document.getElementById('btn-q-mean');
+  var lang = quizState.langObj || quizLang();
+  var done = !!quizState.answered;
+  if (btnP) {
+    btnP.className = 'btn-toggle' + (QSHOW.pron ? ' active' : '');
+    btnP.textContent = '🔤 단어 ' + wordPronLabel(lang) + (QSHOW.pron ? ' 숨기기' : ' 보기');
+  }
+  if (btnM) {
+    btnM.className = 'btn-toggle' + ((QSHOW.mean || done) ? ' active' : '');
+    btnM.textContent = done ? '💡 뜻 펼침' : (QSHOW.mean ? '💡 뜻 힌트 끄기' : '💡 뜻 힌트');
+    btnM.disabled = done;
+  }
+  if (!wrap) return;
+  if (quizState.type === 'word' || !QSHOW.pron || !quizState.sent) { wrap.innerHTML = ''; return; }
+  /* 빈칸 문제는 정답을 맞히기 전까지 그 빈칸 낱말의 칩을 감춘다(스포일러 방지) */
+  var skip = (quizState.type === 'cloze' && !done && quizState.clozeWord) ? cleanWord(quizState.clozeWord[0]) : '';
+  wrap.innerHTML = chipsHtmlForWords(quizState.sent.w, lang, QSHOW.mean || done, skip);
+}
+
+function toggleQuizPron() {
+  QSHOW.pron = !QSHOW.pron;
+  lsSet('lq12_qpron', QSHOW.pron);
+  renderQuizChips();
+}
+function toggleQuizMeaning() {
+  QSHOW.mean = !QSHOW.mean;
+  renderQuizChips();
+}
+
+/* ---------- v15: 단어 테스트 (회차·언어의 words → 뜻 4지선다) ---------- */
+function newWordQuiz(lang) {
+  lang = lang || quizLang();
+  if (!lang || !lang.sents.length) return;
+  if (wordState.timer) { clearTimeout(wordState.timer); wordState.timer = null; }
+  quizState.langObj = lang;
+  quizState.sent = null;
+  var scope = quizScope();
+  var key = (scope === 'all' ? 'ALL' : storyId) + '|' + lang.code;
+  var mySeq = ++wordSeq;
+  if (wordPoolCache[key] && wordPoolCache[key].length) { wordStart(lang, wordPoolCache[key], key); return; }
+  document.getElementById('quiz-body').innerHTML = '<div class="empty">단어를 모으는 중…' +
+    (scope === 'all' ? ' 전체 회차에서 처음 한 번만 불러옵니다.' : '') + '</div>';
+  buildWordPool(lang.code, scope, function (items) {
+    if (mySeq !== wordSeq) return;
+    if (!items || items.length < 4) {
+      document.getElementById('quiz-body').innerHTML = '<div class="empty">이 회차·언어에서 단어를 충분히 모지 못했습니다.<br>다른 언어를 고르거나 출제 범위를 ‘전체 챕터 랜덤’으로 바꿔 주세요.</div>';
+      return;
+    }
+    if (!wordPoolCache[key]) wordPoolCache[key] = items;
+    wordStart(lang, items, key);
+  });
+}
+
+/* 회차(또는 전체 14편)의 해당 언어 words에서 중복 없이 단어를 모은다 */
+function buildWordPool(langCode, scope, cb) {
+  var ids;
+  if (scope === 'all') {
+    ids = shuffle(MANIFEST.map(function (m) { return m.id; })).slice(0, 14);
+    if (storyId && ids.indexOf(storyId) === -1) ids.unshift(storyId);
+  } else {
+    ids = storyId ? [storyId] : [];
+  }
+  var items = [], seen = {}, left = ids.length;
+  if (!left) { cb(items); return; }
+  ids.forEach(function (id) {
+    fetchStory(id)
+      .then(function (d) {
+        var l = null;
+        for (var i = 0; i < d.langs.length; i++) if (d.langs[i].code === langCode) l = d.langs[i];
+        if (!l) return;
+        for (var s = 0; s < l.sents.length; s++) {
+          var rows = l.sents[s].w || [];
+          for (var k = 0; k < rows.length; k++) {
+            var wd = String(rows[k][0] || '').trim();
+            var core = cleanWord(wd);
+            var mean = String(rows[k][2] || '').trim();
+            if (!core || !mean) continue;
+            var lk = core.toLowerCase();
+            if (seen[lk]) continue;
+            seen[lk] = 1;
+            items.push({ w: wd, p: String(rows[k][1] || ''), m: mean, s: l.sents[s].o || '', sp: l.sents[s].p || '', sk: l.sents[s].k || '', sid: id, code: langCode, tts: l.tts || '', name: l.name || langCode });
+          }
+        }
+      })
+      .catch(function () {})
+      .then(function () { if (--left === 0) cb(items); });
+  });
+}
+
+/* 뜻에서 괄호 설명을 벗긴 길이 — 보기를 고를 때 쓴다 */
+function meaningCore(m) {
+  return String(m || '').replace(/\s*\([^)]*\)/g, '').replace(/\s*\[[^\]]*\]/g, '').trim();
+}
+
+function wordStart(lang, pool, key) {
+  if (wordState.key !== key) {
+    wordState.key = key;
+    wordState.queue = [];
+    wordState.prev = null;
+    wordState.total = 0;
+    wordState.right = 0;
+  }
+  wordState.pool = pool;
+  wordState.langObj = lang;
+  if (!wordState.queue.length) wordState.queue = shuffle(pool.slice());
+  var cur = wordState.queue.shift();
+  var guard = 0;
+  while (cur && wordState.prev && cur.w === wordState.prev.w && wordState.queue.length && guard++ < 30) {
+    wordState.queue.push(cur);
+    cur = wordState.queue.shift();
+  }
+  if (!cur) {
+    document.getElementById('quiz-body').innerHTML = '<div class="empty">출제할 단어가 없습니다.</div>';
+    return;
+  }
+  wordState.prev = cur;
+  wordState.cur = cur;
+  wordState.answered = false;
+  wordState.attempts = 0;
+
+  /* 보기: 정답 뜻 + 같은 언어의 다른 뜻 3개 (중복 뜻 제거, 뜻 길이가 비슷한 것부터) */
+  var seenM = {};
+  seenM[cur.m] = 1;
+  var cands = [], sh = shuffle(pool.slice());
+  for (var i = 0; i < sh.length; i++) {
+    if (seenM[sh[i].m]) continue;
+    seenM[sh[i].m] = 1;
+    cands.push(sh[i].m);
+  }
+  cands.sort(function (a, b) {
+    return Math.abs(meaningCore(a).length - meaningCore(cur.m).length) - Math.abs(meaningCore(b).length - meaningCore(cur.m).length);
+  });
+  /* 결이 비슷한 보기를 먼저 — 너무 긴 설명(예: ‘일곱 시 삼십 분’)이 섞이지 않게 */
+  var tight = cands.filter(function (m) {
+    return Math.abs(meaningCore(m).length - meaningCore(cur.m).length) <= 7;
+  });
+  var pickFrom = tight.length >= 3 ? tight : cands;
+  var near = shuffle(pickFrom.slice(0, Math.min(9, pickFrom.length)));
+  var distr = near.slice(0, 3);
+  if (distr.length < 3) {
+    document.getElementById('quiz-body').innerHTML = '<div class="empty">보기를 만들 뜻이 부족합니다. 출제 범위를 ‘전체 챕터 랜덤’으로 바꿔 보세요.</div>';
+    return;
+  }
+  var opts = shuffle([{ t: cur.m, ok: true }].concat(distr.map(function (m) { return { t: m, ok: false }; })));
+  wordState.opts = opts;
+  renderWordQuestion(lang, cur, opts);
+}
+
+function renderWordQuestion(lang, cur, opts) {
+  var body = document.getElementById('quiz-body');
+  var isKo = lang.code === 'ko';
+  var starred = wordIsStarred(cur);
+  var html = '';
+  for (var i = 0; i < opts.length; i++) {
+    html += '<button class="quiz-opt" onclick="checkWordQuiz(this, ' + (opts[i].ok ? 'true' : 'false') + ')">' + esc(opts[i].t) + '</button>';
+  }
+  body.innerHTML =
+    '<div class="card-top"><span>' + esc(cur.sid) + ' · ' + esc(lang.name) + ' 단어 테스트</span>' +
+      '<span>' + (quizScope() === 'all' ? '<span class="chip">전체 랜덤</span> ' : '') + '<span id="quiz-tts-voice-info">' + esc(voiceStatusBase(lang)) + '</span></span></div>' +
+    '<div class="word-q">' +
+      '<div class="word-badge">' + (isKo ? '뜻 고르기' : '듣기 · 발음 · 뜻 고르기') + '</div>' +
+      '<div class="word-orig">' + esc(cur.w) + '</div>' +
+      '<div class="word-pron' + (QSHOW.pron ? '' : ' hidden-blur') + '" id="word-test-pron" onclick="this.classList.toggle(\'hidden-blur\')" title="누르면 가리기/보기">' +
+        (isKo ? ('품사 · ' + esc(cur.p || '—')) : formatTags(cur.p || '—')) + '</div>' +
+      '<div class="word-ask">' + (isKo ? '이 낱말의 뜻을 고르세요' : '뜻을 고르세요 · 발음은 눌러서 가리거나 보여요') + '</div>' +
+    '</div>' +
+    (cur.s ? '<div class="word-ex" id="word-ex" hidden>' +
+      '<div class="we-lbl">예문 전체 문장</div>' +
+      '<div class="we-s">' + esc(cur.s) + '</div>' +
+      (cur.sp ? '<div class="we-p">' + formatTags(cur.sp) + '</div>' : '') +
+      (cur.sk ? '<div class="we-k">' + esc(cur.sk) + '</div>' : '') +
+      '</div>' : '') +
+    '<div class="quiz-audio">' +
+      '<button class="btn-primary" onclick="wordSpeak()">🔊 단어 듣기</button>' +
+      '<button onclick="wordSpeak(0.7)">🐢 느리게</button>' +
+      (cur.s ? '<button id="btn-word-ex" onclick="toggleWordSentence()">📖 예문 전체 보기</button>' : '') +
+      '<button class="btn-toggle' + (QSHOW.pron ? ' active' : '') + '" onclick="toggleWordPron()">🔤 발음 ' + (QSHOW.pron ? '가리기' : '보기') + '</button>' +
+      '<button class="star-btn ' + (starred ? 'on' : '') + '" onclick="toggleWordStar()">' + (starred ? '★ 저장됨' : '☆ 복습함에 담기') + '</button>' +
+    '</div>' + html +
+    '<div class="q-feedback" id="q-feedback"></div>';
+  updateQuizScore();
+  wordSpeak();
+  refreshQuizVoiceStatus();
+}
+
+function wordSpeak(mult) {
+  var lang = wordState.langObj || quizLang();
+  if (!lang || !wordState.cur) return;
+  speakText(wordState.cur.w, lang, speed * (mult === 0.7 ? 0.7 : 1), 'quiz-tts-voice-info');
+}
+/* 예문(단어가 들어간 문장) 듣기 — mp3 음원이 있는 언어는 그 소리로 나온다 */
+function wordSpeakSentence() {
+  var lang = wordState.langObj || quizLang();
+  if (!lang || !wordState.cur || !wordState.cur.s) return;
+  speakText(wordState.cur.s, lang, speed, 'quiz-tts-voice-info');
+}
+/* 📖 예문 전체 보기 — 듣기와 함께 전체 문장(원문·발음·뜻)을 화면에 보여 준다 */
+function toggleWordSentence(force) {
+  var box = document.getElementById('word-ex');
+  var btn = document.getElementById('btn-word-ex');
+  if (!box) return;
+  var show = force === true ? true : box.hidden;
+  box.hidden = !show;
+  if (btn) btn.textContent = show ? '🙈 예문 접기' : '📖 예문 전체 보기';
+  if (show) wordSpeakSentence();
+}
+
+function toggleWordPron() {
+  QSHOW.pron = !QSHOW.pron;
+  lsSet('lq12_qpron', QSHOW.pron);
+  var p = document.getElementById('word-test-pron');
+  if (p) p.classList.toggle('hidden-blur', !QSHOW.pron);
+  var b = document.querySelector('#quiz-body .quiz-audio .btn-toggle');
+  if (b) { b.classList.toggle('active', QSHOW.pron); b.textContent = '🔤 발음 ' + (QSHOW.pron ? '가리기' : '보기'); }
+}
+
+function wordIsStarred(cur) {
+  if (!cur || !wordState.langObj) return false;
+  var list = WSTARS[cur.sid + '|' + wordState.langObj.code] || [];
+  for (var i = 0; i < list.length; i++) if (list[i].w === cur.w) return true;
+  return false;
+}
+
+/* 단어를 ★ 복습함(lq12_wstars)에 담는다 — 이미 있으면 false */
+function addWordStar(cur, lang) {
+  if (!cur || !lang) return false;
+  var key = cur.sid + '|' + lang.code;
+  var list = (WSTARS[key] || []).slice();
+  for (var i = 0; i < list.length; i++) if (list[i].w === cur.w) return false;
+  list.push({ w: cur.w, p: cur.p || '', m: cur.m || '', tts: lang.tts || '', name: lang.name || lang.code });
+  WSTARS[key] = list;
+  lsSet('lq12_wstars', WSTARS);
+  updateStarCount();
+  return true;
+}
+
+function toggleWordStar() {
+  var cur = wordState.cur, lang = wordState.langObj;
+  if (!cur || !lang) return;
+  var key = cur.sid + '|' + lang.code;
+  var list = (WSTARS[key] || []).slice();
+  var at = -1;
+  for (var i = 0; i < list.length; i++) if (list[i].w === cur.w) { at = i; break; }
+  if (at === -1) addWordStar(cur, lang);
+  else {
+    list.splice(at, 1);
+    if (list.length) WSTARS[key] = list; else delete WSTARS[key];
+    lsSet('lq12_wstars', WSTARS);
+    updateStarCount();
+  }
+  syncWordStarBtn();
+}
+
+/* 현재 단어의 ☆/★ 상태를 단추에 반영 */
+function syncWordStarBtn() {
+  var b = document.querySelector('#quiz-body .quiz-audio .star-btn');
+  if (!b) return;
+  var on = wordIsStarred(wordState.cur);
+  b.className = 'star-btn' + (on ? ' on' : '');
+  b.textContent = on ? '★ 저장됨' : '☆ 복습함에 담기';
+}
+
+/* 오답 — 이번 세션 대기열 끝에 다시 넣고 ★ 복습함에도 담는다 */
+function saveWrongWord() {
+  var cur = wordState.cur, lang = wordState.langObj;
+  if (!cur || !lang) return false;
+  wordState.queue.push(cur);
+  addWordStar(cur, lang);
+  return true;
+}
+
+function checkWordQuiz(btn, isCorrect) {
+  if (wordState.answered) return;
+  var opts = document.querySelectorAll('#quiz-body .quiz-opt');
+  var fb = document.getElementById('q-feedback');
+
+  if (isCorrect) {
+    wordState.answered = true;
+    for (var i = 0; i < opts.length; i++) {
+      opts[i].disabled = true;
+      if (opts[i] !== btn && (opts[i].getAttribute('onclick') || '').indexOf('true') !== -1) opts[i].classList.add('correct');
+    }
+    btn.classList.add('correct');
+    wordState.total++;
+    if (wordState.attempts === 0) wordState.right++;
+    if (fb) { fb.className = 'q-feedback ok'; fb.textContent = '정답! ' + wordState.cur.w + ' — ' + wordState.cur.m; }
+    toggleWordSentence(true);
+    updateQuizScore();
+    wordState.timer = setTimeout(function () {
+      wordState.timer = null;
+      if (document.getElementById('mode-quiz').classList.contains('hidden')) return;
+      newQuiz();
+    }, 1000);
+    return;
+  }
+
+  wordState.attempts++;
+  btn.classList.add('wrong');
+  btn.disabled = true;
+  if (wordState.attempts === 1) {
+    if (fb) { fb.className = 'q-feedback'; fb.textContent = '다시 한 번 골라 보세요.'; }
+    return;
+  }
+  wordState.answered = true;
+  for (var j = 0; j < opts.length; j++) {
+    opts[j].disabled = true;
+    if ((opts[j].getAttribute('onclick') || '').indexOf('true') !== -1) opts[j].classList.add('correct');
+  }
+  wordState.total++;
+  saveWrongWord();
+  syncWordStarBtn();
+  if (fb) {
+    fb.className = 'q-feedback no';
+    fb.textContent = '아쉬워요. 정답: ' + wordState.cur.m + ' · ★ 복습함에 담고, 이 단어는 조금 뒤 다시 냅니다.';
+  }
+  toggleWordSentence(true);
+  updateQuizScore();
+  wordState.timer = setTimeout(function () {
+    wordState.timer = null;
+    if (document.getElementById('mode-quiz').classList.contains('hidden')) return;
+    newQuiz();
+  }, 2000);
+}
+
+/* ---------- 언어 비교 ---------- */
+function setCmpSent(i) { cmpSentIdx = i; renderCompare(); }
+function renderCompare() {
+  if (!STORY) return;
+  var selIds = ['cmp-1', 'cmp-2', 'cmp-3'];
+  var langs = [];
+  for (var j = 0; j < 3; j++) {
+    var el = document.getElementById(selIds[j]);
+    var l = byCode(el.value) || STORY.langs[0];
+    langs.push(l);
+  }
+  var maxLen = 0;
+  for (var m = 0; m < langs.length; m++) maxLen = Math.max(maxLen, langs[m].sents.length);
+  if (cmpSentIdx >= maxLen) cmpSentIdx = 0;
+  var pills = '';
+  for (var i = 0; i < maxLen; i++) {
+    pills += '<button class="pill ' + (i === cmpSentIdx ? 'active' : '') + '" onclick="setCmpSent(' + i + ')">' + ordinal(i) + '</button>';
+  }
+  document.getElementById('cmp-pills').innerHTML = pills;
+
+  var grid = '';
+  for (var n = 0; n < langs.length; n++) {
+    var lang = langs[n];
+    var s = lang.sents[Math.min(cmpSentIdx, lang.sents.length - 1)];
+    var isKo = lang.code === 'ko';
+    var isZh = lang.code === 'zh';
+    grid +=
+      '<div class="card">' +
+        '<div class="card-top"><span>' + esc(lang.name) + '</span><span>' + esc(lang.native) + '</span></div>' +
+        (s.lb ? '<span class="label-chip ' + (s.lb === '질문' ? 'q' : 'a') + '">' + esc(s.lb) + '</span>' : '') +
+        '<div style="font-size:1.1rem; font-weight:700; margin-bottom:6px; overflow-wrap:anywhere;">' + esc(s.o) + '</div>' +
+        (isZh && s.o2 ? '<div class="trad-text">번체: ' + esc(s.o2) + '</div>' : '') +
+        '<div class="quiz-audio"><button class="btn-primary" onclick="speakCompare(' + n + ')">🔊 듣기</button></div>' +
+        (s.py && (isZh || lang.code === 'yue') ? '<div class="box"><div class="box-label">' + (isZh ? '한어병음' : '월병음') + '</div><div class="py-text">' + esc(s.py) + '</div></div>' : '') +
+        (isKo ? '' : '<div class="box"><div class="box-label">발음</div><div>' + formatTags(s.p) + '</div></div>') +
+        (isKo ? '' : '<div class="box"><div class="box-label">해석</div><div>' + esc(s.k) + '</div></div>') +
+      '</div>';
+  }
+  document.getElementById('compare-grid').innerHTML = grid;
+}
+function speakCompare(n) {
+  var el = document.getElementById('cmp-' + (n + 1));
+  var lang = byCode(el.value);
+  if (!lang) return;
+  var s = lang.sents[Math.min(cmpSentIdx, lang.sents.length - 1)];
+  speakText(s.o, lang, speed, null);
+}
+
+/* ---------- ★ 복습함 ---------- */
+function wordStarCount() {
+  var n = 0;
+  for (var k in WSTARS) if (WSTARS.hasOwnProperty(k)) n += WSTARS[k].length;
+  return n;
+}
+function wordStarKeys() {
+  var keys = [];
+  for (var k in WSTARS) if (WSTARS.hasOwnProperty(k) && WSTARS[k].length) keys.push(k);
+  return keys.sort();
+}
+function wordStarsHtml(wkeys) {
+  if (!wkeys || !wkeys.length) return '';
+  var h = '<div class="star-sec-title">🔖 저장한 단어 · ' + wordStarCount() + '개</div>';
+  wkeys.forEach(function (key) {
+    var parts = key.split('|');
+    var sid = parts[0], code = parts[1];
+    var list = WSTARS[key] || [];
+    h += '<div class="star-item"><div class="meta">' + esc(sid) + ' · ' + esc(LANGNAMES[code] || code) + ' · ' + list.length + '단어</div>';
+    list.forEach(function (ent, i) {
+      h += '<div style="border-top:1px dashed var(--border); padding:8px 0;">' +
+        '<div class="wr"><span class="w">' + esc(ent.w) + '</span><span class="p">' + formatTags(ent.p || '') + '</span></div>' +
+        '<div class="k">' + esc(ent.m || '') + '</div>' +
+        '<div class="acts">' +
+          '<button onclick="speakWordStar(\'' + esc(key) + '\',' + i + ')">🔊 듣기</button>' +
+          '<button onclick="removeWordStar(\'' + esc(key) + '\',' + i + ')">★ 해제</button>' +
+        '</div></div>';
+    });
+    h += '</div>';
+  });
+  return h;
+}
+function speakWordStar(key, i) {
+  var ent = (WSTARS[key] || [])[i];
+  if (!ent) return;
+  var code = key.split('|')[1] || 'en';
+  speakText(ent.w, { code: code, tts: ent.tts || code, name: ent.name || code }, speed, null);
+}
+function removeWordStar(key, i) {
+  var list = (WSTARS[key] || []).slice();
+  if (!list[i]) return;
+  list.splice(i, 1);
+  if (list.length) WSTARS[key] = list; else delete WSTARS[key];
+  lsSet('lq12_wstars', WSTARS);
+  updateStarCount();
+  renderStars();
+}
+
+function renderStars() {
+  var body = document.getElementById('stars-body');
+  var keys = [];
+  for (var k in STARS) if (STARS.hasOwnProperty(k) && STARS[k].length) keys.push(k);
+  var wkeys = wordStarKeys();
+  if (!keys.length && !wkeys.length) {
+    body.innerHTML = '<div class="card"><div class="empty">아직 ★ 표시한 문장·단어가 없습니다.<br>카드 학습에서 ☆ 별표를, 단어 테스트에서 ☆ 복습함에 담기를 눌러 모아 두세요.</div></div>';
+    return;
+  }
+  var html = '';
+  keys.forEach(function (key) {
+    var parts = key.split('|');
+    var sid = parts[0], code = parts[1];
+    var meta = MANIFEST.filter(function (m) { return m.id === sid; })[0] || { title: sid };
+    var idxs = STARS[key].slice().sort(function (a, b) { return a - b; });
+    var head = '<div class="star-item" data-key="' + esc(key) + '"><div class="meta">' + esc(sid) + ' · ' + esc(meta.title) + ' · ' + esc(LANGNAMES[code] || code) + ' · ' + idxs.length + '문장</div>';
+    html += head + '<div class="star-lines" id="star-lines-' + esc(key).replace(/[^A-Za-z0-9]/g, '_') + '"><div class="empty" style="padding:8px;">불러오는 중…</div></div></div>';
+  });
+  html += wordStarsHtml(wkeys);
+  body.innerHTML = html;
+  keys.forEach(function (key) {
+    var parts = key.split('|');
+    var sid = parts[0], code = parts[1];
+    var box = document.getElementById('star-lines-' + key.replace(/[^A-Za-z0-9]/g, '_'));
+    if (!box) return;
+    if (STORY && STORY.id === sid) { paintStars(box, sid, code); return; }
+    fetch('stories/' + sid + '.json', { cache: 'force-cache' })
+      .then(function (r) { return r.json(); })
+      .then(function (data) { paintStarsFrom(data, box, sid, code); })
+      .catch(function () { box.innerHTML = '<div class="empty">불러오기 실패</div>'; });
+  });
+}
+function paintStars(box, sid, code) { paintStarsFrom(STORY, box, sid, code); }
+function paintStarsFrom(data, box, sid, code) {
+  var lang = null;
+  for (var i = 0; i < data.langs.length; i++) if (data.langs[i].code === code) lang = data.langs[i];
+  if (!lang) { box.innerHTML = '<div class="empty">이 회차에 해당 언어가 없습니다.</div>'; return; }
+  var idxs = (STARS[sid + '|' + code] || []).slice().sort(function (a, b) { return a - b; });
+  var html = '';
+  idxs.forEach(function (i) {
+    var s = lang.sents[i];
+    if (!s) return;
+    html += '<div style="border-top:1px dashed var(--border); padding:8px 0;">' +
+      '<div class="o">' + (s.lb ? '<span class="label-chip ' + (s.lb === '질문' ? 'q' : 'a') + '">' + esc(s.lb) + '</span> ' : '') + esc(s.o) + '</div>' +
+      (lang.code === 'ko' ? '' : '<div class="k">' + esc(s.k) + '</div>') +
+      '<div class="acts">' +
+        '<button onclick="openStar(\'' + esc(sid) + '\',\'' + esc(code) + '\',' + i + ')">카드로 열기</button>' +
+        '<button onclick="speakStar(\'' + esc(sid) + '\',\'' + esc(code) + '\',' + i + ')">🔊 듣기</button>' +
+        '<button onclick="removeStar(\'' + esc(sid) + '\',\'' + esc(code) + '\',' + i + ')">★ 해제</button>' +
+      '</div></div>';
+  });
+  box.innerHTML = html || '<div class="empty">문장이 없습니다.</div>';
+}
+var starCache = {};
+function speakStar(sid, code, i) {
+  function go(data) {
+    var lang = null;
+    for (var k = 0; k < data.langs.length; k++) if (data.langs[k].code === code) lang = data.langs[k];
+    if (!lang || !lang.sents[i]) return;
+    speakText(lang.sents[i].o, lang, speed, null);
+  }
+  if (starCache[sid]) { go(starCache[sid]); return; }
+  fetch('stories/' + sid + '.json').then(function (r) { return r.json(); }).then(function (d) { starCache[sid] = d; go(d); });
+}
+function openStar(sid, code, i) {
+  setMode('card');
+  if (sid === storyId) { curLangCode = code; curSentIdx = i; initSelects(); renderCard(); return; }
+  selectStory(sid);
+  var tries = 0;
+  var t = setInterval(function () {
+    tries++;
+    if (STORY && STORY.id === sid) {
+      clearInterval(t);
+      if (byCode(code)) curLangCode = code;
+      curSentIdx = i;
+      initSelects();
+      renderCard();
+    } else if (tries > 40) clearInterval(t);
+  }, 100);
+}
+function removeStar(sid, code, i) {
+  var key = sid + '|' + code;
+  if (!STARS[key]) return;
+  var at = STARS[key].indexOf(i);
+  if (at !== -1) STARS[key].splice(at, 1);
+  lsSet('lq12_stars', STARS);
+  updateStarCount();
+  renderStars();
+  if (STORY && STORY.id === sid && code === curLangCode) renderCard();
+}
+function exportStars() {
+  var lines = [];
+  for (var key in STARS) {
+    if (!STARS.hasOwnProperty(key) || !STARS[key].length) continue;
+    var p = key.split('|');
+    lines.push('# ' + p[0] + ' / ' + p[1] + ' : ' + STARS[key].sort(function (a, b) { return a - b; }).map(function (i) { return i + 1; }).join(', '));
+  }
+  wordStarKeys().forEach(function (wk) {
+    var p2 = wk.split('|');
+    lines.push('# ' + p2[0] + ' / ' + p2[1] + ' 단어 : ' + WSTARS[wk].map(function (e) { return e.w + ' (' + (e.m || '') + ')'; }).join(', '));
+  });
+  var text = lines.join('\n') || '(비어 있음)';
+  try {
+    navigator.clipboard.writeText(text);
+    alert('클립보드에 복사했습니다.\n\n' + text);
+  } catch (e) { alert(text); }
+}
+function clearStars() {
+  if (!confirm('★ 표시(문장·단어)를 모두 지울까요?')) return;
+  STARS = {};
+  WSTARS = {};
+  lsSet('lq12_stars', STARS);
+  lsSet('lq12_wstars', WSTARS);
+  updateStarCount();
+  renderStars();
+  if (STORY) renderCard();
+}
+
+/* ---------- 시작 ---------- */
+function applyPrefsToUI() {
+  var btns = document.querySelectorAll('#speed-pills button');
+  for (var i = 0; i < btns.length; i++) btns[i].classList.toggle('active', Number(btns[i].getAttribute('data-speed')) === speed);
+  ['pron', 'ko', 'tbl'].forEach(function (k) {
+    var b = document.getElementById('toggle-' + k);
+    if (b) b.classList.toggle('active', !!hideState[k]);
+  });
+}
+function boot() {
+  loadPrefs();
+  applyPrefsToUI();
+  bindTabs();
+  updateStarCount();
+  fetch('stories/manifest.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (data) {
+      MANIFEST = data.stories || [];
+      buildStorySelect();
+      var hash = (location.hash || '').replace('#', '').split('/');
+      var want = hash[0] || lsGet('lq12_story', '') || '1b';
+      if (!MANIFEST.some(function (m) { return m.id === want; })) want = '1b';
+      if (hash[1]) curLangCode = hash[1];
+      selectStory(want, true);
+    })
+    .catch(function (err) {
+      document.getElementById('card-body').innerHTML = '<div class="loading"><span class="errmark">stories/manifest.json 을 불러오지 못했습니다.</span><br>' +
+        esc(err.message) + '<br><br>https://aenngel.github.io/LingQ-practice/ 주소로 열어 주세요.<br>(파일을 직접 열면 회차 데이터를 읽을 수 없습니다.)</div>';
+    });
+  initVoices();
+  loadAudioIndex();
+}
+window.addEventListener('hashchange', function () {
+  var h = (location.hash || '').replace('#', '').split('/');
+  if (h[0] && h[0] !== storyId && MANIFEST.some(function (m) { return m.id === h[0]; })) selectStory(h[0], true);
+});
+boot();
+</script>
+<!-- 📝 수정 메모 (세 화면 공통 · 이 브라우저에만 저장) -->
+<script src="assets/fixnotes.js?v=3"></script>
+</body>
+</html>
