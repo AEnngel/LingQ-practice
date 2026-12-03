@@ -1,0 +1,156 @@
+/* 26개 언어 동사 변화 · 구동사 — 공용 스타일
+   (26lang-quiz 와 같은 남색 상단 바 · 흰 카드 톤을 그대로 쓴다) */
+:root{
+  --navy:#1b2a4a; --navy2:#16233c; --ink:#1d2330; --ink2:#5a6478; --ink3:#8792a6;
+  --line:#e2e7ef; --bg:#f2f5f9; --card:#fff; --pri:#2f5fa8; --pri2:#eaf1fb;
+  --warm:#ae3a4e; --green:#2c7a57; --gold:#9e6a22;
+  --gnav-h:40px;
+  --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.45;
+  -webkit-text-size-adjust:100%;}
+a{color:var(--pri);text-decoration:none}
+
+/* ---------------------------------------------------------------- 상단 이동 바 */
+.gnav{position:sticky;top:0;z-index:9000;display:flex;align-items:stretch;gap:4px;
+  padding:calc(5px + env(safe-area-inset-top)) 6px 5px;background:var(--navy);
+  box-shadow:0 2px 8px rgba(10,18,35,.22);
+  overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-family:var(--sans)}
+.gnav::-webkit-scrollbar{display:none}
+.gnav a{flex:0 0 auto;height:30px;display:flex;align-items:center;justify-content:center;gap:4px;
+  padding:0 8px;border-radius:8px;color:#c8d4e6;font-size:11.5px;font-weight:700;line-height:1;
+  letter-spacing:-.02em;text-decoration:none;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.gnav a:first-child{margin-left:auto}
+.gnav a:last-child{margin-right:auto}
+.gnav a .gi{flex:none;font-size:13px;line-height:1}
+.gnav a[aria-current="page"]{background:#fff;color:var(--navy2);box-shadow:0 1px 3px rgba(0,0,0,.28)}
+@media (hover:hover){.gnav a:hover:not([aria-current]){background:rgba(255,255,255,.12);color:#fff}}
+@media (max-width:359px){.gnav a{font-size:10.5px;gap:3px;padding:0 6px}.gnav a .gi{font-size:12px}}
+
+/* ---------------------------------------------------------------- 머리 */
+header{position:sticky;top:var(--gnav-h);z-index:800;background:linear-gradient(180deg,#23375c,#1b2a4a);
+  color:#fff;padding:10px 14px 11px;box-shadow:0 2px 8px rgba(10,18,35,.16)}
+.hrow{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+header h1{margin:0;font-size:17px;font-weight:800;letter-spacing:-.03em}
+header .sub{font-size:11.5px;color:#a9bbd6;font-weight:600}
+header .cnt{font-size:11px;color:#8fa5c6;margin-top:3px}
+
+/* 동사 변화 / 구동사 탭 */
+.tabs{display:flex;gap:6px;margin:12px 14px 0;background:#e5ebf4;border-radius:12px;padding:4px}
+.tabs a{flex:1;text-align:center;padding:9px 4px;border-radius:9px;font-size:13px;font-weight:800;
+  color:#4a5a75;letter-spacing:-.02em}
+.tabs a.on{background:#fff;color:var(--navy2);box-shadow:0 1px 4px rgba(20,35,60,.16)}
+
+main{padding:0 12px 40px;max-width:1080px;margin:0 auto}
+.card{background:var(--card);border-radius:14px;box-shadow:0 1px 3px rgba(20,35,60,.08),0 8px 24px -18px rgba(20,35,60,.35);
+  padding:12px 12px 14px;margin-top:12px}
+
+/* ---------------------------------------------------------------- 고르기 */
+.picker{margin-top:12px;background:#fff;border-radius:14px;padding:11px 12px;
+  box-shadow:0 1px 3px rgba(20,35,60,.08)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row+.row{margin-top:9px}
+.lbl{font-size:11.5px;font-weight:800;color:var(--ink2);letter-spacing:-.02em;flex:none}
+select,input[type=search]{-webkit-appearance:none;appearance:none;border:1px solid var(--line);background:#fbfcfe;
+  border-radius:10px;padding:8px 10px;font-size:13.5px;font-family:var(--sans);color:var(--ink);font-weight:600;min-width:0}
+select{background-image:linear-gradient(45deg,transparent 50%,#8792a6 50%),linear-gradient(135deg,#8792a6 50%,transparent 50%);
+  background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;
+  padding-right:30px}
+input[type=search]{flex:1}
+input[type=search]::placeholder{color:#9aa5b8;font-weight:500}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fbfcfe;color:#41506a;border-radius:999px;padding:6px 11px;
+  font-size:12.5px;font-weight:700;font-family:var(--sans);cursor:pointer;letter-spacing:-.02em}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip .n{font-size:10.5px;color:#9aa5b8;margin-right:3px;font-weight:700}
+.chip.on .n{color:#a9bbd6}
+.scroller{display:flex;gap:6px;overflow-x:auto;padding:2px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.scroller .chip{flex:0 0 auto}
+
+/* 동사 목록 */
+.vlist{display:flex;flex-wrap:wrap;gap:6px;max-height:132px;overflow-y:auto;padding:2px}
+.vlist .chip{display:flex;align-items:baseline;gap:5px}
+.vlist .chip .ko{font-size:11.5px;color:#8792a6;font-weight:600}
+.vlist .chip.on .ko{color:#c8d4e6}
+
+/* ---------------------------------------------------------------- 동사 카드 */
+.vhead{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.vhead .en{font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.vhead .ko{font-size:14.5px;color:var(--ink2);font-weight:700;margin-top:1px}
+.badge{font-size:11px;font-weight:800;color:var(--pri);background:var(--pri2);border-radius:999px;padding:3px 9px;letter-spacing:-.02em}
+.spacer{flex:1}
+.btn{border:1px solid var(--line);background:#fff;color:#3b4a63;border-radius:10px;padding:7px 11px;
+  font-size:12.5px;font-weight:800;font-family:var(--sans);cursor:pointer;letter-spacing:-.02em}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.btn.soft{background:#f4f7fb}
+.btn:active{transform:translateY(1px)}
+.nav2{display:flex;gap:6px}
+.nav2 .btn{width:34px;padding:7px 0;text-align:center;font-size:15px}
+
+.tenses{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+@media (min-width:760px){.tenses{grid-template-columns:repeat(3,1fr)}}
+.tense{background:#fbfcfe;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tense h2{margin:0;padding:8px 11px;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:#2c3b57;
+  background:#f0f4fa;display:flex;align-items:center;gap:6px}
+.tense h2 .tt{flex:1}
+.trow{display:grid;grid-template-columns:62px 1fr 24px;gap:6px;align-items:start;padding:7px 10px;border-top:1px solid #eef2f7}
+.trow:first-of-type{border-top:0}
+.trow .who{font-size:11px;color:var(--ink3);font-weight:700;padding-top:3px;letter-spacing:-.03em}
+.trow .nat{font-size:14.5px;font-weight:700;color:var(--ink);word-break:break-word;line-height:1.3}
+.trow .nat.ko{color:#2c3b57}
+.trow .pron{font-size:11.5px;color:var(--pri);font-weight:600;margin-top:1px;word-break:break-word}
+.trow .py{font-size:10.5px;color:var(--ink3);font-weight:600;margin-top:1px}
+
+.say{width:24px;height:24px;border:0;background:transparent;color:#9aa5b8;font-size:13px;cursor:pointer;
+  border-radius:7px;padding:0;line-height:24px;text-align:center}
+.say:hover{background:#eef2f9;color:var(--pri)}
+.say.playing{color:var(--pri);background:#e6eefc;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.45}}
+
+/* 전체 언어 표 */
+.mtable{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:4px}
+.mtable th{position:sticky;top:0;background:#f0f4fa;color:#3a4a66;font-size:11px;font-weight:800;padding:7px 5px;
+  border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.mtable td{padding:7px 5px;border-bottom:1px solid #eef2f7;vertical-align:top}
+.mtable tr:last-child td{border-bottom:0}
+.mtable .lg{font-size:11px;color:var(--ink2);font-weight:800;white-space:nowrap}
+.mtable .lg .no{color:#a9b3c4;font-size:10px;margin-right:2px}
+.mtable .n{font-weight:700;word-break:break-word;line-height:1.3}
+.mtable .p{font-size:10.5px;color:var(--pri);font-weight:600;word-break:break-word}
+.mtable .py{font-size:10px;color:var(--ink3)}
+.mtable td.saycell{width:26px}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+/* 언어 이름 앞 번호 · 미터 */
+.hint{font-size:11.5px;color:var(--ink3);margin-top:8px;line-height:1.5}
+.empty{color:var(--ink3);font-size:13px;padding:16px 4px;text-align:center}
+.loading{color:var(--ink3);font-size:12.5px;padding:14px;text-align:center}
+
+/* 구동사 */
+.pvhead .en{font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--navy2)}
+.pvhead .ko{font-size:15px;font-weight:800;color:var(--warm);margin-top:2px}
+.exbox{margin-top:10px;background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+.exbox .lead{font-size:11px;font-weight:800;color:var(--ink3);letter-spacing:-.02em}
+.exbox .eon{font-size:15px;font-weight:700;margin-top:2px;line-height:1.35}
+.exbox .eko{font-size:13px;color:var(--ink2);font-weight:600;margin-top:2px}
+.focus{margin-top:11px;border:1px solid #dfe8f6;background:#f8fbff;border-radius:12px;padding:10px 11px}
+.focus .lname{font-size:11.5px;font-weight:800;color:var(--pri)}
+.focus .word{font-size:19px;font-weight:800;margin-top:2px;line-height:1.25;word-break:break-word}
+.focus .wpron{font-size:12px;color:var(--pri);font-weight:700}
+.focus .sent{font-size:14px;font-weight:600;margin-top:7px;line-height:1.4}
+.focus .spron{font-size:11.5px;color:var(--pri);font-weight:600}
+.focus .py{font-size:11px;color:var(--ink3);font-weight:600}
+
+.pvlist .chip{display:flex;align-items:baseline;gap:6px}
+.pvlist .chip .ko{font-size:11.5px;color:#8792a6}
+.pvlist .chip.on .ko{color:#c8d4e6}
+
+footer{text-align:center;font-size:11px;color:#9aa5b8;padding:20px 10px 30px;line-height:1.7}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(12px);background:#243350;color:#fff;
+  font-size:12.5px;font-weight:600;padding:10px 14px;border-radius:12px;max-width:88vw;z-index:9999;opacity:0;
+  transition:opacity .2s ease,transform .2s ease;pointer-events:none;line-height:1.4;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

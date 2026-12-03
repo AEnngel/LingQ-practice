@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>동사 변화 90동사 · 26개 언어 | 26개 언어 학습</title>
+<meta name="description" content="기초·일상 동사 90개를 26개 언어로 — 7인칭 × 현재·과거·미래 활용형 49,140개. 한국어 발음과 중국어 병음·광둥어 월병 성조, 음성 듣기.">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body>
+<nav class="gnav" aria-label="학습 도구 이동">
+  <a href="../"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
+  <a href="../26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
+  <a href="../verbs/" aria-current="page"><span class="gi">🔤</span><span class="gt">동사 변화</span></a>
+  <a href="../phrasal-verbs/"><span class="gi">🧩</span><span class="gt">구동사</span></a>
+  <a href="../rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
+  <a href="../us-sports-quiz/"><span class="gi">🏀</span><span class="gt">미국 스포츠</span></a>
+  <a href="../odyssey/"><span class="gi">📜</span><span class="gt">오디세이</span></a>
+  <a href="../parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="../video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+</nav>
+
+<header>
+  <div class="hrow"><h1>🔤 동사 변화</h1><span class="sub">26개 언어 · 7인칭 × 3시제</span></div>
+  <div class="cnt" id="hcnt">동사 90개 불러오는 중…</div>
+</header>
+
+<main>
+  <div class="tabs" role="tablist">
+    <a class="on" role="tab" aria-selected="true" href="./">🔤 동사 변화</a>
+    <a role="tab" href="../phrasal-verbs/">🧩 구동사</a>
+  </div>
+
+  <section class="picker">
+    <div class="row">
+      <span class="lbl">언어</span>
+      <select id="lang" aria-label="공부할 언어"></select>
+      <select id="rate" aria-label="읽기 속도" title="읽기 속도">
+        <option value="0.6">0.6x</option>
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2x</option>
+      </select>
+    </div>
+    <div class="row">
+      <input type="search" id="q" placeholder="동사 검색 — to eat · 먹다" aria-label="동사 검색">
+    </div>
+    <div class="row"><div class="scroller" id="vols"></div></div>
+    <div class="vlist" id="vlist"><div class="loading">목록 불러오는 중…</div></div>
+  </section>
+
+  <section class="card" id="vcard"><div class="loading">불러오는 중…</div></section>
+
+  <p class="hint">
+    1~9권(동사 90개)의 활용형을 그대로 옮겼습니다. 모든 칸에 한국어 발음을 붙였고, 중국어는 병음 성조, 광둥어는 월병 숫자 성조를 함께 적었습니다.
+    표의 🔊 를 누르면 기기 음성으로 읽어 줍니다(아일랜드어·웨일스어는 앱에 실어 둔 음성 파일).
+  </p>
+</main>
+
+<footer>
+  AEnngel/LingQ-practice · 26개 언어 학습 · 동사 변화<br>
+  자료: 26개 언어 영문법 1~9권 (동사 90개 · 49,140개 활용형)
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/site.js?v=1"></script>
+<script src="assets/verbs.js?v=1"></script>
+</body>
+</html>
