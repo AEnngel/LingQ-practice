@@ -3,11 +3,136 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-04",
  "edition": {
-  "no": 4,
+  "no": 5,
   "date": "2026-12-04",
-  "label": "4회차"
+  "label": "5회차"
  },
  "items": [
+  {
+   "id": "fr-20261203-cancer-sein-travail",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 3일 제1차 본회의 (유방암의 직업적 기원 인정 결의안)",
+   "time": "오전 9시 정각(현지)",
+   "president": "마리-아녜스 푸시에-윈스박 부의장 (Marie-Agnès Poussier-Winsback)",
+   "topic": "‘경영진은 알고 있었다’ — 유방암을 직업병으로 인정하라는 결의안",
+   "topicOriginal": "Proposition de résolution visant à faire reconnaître l'origine professionnelle du cancer du sein",
+   "speaker": "다니엘 시모네",
+   "speakerOriginal": "Danielle Simonnet",
+   "role": "생태·사회(EcoS) 그룹 의원 · 결의안 발의자이자 보고자",
+   "result": "결의안 가결 — 찬성 168 · 반대 0 (투표자 168, 과반 85). 정부는 ‘특정 목록 신설’의 방식(사회적 대화)에는 유보를 달았습니다",
+   "lead": "국민의회가 168대 0, 만장일치로 ‘유방암의 직업적 기원 인정’ 결의안을 통과시킨 아침입니다. 발의자 다니엘 시모네는 이름과 직업을 하나씩 부릅니다 — 아노네의 캐시, 디종의 간호사 사브리나, 장거리 승무원 소피, 마르티그의 간호사 실비. 그리고 ‘경영진은 알고 있었다’는 말로 돌아섭니다. 유방암은 여전히 직업병 목록에 없어, 여성은 자기 병이 일 때문임을 스스로 증명해야 합니다. 남성은 120일이면 인정받는 전립선암에 여성은 1년 반에서 7년이 걸린다는 대목에서, 그녀는 회기 안에 법령을 내리라고 요구합니다. (연설 도입부 인물 소개와 통계, 그리고 120일 요구 대목을 이어 옮겼습니다.)",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19808340_6b111e01ad179.1ere-seance--diverses-propositions-de-resolution-et-de-loi-dans-le-cadre-de-la-journee-reservee-du--3-decembre-2026",
+   "videoLabel": "국민의회 공식 영상 — 2026-12-03 제1차 본회의 (1ère séance)",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-jeudi-03-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral) — 2026-12-03 제1차 본회의, 다니엘 시모네 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Je pense à Cathy de Tetra Medical à Annonay, en Ardèche ; à Sabrina, infirmière de Dijon ; à Sophie, hôtesse de l'air habitant à Bayonne ; à Fabienne, ouvrière de la parqueterie, et à Anne-Louise, de la briqueterie de Fumel près d'Agen ; à Sylvie, infirmière de Martigues ; et à tant d'autres.",
+     "pron": "주 퐁스 아 카티 드 테트라 메디칼 아 아노네, 앙 아르데슈 ; 아 사브리나, 앵피르미에르 드 디종 ; 아 소피, 오테스 드 레르 아비탕 아 바욘 ; 아 파비엔, 우브리에르 드 라 파르케트리, 에 아 안루이즈, 드 라 브리크트리 드 퓌멜 프레 다장 ; 아 실비, 앵피르미에르 드 마르티그 ; 에 아 탕 도트르.",
+     "ko": "저는 아르데슈 아노네의 테트라 메디컬에서 일한 캐시를, 디종의 간호사 사브리나를, 바욘에 사는 승무원 소피를, 마루 공장 노동자 파비엔과 아장 근처 퓌멜 벽돌공장의 안루이즈를, 마르티그의 간호사 실비를, 그리고 또 수많은 사람들을 떠올립니다."
+    },
+    {
+     "no": 2,
+     "text": "J'en ai fait, des heures de train pour vous rencontrer !",
+     "pron": "장 네 페, 데 죄르 드 트랭 푸르 부 랑콩트레 !",
+     "ko": "여러분을 만나러 기차에서 몇 시간씩을 보냈습니다!"
+    },
+    {
+     "no": 3,
+     "text": "Vos combats en valent la peine.",
+     "pron": "보 콩바 앙 발 라 펜.",
+     "ko": "여러분의 투쟁은 그럴 만한 가치가 있습니다."
+    },
+    {
+     "no": 4,
+     "text": "J'admire votre courage, votre détermination et votre sororité.",
+     "pron": "자드미르 보트르 쿠라주, 보트르 데테르미나시옹 에 보트르 소로리테.",
+     "ko": "저는 여러분의 용기와 결단력, 그리고 연대에 경의를 표합니다."
+    },
+    {
+     "no": 5,
+     "text": "Collègues, ces femmes que j'ai citées ont contracté le cancer du sein, au travail – parce qu'elles travaillaient de nuit pour nous soigner, parce qu'elles étaient exposées à l'oxyde d'éthylène pour stériliser le matériel médical, parce qu'en plus de travailler de nuit elles étaient exposées aux rayons ionisants, lors des vols long-courriers ou dans nos hôpitaux, ou parce qu'elles étaient exposées à différents produits chimiques et perturbateurs endocriniens dans leurs usines ou ateliers.",
+     "pron": "콜레그, 세 팜 크 제 시테 온 콩트락테 르 캉세르 뒤 생, 오 트라바유 – 파르스 킬 트라바예 드 뉘 푸르 누 스와녜, 파르스 킬 제테 엑스포제 아 릭시드 데틸렌 푸르 스테릴리제 르 마테리엘 메디칼, 파르스 캥 플뤼 드 트라바예 드 뉘 엘 제테 엑스포제 오 레용 이오니장, 로르 데 볼 롱쿠리에 우 당 노조피토, 우 파르스 킬 제테 엑스포제 아 디페랑 프로뒤 시미크 에 페르튀르바퇴르 앙도크리니앵 당 뢰르 유진 우 아틀리에.",
+     "ko": "동료 의원 여러분, 방금 제가 이름을 부른 이 여성들은 일터에서 유방암에 걸렸습니다. 우리를 돌보느라 밤에 일했기 때문에, 의료 기기를 소독하느라 산화에틸렌에 노출됐기 때문에, 밤 근무에 더해 장거리 비행이나 병원에서 이온화 방사선에 노출됐기 때문에, 또는 공장과 작업장에서 여러 화학물질과 내분비계 교란물질에 노출됐기 때문에."
+    },
+    {
+     "no": 6,
+     "text": "Certaines de leurs collègues ont subi des expositions cancérogènes alors qu'elles étaient enceintes : elles ont cumulé les fausses couches, ou ce sont leurs enfants – leurs enfants ! – qui, après exposition in utero, ont contracté des malformations ou des cancers comme les leucémies.",
+     "pron": "세르텐 드 뢰르 콜레그 온 쉬비 데 젝스포지시옹 캉세로젠 알로르 킬 제테 앙생트 : 엘 온 퀴뮐레 레 포스 쿠슈, 우 스 송 뢰르 장팡 – 뢰르 장팡 ! – 키, 아프레 젝스포지시옹 앵 위테로, 온 콩트락테 데 말포르마시옹 우 데 캉세르 콤 레 르코미.",
+     "ko": "동료들 가운데는 임신 중에 발암 물질에 노출된 사람도 있습니다. 유산을 거듭했거나, 아니면 자식들이 — 자식들이! — 뱃속에서 노출된 뒤 기형이나 백혈병 같은 암에 걸렸습니다."
+    },
+    {
+     "no": 7,
+     "text": "Et là, ce fut la colère, bien légitime : on ne leur avait rien dit.",
+     "pron": "에 라, 스 퓌 라 콜레르, 비앙 레지팀 : 온 느 뢰르 아베 리앙 디.",
+     "ko": "그리고 그때 분노가 터졌습니다. 지극히 당연한 분노였습니다. 아무도 그들에게 말해 주지 않았으니까요."
+    },
+    {
+     "no": 8,
+     "text": "Pour la plupart, la direction savait, mais n'a rien dit.",
+     "pron": "푸르 라 플뤼파르, 라 디렉시옹 사베, 메 나 리앙 디.",
+     "ko": "대부분의 경우 회사 경영진은 알고 있었지만 아무 말도 하지 않았습니다."
+    },
+    {
+     "no": 9,
+     "text": "Notre société sait, et ne fait rien.",
+     "pron": "노트르 소시에테 세, 에 느 페 리앙.",
+     "ko": "우리 사회는 알고 있으면서 아무것도 하지 않습니다."
+    },
+    {
+     "no": 10,
+     "text": "Une femme sur huit a un cancer du sein au cours de sa vie ; chaque année, 61 000 femmes au moins découvrent qu'elles ont le cancer du sein, et plus de 12 000 en décèdent.",
+     "pron": "윈 팜 쉬르 위트 아 앙 캉세르 뒤 생 오 쿠르 드 사 비 ; 샤크 아네, 수아상트 에텅 밀 팜 오 뱅 데쿠브르 킬 온 르 캉세르 뒤 생, 에 플뤼 드 두즈 밀 앙 데세드.",
+     "ko": "여성 여덟 명 중 한 명이 평생에 한 번 유방암에 걸립니다. 해마다 적어도 6만 1천 명의 여성이 유방암 진단을 받고, 1만 2천 명 넘게 사망합니다."
+    },
+    {
+     "no": 11,
+     "text": "Nombre d'études scientifiques ont confirmé que le travail de nuit, l'exposition à des produits toxiques comme l'oxyde d'éthylène ou encore aux rayonnements ionisants peuvent être à l'origine de cancers du sein, mais ce cancer est toujours absent des tableaux des maladies professionnelles.",
+     "pron": "농브르 데튀드 시앙티피크 온 콩피르메 크 르 트라바유 드 뉘, 렉스포지시옹 아 데 프로뒤 톡시크 콤 릭시드 데틸렌 우 앙코르 오 레용망 이오니장 푀브 에트르 아 로리진 드 캉세르 뒤 생, 메 스 캉세르 에 투주르 압상 데 타블로 데 말라디 프로페시오넬.",
+     "ko": "많은 과학 연구가 밤 근무, 산화에틸렌 같은 유독물질 노출, 이온화 방사선 노출이 유방암의 원인이 될 수 있음을 확인했지만, 이 암은 여전히 직업병 목록에 없습니다."
+    },
+    {
+     "no": 12,
+     "text": "Seulement 4 % des reconnaissances d'un cancer comme maladie professionnelle concernent les femmes, et moins de 3 % des études épidémiologiques pluridisciplinaires sur les risques de cancer professionnel.",
+     "pron": "쇨망 캉트 푸르상 데 르코네상스 됭 캉세르 콤 말라디 프로페시오넬 콩세른 레 팜, 에 맹 드 트루아 푸르상 데 제튀드 에피데미올로지크 플뤼리디시플리네르 쉬르 레 리스크 드 캉세르 프로페시오넬.",
+     "ko": "직업병으로 인정받은 암 가운데 여성의 경우는 4퍼센트에 불과하고, 직업성 암 위험을 다룬 다학제 역학 연구 가운데 여성을 대상으로 한 연구는 3퍼센트도 되지 않습니다."
+    },
+    {
+     "no": 13,
+     "text": "D'après une enquête de l'European Trade Union Institute, 10 % des cancers du sein pourraient être évités par la prévention de vingt-cinq risques d'exposition professionnelle.",
+     "pron": "다프레 윈 앙케트 드 뢰로페앙 트레드 유니옹 인스티튜트, 디스 푸르상 데 캉세르 뒤 생 푸레 트르 에비테 파르 라 프레방시옹 드 뱅생크 리스크 덱스포지시옹 프로페시오넬.",
+     "ko": "유럽노총연구소(ETUI) 조사에 따르면, 스물다섯 가지 직업적 노출 위험을 예방하면 유방암의 10퍼센트를 막을 수 있습니다."
+    },
+    {
+     "no": 14,
+     "text": "Cela représente 6 000 cancers par an que l'on pourrait mieux prévenir, et 1 200 décès de femmes qui pourraient être évités.",
+     "pron": "슬라 르프레장트 시스 밀 캉세르 파르 앙 크 롱 푸르에 미외 프레브니르, 에 밀 드우상 데세 드 팜 키 푸레 트르 에비테.",
+     "ko": "그것은 해마다 6천 건의 암을 더 잘 예방할 수 있다는 뜻이고, 1,200명의 여성 사망을 막을 수 있다는 뜻입니다."
+    },
+    {
+     "no": 15,
+     "text": "Quand un homme peut, grâce aux tableaux, faire reconnaître son cancer de la prostate en moins de 120 jours, pour les femmes et le cancer du sein, la procédure peut durer d'un an et demi à sept ans !",
+     "pron": "캉 탕 놈 푀, 그라스 오 타블로, 페르 르코네트르 송 캉세르 드 라 프로스타트 앙 맹 드 상 방 주르, 푸르 레 팜 에 르 캉세르 뒤 생, 라 프로세뒤르 푀 뒤레 됭 앙 에 드미 아 세트 앙 !",
+     "ko": "남성은 이 목록 덕분에 전립선암을 120일 안에 직업병으로 인정받을 수 있는데, 여성과 유방암은 절차에 1년 6개월에서 7년이 걸릴 수 있습니다!"
+    },
+    {
+     "no": 16,
+     "text": "Monsieur le ministre, prenez le décret avant la fin de la session !",
+     "pron": "므시외 르 미니스트르, 프르네 르 데크레 아방 라 팽 드 라 세시옹 !",
+     "ko": "장관님, 이번 회기 안에 법령을 발표해 주십시오!"
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
   {
    "id": "uk-20261203-energy-independence",
    "date": "2026-12-03",
