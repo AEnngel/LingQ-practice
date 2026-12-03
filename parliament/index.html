@@ -79,6 +79,7 @@
   .day[aria-selected="true"]{background:#fff;color:#16233c;border-color:#fff}
   .day[aria-selected="true"] .dc{background:#e2e8f0;color:#334155}
   .day.pending{border-style:dashed}
+  @media (max-width:400px){ .day{padding:5px 8px;font-size:.74rem;gap:4px} .month{font-size:.7rem;padding:5px 9px} }
   /* 오늘의 의사일정 */
   .pending .agenda{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
   .pending .agenda li{display:flex;gap:9px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe}
@@ -668,7 +669,7 @@
       var cnt = m.id === "sample"
         ? DATA.items.filter(function(i){ return !isDaily(i); }).length
         : DATA.items.filter(function(i){ return isDaily(i) && monthOf(i) === m.id; }).length;
-      var b = el("button", "month", esc(m.label) + '<span class="mc">' + cnt + '</span>');
+      var b = el("button", "month", esc(m.label));
       b.type = "button"; b.setAttribute("role", "tab");
       b.setAttribute("title", m.label + (m.note ? " · " + m.note : ""));
       b.setAttribute("aria-selected", m.id === MONTH ? "true" : "false");
@@ -695,7 +696,7 @@
     bar.appendChild(all);
     (DATA.days || []).forEach(function(d){
       var cnt = DATA.items.filter(function(i){ return i.date === d.date; }).length;
-      var b = mk(esc(d.label) + '<span class="dw">' + esc(d.weekday) + '</span>', cnt || "·", d.date === DAY, d.status === "pending" ? "pending" : "");
+      var b = mk(esc(d.label), cnt || "·", d.date === DAY, d.status === "pending" ? "pending" : "");
       b.setAttribute("title", d.label + (d.status === "pending" ? " · 속기록 게시 전" : " · " + cnt + "편"));
       b.addEventListener("click", function(){ selectDay(d.date); });
       bar.appendChild(b);
