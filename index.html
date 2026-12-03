@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>LingQ 미니 스토리 연습장 v15 — 1a~23a · 67편 · 30개 언어</title>
+<title>LingQ 미니 스토리 연습장 v16 — 1a~23a · 67편 · 30개 언어</title>
 <style>
   :root {
     --bg: #f8fafc;
@@ -132,6 +132,9 @@
   .box { background: var(--bg); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
   .box-label { font-size: 0.74rem; font-weight: 700; color: var(--muted); margin-bottom: 3px; }
   .pron-text, .nat-text, .ko-text { font-size: 0.98rem; }
+  .py-text { font-size: 0.98rem; font-weight: 600; letter-spacing: .01em; color: #0f766e; word-break: break-word; }
+  .fill-chip { display: inline-block; font-size: 0.68rem; font-weight: 800; color: #7c3aed; background: #f5f3ff;
+    border: 1px solid #ddd6fe; border-radius: 6px; padding: 1px 6px; vertical-align: 3px; margin-left: 6px; }
   .hidden-blur { filter: blur(5px); cursor: pointer; user-select: none; }
   .tag-stress { color: var(--stress); font-weight: 700; font-size: 0.85em; }
   .tag-tone { color: var(--tone); font-weight: 700; font-size: 0.85em; }
@@ -256,7 +259,7 @@
 <header>
   <div class="header-inner">
     <div class="title-row">
-      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v15</span> <span class="range">1a~23a · 67편</span></h1>
+      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v16</span> <span class="range">1a~23a · 67편</span></h1>
       <div class="tabs">
         <button class="tab-btn active" data-mode="card">카드 학습</button>
         <button class="tab-btn" data-mode="quiz">퀴즈</button>
@@ -371,6 +374,7 @@
    - 퀴즈: 뜻 4지선다 / 소리 듣고 빈칸, 오답 1회 재시도·정답 시 자동 다음 문제
    - v15: 퀴즈·듣기 화면에 단어별 한국어 발음 칩(🔤)·뜻 힌트(💡)·빈칸 보기 발음 병기
    - v15: 단어 테스트 — 회차·언어의 words로 뜻 4지선다·단어 듣기·오답은 ★ 복습함+다시 풀기
+   - v16: 중국어·광둥어 카드에 알파벳 성조 표기(한어병음·월병음) 줄 추가, '보충' 표시를 글자에서 배지로
    - ★ 복습함(localStorage)
    - 중국어 간체·번체 병기 + 성조 범례
    ========================================================= */
@@ -645,6 +649,13 @@ function renderCard() {
   }
 
   var trad = (isZh && s.o2) ? '<div class="trad-text">번체: ' + esc(s.o2) + '</div>' : '';
+  var fillChip = s.fill ? '<span class="fill-chip">보충</span>' : '';
+  var pyBox = (s.py && (isZh || isYue))
+    ? '<div class="box">' +
+        '<div class="box-label">' + (isZh ? '한어병음 — 알파벳 성조 표기 (클릭 시 표시/숨김)' : '월병음 Jyutping — 알파벳 성조 숫자 (클릭 시 표시/숨김)') + '</div>' +
+        '<div class="py-text ' + (hideState.pron ? 'hidden-blur' : '') + '" onclick="this.classList.toggle(\'hidden-blur\')">' + esc(s.py) + '</div>' +
+      '</div>'
+    : '';
 
   document.getElementById('card-body').innerHTML =
     '<div class="card-top">' +
@@ -653,8 +664,9 @@ function renderCard() {
       ' <button class="star-btn ' + (isStarred(curSentIdx) ? 'on' : '') + '" onclick="toggleStar()">' + (isStarred(curSentIdx) ? '★ 저장됨' : '☆ 별표') + '</button></span>' +
     '</div>' +
     labelChip +
-    '<div class="orig-text">' + esc(s.o) + '</div>' +
+    '<div class="orig-text">' + esc(s.o) + fillChip + '</div>' +
     trad +
+    pyBox +
     (isKo ? '' :
       '<div class="box">' +
         '<div class="box-label">순수 한글 발음 — 끊어읽기/강세 (클릭 시 표시/숨김)</div>' +
@@ -1910,6 +1922,7 @@ function renderCompare() {
         '<div style="font-size:1.1rem; font-weight:700; margin-bottom:6px; overflow-wrap:anywhere;">' + esc(s.o) + '</div>' +
         (isZh && s.o2 ? '<div class="trad-text">번체: ' + esc(s.o2) + '</div>' : '') +
         '<div class="quiz-audio"><button class="btn-primary" onclick="speakCompare(' + n + ')">🔊 듣기</button></div>' +
+        (s.py && (isZh || lang.code === 'yue') ? '<div class="box"><div class="box-label">' + (isZh ? '한어병음' : '월병음') + '</div><div class="py-text">' + esc(s.py) + '</div></div>' : '') +
         (isKo ? '' : '<div class="box"><div class="box-label">발음</div><div>' + formatTags(s.p) + '</div></div>') +
         (isKo ? '' : '<div class="box"><div class="box-label">해석</div><div>' + esc(s.k) + '</div></div>') +
       '</div>';

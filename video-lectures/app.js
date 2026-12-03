@@ -116,7 +116,8 @@
     Array.prototype.forEach.call((root || document).querySelectorAll(sel), fn);
   }
   function mark() {
-    if (window.__lqMemoLoc !== undefined) window.__lqMemoLoc = course().short + ' · ' +
+    /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
+    window.__lqMemoLoc = course().short + ' · ' +
       ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: '스크립트' }[state.tab] || '');
   }
 
@@ -151,7 +152,10 @@
           return '<div class="blk"><b>' + esc(s[0]) + ' ' + esc(s[1]) + ' — ' + esc(s[2]) + '</b><p>' + mdInline(s[3]) + '</p></div>';
         }).join('') + '</div>';
       h += '<div class="card"><h2>핵심 문장 3</h2>' + d.quotes.map(function (q, i) {
-        return '<div class="quote"><div class="en">' + esc(q[0]) + '</div><div class="ko">' + esc(q[1]) + '</div>' +
+        var pron = q.length > 2 ? q[1] : '', ko = q[q.length - 1];
+        return '<div class="quote"><div class="en">' + esc(q[0]) + '</div>' +
+          (pron ? '<div class="pron">' + esc(pron) + '</div>' : '') +
+          '<div class="ko">' + esc(ko) + '</div>' +
           '<div class="acts"><button class="btn sm" data-say="' + i + '">🔊 듣기</button></div></div>';
       }).join('') + rateBar() + '</div>';
     } else {
@@ -178,10 +182,12 @@
         var en = w[0], pron = w[1], mean = w[2];
         var ex = w[3] || '', exKo = w[4] || '';
         if (d.id === 'lww') { en = w[1]; pron = w[2]; mean = w[3]; ex = ''; exKo = ''; }
+        var noteMode = (d.id === 'x-femrights');   /* 4번째 칸이 한국어 쓰임 설명 */
         return '<div class="word"><div class="row" style="justify-content:space-between"><div class="en">' + esc(en) + '</div>' +
           '<button class="btn sm" data-say="' + i + '">🔊</button></div>' +
           '<div class="pron">' + esc(pron) + '</div><div class="mean">' + mdInline(mean) + '</div>' +
-          (ex ? '<div class="ex">' + esc(ex) + (exKo ? '<em>' + esc(exKo) + '</em>' : '') +
+          (noteMode && ex ? '<div class="ex">쓰임 · ' + esc(ex) + '</div>' : '') +
+          (!noteMode && ex ? '<div class="ex">' + esc(ex) + (exKo ? '<em>' + esc(exKo) + '</em>' : '') +
             '<div class="acts"><button class="btn sm" data-sayex="' + i + '">🔊 예문</button></div></div>' : '') + '</div>';
       }).join('') + '</div>';
     return h;
@@ -291,7 +297,7 @@
       '<div class="row"><button class="btn primary" data-playall="' + part.part + '">▶️ 이 파트 이어 듣기</button>' +
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
     h += '<div class="card sents" id="sents">' + part.sents.map(function (s, i) {
-      return '<div class="sent" data-sent="' + i + '"><div class="no">' + s[0] + '</div>' +
+      return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0"><div class="no">' + s[0] + '</div>' +
         '<div class="en">' + esc(s[1]) + '</div><div class="pron">' + esc(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
         '<div class="acts"><button class="btn sm" data-playsent="' + i + '">🔊 듣기</button></div></div>';
     }).join('') + '</div>';
@@ -371,11 +377,24 @@
     each(app, '[data-spart]', function (b) {
       b.onclick = function () { stopPlay(); state.scriptPart = Number(b.getAttribute('data-spart')); rerenderSection(); };
     });
+    function playSent(i) {
+      stopPlay();
+      var row = app.querySelector('[data-sent="' + i + '"]');
+      each(app, '.sent.playing', function (x) { x.classList.remove('playing'); });
+      if (row) row.classList.add('playing');
+      speak(part.sents[i][1], function () { if (row) row.classList.remove('playing'); });
+    }
     each(app, '[data-playsent]', function (b) {
-      b.onclick = function () {
-        stopPlay();
-        var i = Number(b.getAttribute('data-playsent'));
-        speak(part.sents[i][1]);
+      b.onclick = function (e) {
+        if (e && e.stopPropagation) e.stopPropagation();
+        playSent(Number(b.getAttribute('data-playsent')));
+      };
+    });
+    /* 화면 안내대로 문장 줄을 눌러도 그 문장을 읽어 준다 */
+    each(app, '.sent', function (row) {
+      row.onclick = function () { playSent(Number(row.getAttribute('data-sent'))); };
+      row.onkeydown = function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playSent(Number(row.getAttribute('data-sent'))); }
       };
     });
     var all = app.querySelector('[data-playall]');
