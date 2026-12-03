@@ -1,0 +1,1437 @@
+{
+ "id": "abs-1-2",
+ "level_key": "abs",
+ "level": "완전초보자",
+ "level_en": "absolute",
+ "level_en_name": "Absolute Beginner",
+ "lesson": "1-2",
+ "title": "식당에서",
+ "title_en": "At a Restaurant",
+ "pdf": "완전초보자-1-2-식당에서-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "18번",
+   "dur": "1:30",
+   "url": "https://www.youtube.com/watch?v=bqrHZ0cVT4k",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "남자와 여자가 레스토랑에서 메뉴를 보고 있습니다. 남자는 무엇을 주문했습니까?",
+    "—",
+    "식당에서 남녀가 메뉴를 보고 있습니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "무엇을 주문할 거예요?",
+     "—",
+     "뭐 주문할 거예요?"
+    ],
+    [
+     "여자",
+     "이 피자 맛있어 보여요. 이걸로 할게요.",
+     "—",
+     "이 피자 맛있어 보여요. 이걸로 할게요."
+    ],
+    [
+     "남자",
+     "전 어제 피자를 먹어서…",
+     "—",
+     "저는 어제 피자를 먹어서…"
+    ],
+    [
+     "여자",
+     "그럼 이 햄버거는 어때요?",
+     "—",
+     "그럼 이 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "좋아요. 그걸로 할게요.",
+     "—",
+     "좋아요. 그걸로 할게요."
+    ]
+   ],
+   "ans": "햄버거. 남자는 어제 피자를 먹었다고 말한 뒤, 여자가 권한 햄버거를 고릅니다. (여자는 피자를 주문합니다.)",
+   "tips": [
+    "‘-(으)ㄹ게요’는 말하는 사람이 그 자리에서 정한 뜻을 상대에게 알리는 말투입니다.",
+    "‘-어서’는 이유를 이어 말하는 연결어미로, 뒤 문장에 그 결과가 이어집니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어(영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "로마자",
+   "src": "19번",
+   "dur": "1:29",
+   "url": "https://www.youtube.com/watch?v=ulb8CQP8v9I",
+   "badge": "자동 자막 확인",
+   "note": "영상은 미국식 영어로 녹음되었습니다. 아래 표기는 미국식 원문에 영국식 RP 발음을 얹은 것입니다.",
+   "q": [
+    "A man and a woman are looking over a menu at a restaurant. What is the man going to order?",
+    "어 맨 앤드 어 우먼 아 루킹 오버 어 메뉴 앳 어 레스터런트. 왓 이즈 더 맨 고잉 투 오더?",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 주문할 건가요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "What are you going to order?",
+     "왓 아 유 고잉 투 오더",
+     "뭐 주문할 거예요?"
+    ],
+    [
+     "여자",
+     "The pizza looks delicious. I think I’ll go with that.",
+     "더 피차 룩스 딜리셔스. 아이 싱크 아일 고 위드 댓",
+     "그 피자 맛있어 보여요. 그걸로 할게요."
+    ],
+    [
+     "남자",
+     "I had pizza yesterday, so…",
+     "아이 해드 피차 예스터데이, 소…",
+     "저 어제 피자 먹었거든요, 그래서…"
+    ],
+    [
+     "여자",
+     "Okay then, how about the hamburger?",
+     "오케이 덴, 하우 어바웃 더 햄버거",
+     "그럼 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "Sounds good. I’ll go with that.",
+     "사운즈 굿. 아일 고 위드 댓",
+     "좋아요. 그걸로 할게요."
+    ]
+   ],
+   "ans": "The hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "RP에서는 pizza의 z를 /ts/에 가깝게 ‘피차’처럼 내고, yesterday의 -day를 ‘데이’로 또렷하게 발음합니다.",
+    "‘I’ll go with that’은 주문할 때 ‘그걸로 할게요’라는 뜻으로 가장 흔히 쓰입니다.",
+    "영국식은 미국식보다 r을 약하게 내고 ‘hamburger’의 끝 -er을 ‘어’에 가깝게 냅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "20번",
+   "dur": "1:36",
+   "url": "https://www.youtube.com/watch?v=aPk1YqYOHig",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Ein Mann und eine Frau schauen sich das Menü in einem Restaurant an. Was wird der Mann bestellen?",
+    "아인 만 운트 아이네 프라우 샤우엔 지히 다스 메뉴 인 아이넴 레스토랑 안. 바스 비르트 데어 만 베슈텔렌?",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Was wirst du bestellen?",
+     "바스 비르스트 두 베슈텔렌",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Die Pizza sieht lecker aus. Ich denke, die nehme ich.",
+     "디 피차 지트 레커 아우스. 이히 덴케, 디 네메 이히",
+     "이 피자 맛있어 보여. 나는 이걸로 할게."
+    ],
+    [
+     "남자",
+     "Ich hatte gestern schon Pizza, also…",
+     "이히 하테 게스테른 숀 피차, 알조…",
+     "나 어제 이미 피자 먹었거든, 그래서…"
+    ],
+    [
+     "여자",
+     "Okay, dann wie wäre es mit einem Hamburger?",
+     "오케이, 단 비 베레 에스 미트 아이넴 햄부르거",
+     "그래, 그럼 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Hört sich toll an. Das nehme ich.",
+     "회르트 지히 톨 안. 다스 네메 이히",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "Einen Hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Wie wäre es mit ~?’는 ‘~는 어때요?’라고 제안하는 정형 표현입니다.",
+    "식당에서 ‘~로 할게요’는 ‘Ich nehme ~’가 가장 자연스럽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어(멕시코)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자",
+   "src": "22번",
+   "dur": "1:44",
+   "url": "https://www.youtube.com/watch?v=sVi516lllW8",
+   "badge": "자동 자막 확인",
+   "note": "멕시코판입니다. 질문은 과거형 ‘¿Qué ordenó?’(무엇을 주문했나요)로, 대화는 현재·미래 표현으로 진행됩니다. 스페인에서는 ordenar 대신 pedir를 더 많이 씁니다.",
+   "q": [
+    "Un hombre y una mujer están viendo el menú en un restaurante. ¿Qué ordenó el hombre?",
+    "운 옴브레 이 우나 무헤르 에스탄 비엔도 엘 메누 엔 운 레스토랑테. 케 오르데노 엘 옴브레?",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "¿Qué te gustaría ordenar?",
+     "케 테 구스타리아 오르데나르",
+     "뭐 주문하고 싶어?"
+    ],
+    [
+     "여자",
+     "Esta pizza se ve deliciosa. La ordenaré.",
+     "에스타 피사 세 베 델리시오사. 라 오르데나레",
+     "이 피자 맛있어 보여. 이걸로 할게."
+    ],
+    [
+     "남자",
+     "Yo comí pizza ayer, así que…",
+     "요 코미 피사 아이에르, 아시 케…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Ay, entonces, ¿cómo ves esta hamburguesa?",
+     "아이, 엔톤세스, 코모 베스 에스타 암부르게사",
+     "아, 그럼 이 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Suena bien. La ordenaré.",
+     "수에나 비엔. 라 오르데나레",
+     "좋아. 그걸로 할게."
+    ]
+   ],
+   "ans": "La hamburguesa — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘¿Cómo ves ~?’는 멕시코 회화에서 ‘~는 어때?’라는 뜻으로 씁니다.",
+    "‘se ve + 형용사’는 ‘~해 보인다’입니다. me gustaría는 ‘~하고 싶다’의 공손한 형태입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "25번",
+   "dur": "1:32",
+   "url": "https://www.youtube.com/watch?v=8poMDibGiOs",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Un uomo e una donna stanno guardando un menù in un ristorante. Che cosa ha ordinato l’uomo?",
+    "운 우오모 에 우나 돈나 스탄노 과르단도 운 메누 인 운 리스토란테. 케 코사 아 오르디나토 루오모?",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Che cosa vorreste ordinare?",
+     "케 코사 보레스테 오르디나레",
+     "무엇을 주문하시겠어요?"
+    ],
+    [
+     "여자",
+     "Questa pizza sembra deliziosa. La prendo.",
+     "퀘스타 피차 셈브라 델리치오사. 라 프렌도",
+     "이 피자 맛있어 보여. 이걸로 할게."
+    ],
+    [
+     "남자",
+     "Io ho mangiato la pizza ieri, quindi…",
+     "이오 오 만자토 라 피차 이에리, 퀸디…",
+     "저 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Ah, allora che ne dici di questo hamburger?",
+     "아, 알로라 케 네 디치 디 퀘스토 암부르거",
+     "아, 그럼 이 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Sembra una buona idea. Lo prendo.",
+     "셈브라 우나 부오나 이데아. 로 프렌도",
+     "좋은 생각이야. 그걸로 할게."
+    ]
+   ],
+   "ans": "Un hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Che ne dici di ~?’는 ‘~는 어때?’라고 권할 때 씁니다.",
+    "‘La prendo / Lo prendo’는 앞에 나온 여성·남성 명사를 각각 대명사로 받은 형태입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어(브라질)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "31번",
+   "dur": "1:31",
+   "url": "https://www.youtube.com/watch?v=qXqZa7j8sbs",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 포르투갈어가 아니라 네덜란드어(nl)로만 인식되어 있어, 확인된 대화 흐름에 맞춰 브라질 포르투갈어로 복원했습니다. 유럽식은 ‘Tá’ 대신 ‘Está bem’, ‘esse’ 대신 ‘este’를 씁니다.",
+   "q": [
+    "Um homem e uma mulher estão olhando o cardápio em um restaurante. O que o homem pediu?",
+    "웅 오멩 이 우마 무녜르 이스탕 오랸두 우 카르다피우 잉 웅 헤스타우란치. 우 케 우 오멩 페지우?",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "O que você vai pedir?",
+     "우 케 보세 바이 페지르",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Essa pizza parece deliciosa. Vou pedir essa.",
+     "에사 피자 파레시 델리시오자. 보우 페지르 에사",
+     "이 피자 맛있어 보여. 이걸로 할게."
+    ],
+    [
+     "남자",
+     "Eu comi pizza ontem, então…",
+     "에우 코미 피자 온텡, 엔탕…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Tá, então que tal esse hambúrguer?",
+     "타, 엔탕 케 타우 에시 암부르게르",
+     "그래, 그럼 이 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Parece ótimo. Vou querer esse.",
+     "파레시 오치무. 보우 케레르 에시",
+     "좋아 보여. 그걸로 할게."
+    ]
+   ],
+   "ans": "O hambúrguer — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Que tal ~?’은 ‘~는 어때?’라는 제안 표현입니다.",
+    "브라질 포르투갈어는 모음 사이의 -de, -te를 ‘지·치’로 냅니다(pedir → 페지르, ontem → 온텡)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "24번",
+   "dur": "1:41",
+   "url": "https://www.youtube.com/watch?v=ad96LixpBaQ",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Un homme et une femme regardent le menu d’un restaurant. Qu’a commandé le monsieur ?",
+    "앙놈 에 윈 팜 르가르드 르 므뉘 당 레스토랑. 카 코망데 르 므슈외?",
+    "남자와 여자가 식당 메뉴를 보고 있습니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Que voulez-vous commander ?",
+     "크 부레 부 코망데",
+     "무엇을 주문하시겠어요?"
+    ],
+    [
+     "여자",
+     "La pizza a l’air délicieuse. Je vais prendre ça.",
+     "라 피자 아 레르 델리시외즈. 주 베 프랑드르 사",
+     "이 피자 맛있어 보여요. 이걸로 할게요."
+    ],
+    [
+     "남자",
+     "J’ai déjà mangé une pizza hier, donc…",
+     "제 데자 망제 윈 피자 이에르, 동크…",
+     "저 어제 피자를 먹었어서…"
+    ],
+    [
+     "여자",
+     "Ah, et pourquoi pas ce hamburger ?",
+     "아, 에 푸르쿠아 파 스 앙부르게르",
+     "아, 그럼 이 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "Ça m’a l’air bien. Je prends ça.",
+     "사 마 레르 비앙. 주 프랑 사",
+     "좋아 보여요. 그걸로 할게요."
+    ]
+   ],
+   "ans": "Le hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘avoir l’air + 형용사’는 ‘~해 보인다’는 뜻입니다.",
+    "‘pourquoi pas ~?’는 ‘~는 어때?’라고 가볍게 권하는 말입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "28번",
+   "dur": "1:44",
+   "url": "https://www.youtube.com/watch?v=skeLRwlAYCc",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Een man en een vrouw kijken naar een menu in een restaurant. Wat gaat de man bestellen?",
+    "언 만 언 언 브라우 카이컨 나르 언 메뉴 인 언 레스토란트. 바트 하트 더 만 베스텔런?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Wat ga je bestellen?",
+     "바트 하 저 베스텔런",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Die pizza ziet er lekker uit. Ik denk dat ik die kies.",
+     "디 피차 지트 에르 레커르 아위트. 익 덴크 다트 익 디 키스",
+     "그 피자 맛있어 보여. 나 그걸로 고를래."
+    ],
+    [
+     "남자",
+     "Ik had gisteren pizza, dus…",
+     "익 하트 히스테런 피차, 뒤스…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Oké. En hoe denk je over een hamburger?",
+     "오케. 엔 후 덴크 예 오버 언 햄버거",
+     "그래. 그럼 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Klinkt goed. Ja, die dan maar.",
+     "클링크트 훗. 야, 디 단 마르",
+     "좋네. 그럼 그걸로."
+    ]
+   ],
+   "ans": "Een hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Hoe denk je over ~?’는 ‘~에 대해 어떻게 생각해?’라는 뜻입니다.",
+    "‘die dan maar’는 ‘그럼 그걸로 하지 뭐’라는 구어 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "29번",
+   "dur": "1:34",
+   "url": "https://www.youtube.com/watch?v=siQfNzBMiWw",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 노르웨이어가 아니라 네덜란드어(nl)로만 인식되어 있어, 확인된 대화 흐름에 맞춰 노르웨이어 표준 표기로 복원했습니다.",
+   "q": [
+    "En mann og en kvinne ser på menyen på en restaurant. Hva skal mannen bestille?",
+    "엔 만 오 엔 크비네 세르 포 메뉴엔 포 엔 레스토랑. 바 스칼 만넨 베스틸레?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Hva skal du bestille?",
+     "바 스칼 두 베스틸레",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Pizzaen ser god ut. Jeg tror jeg tar den.",
+     "피차엔 세르 구 우트. 야이 트로르 야이 타르 덴",
+     "피자 맛있어 보여. 나 그걸로 할래."
+    ],
+    [
+     "남자",
+     "Jeg spiste pizza i går, så…",
+     "야이 스피스테 피차 이 고르, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "OK, hva med en hamburger?",
+     "오케이, 바 메드 엔 함부르거",
+     "그래, 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Høres bra ut. Jeg tar den.",
+     "회레스 브라 우트. 야이 타르 덴",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "En hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Hva med ~?’는 ‘~는 어때?’라는 제안입니다.",
+    "‘Høres bra ut’는 ‘좋게 들린다’, 곧 ‘좋아요’라는 뜻입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "21번",
+   "dur": "1:26",
+   "url": "https://www.youtube.com/watch?v=A_IX6_3hGjg",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "En mand og en kvinde kigger på menuen i en restaurant. Hvad bestiller manden?",
+    "엔 만 오 엔 크빈데 키게르 포 메뉴엔 이 엔 레스토랑. 바 베스틸레르 만넨?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Hvad bestiller du?",
+     "바 베스틸레르 두",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Pizzaen ser god ud. Jeg tror, jeg tager den.",
+     "피차엔 세르 고 우드. 야이 트로르, 야이 타게르 덴",
+     "피자 맛있어 보여. 나 그걸로 할래."
+    ],
+    [
+     "남자",
+     "Jeg fik pizza i går, så…",
+     "야이 픽 피차 이 고르, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Okay, så hvad med burgeren?",
+     "오케이, 소 바 메드 부어렌",
+     "그래, 그럼 버거는 어때?"
+    ],
+    [
+     "남자",
+     "Det lyder lækkert. Den tager jeg.",
+     "데 뤼데르 레케르트. 덴 타게르 야이",
+     "맛있겠네. 그걸로 할게."
+    ]
+   ],
+   "ans": "En burger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Hvad med ~?’는 ‘~는 어때?’입니다.",
+    "덴마크어는 d, g가 약해져 Det lyder가 ‘데 뤼데르’처럼 들립니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "33번",
+   "dur": "1:28",
+   "url": "https://www.youtube.com/watch?v=ARnzWbNqnOc",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "En man och en kvinna tittar i en meny på en restaurang. Vad ska mannen beställa?",
+    "엔 만 오 엔 크비나 티타르 이 엔 메뉴 포 엔 레스토랑. 바 스카 만넨 베스텔라?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Vad ska du beställa?",
+     "바 스카 두 베스텔라",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Pizzan ser god ut. Jag tror jag tar en sådan.",
+     "피찬 세르 구드 우트. 야 트로르 야 타르 엔 소단",
+     "피자 맛있어 보여. 나 그런 걸로 할래."
+    ],
+    [
+     "남자",
+     "Jag åt pizza igår, så…",
+     "야 오트 피차 이고르, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Okej. Vad sägs om en hamburgare?",
+     "오케이. 바 삭스 옴 엔 함부르가레",
+     "그래. 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Det låter bra. Jag tar en sådan.",
+     "데 로테르 브라. 야 타르 엔 소단",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "En hamburgare — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Vad sägs om ~?’은 ‘~는 어때?’라는 제안 표현입니다.",
+    "‘en sådan’은 ‘그런 것 하나’로, 앞에 나온 명사를 되풀이하지 않고 받습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Maður og kona eru að skoða matseðil á veitingastað. Hvað ætlar maðurinn að panta?",
+    "마드뤼르 오 코나 에루 아 스코다 마트세딜 아우 베이틴가스타드. 크바드 아잍라르 마드뤼린 아 판타?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Hvað ætlarðu að panta?",
+     "크바드 아잍라르뒤 아 판타",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Pizzan lítur dásamleg út. Ég held að ég taki hana.",
+     "피찬 리튀르 다우삼레그 우트. 예 헬드 아 예 타키 하나",
+     "피자 맛있어 보여. 나 그걸로 할래."
+    ],
+    [
+     "남자",
+     "Ég borðaði pizzu í gær, svo…",
+     "예 보르다디 피추 이 가이르, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Ókei, hvað segirðu um hamborgara?",
+     "오케이, 크바드 세이르뒤 윔 함보르가라",
+     "그래, 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Það hljómar vel. Ég tek hann.",
+     "다 흘료마르 벨. 예 텍 한",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "Hamborgari — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "þ는 영어 think의 th(무성), ð는 this의 th(유성) 소리입니다.",
+    "‘hvað segirðu um ~?’는 ‘~는 어때?’라는 뜻입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자",
+   "src": "30번",
+   "dur": "1:43",
+   "url": "https://www.youtube.com/watch?v=2A92PCzoweY",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Mężczyzna i kobieta patrzą na menu w restauracji. Co mężczyzna zamawia?",
+    "멘슈치즈나 이 코비에타 파트솅 나 메누 브 레스토라치. 초 멘슈치즈나 자미비아?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문합니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Co zamawiasz?",
+     "초 자마비아슈",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Pizza wygląda pysznie. Myślę, że ją wezmę.",
+     "피차 비그론다 피슈니에. 미실레, 제 얀 베즈메",
+     "피자 맛있어 보여. 나 그걸로 할게."
+    ],
+    [
+     "남자",
+     "Wczoraj jadłem pizzę, więc…",
+     "브초라이 야들렘 피찡, 비엥츠…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Okej, to co powiesz na hamburgera?",
+     "오케이, 토 초 포비에슈 나 함부르게라",
+     "그래, 그럼 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Brzmi świetnie. To biorę.",
+     "브주미 시비엣니에. 토 비오렝",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "Hamburgera — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Co powiesz na ~?’는 ‘~는 어때?’라는 제안입니다(전치사 na + 대격).",
+    "ą, ę는 코로 숨이 빠지는 비음 모음이고, ł는 영어 w에 가까운 소리입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자",
+   "src": "23번",
+   "dur": "1:59",
+   "url": "https://www.youtube.com/watch?v=OlZau7Is1j8",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막(fi)은 핀란드어를 영어 음가로 잘못 인식해(“lotta pizza night here cool is elta” 등) 그대로 쓸 수 없었습니다. 확인된 대화 흐름에 맞춰 복원했고, ‘otan sitä / otan sen’(부분격·대격) 혼용은 영상 그대로 살렸습니다.",
+   "q": [
+    "Mies ja nainen katsovat ruokalistaa ravintolassa. Mitä mies tilaa?",
+    "미에스 야 나이넨 캇소바트 루오칼리스타 라빈톨라사. 미태 미에스 틸라?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Mitä haluaisit tilata?",
+     "미태 할루아이싯 틸라타",
+     "뭐 주문하고 싶어?"
+    ],
+    [
+     "여자",
+     "Pizza näyttää herkulliselta. Otan sen.",
+     "피차 나윗태 헤르쿨리셀타. 오탄 센",
+     "피자 맛있어 보여. 그걸로 할게."
+    ],
+    [
+     "남자",
+     "Minä söin pizzaa eilen, joten…",
+     "미내 쇠인 피차 에일렌, 요텐…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Okei, sitten mitä jos hampurilainen?",
+     "오케이, 시텐 미태 요스 함푸릴라이넨",
+     "그래, 그럼 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Se kuulostaa hyvältä. Otan sen.",
+     "세 쿨로스타 히발태. 오탄 센",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "Hampurilainen — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Mitä jos ~?’는 ‘~하면 어때?’라는 뜻입니다.",
+    "‘näyttää + 탈격(herkulliselta)’은 ‘~해 보인다’로, -lta/-ltä 어미를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Tá fear agus bean ag féachaint ar an mbiachlár in mbialann. Cad a ordóidh an fear?",
+    "타 파르 아구스 반 아 페하흐트 에르 안 미아클라르 인 미알란. 카드 아 오르도흐 안 파르?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Cad a ordóidh tú?",
+     "카드 아 오르도흐 투",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Tá an phíotsa ag breathnú go hálainn. Tógfaidh mé í.",
+     "타 안 피차 아그 브라흐누 고 할린. 토그히 미 이",
+     "피자 맛있어 보여. 그걸로 할게."
+    ],
+    [
+     "남자",
+     "D’ith mé píotsa inné, mar sin…",
+     "디흐 메 피차 인네, 마르 신…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Ceart go leor, cad faoi hamburger?",
+     "카르트 고 로르, 카드 퓌 함버거",
+     "그래, 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Tá sé sin go maith. Tógfaidh mé é.",
+     "타 세 신 고 마흐. 토그히 미 에",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "Hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "아일랜드어는 동사가 문장 맨 앞에 오는 VSO 어순입니다(Tá / Cad a ordóidh…).",
+    "fada(á, é, í, ó, ú)는 모음을 길게 내라는 표시로, 뜻을 구별합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "고전 라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "pizza·hamburgo는 고전 시대에 없던 음식이라 현대 라틴어식 차용어로 넣었습니다.",
+   "q": [
+    "Vir et femina tabulam ciborum in popina spectant. Quid vir iubet?",
+    "위르 에트 페미나 타불람 키보룸 인 포피나 스펙탄트. 크비드 위르 유베트?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문합니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Quid edere vīs?",
+     "크비드 에데레 비스",
+     "무엇을 먹고 싶으냐?"
+    ],
+    [
+     "여자",
+     "Pizza haec suāvis vidētur. Hanc sūmam.",
+     "피짜 하이크 수아비스 위데투르. 한크 수맘",
+     "이 피자는 맛있어 보인다. 이것을 먹겠다."
+    ],
+    [
+     "남자",
+     "Herī pizzam sūmpsī, itaque…",
+     "헤리 피짬 숨프시, 이타크베…",
+     "나는 어제 피자를 먹었다, 그래서…"
+    ],
+    [
+     "여자",
+     "Ergō, quid dē hamburgōne?",
+     "에르고, 크비드 데 함부르고네?",
+     "그렇다면, 햄버거는 어떤가?"
+    ],
+    [
+     "남자",
+     "Bene placet. Hunc sūmam.",
+     "베네 플라케트. 훙크 수맘",
+     "좋다. 이것으로 하겠다."
+    ]
+   ],
+   "ans": "Hamburgōnem — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "고전 라틴어는 동사가 문장 끝에 오는 SOV 어순이 기본입니다.",
+    "c는 항상 [k], v는 [w]로 읽고, ā ē ī ō ū 장모음은 두 배 길게 냅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "’n Man en ’n vrou kyk na die spyskaart in ’n restaurant. Wat gaan die man bestel?",
+    "은 만 엔 은 프라우 카이크 나 디 스파이스카르트 인 은 레스토란트. 바트 한 디 만 베스텔?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Wat gaan jy bestel?",
+     "바트 한 자이 베스텔",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "Die pizza lyk heerlik. Ek dink ek vat dit.",
+     "디 피자 라이크 헤를릭. 엑 딩크 엑 파트 디트",
+     "피자 맛있어 보여. 나 그걸로 할래."
+    ],
+    [
+     "남자",
+     "Ek het gister pizza geëet, so…",
+     "엑 헷 히스테르 피자 헤에트, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Goed, wat van ’n hamburger?",
+     "훗, 바트 판 은 함버거",
+     "그래, 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Klink goed. Ek vat dit.",
+     "클링크 훗. 엑 파트 디트",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "’n Hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "아프리칸스어는 동사가 두 번째 자리에 오는 V2 어순입니다(Wat gaan jy bestel?).",
+    "geëet처럼 모음이 겹칠 때는 ë로 음절이 나뉜다는 표시를 합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文 (普通话)",
+   "script": "간체 · 병음·성조",
+   "src": "32번",
+   "dur": "1:31",
+   "url": "https://www.youtube.com/watch?v=bXTbKKBlQLo",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 중국어가 아니라 네덜란드어(nl)로만 인식되어 있어, 확인된 대화 흐름에 맞춰 보통화로 복원했습니다. 발음 칸은 병음과 성조입니다.",
+   "q": [
+    "一个男人和一个女人在餐厅看菜单。男人点了什么？",
+    "Yīgè nánrén hé yīgè nǚrén zài cāntīng kàn càidān. Nánrén diǎn le shénme?",
+    "한 남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "你要点什么？",
+     "Nǐ yào diǎn shénme?",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "这个披萨看起来很好吃。我要这个。",
+     "Zhège pīsà kàn qǐlái hěn hǎochī. Wǒ yào zhège.",
+     "이 피자 맛있어 보여. 이걸로 할게."
+    ],
+    [
+     "남자",
+     "我昨天吃过披萨，所以……",
+     "Wǒ zuótiān chī guo pīsà, suǒyǐ…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "那这个汉堡怎么样？",
+     "Nà zhège hànbǎo zěnmeyàng?",
+     "그럼 이 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "好的，就这个吧。",
+     "Hǎo de, jiù zhège ba.",
+     "좋아, 그걸로 하자."
+    ]
+   ],
+   "ans": "汉堡(hànbǎo) — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "点(diǎn)은 ‘주문하다·고르다’라는 뜻으로, 点菜(diǎn cài)가 ‘주문하다’입니다.",
+    "怎么样(zěnmeyàng)은 ‘어때요?’라는 가장 흔한 제안 표현입니다. 세 번째 성조(↘)를 낮게 떨어뜨려 읽으세요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어(홍콩)",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話 (香港)",
+   "script": "홍콩 번체 · 월병",
+   "src": "34번",
+   "dur": "1:29",
+   "url": "https://www.youtube.com/watch?v=thxSgRikMFU",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막은 광둥어가 아니라 베트남어(vi)로만 인식되어 있어, 확인된 대화 흐름에 맞춰 홍콩 번체와 월병(jyutping)으로 복원했습니다.",
+   "q": [
+    "一個男人同一個女人喺餐廳睇緊餐牌。男人叫咗咩？",
+    "jat1 go3 naam4 jan4 tung4 jat1 go3 neoi5 jan4 hai2 caan1 teng1 tai2 gan2 caan1 paai2. naam4 jan4 giu3 zo2 me1?",
+    "한 남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 시켰습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "你想叫咩嘢食？",
+     "nei5 soeng2 giu3 me1 je5 sik6?",
+     "뭐 시킬 거야?"
+    ],
+    [
+     "여자",
+     "呢個披薩睇落好好食。我要呢個。",
+     "ni1 go3 pei1 saat3 tai2 lok6 hou2 hou2 sik6. ngo5 jiu3 ni1 go3.",
+     "이 피자 맛있어 보여. 이걸로 할게."
+    ],
+    [
+     "남자",
+     "我尋日食咗披薩，所以……",
+     "ngo5 cam4 jat6 sik6 zo2 pei1 saat3, so2 ji5…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "咁呢個漢堡包點呀？",
+     "gam2 ni1 go3 hon3 bou2 baau1 dim2 aa3?",
+     "그럼 이 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "好呀，就要呢個。",
+     "hou2 aa3, zau6 jiu3 ni1 go3.",
+     "좋아, 그걸로 할게."
+    ]
+   ],
+   "ans": "漢堡包(hon3 bou2 baau1) — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "광둥어는 6성으로 뜻이 갈립니다: si1(詩) si2(史) si3(試) si4(時) si5(市) si6(事).",
+    "咩嘢(me1 je5)는 ‘무엇’, 點呀(dim2 aa3)는 ‘어때?’라는 뜻입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠(스코틀랜드어)",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "A man an a wumman are lookin owre a menu in a restaurant. Whit is the man gaun tae order?",
+    "어 만 안 어 우먼 아 루킨 오우어 어 메뉴 인 어 레스터런트. 휫 이스 더 만 간 태 오더?",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Whit are ye gaun tae order?",
+     "휫 아르 이 간 태 오더",
+     "뭐 주문할 거야?"
+    ],
+    [
+     "여자",
+     "The pizza looks braw. A’ll hae that.",
+     "더 피자 룩스 브라우. 알 헤 댓",
+     "피자 맛있어 보여. 그걸로 할게."
+    ],
+    [
+     "남자",
+     "A had pizza yestreen, so…",
+     "아 하드 피자 예스트린, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Och, whit aboot a hamburger?",
+     "오흐, 휫 어부트 어 햄버거?",
+     "아, 그럼 햄버거는 어때?"
+    ],
+    [
+     "남자",
+     "Sounds guid. A’ll tak it.",
+     "사운즈 귓. 알 탁 잇",
+     "좋네. 그걸로 할게."
+    ]
+   ],
+   "ans": "A hamburger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "스코츠는 ‘무엇’이 whit, ‘가지다’가 hae, ‘~할게’가 A’ll(→I’ll)입니다.",
+    "braw는 ‘멋진’, yestreen은 ‘어제’, guid는 ‘좋은’이라는 스코츠 어휘입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney",
+   "script": "로마자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "런던 동부 코크니 억양과 라임 슬랭을 섞었습니다. 실제 대화에서는 h를 거의 발음하지 않습니다.",
+   "q": [
+    "A man an’ a woman are ’avin’ a butcher’s at the menu in a restaurant. Wot’s the man gonna order?",
+    "어 맨 언 어 우먼 아 해빈 어 부처스 앳 더 메뉴 인 어 레스터런트. 웃스 더 맨 거너 오더?",
+    "남자와 여자가 식당에서 메뉴를 훑어보고 있습니다. 남자는 뭘 주문할까요?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Wotcha ’avin’?",
+     "웟처 해빈",
+     "뭐 먹을 거야?"
+    ],
+    [
+     "여자",
+     "That pizza looks proper lovely, innit. I’ll ’ave that.",
+     "댓 피자 룩스 프라퍼 러블리, 이닛. 아일 해브 댓",
+     "그 피자 진짜 맛있어 보이네. 그걸로 할게."
+    ],
+    [
+     "남자",
+     "I ’ad pizza yesterday, so…",
+     "아이 해드 피자 예스터데이, 소…",
+     "나 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Right then, ’ow about a burger?",
+     "라이트 덴, 하우 어바웃 어 버거",
+     "그럼, 버거는 어때?"
+    ],
+    [
+     "남자",
+     "Lovely. I’ll ’ave that.",
+     "러블리. 아일 해브 댓",
+     "좋지. 그걸로 할게."
+    ]
+   ],
+   "ans": "A burger — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "코크니는 h를 거의 내지 않아 have가 ’ave, him이 ’im처럼 들립니다.",
+    "butcher’s(→look), apples and pears(→stairs)처럼 라임 슬랭을 씁니다. proper는 ‘아주·정말’이라는 강조어입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "27번",
+   "dur": "1:37",
+   "url": "https://www.youtube.com/watch?v=bEyeVdTGIoA",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Мужчина и женщина смотрят на меню в ресторане. Что мужчина заказал?",
+    "무쉬나 이 줸쉬나 스못랴트 나 메뉴 브 레스토라녜. 슈토 무쉬나 자카잘?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Что бы вы хотели заказать?",
+     "슈토 비 비 하텔리 자카자트",
+     "무엇을 주문하시겠어요?"
+    ],
+    [
+     "여자",
+     "Эта пицца выглядит аппетитно. Я возьму её.",
+     "에타 피차 비글랴дит 아페팈트나. 야 바즈무 예요",
+     "이 피자 맛있어 보여요. 이걸로 할게요."
+    ],
+    [
+     "남자",
+     "Я ел пиццу вчера, так что…",
+     "야 옐 피추 프체라, 탁 슈토…",
+     "저 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Правда? Тогда как насчёт гамбургера?",
+     "프라브다? 타그다 칵 나쇼트 감부르게라?",
+     "그래요? 그럼 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "Звучит неплохо. Я закажу его.",
+     "즈부치트 네플로하. 야 자카주 예보",
+     "좋네요. 그걸로 할게요."
+    ]
+   ],
+   "ans": "Гамбургер — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘как насчёт ~?’은 ‘~는 어때?’라는 뜻으로 생격을 받습니다.",
+    "강세 모음은 길고 또렷하게, 강세 없는 о는 ‘а’에 가깝게 냅니다. насчёт는 ‘на счёт’이 아니라 한 단어입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Чоловік і жінка дивляться на меню в ресторані. Що чоловік замовив?",
+    "촐로빅 이 진카 디블랴치차 나 메뉴 브 레스토라니. 쇼 촐로빅 자모비우?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Що б ви хотіли замовити?",
+     "쇼 브 비 호틸리 자모비티",
+     "무엇을 주문하시겠어요?"
+    ],
+    [
+     "여자",
+     "Ця піца виглядає апетитно. Я візьму її.",
+     "차 피차 비흘랴다예 아페팈트나. 야 비즈무 이이",
+     "이 피자 맛있어 보여요. 이걸로 할게요."
+    ],
+    [
+     "남자",
+     "Я їв піцу вчора, тож…",
+     "야 이우 피추 브초라, 토주…",
+     "저 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Справді? Тоді як щодо гамбургера?",
+     "스프라브디? 토디 야크 쇼도 함부르헤라?",
+     "그래요? 그럼 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "Звучить непогано. Я замовлю його.",
+     "즈부치티 네포하노. 야 자모블류 요호",
+     "좋네요. 그걸로 할게요."
+    ]
+   ],
+   "ans": "Гамбургер — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "우크라이나어는 і, ї, є, ґ를 따로 쓰며, ї는 ‘이’에 y음을 더한 소리입니다.",
+    "‘як щодо ~?’는 ‘~는 어때?’라는 뜻입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자",
+   "src": "재생목록에 없음",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Ένας άντρας και μια γυναίκα κοιτάζουν το μενού σε ένα εστιατόριο. Τι παρήγγειλε ο άντρας;",
+    "에나스 안드라스 케 미아 기네카 키타준 토 메누 세 에나 에스티아토리오. 티 파링기레 오 안드라스?",
+    "남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "Τι θα θέλατε να παραγγείλετε;",
+     "티 타 텔라테 나 파랑기레테?",
+     "무엇을 주문하시겠어요?"
+    ],
+    [
+     "여자",
+     "Αυτή η πίτσα φαίνεται νόστιμη. Θα πάρω αυτήν.",
+     "아프티 이 피차 페네테 노스티미. 타 파로 아프틴",
+     "이 피자 맛있어 보여요. 이걸로 할게요."
+    ],
+    [
+     "남자",
+     "Έφαγα πίτσα χθες, οπότε…",
+     "에파가 피차 크테스, 오포테…",
+     "저 어제 피자 먹었어서…"
+    ],
+    [
+     "여자",
+     "Αλήθεια; Τότε τι λέτε για ένα χάμπουργκερ;",
+     "알리디아? 토테 티 레테 야 에나 하부르게르?",
+     "그래요? 그럼 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "Ακούγεται καλό. Θα το πάρω.",
+     "아쿠게테 카로. 타 토 파로",
+     "좋네요. 그걸로 할게요."
+    ]
+   ],
+   "ans": "Χάμπουργκερ — 남자는 햄버거를 주문합니다.",
+   "tips": [
+    "‘Τι λέτε για ~?’는 ‘~는 어때요?’라는 제안 표현입니다.",
+    "악센트(ά έ ή ί ό ύ ώ)는 강세 위치를 나타내며, 악센트 모음은 길고 높게 냅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 · 한자",
+   "src": "26번",
+   "dur": "1:39",
+   "url": "https://www.youtube.com/watch?v=FuOiwTE5QDE",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "男の人と女の人がレストランでメニューを見ています。男の人は何にしましたか。",
+    "오토코노 히토토 온나노 히토가 레스토랑데 메뉴오 미테이마스. 오토코노 히토와 나니니 시마시타카.",
+    "남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇으로 했습니까?"
+   ],
+   "lines": [
+    [
+     "남자",
+     "何にしますか？",
+     "나니니 시마스카",
+     "뭐로 할래?"
+    ],
+    [
+     "여자",
+     "このピザ美味しそうですね。私はこれにします。",
+     "코노 피자 오이시소오데스네. 와타시와 코레니 시마스",
+     "이 피자 맛있어 보이네요. 저는 이걸로 할게요."
+    ],
+    [
+     "남자",
+     "僕は昨日ピザを食べたから…",
+     "보쿠와 키노오 피자오 타베타카라…",
+     "나는 어제 피자 먹었으니까…"
+    ],
+    [
+     "여자",
+     "じゃあこのハンバーガーはどうですか？",
+     "자아 코노 한바아가아와 도오데스카",
+     "그럼 이 햄버거는 어때요?"
+    ],
+    [
+     "남자",
+     "いいですね。そうします。",
+     "이이데스네. 소오 시마스",
+     "좋네요. 그렇게 할게요."
+    ]
+   ],
+   "ans": "ハンバーガー — 남자는 햄버거를 주문합니다. ‘僕は’가 남자, ‘私は’가 여자임을 잡으면 쉽게 풀립니다.",
+   "tips": [
+    "‘~にします’는 ‘~로 하겠습니다’로, 주문할 때 가장 많이 쓰는 표현입니다.",
+    "‘どうですか’는 ‘어때요?’라는 제안 표현입니다. 남성은 僕(ぼく), 여성은 私(わたし)를 씁니다."
+   ],
+   "pitch": [
+    "何にしますか",
+    "L H L L L L L",
+    "このピザ",
+    "L L H L",
+    "美味しそうですね",
+    "L H H H H H H H",
+    "私はこれにします",
+    "L H H H H H H H H H",
+    "僕は",
+    "H L L",
+    "昨日",
+    "L H H",
+    "食べたから",
+    "L H H H H",
+    "ハンバーガーは",
+    "L H H H H H L",
+    "どうですか",
+    "L H H H H",
+    "いいですね",
+    "H L H H L",
+    "そうします",
+    "L H H H L"
+   ]
+  }
+ ]
+}

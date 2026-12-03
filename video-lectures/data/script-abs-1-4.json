@@ -1,0 +1,1359 @@
+{
+ "id": "abs-1-4",
+ "level_key": "abs",
+ "level": "완전초보자",
+ "level_en": "absolute",
+ "level_en_name": "Absolute Beginner",
+ "lesson": "1-4",
+ "title": "일기 읽기",
+ "title_en": "Reading a Journal",
+ "pdf": "완전초보자-1-4-일기-읽기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "52번",
+   "dur": "1:36",
+   "url": "https://www.youtube.com/watch?v=kqvhfaF8W8o",
+   "badge": "자동 자막 확인",
+   "note": "도입부 몇 마디가 영어로 섞여 인식되었지만(“how are Korean List skills comes short…”), 질문과 일기 본문은 한국어로 정확히 인식되어 그대로 썼습니다.",
+   "q": [
+    "남자아이가 자신의 일기장을 읽고 있습니다. 남자아이가 오늘 가장 처음한 일은 무엇입니까?",
+    "—",
+    "남자아이가 자기 일기장을 읽고 있습니다. 그는 오늘 가장 먼저 무엇을 했습니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "오늘은 날씨가 매우 좋았다.",
+     "—",
+     "오늘은 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "나는 오후에 수영장에 갔다.",
+     "—",
+     "나는 오후에 수영장에 갔다."
+    ],
+    [
+     "남자아이",
+     "그리고 나는 저녁에 영화를 보러 갔다.",
+     "—",
+     "그리고 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "또 아침에 나는 공부를 했다.",
+     "—",
+     "또 아침에는 공부를 했다."
+    ],
+    [
+     "남자아이",
+     "오늘은 매우 좋은 하루였다.",
+     "—",
+     "오늘은 아주 좋은 하루였다."
+    ]
+   ],
+   "ans": "아침에 공부한 것. 일기는 오후 수영 → 저녁 영화를 먼저 말하고 아침 공부를 뒤에 말하지만, 하루의 시각 순서로는 아침 공부가 가장 먼저입니다.",
+   "tips": [
+    "이 영상의 함정은 ‘말한 순서’와 ‘일어난 순서’가 다르다는 점입니다. 날씨 → 오후 수영 → 저녁 영화 → 아침 공부 순서로 말하지만, 하루를 시간대로 놓으면 아침이 맨 앞입니다.",
+    "‘또 아침에’의 ‘또’는 ‘게다가’라는 뜻이고, ‘하루였다’는 하루를 마무리하는 문장입니다. 일기에서는 이런 총평이 마지막에 옵니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어(영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "로마자",
+   "src": "53번",
+   "dur": "1:24",
+   "url": "https://www.youtube.com/watch?v=YXKqjXXNGN4",
+   "badge": "자동 자막 확인",
+   "note": "원본 영상은 미국식 영어입니다. 이 책의 표준 순서에 따라 영국식 RP 표기로 옮겨 적고, 미국식 원문과 영국식에서 달라지는 단어는 표현 메모에 남겼습니다.",
+   "q": [
+    "A boy is reading from his journal. What was the first thing the boy did today?",
+    "어 보이 이즈 리딩 프롬 히즈 저널. 왓 워즈 더 퍼스트 띵 더 보이 디드 투데이?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "The weather was great today.",
+     "더 웨더 워즈 그레이트 투데이",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "I went swimming this afternoon at the pool.",
+     "아이 웬트 스위밍 디스 애프터눈 앳 더 풀",
+     "오늘 오후에 수영장에서 수영을 했다."
+    ],
+    [
+     "남자아이",
+     "And I went to a movie in the evening.",
+     "앤 아이 웬트 투 어 무비 인 디 이브닝",
+     "그리고 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "I also studied all morning.",
+     "아이 올소 스터디드 올 모닝",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Today wasn’t bad.",
+     "투데이 워즌트 배드",
+     "오늘은 나쁘지 않았다."
+    ]
+   ],
+   "ans": "He studied all morning — 아침 내내 공부한 것.",
+   "tips": [
+    "RP에서는 ‘movie’보다 ‘film’이나 ‘the pictures’를 씁니다. 원문의 “went to a movie”는 영국식으로 “went to see a film”입니다.",
+    "‘wasn’t bad’는 ‘나쁘지 않았다’, 곧 꽤 좋았다는 뜻입니다. 영어 일기에서는 이렇게 담담하게 하루를 맺습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "54번",
+   "dur": "1:22",
+   "url": "https://www.youtube.com/watch?v=8Oi4oT0f1OQ",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Ein Junge liest in seinem Tagebuch. Was war das erste, was der Junge heute getan hat?",
+    "아인 융에 리스트 인 자이넴 타게부흐. 바스 바어 다스 에어스테, 바스 데어 융에 호이테 게탄 하트?",
+    "남자아이가 일기장을 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Das Wetter war toll.",
+     "다스 베터 바어 톨",
+     "날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "Ich bin heute Nachmittag zum Schwimmbad gegangen und abends bin ich ins Kino gegangen.",
+     "이히 빈 호이테 나흐미탕 춤 슈빔바트 게강엔 운트 아벤츠 빈 이히 인스 키노 게강엔",
+     "오늘 오후에는 수영장에 갔고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Ich habe auch den ganzen Morgen gelernt.",
+     "이히 하베 아우흐 덴 간첸 모르겐 겔레른트",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Heute war nicht übel.",
+     "호이테 바어 니히트 위벨",
+     "오늘은 나쁘지 않았다."
+    ]
+   ],
+   "ans": "Er hat den ganzen Morgen gelernt — 아침 내내 공부한 것.",
+   "tips": [
+    "‘Nachmittag(오후)’와 ‘Morgen(아침)’이 대조를 이룹니다. 독일어는 오후를 ‘nach + Mittag’, 저녁을 ‘abends’로 짧게 말합니다.",
+    "‘nicht übel’은 문자 그대로는 ‘나쁘지 않다’이지만, 실제로는 ‘꽤 좋았다’는 뜻으로 쓰입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어(멕시코)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자",
+   "src": "56번",
+   "dur": "1:38",
+   "url": "https://www.youtube.com/watch?v=6a4kRot0ycU",
+   "badge": "자동 자막 확인",
+   "note": "멕시코판이라 ‘수영장’을 alberca로, ‘저녁에’를 en la noche로 말합니다. 스페인에서는 piscina·por la noche를 씁니다.",
+   "q": [
+    "Un niño está leyendo su diario. ¿Qué fue lo primero que hizo el niño ese día?",
+    "운 니뇨 에스타 레옌도 수 디아리오. 께 푸에 로 프리메로 께 이소 엘 니뇨 에세 디아?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그날 그가 가장 먼저 한 일은 무엇이었습니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "El clima estuvo muy agradable hoy.",
+     "엘 클리마 에스투보 무이 아그라다블레 오이",
+     "오늘 날씨가 아주 쾌적했다."
+    ],
+    [
+     "남자아이",
+     "Fui a la alberca esta tarde",
+     "푸이 아 라 알베르카 에스타 타르데",
+     "오늘 오후에 수영장에 갔다"
+    ],
+    [
+     "남자아이",
+     "y fui a ver una película en la noche.",
+     "이 푸이 아 베르 우나 펠리쿨라 엔 라 노체",
+     "그리고 밤에 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "También estudié en la mañana.",
+     "탐비엔 에스투디에 엔 라 마냐나",
+     "아침에 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Fue un muy buen día.",
+     "푸에 운 무이 부엔 디아",
+     "아주 좋은 하루였다."
+    ]
+   ],
+   "ans": "Estudió en la mañana — 아침에 공부한 것.",
+   "tips": [
+    "멕시코에서는 ‘수영장’을 alberca, 스페인에서는 piscina라고 합니다. 같은 뜻, 다른 단어입니다.",
+    "‘la mañana’는 ‘아침/오전’, ‘esta tarde’는 ‘오늘 오후’, ‘la noche’는 ‘밤’입니다. 하루의 때를 가리키는 세 단어가 한 문단에 다 나옵니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "60번",
+   "dur": "1:36",
+   "url": "https://www.youtube.com/watch?v=y74Vw2jjvKw",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Un ragazzo legge il suo diario. Che cosa ha fatto il ragazzo per prima cosa in quella giornata?",
+    "운 라갓쪼 레제 일 수오 디아리오. 께 꼬사 아 팟토 일 라갓쪼 뻬르 프리마 꼬사 인 껠라 조르나타?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그날 그가 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Oggi faceva veramente bel tempo.",
+     "오지 파체바 베라멘테 벨 템포",
+     "오늘 정말 날씨가 좋았다."
+    ],
+    [
+     "남자아이",
+     "Questo pomeriggio sono andato in una piscina",
+     "꿰스토 뽀메리죠 소노 안다토 인 우나 피시나",
+     "오늘 오후에는 수영장에 갔고"
+    ],
+    [
+     "남자아이",
+     "e di sera sono andato a vedere un film.",
+     "에 디 세라 소노 안다토 아 베데레 운 필름",
+     "저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "Inoltre di mattina ho studiato.",
+     "인올트레 디 마티나 오 스투디아토",
+     "게다가 아침에는 공부를 했다."
+    ],
+    [
+     "남자아이",
+     "È stata proprio una bella giornata.",
+     "에 스타타 프로프리오 우나 벨라 조르나타",
+     "정말 좋은 하루였다."
+    ]
+   ],
+   "ans": "Ha studiato di mattina — 아침에 공부한 것.",
+   "tips": [
+    "‘faceva bel tempo’는 ‘날씨가 좋았다’의 관용 표현입니다. 오늘의 날씨를 회상할 때 쓰는 반과거(imperfetto)입니다.",
+    "‘di mattina / di pomeriggio / di sera’는 ‘아침에 / 오후에 / 저녁에’를 만드는 묶음 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어(브라질)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "67번",
+   "dur": "1:24",
+   "url": "https://www.youtube.com/watch?v=dkXeTb7eixs",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 포르투갈어가 아니라 깨진 영어로 오인식되어(“ooh - talento Sergey REO Co FOIA…” → “primeira coisa”, “à tarde” 같은 낱말만 남음) 대화 부분을 그대로 쓸 수 없었습니다. 확인된 영어·스페인어판의 일기 흐름에 맞춰 브라질식 포르투갈어로 복원하고, 유럽식과 다른 점은 표현 메모에 적었습니다.",
+   "q": [
+    "Um menino está lendo o seu diário. Qual foi a primeira coisa que o menino fez hoje?",
+    "웅 메니누 이스타 렌두 우 세우 지아리우. 꽈우 포이 아 프리메이라 꼬이자 께 우 메니누 페이스 오지?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "O tempo estava ótimo hoje.",
+     "우 텡푸 이스타바 오치무 오지",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "À tarde eu fui nadar na piscina",
+     "아 타르지 에우 푸이 나다르 나 피스시나",
+     "오후에 수영장에 수영하러 갔고"
+    ],
+    [
+     "남자아이",
+     "e à noite eu fui ao cinema.",
+     "이 아 노이치 에우 푸이 아우 시네마",
+     "밤에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Também estudei a manhã toda.",
+     "탕벵 이스투데이 아 마냥 뚜다",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Hoje não foi nada mal.",
+     "오지 나웅 포이 나다 마우",
+     "오늘은 나쁘지 않았다."
+    ]
+   ],
+   "ans": "Estudou de manhã — 아침에 공부한 것.",
+   "tips": [
+    "유럽식 포르투갈어와의 차이: 브라질은 ‘o menino / o tempo estava ótimo / a gente’를 즐겨 쓰고, 유럽식은 ‘o rapaz / o tempo estava ótimo / de manhã cedo’처럼 말하며 ‘estudei a manhã toda’ 대신 ‘estudei toda a manhã’를 씁니다.",
+    "‘não foi nada mal’은 ‘나쁘지 않았다’, 곧 ‘꽤 괜찮았다’는 뜻입니다. 브라질 회화에서 자주 쓰는 맺음말입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "59번",
+   "dur": "1:25",
+   "url": "https://www.youtube.com/watch?v=Tul6s-CcdQs",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 영어로만 인식되어(“how are your French listening skills … fore for”) 도입부와 맺음말만 남고 프랑스어 대화 부분이 통째로 빠졌습니다. 확인된 영어·이탈리아어판의 일기 흐름에 맞춰 프랑스어로 복원했습니다.",
+   "q": [
+    "Un garçon lit son journal. Qu’est-ce que le garçon a fait en premier aujourd’hui ?",
+    "앙 가르송 리 송 주르날. 께스끄 르 가르송 아 페 앙 프르미에 오주르뒤?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Il faisait vraiment beau aujourd’hui.",
+     "일 페제 브레망 보 오주르뒤",
+     "오늘 정말 날씨가 좋았다."
+    ],
+    [
+     "남자아이",
+     "Cet après-midi, je suis allé nager à la piscine",
+     "세트 아프레미디, 쥬 쉬 자레 나제 아 라 피신",
+     "오늘 오후에는 수영장에 수영하러 갔고"
+    ],
+    [
+     "남자아이",
+     "et le soir, je suis allé voir un film.",
+     "에 르 수아르, 쥬 쉬 자레 부아르 앙 필름",
+     "저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "J’ai aussi étudié toute la matinée.",
+     "제 오시 에튀디에 뚜트 라 마티네",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "C’était une très bonne journée.",
+     "세테 윈 트레 본 주르네",
+     "아주 좋은 하루였다."
+    ]
+   ],
+   "ans": "Il a étudié toute la matinée — 아침 내내 공부한 것.",
+   "tips": [
+    "‘le matin’은 ‘아침에(습관적으로)’, ‘la matinée’는 ‘아침이라는 시간 덩어리’입니다. ‘toute la matinée’는 ‘아침 내내’가 됩니다.",
+    "‘Cet après-midi(오늘 오후)’와 ‘ce soir(오늘 저녁)’는 그날을 가리키는 지시 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "63번",
+   "dur": "1:39",
+   "url": "https://www.youtube.com/watch?v=pvKU-VobmPk",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Een jongen leest zijn dagboek. Wat was het eerste wat de jongen vandaag deed?",
+    "언 종언 레스트 제인 다흐북. 받 바스 헛 에어스테 받 더 종언 반다흐 데트?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Het weer was prachtig vandaag.",
+     "헛 베어 바스 프라흐티흐 반다흐",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "Ik ben vanmiddag wezen zwemmen in het zwembad en ’s avonds ben ik naar de film geweest.",
+     "익 벤 반미다흐 베전 즈벰언 인 헛 즈벰바트 엔 사본츠 벤 익 나르 더 필름 거베스트",
+     "오늘 오후에는 수영장에 수영하러 갔고, 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "Ik heb de hele ochtend gestudeerd.",
+     "익 헵 더 헬레 오흐턴트 거스튀데르트",
+     "아침 내내 공부했다."
+    ],
+    [
+     "남자아이",
+     "Vandaag viel heus wel mee.",
+     "반다흐 필 회스 벨 메이",
+     "오늘은 나쁘지 않았다."
+    ]
+   ],
+   "ans": "De hele ochtend studeren — 아침 내내 공부한 것.",
+   "tips": [
+    "‘ochtend’는 아침, ‘vanmiddag’는 오늘 오후, ‘’s avonds’는 저녁에입니다. 네덜란드어는 때를 나타내는 말이 앞에 오는 경우가 많습니다.",
+    "‘het viel mee’는 ‘생각보다 괜찮았다’는 뜻의 관용 표현입니다. ‘heus wel’은 ‘정말로, 꽤’를 더해 줍니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "64번",
+   "dur": "1:33",
+   "url": "https://www.youtube.com/watch?v=5Y4K1Z1hFP8",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 노르웨이어가 아니라 깨진 이탈리아어·영어로 오인식되어(“a windows next conscio dialogue …”) 그대로 쓸 수 없었습니다. 확인된 덴마크어·스웨덴어판과 같은 흐름에 맞춰 노르웨이어 표준 표기(bokmål)로 복원했습니다.",
+   "q": [
+    "En gutt leser dagboken sin. Hva gjorde gutten først i dag?",
+    "엔 구트 레세르 다그보켄 신. 바 구르데 구텐 페르스트 이 다그?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Været var kjempefint i dag.",
+     "베레 바르 셈페핀트 이 다그",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "I ettermiddag var jeg og svømte i bassenget, og om kvelden gikk jeg på kino.",
+     "이 에테르미다그 바르 예이 오 스뵘테 이 바센게, 옴 크벨덴 기크 예이 포 키노",
+     "오늘 오후에는 수영장에서 수영을 했고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Jeg studerte også hele formiddagen.",
+     "예이 스튀데르테 오소 헬레 포르미다겐",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Det var ingen dårlig dag.",
+     "데 바르 인엔 도를리 다그",
+     "나쁘지 않은 하루였다."
+    ]
+   ],
+   "ans": "Han studerte hele formiddagen — 아침 내내 공부한 것.",
+   "tips": [
+    "‘formiddag’는 점심 전 오전, ‘ettermiddag’는 오후입니다. 노르웨이어는 하루를 두 동강으로 나눠 말합니다.",
+    "‘gikk på kino’는 ‘영화관에 갔다’입니다. ‘på kino’처럼 관용적으로 전치사 på를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "55번",
+   "dur": "1:23",
+   "url": "https://www.youtube.com/watch?v=7OKO3kZ_qUA",
+   "badge": "자동 자막 확인",
+   "note": "도입부 인사말이 영어로 섞여 인식되었지만(“how are your Danish listening skills…”), 질문과 일기 본문은 덴마크어로 확인했습니다.",
+   "q": [
+    "En dreng læser op fra hans dagbog. Hvad var det første drengen gjorde i dag?",
+    "엔 드렝 레세르 업 프라 한스 다그보그. 바 바르 데 페르스테 드렝엔 고르데 이 다그?",
+    "남자아이가 자기 일기를 소리 내어 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Vejret var supert i dag.",
+     "베이레트 바르 수페르트 이 다그",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "I eftermiddag tog jeg ud og svømmede i poolen, og om aftenen tog jeg i biografen.",
+     "이 에프테르미다 토그 아이 우 오 스봄메데 이 풀렌, 오 암텐엔 토그 아이 이 비오그라펜",
+     "오늘 오후에는 수영장에 수영하러 갔고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Jeg studerede også hele formiddagen.",
+     "아이 스투데레데 오소 헬레 포르미다엔",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "I dag var ikke dårlig.",
+     "이 다그 바르 이케 도를리",
+     "오늘은 나쁘지 않았다."
+    ]
+   ],
+   "ans": "Han studerede hele formiddagen — 아침 내내 공부한 것.",
+   "tips": [
+    "‘formiddag’는 점심 전, ‘eftermiddag’는 점심 후입니다. 덴마크어도 아침과 오후를 이렇게 나눠 말합니다.",
+    "‘tog jeg i biografen’은 ‘영화관에 갔다’입니다. ‘biograf’가 영화관, ‘film’이 영화입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "68번",
+   "dur": "1:27",
+   "url": "https://www.youtube.com/watch?v=A4IerXO-zZg",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 스웨덴어가 아니라 깨진 영어로 오인식되어(“employ kill assassin dog book vaudeville foosh…”) 그대로 쓸 수 없었습니다. 확인된 덴마크어·노르웨이어판과 같은 흐름에 맞춰 스웨덴어로 복원했습니다.",
+   "q": [
+    "En pojke läser sin dagbok. Vad gjorde pojken först i dag?",
+    "엔 포이케 레세르 신 다그보크. 바드 고르데 포이켄 페르스트 이 다그?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Vädret var jättebra i dag.",
+     "베드레트 바르 옛테브라 이 다그",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "I eftermiddags var jag och simmade i poolen, och på kvällen gick jag på bio.",
+     "이 에프테르미다그스 바르 야그 오 심마데 이 풀렌, 오 포 크벨렌 기크 야그 포 비오",
+     "오늘 오후에는 수영장에서 수영을 했고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Jag studerade också hela förmiddagen.",
+     "야그 스투데라데 옥소 헬라 퍼르미다겐",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Det var ingen dålig dag.",
+     "데 바르 인엔 돌리 다그",
+     "나쁘지 않은 하루였다."
+    ]
+   ],
+   "ans": "Han studerade hela förmiddagen — 아침 내내 공부한 것.",
+   "tips": [
+    "‘gå på bio’는 ‘영화관에 가다’입니다. 스웨덴어는 ‘bio’만으로 영화관을 뜻합니다.",
+    "‘förmiddag(오전)’과 ‘eftermiddag(오후)’는 덴마크어·노르웨이어와 거의 같은 구조입니다. 세 언어를 나란히 보면 규칙이 보입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자(þ, ð, á, é, í, ó, ú, ý, æ, ö)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-4의 일기 흐름(날씨 → 오후 수영 → 저녁 영화 → 아침 공부 → 총평)에 맞춰 아이슬란드어로 새로 작성했습니다.",
+   "q": [
+    "Strákur er að lesa dagbókina sína. Hvað gerði strákurinn fyrst í dag?",
+    "스트라우쿠르 에르 아드 레사 다그보키나 시나. 크바드 게르디 스트라우쿠린 피르스트 이 다그?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Veðrið var frábært í dag.",
+     "베드리드 바르 프라우바이르트 이 다그",
+     "오늘 날씨가 훌륭했다."
+    ],
+    [
+     "남자아이",
+     "Síðdegis fór ég að synda í sundlauginni og um kvöldið fór ég í bíó.",
+     "시드데이기스 포우르 예그 아드 신다 이 순들뢰잉인니 오그 윔 크뵐디드 포우르 예그 이 비오",
+     "오후에는 수영장에 수영하러 갔고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Ég lærði líka allan morguninn.",
+     "예그 라이르디 리카 아들란 모르귄인",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Það var ekki slæmur dagur.",
+     "타드 바르 에키 슬라이뮈르 다귀르",
+     "나쁘지 않은 하루였다."
+    ]
+   ],
+   "ans": "Hann lærði allan morguninn — 아침 내내 공부한 것.",
+   "tips": [
+    "þ는 ‘ㅌ’에 가까운 소리(think의 th), ð는 ‘ㄷ’에 가까운 소리(this의 th)입니다. ‘Veðrið(베드리드)’에 둘 다 나옵니다.",
+    "‘í bíó’는 ‘영화관에’입니다. 아이슬란드어는 오래된 북유럽어 형태를 많이 간직해, 덴마크어·스웨덴어보다 문법이 복잡합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자(ą, ę, ł, ś, ź, ż)",
+   "src": "65번",
+   "dur": "1:31",
+   "url": "https://www.youtube.com/watch?v=XsjB8RiMH4g",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Chłopiec czyta swój pamiętnik. Jaka była pierwsza rzecz, jaką dzisiaj zrobił?",
+    "후워피에츠 치타 스부이 파미엔트니크. 야카 비와 피에르프ша 져치, 야콩 지샤이 스로비우?",
+    "남자아이가 자기 일기를 읽고 있습니다. 오늘 그가 가장 먼저 한 일은 무엇이었습니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Dzisiaj była super pogoda.",
+     "지샤이 비와 수페르 포고다",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "Po południu poszedłem na basen, wieczorem poszedłem do kina.",
+     "포 포우드니우 포셰드웸 나 바센, 비에초렘 포셰드웸 도 키나",
+     "오후에는 수영장에 갔고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Cały ranek się uczyłem.",
+     "차위 라넥 시엥 우치웸",
+     "아침 내내 공부했다."
+    ],
+    [
+     "남자아이",
+     "To był niezły dzień.",
+     "토 비우 니에즈위 지엔",
+     "괜찮은 하루였다."
+    ]
+   ],
+   "ans": "Uczył się cały ranek — 아침 내내 공부한 것.",
+   "tips": [
+    "‘rano’는 아침, ‘po południu’는 오후, ‘wieczorem’은 저녁입니다. 폴란드어는 ‘po + 처격’으로 때를 만듭니다.",
+    "‘ł’은 영어 w에 가까운 소리, ‘ą·ę’는 코로 내는 비음입니다. ‘był’은 ‘비우’처럼 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자(ä, ö)",
+   "src": "57번",
+   "dur": "1:49",
+   "url": "https://www.youtube.com/watch?v=MVTO0tygehQ",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 핀란드어가 아니라 깨진 영어로 오인식되어(“Boyka Luca Paiva Kyrgyzstan Mika Olie…” — 핀란드어 대신 알아들을 수 없는 소리로 받아쓴 상태) 그대로 쓸 수 없었습니다. 확인된 영어·스웨덴어판과 같은 흐름에 맞춰 핀란드어로 복원했습니다.",
+   "q": [
+    "Poika lukee päiväkirjaansa. Mitä poika teki ensimmäisenä tänään?",
+    "포이카 루케에 패이배키르얀사. 미태 포이카 테키 엔심메이세내 태내안?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Sää oli tänään tosi hieno.",
+     "새어 올리 태내안 토시 히에노",
+     "오늘 날씨가 정말 좋았다."
+    ],
+    [
+     "남자아이",
+     "Iltapäivällä kävin uimassa uimahallissa ja illalla kävin elokuvissa.",
+     "일타패이밸래 캐빈 우이마사 우이마할리사 야 일랄라 캐빈 엘로쿠비사",
+     "오후에는 수영장에 수영하러 갔고, 저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Opiskelin myös koko aamupäivän.",
+     "오피스켈린 뮈어스 코코 아무패이번",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Tämä ei ollut huono päivä.",
+     "태매 에이 올루트 후오노 패이배",
+     "나쁘지 않은 하루였다."
+    ]
+   ],
+   "ans": "Hän opiskeli koko aamupäivän — 아침 내내 공부한 것.",
+   "tips": [
+    "핀란드어는 ‘-ssa/-ssä’를 붙여 ‘~안에서’를 만듭니다. uimahallissa(수영장 안에서), elokuvissa(영화관에서)가 그 예입니다.",
+    "‘aamupäivä’는 오전, ‘iltapäivä’는 오후입니다. ä는 한국어 ‘애’에 가까운 소리입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자(á, é, í, ó, ú fada)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-4의 일기 흐름에 맞춰 아일랜드어(Gaeilge)로 새로 작성했습니다. 장모음 fada(á, é, í, ó, ú)를 모두 표기했습니다.",
+   "q": [
+    "Tá buachaill ag léamh a dhialainne. Cad é an chéad rud a rinne an buachaill inniu?",
+    "타 부어킬 에그 레브 어 얄린네. 카드 에 안 헤드 러드 어 린네 안 부어킬 인뉴?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Bhí an aimsir go hálainn inniu.",
+     "비 안 아임시르 고 할린 인뉴",
+     "오늘 날씨가 아름다웠다."
+    ],
+    [
+     "남자아이",
+     "Chuaigh mé ag snámh sa linn snámha tráthnóna",
+     "후어이 메 에그 스나브 사 린 스나바 트라노나",
+     "오후에는 수영장에 수영하러 갔고"
+    ],
+    [
+     "남자아이",
+     "agus chuaigh mé go dtí an phictiúrlann san oíche.",
+     "아거스 후어이 메 고 디 안 픽튜를란 산 이헤",
+     "밤에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "Rinne mé staidéar ar feadh na maidine freisin.",
+     "린네 메 스타데어르 에르 파 나 마진네 프레신",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Ní raibh lá dona ann.",
+     "니 레브 라 도나 안",
+     "나쁜 날은 아니었다."
+    ]
+   ],
+   "ans": "Rinne sé staidéar ar feadh na maidine — 아침 내내 공부한 것.",
+   "tips": [
+    "아일랜드어는 동사가 문장 맨 앞에 옵니다(VSO). ‘Chuaigh mé(갔다-나는)’, ‘Rinne mé(했다-나는)’처럼 동사 → 주어 순서입니다.",
+    "fada가 붙은 모음은 길게 읽습니다. ‘mé(메)’는 짧게, ‘sé(셰)’도 짧게, ‘lá(라)’는 길게 발음합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "고전 라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자(장모음 ā, ē, ī, ō, ū)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-4의 일기 흐름에 맞춰 고전 라틴어(고전식 발음)로 새로 작성했습니다. 고전 라틴어에는 ‘영화’가 없으므로 ‘theatrum(극장)’으로 옮겼습니다.",
+   "q": [
+    "Puer diārium suum legit. Quid prīmum hodiē puer fēcit?",
+    "푸에르 디아리움 수움 레기트. 크비드 프리뭄 호디에 푸에르 페키트?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Hodiē caelum valdē pulchrum erat.",
+     "호디에 카일룸 발데 풀크룸 에라트",
+     "오늘 하늘(날씨)이 매우 아름다웠다."
+    ],
+    [
+     "남자아이",
+     "Post merīdiem ad piscīnam natātum īvī",
+     "포스트 메리디엠 아드 피스키남 나타툼 이위",
+     "오후에는 수영장에 수영하러 갔고"
+    ],
+    [
+     "남자아이",
+     "et vesperī ad theātrum īvī.",
+     "에트 베스페리 아드 테아트룸 이위",
+     "저녁에는 극장에 갔다."
+    ],
+    [
+     "남자아이",
+     "Tōtum māne etiam studuī.",
+     "토툼 마네 에티암 스투두이",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Hic diēs nōn malus fuit.",
+     "히크 디에스 논 말루스 푸이트",
+     "오늘은 나쁘지 않은 날이었다."
+    ]
+   ],
+   "ans": "Māne studuit — 아침에 공부한 것.",
+   "tips": [
+    "고전식 발음에서는 c를 항상 [k]로 읽습니다(caelum = 카일룸). v는 [w]에 가깝고, 장모음 ā·ē·ī·ō·ū는 두 박자로 길게 냅니다.",
+    "라틴어는 어순이 자유롭지만 기본은 주어-목적어-동사(SOV)입니다. ‘Puer diārium legit’가 그 순서입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-4의 일기 흐름에 맞춰 아프리칸스어로 새로 작성했습니다.",
+   "q": [
+    "’n Seun lees in sy dagboek. Wat was die eerste ding wat die seun vandag gedoen het?",
+    "언 세인 레스 인 세이 다그북. 받 바스 디 어르스테 딩 받 디 세인 반다흐 거둔 헤트?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Die weer was vandag baie mooi.",
+     "디 베어 바스 반다흐 바이어 모이",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "Vanmiddag het ek by die swembad gaan swem, en vanaand het ek na ’n fliek gegaan.",
+     "반미다흐 헤트 에크 베이 디 스벰바트 한 스벰, 엔 반안트 헤트 에크 나 언 플릭 거한",
+     "오늘 오후에는 수영장에 수영하러 갔고, 오늘 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "Ek het ook die hele oggend gestudeer.",
+     "에크 헤트 오크 디 헬레 오흐엔트 게스튀디어",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "Dit was nie ’n slegte dag nie.",
+     "딧 바스 니 언 슬레흐테 다흐 니",
+     "나쁜 날은 아니었다."
+    ]
+   ],
+   "ans": "Hy het die hele oggend gestudeer — 아침 내내 공부한 것.",
+   "tips": [
+    "아프리칸스어는 네덜란드어에서 갈라져 나와 문법이 단순해졌습니다. 동사 변화가 거의 없어 ‘het … gestudeer’ 하나로 과거를 만듭니다.",
+    "‘fliek’은 남아프리카에서 ‘영화’를 뜻하는 말입니다. ‘vanmiddag’은 오늘 오후, ‘vanaand’은 오늘 저녁입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文 (普通话)",
+   "script": "간체자 + 병음",
+   "src": "66번",
+   "dur": "1:19",
+   "url": "https://www.youtube.com/watch?v=6oUbxJZEelQ",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상에는 자동 자막 트랙이 하나도 없습니다(플레이어 응답에 자막 항목 자체가 없고 ‘자막 사용 불가’로 표시). 확인된 영어·일본어판의 일기 흐름에 맞춰 보통화 표기(간체자·병음·성조)로 복원했습니다.",
+   "q": [
+    "一个男孩在读他的日记。男孩今天第一件事做了什么？",
+    "yí ge nánhái zài dú tā de rìjì. nánhái jīntiān dì yī jiàn shì zuò le shénme?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "今天天气很好。",
+     "jīntiān tiānqì hěn hǎo.",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "下午我去游泳池游泳了。",
+     "xiàwǔ wǒ qù yóuyǒngchí yóuyǒng le.",
+     "오후에 수영장에 수영하러 갔다."
+    ],
+    [
+     "남자아이",
+     "晚上我去看了电影。",
+     "wǎnshang wǒ qù kàn le diànyǐng.",
+     "저녁에 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "早上我还学习了。",
+     "zǎoshang wǒ hái xuéxí le.",
+     "아침에는 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "今天过得不错。",
+     "jīntiān guò de búcuò.",
+     "오늘은 괜찮게 지나갔다."
+    ]
+   ],
+   "ans": "早上学习 — 아침에 공부한 것.",
+   "tips": [
+    "‘我还学习了’의 还(hái)는 ‘게다가/또’입니다. 앞에서 놀았던 일을 말한 뒤 ‘공부도 했다’고 덧붙이는 자리입니다.",
+    "‘过得不错(guò de búcuò)’는 ‘잘 지나갔다’는 뜻입니다. 过得는 ‘지내다’라는 동사 过에 정도 보어 得를 붙인 형태입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話 (Cantonese)",
+   "script": "번체자 + 월병(6성)",
+   "src": "58번",
+   "dur": "1:31",
+   "url": "https://www.youtube.com/watch?v=52ag-xNtSIc",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 광둥어가 아니라 깨진 영어로 오인식되어(“Yogananda titled I can kybun yet see Conant…”) 그대로 쓸 수 없었습니다. 확인된 영어·일본어판의 일기 흐름에 맞춰 홍콩식 광둥어 표기(번체자·월병·6성)로 복원했습니다.",
+   "q": [
+    "有個男仔喺度讀佢嘅日記。男仔今日第一件事做咗咩？",
+    "jau5 go3 naam4 zai2 hai2 dou6 duk6 keoi5 ge3 jat6 gei3. naam4 zai2 gam1 jat6 dai6 jat1 gin6 si6 zou6 zo2 me1?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "今日天氣好好。",
+     "gam1 jat6 tin1 hei3 hou2 hou2.",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "下晝我去咗泳池游水。",
+     "haa6 zau3 ngo5 heoi3 zo2 wing6 ci4 jau4 seoi2.",
+     "오후에 수영장에 수영하러 갔다."
+    ],
+    [
+     "남자아이",
+     "夜晚我去咗睇戲。",
+     "je6 maan5 ngo5 heoi3 zo2 tai2 hei3.",
+     "밤에 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "朝早我仲溫咗書。",
+     "ziu1 zou2 ngo5 zung6 wan1 zo2 syu1.",
+     "아침에는 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "今日過得唔錯。",
+     "gam1 jat6 gwo3 dak1 m4 co3.",
+     "오늘은 괜찮게 지나갔다."
+    ]
+   ],
+   "ans": "朝早溫書 — 아침에 공부한 것.",
+   "tips": [
+    "광둥어는 표준 중국어와 달리 ‘공부하다·복습하다’를 溫書(wan1 syu1)라고 말합니다. 문자 그대로는 ‘책을 데우다’입니다.",
+    "월병 숫자는 성조입니다. 1성은 높고 평평하게, 4성은 낮게 떨어뜨리고, 6성은 낮고 평평하게 냅니다. 咗(zo2)는 완료를 나타냅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 스코틀랜드 저지대의 스코츠어(Scots)로 1-4의 일기 흐름을 새로 작성했습니다.",
+   "q": [
+    "A laddie’s readin his journal. Whit wis the first thing the laddie did the day?",
+    "어 래디즈 리딘 히즈 주르널. 휫 위즈 더 퍼스트 띵 더 래디 디드 더 데이?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "The weather wis braw the day.",
+     "더 웨더 위즈 브라 더 데이",
+     "오늘 날씨가 멋졌다."
+    ],
+    [
+     "남자아이",
+     "This efternuin A gaed a soum in the pool",
+     "디스 에프터눈 아 게드 어 숨 인 더 풀",
+     "오늘 오후에 수영장에 수영하러 갔고"
+    ],
+    [
+     "남자아이",
+     "and at nicht A gaed tae the picturs.",
+     "앤 앳 니크트 아 게드 테 더 픽처스",
+     "저녁에는 영화관에 갔다."
+    ],
+    [
+     "남자아이",
+     "A studeed aw mornin an aw.",
+     "아 스터디드 오 모닌 안 오",
+     "아침 내내 공부도 했다."
+    ],
+    [
+     "남자아이",
+     "It wisna a bad day.",
+     "잇 위즈나 어 배드 데이",
+     "나쁜 날은 아니었다."
+    ]
+   ],
+   "ans": "A studeed aw mornin — 아침 내내 공부한 것.",
+   "tips": [
+    "‘the day’는 스코츠어로 ‘오늘’입니다. ‘the nicht’는 ‘오늘 밤’이 되어, 같은 the가 하루를 가리킵니다.",
+    "‘aw mornin an aw’에는 aw가 두 번 나옵니다. 앞은 ‘온(all)’, 뒤는 ‘또한(an aw)’으로 역할이 다릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어·방언(런던 동부 코크니)입니다. 1-4의 일기 흐름을 코크니 말투와 슬랭으로 새로 작성했습니다.",
+   "q": [
+    "A lad’s readin’ out ’is diary. What was the first thing ’e did today, mate?",
+    "어 래드즈 리딘 아웃 이즈 다이어리. 왓 워즈 더 퍼스트 띵 이 디드 투데이, 메이트?",
+    "남자아이가 자기 일기를 소리 내어 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 뭡니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Lovely weather today, innit.",
+     "러블리 웨더 투데이, 이닛",
+     "오늘 날씨 좋더라, 그치."
+    ],
+    [
+     "남자아이",
+     "This afternoon I went for a dip in the pool",
+     "디스 애프터눈 아이 웬트 포 어 딥 인 더 풀",
+     "오늘 오후엔 수영장에 한번 빠지고 왔고"
+    ],
+    [
+     "남자아이",
+     "and tonight I went down the pictures.",
+     "앤 투나잇 아이 웬트 다운 더 픽처스",
+     "저녁엔 영화관에 갔어."
+    ],
+    [
+     "남자아이",
+     "I ’it the books all mornin’ an’ all.",
+     "아이 잇 더 북스 올 모닌 언 올",
+     "아침 내내 공부도 했지."
+    ],
+    [
+     "남자아이",
+     "Not a bad day, I s’pose.",
+     "낫 어 배드 데이, 아이 스포즈",
+     "나쁘지 않은 하루였어, 뭐."
+    ]
+   ],
+   "ans": "’It the books all mornin’ — 아침 내내 공부한 것.",
+   "tips": [
+    "‘hit the books’는 ‘공부를 시작하다’라는 뜻의 관용구입니다. 코크니 말투에서는 h를 떼어 ’it처럼 적고 발음합니다.",
+    "‘the pictures’는 영국식으로 ‘영화관’입니다. ‘went down the pictures’는 ‘영화 보러 갔다’가 됩니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "62번",
+   "dur": "1:36",
+   "url": "https://www.youtube.com/watch?v=JhaaWHPvDhA",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Мальчик читает свой дневник. Что мальчик сделал в первую очередь в этот день?",
+    "말치크 치따예트 스보이 드녜브니크. 슈또 말치크 스델랄 브 뻬르부유 오체레지 브 에또트 뎬?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그날 그가 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Сегодня была очень хорошая погода.",
+     "시보드냐 빌라 오첸 하로샤야 빠고다",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "После обеда я пошёл в бассейн.",
+     "뽀슬레 아베다 야 빠쇼우 브 바쎄인",
+     "오후에 나는 수영장에 갔다."
+    ],
+    [
+     "남자아이",
+     "А вечером я пошёл смотреть кино.",
+     "아 베체롬 야 빠쇼우 스마뜨레찌 키노",
+     "그리고 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "Кроме того, я учился утром.",
+     "크로메 또보, 야 우칠샤 우뜨롬",
+     "게다가 아침에는 공부를 했다."
+    ],
+    [
+     "남자아이",
+     "Это был очень хороший день.",
+     "에따 빌 오첸 하로쉬이 뎬",
+     "아주 좋은 하루였다."
+    ]
+   ],
+   "ans": "Он учился утром — 아침에 공부한 것.",
+   "tips": [
+    "‘в первую очередь’는 직역하면 ‘첫 번째 순서로’입니다. 한국어 ‘가장 먼저’에 해당합니다.",
+    "‘после обеда(점심 후)’와 ‘утром(아침에)’이 대조를 이룹니다. 러시아어는 때를 뜻하는 부사가 동사 앞뒤로 자유롭게 놓입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자(і, ї, є, ґ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-4의 일기 흐름에 맞춰 우크라이나어로 새로 작성했습니다.",
+   "q": [
+    "Хлопчик читає свій щоденник. Що хлопчик зробив найперше цього дня?",
+    "흘롭칙 치따예 스비이 슈첸닉. 슈초 흘롭칙 즈로비우 나이뻬르셰 쪼호 드냐?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 이날 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Сьогодні була дуже гарна погода.",
+     "쇼호드니 불라 두제 하르나 뽀호다",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "Після обіду я пішов до басейну.",
+     "피슬랴 오비두 야 피쇼우 도 바쎄이누",
+     "오후에 나는 수영장에 갔다."
+    ],
+    [
+     "남자아이",
+     "А ввечері я пішов дивитися кіно.",
+     "아 브베체리 야 피쇼우 디비티샤 키노",
+     "그리고 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "Крім того, я навчався вранці.",
+     "크림 토호, 야 나브차우샤 브란찌",
+     "게다가 아침에는 공부를 했다."
+    ],
+    [
+     "남자아이",
+     "Це був дуже гарний день.",
+     "쩨 부우 두제 하르니이 뎬",
+     "아주 좋은 하루였다."
+    ]
+   ],
+   "ans": "Він навчався вранці — 아침에 공부한 것.",
+   "tips": [
+    "우크라이나어는 러시아어와 달리 ‘у(오후에)’ 대신 ‘після обіду’를 즐겨 쓰고, ‘공부하다’는 навчатися입니다.",
+    "і는 ‘이’, ї는 ‘이(yi)’, є는 ‘예’, ґ는 된 ‘ㄱ’ 소리입니다. вранці(아침에)의 в는 ‘브’로 살짝 냅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자(악센트 포함)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-4의 일기 흐름에 맞춰 현대 그리스어로 새로 작성했습니다. 악센트(τόνος)를 모두 표기했습니다.",
+   "q": [
+    "Ένα αγόρι διαβάζει το ημερολόγιό του. Τι έκανε το αγόρι πρώτο σήμερα;",
+    "에나 아고리 댜바지 토 이메롤로기오 투. 티 에카네 토 아고리 프로토 시메라?",
+    "남자아이가 자기 일기를 읽고 있습니다. 그가 오늘 가장 먼저 한 일은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "Σήμερα ο καιρός ήταν πολύ ωραίος.",
+     "시메라 오 케로스 이탄 폴리 오레오스",
+     "오늘 날씨가 아주 좋았다."
+    ],
+    [
+     "남자아이",
+     "Το απόγευμα πήγα για κολύμπι στην πισίνα.",
+     "토 아포게브마 피가 야 코림비 스틴 피시나",
+     "오후에는 수영장에 수영하러 갔다."
+    ],
+    [
+     "남자아이",
+     "Και το βράδυ πήγα να δω μια ταινία.",
+     "케 토 브라디 피가 나 도 미아 테니아",
+     "그리고 저녁에는 영화를 보러 갔다."
+    ],
+    [
+     "남자아이",
+     "Επίσης διάβασα όλο το πρωί.",
+     "에피시스 댜바사 올로 토 프로이",
+     "또한 아침 내내 공부했다."
+    ],
+    [
+     "남자아이",
+     "Ήταν μια πολύ ωραία μέρα.",
+     "이탄 미아 폴리 오레아 메라",
+     "아주 좋은 하루였다."
+    ]
+   ],
+   "ans": "Διάβασε το πρωί — 아침에 공부한 것.",
+   "tips": [
+    "‘διάβασα(공부했다/읽었다)’는 ‘읽다’라는 동사입니다. 그리스어에서는 ‘공부하다’도 이 동사로 말합니다.",
+    "‘το πρωί’는 아침, ‘το απόγευμα’는 오후, ‘το βράδυ’는 저녁입니다. 악센트가 붙은 음절을 세게 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "61번",
+   "dur": "1:36",
+   "url": "https://www.youtube.com/watch?v=TpaglETsUto",
+   "badge": "자동 자막 확인",
+   "note": "도입부가 띄어쓰기 없이 붙어 인식되었지만(“HowjapanesList Skills…”), 질문과 일기 본문은 일본어로 정확히 확인했습니다.",
+   "q": [
+    "男の子が日記を読んでいます。男の子は何を最初にしましたか。",
+    "오토코노 코가 닛키오 욘데이마스. 오토코노 코와 나니오 사이고니 시마시타카?",
+    "남자아이가 일기를 읽고 있습니다. 그가 무엇을 가장 먼저 했습니까?"
+   ],
+   "lines": [
+    [
+     "남자아이",
+     "今日はいい天気でした。",
+     "쿄오와 이이 텡키 데시타",
+     "오늘은 날씨가 좋았습니다."
+    ],
+    [
+     "남자아이",
+     "午後プールに行きました。",
+     "고고 푸우루니 이키마시타",
+     "오후에 수영장에 갔습니다."
+    ],
+    [
+     "남자아이",
+     "そして夜映画を見ました。",
+     "소시테 요루 에이가오 미마시타",
+     "그리고 밤에 영화를 봤습니다."
+    ],
+    [
+     "남자아이",
+     "午前中に勉強もしました。",
+     "고젠츄우니 벤쿄오모 시마시타",
+     "오전에 공부도 했습니다."
+    ],
+    [
+     "남자아이",
+     "とても良い1日でした。",
+     "토테모 이이 이치니치 데시타",
+     "아주 좋은 하루였습니다."
+    ]
+   ],
+   "ans": "午前中に勉強したこと — 오전에 공부한 것.",
+   "tips": [
+    "‘午前中(ごぜんちゅう)’는 ‘오전이라는 시간 동안’입니다. 午前만 쓰면 ‘오전’이라는 시각, 中을 붙이면 ‘오전 내내’가 됩니다.",
+    "‘も(も)’는 ‘~도’입니다. 앞에서 놀았던 일을 말한 뒤 ‘공부도 했다(勉強もしました)’고 덧붙입니다."
+   ],
+   "pitch": []
+  }
+ ]
+}
