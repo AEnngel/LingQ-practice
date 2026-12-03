@@ -76,6 +76,7 @@
   .day{padding:6px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);
     color:#eaf1fb;font-size:.78rem}
   .day .dw{font-size:.66rem;opacity:.75;font-weight:700}
+  .day .dc:empty{display:none}
   .day[aria-selected="true"]{background:#fff;color:#16233c;border-color:#fff}
   .day[aria-selected="true"] .dc{background:#e2e8f0;color:#334155}
   .day.pending{border-style:dashed}
@@ -650,6 +651,11 @@
   function dayLabelOf(date){
     var d = dayInfo(date);
     if (d) return (d.label || date) + (d.weekday ? " (" + d.weekday + ")" : "");
+    if (DATA){
+      for (var i = 0; i < DATA.items.length; i++){
+        if (DATA.items[i].date === date && DATA.items[i].dateLabel) return DATA.items[i].dateLabel;
+      }
+    }
     return date || "";
   }
   function dayList(){ return DATA ? DATA.items.filter(function(i){ return i.date === ITEM.date; }) : []; }
@@ -696,7 +702,7 @@
     bar.appendChild(all);
     (DATA.days || []).forEach(function(d){
       var cnt = DATA.items.filter(function(i){ return i.date === d.date; }).length;
-      var b = mk(esc(d.label), cnt || "·", d.date === DAY, d.status === "pending" ? "pending" : "");
+      var b = mk(esc(d.label), cnt || "", d.date === DAY, d.status === "pending" ? "pending" : "");
       b.setAttribute("title", d.label + (d.status === "pending" ? " · 속기록 게시 전" : " · " + cnt + "편"));
       b.addEventListener("click", function(){ selectDay(d.date); });
       bar.appendChild(b);
