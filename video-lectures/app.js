@@ -22,6 +22,10 @@
   function mdInline(s) {
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   }
+  /* 강의 자막의 알아듣지 못한 부분 표시 — 글자 대신 회색 배지로 보여 준다 */
+  function scriptText(s) {
+    return esc(s).replace(/\[INAUDIBLE\]|\[들리지 않음\]/g, '<span class="inaud">안 들림</span>');
+  }
   function course() {
     for (var i = 0; i < COURSES.length; i++) if (COURSES[i].id === state.course) return COURSES[i];
     return COURSES[0];
@@ -60,6 +64,7 @@
   var curUtter = null;
   function speak(text, cb) {
     if (!window.speechSynthesis || !text) { if (cb) cb(); return; }
+    text = String(text).replace(/\[INAUDIBLE\]/gi, ' ').replace(/\[들리지 않음\]/g, ' ').replace(/\s+/g, ' ').trim();
     try { window.speechSynthesis.cancel(); } catch (e) { }
     var u = new SpeechSynthesisUtterance(String(text));
     var v = pickVoice();
@@ -298,7 +303,7 @@
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
     h += '<div class="card sents" id="sents">' + part.sents.map(function (s, i) {
       return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0"><div class="no">' + s[0] + '</div>' +
-        '<div class="en">' + esc(s[1]) + '</div><div class="pron">' + esc(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
+        '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + scriptText(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
         '<div class="acts"><button class="btn sm" data-playsent="' + i + '">🔊 듣기</button></div></div>';
     }).join('') + '</div>';
     return h;
