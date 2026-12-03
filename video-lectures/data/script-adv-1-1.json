@@ -1,0 +1,1450 @@
+{
+ "id": "adv-1-1",
+ "level_key": "adv",
+ "level": "상급자",
+ "level_en": "advanced",
+ "level_en_name": "Advanced",
+ "lesson": "1-1",
+ "title": "비즈니스 프레젠테이션",
+ "title_en": "A Business Presentation",
+ "pdf": "상급자-1-1-비즈니스-프레젠테이션-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "1번",
+   "dur": "2:41",
+   "url": "https://www.youtube.com/watch?v=TZpakk4sYXM",
+   "badge": "자동 자막 확인",
+   "note": "도입부(“하 everyone I'm gabri…”)와 맺음말이 영어로 섞여 인식되었지만, 질문과 대화 전체가 한국어로 정확히 인식되어 그대로 썼습니다. ASR이 ‘매출 추위’로 받아쓴 두 곳은 ‘매출 추이’로 바로잡았습니다.",
+   "q": [
+    "남자가 회의에서 자기 회사의 매출 실적에 대해 보고하고 있습니다. 남자가 프레젠테이션에서 사용하고 있는 두 그래프는 무엇입니까?",
+    "—",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에서 쓰고 있는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "나눠 드린 자료를 봐 주십시오. 왼쪽 그래프는 지난 3년간 우리 회사의 매출 추이와 올해의 예상 실적을 보여 주고 있습니다. 그리고 오른쪽에 있는 그래프는 올해 10월까지의 월별 매출 추세를 보여 주고 있습니다.",
+     "—",
+     "나눠 드린 자료를 봐 주세요. 왼쪽 그래프는 지난 3년 동안 우리 회사의 매출 흐름과 올해 예상 실적을 보여 주고, 오른쪽 그래프는 올해 10월까지의 달별 매출 흐름을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "그럼 왼쪽 그래프를 먼저 봐 주십시오. 지난 3년간 매출이 순조롭게 성장하고 있는 것을 확인할 수 있습니다. 그리고 앞으로도 이렇게 순조롭게 매출이 늘어난다면, 올해 총매출은 지난해에 비해서 더욱 늘어날 것으로 예상됩니다.",
+     "—",
+     "먼저 왼쪽 그래프를 보세요. 지난 3년간 매출이 꾸준히 늘어난 것을 알 수 있습니다. 앞으로도 이렇게 매출이 늘어난다면 올해 총매출은 지난해보다 더 늘어날 것으로 예상됩니다."
+    ],
+    [
+     "발표자",
+     "그럼 오른쪽 그래프를 봐 주십시오. 오른쪽 그래프는 올해 4월과 8월에 실시한 캠페인이 상당히 효과적이었다는 것을 보여 주고 있습니다.",
+     "—",
+     "그럼 오른쪽 그래프를 보세요. 오른쪽 그래프는 올해 4월과 8월에 한 캠페인이 꽤 효과가 있었다는 것을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "그렇군요. 하지만 캠페인을 실시한 뒤인 5월과 9월에는 매출이 감소했는데요.",
+     "—",
+     "그렇군요. 그런데 캠페인을 한 뒤인 5월과 9월에는 매출이 줄었는데요."
+    ],
+    [
+     "발표자",
+     "네, 하지만 이러한 반동은 불가피하다고 생각합니다. 지금과 같은 매출 성장세를 이어 간다면, 이번 해의 연매출은 작년 매출을 웃돌 것으로 예상하고 있습니다.",
+     "—",
+     "네, 하지만 이런 반동은 피할 수 없다고 생각합니다. 지금처럼 매출이 늘어나는 흐름이 이어진다면 올해 연매출은 작년 매출을 넘어설 것으로 예상합니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출 추이 + 올해 예상 실적 / 오른쪽 그래프 = 올해 10월까지의 월별 매출 추세(4월·8월 캠페인 효과, 5월·9월 반동).",
+   "tips": [
+    "‘매출 추이’와 ‘매출 추세’가 번갈아 나옵니다. 추이는 시간에 따른 값의 흐름, 추세는 그 흐름이 향하는 방향입니다. 발표에서는 거의 같은 뜻으로 씁니다.",
+    "‘웃돌다’는 어떤 수준을 넘어선다는 뜻입니다. “작년 매출을 웃돌 것으로 예상합니다”는 “작년보다 높을 것”이라는 발표용 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어(영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "로마자",
+   "src": "2번",
+   "dur": "2:41",
+   "url": "https://www.youtube.com/watch?v=9IsgusPAFx0",
+   "badge": "자동 자막 확인",
+   "note": "원본은 미국식 영어입니다. 표준 순서에 따라 영국식 RP 표기로 옮겨 적었고, 미국식과 달라지는 낱말은 표현 메모에 남겼습니다.",
+   "q": [
+    "A man is reporting about his company’s sales performance at a meeting. Which two charts is he using for his presentation?",
+    "어 맨 이즈 리포팅 어바웃 히즈 컴퍼니즈 세일즈 퍼포먼스 앳 어 미팅. 위치 투 차츠 이즈 히 유징 포 히즈 프레젠테이션?",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에서 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Please look at the handout. The left chart shows our company’s sales over the past three years and the sales forecast for this year. And the right chart shows the monthly breakdown in sales up to October of this year.",
+     "플리즈 룩 앳 더 핸드아웃. 더 레프트 차트 쇼즈 아워 컴퍼니즈 세일즈 오버 더 패스트 스리 이어스 앤 더 세일즈 포캐스트 포 디스 이어. 앤 더 라이트 차트 쇼즈 더 먼슬리 브레이크다운 인 세일즈 업 투 옥토버 오브 디스 이어.",
+     "나눠 드린 자료를 보세요. 왼쪽 도표는 지난 3년간 우리 회사 매출과 올해 매출 예상치를 보여 주고, 오른쪽 도표는 올해 10월까지의 월별 매출 내역을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Now, please have a look at the left chart. It shows that sales have been steadily increasing over the past three years. And if we can keep increasing our sales, the total sales for this year will show an increase over last year.",
+     "나우, 플리즈 햅 어 룩 앳 더 레프트 차트. 잇 쇼즈 댓 세일즈 햅 빈 스테들리 인크리싱 오버 더 패스트 스리 이어스. 앤 이프 위 캔 킵 인크리싱 아워 세일즈, 더 토털 세일즈 포 디스 이어 윌 쇼 언 인크리스 오버 라스트 이어.",
+     "이제 왼쪽 도표를 봐 주세요. 지난 3년간 매출이 꾸준히 늘어났음을 보여 줍니다. 이렇게 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 늘어날 것입니다."
+    ],
+    [
+     "발표자",
+     "Next, please look at the right chart. The right chart shows that the campaigns we ran in April and August were fairly effective.",
+     "넥스트, 플리즈 룩 앳 더 라이트 차트. 더 라이트 차트 쇼즈 댓 더 캠페인즈 위 랜 인 에이프릴 앤 오거스트 워 페얼리 이펙티브.",
+     "다음으로 오른쪽 도표를 보세요. 오른쪽 도표는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "I see, but the sales decreased in May and September following the campaigns.",
+     "아이 시, 벗 더 세일즈 디크리스트 인 메이 앤 셉템버 팔로잉 더 캠페인즈.",
+     "그렇군요. 그런데 캠페인 직후인 5월과 9월에는 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Yes, but this kind of decrease is unavoidable. I expect the annual sales for this year will show an increase over last year if we can keep increasing our sales.",
+     "예스, 벗 디스 카인드 오브 디크리스 이즈 언어보이더블. 아이 익스펙트 디 애뉴얼 세일즈 포 디스 이어 윌 쇼 언 인크리스 오버 라스트 이어 이프 위 캔 킵 인크리싱 아워 세일즈.",
+     "맞습니다. 하지만 이런 하락은 피할 수 없습니다. 계속 매출을 늘릴 수 있다면 올해 연매출은 지난해보다 늘어날 것으로 봅니다."
+    ]
+   ],
+   "ans": "The left chart — sales over the past three years + this year’s forecast. The right chart — monthly sales up to October this year (April/August campaigns and the May/September dip).",
+   "tips": [
+    "RP에서는 ‘chart’보다 ‘graph’를 더 즐겨 쓰고, ‘handout’은 그대로 씁니다. 미국식 “sales decreased”는 영국식으로도 같지만, 발표에서는 “sales fell”이나 “sales were down”을 더 자주 씁니다.",
+    "‘fairly effective’는 ‘꽤 효과적인’, ‘this kind of decrease is unavoidable’은 ‘이런 하락은 불가피하다’입니다. unavoidable은 발표에서 자주 쓰는 완곡한 변명 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "3번",
+   "dur": "3:17",
+   "url": "https://www.youtube.com/watch?v=NES0stXZEms",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Ein Mann berichtet über die Umsatzentwicklung seiner Firma. Welche zwei Grafiken benutzt er für seine Präsentation?",
+    "아인 만 베리히테트 위버 디 움자츠엔트비클룽 자이너 피르마. 벨헤 츠바이 그라피켄 베누츠트 에어 퓌어 자이네 프레젠타치온?",
+    "남자가 자기 회사의 매출 흐름을 보고하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Bitte schauen Sie sich das Handout an. Die linke Grafik zeigt den Umsatz unseres Unternehmens der letzten drei Jahre und die Umsatzprognose für dieses Jahr. Die rechte Grafik zeigt den Umsatz pro Monat bis Oktober dieses Jahres.",
+     "비테 샤우엔 지 지히 다스 핸드아웃 안. 디 링케 그라픽 차이크트 덴 움자츠 운제레스 운터넴멘스 데어 레츠텐 드라이 야레 운트 디 움자츠프로그노제 퓌어 디제스 야어. 디 레히테 그라픽 차이크트 덴 움자츠 프로 모나트 비스 옥토버 디제스 야레스.",
+     "나눠 드린 자료를 봐 주십시오. 왼쪽 그래프는 지난 3년간 우리 회사의 매출과 올해 매출 예상치를 보여 줍니다. 오른쪽 그래프는 올해 10월까지의 월별 매출을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Nun werfen Sie bitte einen Blick auf die linke Grafik. Sie zeigt, dass der Umsatz in den letzten Jahren stetig gewachsen ist. Falls es uns gelingt, den Umsatz weiter zu steigern, würde der Gesamtumsatz höher ausfallen als im Vorjahr.",
+     "눈 베어펜 지 비테 아이넨 블릭 아우프 디 링케 그라픽. 지 차이크트, 다스 데어 움자츠 인 덴 레츠텐 야렌 슈테티히 게바크센 이스트. 팔스 에스 운스 겔링트, 덴 움자츠 바이터 추 슈타이거른, 뷔르데 데어 게잠트움자츠 회어 아우스팔렌 알스 임 포어야어.",
+     "이제 왼쪽 그래프를 봐 주십시오. 지난 몇 년간 매출이 꾸준히 늘었다는 것을 보여 줍니다. 매출을 계속 늘릴 수 있다면 총매출은 지난해보다 높아질 것입니다."
+    ],
+    [
+     "발표자",
+     "Als nächstes schauen Sie sich bitte die rechte Grafik an. Die rechte Grafik zeigt, dass unsere Werbekampagnen im April und August sehr effektiv waren.",
+     "알스 넥스테스 샤우엔 지 지히 비테 디 레히테 그라픽 안. 디 레히테 그라픽 차이크트, 다스 운제레 베어베캄파뉴 인 아프릴 운트 아우구스트 제어 에펙티프 바렌.",
+     "다음으로 오른쪽 그래프를 봐 주십시오. 오른쪽 그래프는 4월과 8월의 광고 캠페인이 아주 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Ich verstehe, aber nach den Werbekampagnen im Mai und September sank der Umsatz.",
+     "이히 페어슈테에, 아버 나흐 덴 베어베캄파뉴 인 마이 운트 셉템버 장크 데어 움자츠.",
+     "알겠습니다. 그런데 5월과 9월, 캠페인 뒤에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Ja, aber dieser Rückgang ist unvermeidbar. Ich rechne damit, dass der diesjährige Jahresumsatz höher ausfällt als im letzten Jahr, solange wir unseren Umsatz halten können.",
+     "야, 아버 디저 뤼크강 이스트 운페어마이트바어. 이히 레히네 다미트, 다스 데어 디제시게어 야레스움자츠 회어 아우스펠트 알스 임 레츠텐 야어, 졸란게 비어 운제렌 움자츠 할텐 쾨넨.",
+     "네, 하지만 이런 하락은 불가피합니다. 매출을 유지할 수 있다면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상치 / 오른쪽 그래프 = 올해 10월까지의 월별 매출. (Links: Umsatz der letzten drei Jahre + Prognose · Rechts: Umsatz pro Monat bis Oktober)",
+   "tips": [
+    "‘Umsatz’가 매출, ‘Rückgang’이 하락입니다. 발표에서는 “sank der Umsatz”(매출이 떨어졌다), “höher ausfallen”(더 높게 나오다) 같은 동사 표현을 씁니다.",
+    "‘Falls es uns gelingt …’는 ‘만약 우리가 …에 성공한다면’이라는 정중한 조건 표현입니다. 발표·보고서에서 자주 쓰입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어(멕시코)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자",
+   "src": "5번",
+   "dur": "3:30",
+   "url": "https://www.youtube.com/watch?v=TU4S4APgE-o",
+   "badge": "자동 자막 확인",
+   "note": "멕시코판 음성은 자동 더빙이며, 자동 자막은 그 더빙 음성을 받아쓴 것입니다. 멕시코식으로는 “carros”, “la campaña” 같은 어휘를 씁니다.",
+   "q": [
+    "Un hombre está reportando el desempeño en ventas de su compañía en una junta. ¿Cuáles dos cuadros está usando en su presentación?",
+    "운 옴브레 에스타 레포르탄도 엘 데셈페뇨 엔 벤타스 데 수 콤파니아 엔 우나 훈타. 쿠알레스 도스 쿠아드로스 에스타 우산도 엔 수 프레젠타시온?",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Por favor, miren el reporte impreso. El cuadro a la izquierda muestra las ventas de nuestra compañía en los últimos tres años y el pronóstico de ventas para este año. El cuadro a la derecha muestra el desempeño de ventas mensual hasta octubre de este año.",
+     "포르 파보르, 미렌 엘 레포르테 임프레소. 엘 쿠아드로 아 라 이스키에르다 무에스트라 라스 벤타스 데 누에스트라 콤파니아 엔 로스 울티모스 트레스 아뇨스 이 엘 프로노스티코 데 벤타스 파라 에스테 아뇨. 엘 쿠아드로 아 라 데레차 무에스트라 엘 데셈페뇨 데 벤타스 멘수알 아스타 옥투브레 데 에스테 아뇨.",
+     "나눠 드린 보고서를 보십시오. 왼쪽 도표는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 도표는 올해 10월까지의 월별 매출 실적을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Ahora, por favor, observen el cuadro de la izquierda. Muestra que las ventas han estado aumentando firmemente en los últimos tres años. Y si podemos seguir aumentando nuestras ventas, las ventas totales de este año serán mayores que las del año pasado.",
+     "아오라, 포르 파보르, 옵세르벤 엘 쿠아드로 데 라 이스키에르다. 무에스트라 케 라스 벤타스 안 에스타도 아우멘탄도 피르메멘테 엔 로스 울티모스 트레스 아뇨스. 이 시 포데모스 세기르 아우멘탄도 누에스트라스 벤타스, 라스 벤타스 토탈레스 데 에스테 아뇨 세란 마요레스 케 라스 델 아뇨 파사도.",
+     "이제 왼쪽 도표를 보십시오. 지난 3년간 매출이 꾸준히 늘어 왔음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 커질 것입니다."
+    ],
+    [
+     "발표자",
+     "Ahora observen el cuadro a la derecha. El cuadro a la derecha muestra que las campañas llevadas a cabo en abril y agosto fueron bastante efectivas.",
+     "아오라 옵세르벤 엘 쿠아드로 아 라 데레차. 엘 쿠아드로 아 라 데레차 무에스트라 케 라스 캄파냐스 예바다스 아 카보 엔 아브릴 이 아고스토 푸에론 바스탄테 에펙티바스.",
+     "이제 오른쪽 도표를 보십시오. 오른쪽 도표는 4월과 8월에 진행한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Ya veo, pero las ventas disminuyeron en mayo y en septiembre posterior a las campañas.",
+     "야 베오, 페로 라스 벤타스 디스미누예론 엔 마요 이 엔 셉티엠브레 포스테리오르 아 라스 캄파냐스.",
+     "알겠습니다. 그런데 캠페인 이후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Sí, pero este tipo de rebote es inevitable. Yo espero que las ventas de este año mostrarán un aumento sobre las del año pasado, si es que podemos seguir aumentando nuestras ventas.",
+     "시, 페로 에스테 티포 데 레보테 에스 이네비타블레. 요 에스페로 케 라스 벤타스 데 에스테 아뇨 모스트라란 운 아우멘토 소브레 라스 델 아뇨 파사도, 시 에스 케 포데모스 세기르 아우멘탄도 누에스트라스 벤타스.",
+     "네, 하지만 이런 반동은 불가피합니다. 계속 매출을 늘릴 수 있다면 올해 매출은 지난해보다 늘어날 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 도표 = 지난 3년 매출과 올해 예상 / 오른쪽 도표 = 올해 10월까지의 월별 매출 실적. (el cuadro a la izquierda · el cuadro a la derecha)",
+   "tips": [
+    "멕시코에서는 도표를 ‘cuadro’ 또는 ‘gráfica’라고 하고, 차트를 가리킬 때 “el cuadro de la izquierda”처럼 방향을 뒤에 붙입니다.",
+    "‘rebote’는 튕겨 오름·반동입니다. “es inevitable”(불가피하다)은 회의에서 자주 쓰는 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "8번",
+   "dur": "3:17",
+   "url": "https://www.youtube.com/watch?v=HY0kYkh8BX0",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 오른쪽 표 설명을 “la diminuzione mensile”(월별 감소)로 받아썼으나, 영어·독일어판의 “월별 매출 추세”에 해당하는 부분이라 [l’andamento](추세)로 바로잡았습니다.",
+   "q": [
+    "Un uomo sta facendo una relazione riguardo l’andamento delle vendite della sua azienda a un meeting. Quali due tabelle sta usando per la sua presentazione?",
+    "운 우오모 스타 파첸도 우나 렐라치오네 리구아르도 란다멘토 델레 벤디테 델라 수아 아치엔다 아 운 미팅. 쿠알리 두에 타벨레 스타 우산도 페르 라 수아 프레젠타치오네?",
+    "남자가 회의에서 자기 회사의 매출 흐름에 대해 보고하고 있습니다. 그가 발표에 쓰는 두 표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Per favore, guardate l’opuscolo. La tabella sinistra mostra le vendite della nostra azienda negli scorsi tre anni e le previsioni di vendita per l’anno corrente, e la tabella a destra mostra l’andamento mensile nelle vendite fino a ottobre di quest’anno.",
+     "페르 파보레, 구아르다테 로푸스콜로. 라 타벨라 시니스트라 모스트라 레 벤디테 델라 노스트라 아치엔다 넬리 스코르시 트레 안니 에 레 프레비시오니 디 벤디타 페르 란노 코렌테, 에 라 타벨라 아 데스트라 모스트라 란다멘토 멘실레 넬레 벤디테 피노 아 오토브레 디 퀘스탄노.",
+     "나눠 드린 자료를 보십시오. 왼쪽 표는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 표는 올해 10월까지의 월별 매출 추세를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Adesso, per favore, date un’occhiata alla tabella sinistra. Mostra che le vendite sono saldamente aumentate negli scorsi tre anni. E se riusciamo a continuare ad aumentarle, le vendite totali di quest’anno mostreranno un aumento rispetto allo scorso anno.",
+     "아데소, 페르 파보레, 다테 운노키아타 알라 타벨라 시니스트라. 모스트라 케 레 벤디테 소노 살다멘테 아우멘타테 넬리 스코르시 트레 안니. 에 세 리우시아모 아 콘티누아레 아드 아우멘타를레, 레 벤디테 토탈리 디 퀘스탄노 모스트레란노 운 아우멘토 리스페토 알로 스코르소 안노.",
+     "이제 왼쪽 표를 봐 주십시오. 지난 3년간 매출이 확실히 늘었음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 늘어날 것입니다."
+    ],
+    [
+     "발표자",
+     "Poi guardate, per favore, la tabella a destra. La tabella a destra mostra che le campagne che abbiamo intrapreso ad aprile e agosto sono state piuttosto efficaci.",
+     "포이 구아르다테, 페르 파보레, 라 타벨라 아 데스트라. 라 타벨라 아 데스트라 모스트라 케 레 캄파녜 케 아비아모 인트라프레소 아드 아프릴레 에 아고스토 소노 스타테 피우토스토 에피차치.",
+     "그다음 오른쪽 표를 봐 주십시오. 오른쪽 표는 4월과 8월에 진행한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Capisco, ma le vendite sono diminuite a maggio e settembre a seguito delle campagne.",
+     "카피스코, 마 레 벤디테 소노 디미누이테 아 마조 에 세템브레 아 세구이토 델레 캄파녜.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Sì, ma questo tipo di rimbalzo è inevitabile. Mi aspetto che le vendite annuali di quest’anno mostrino un aumento sullo scorso anno se continuiamo ad aumentare le nostre vendite.",
+     "시, 마 퀘스토 티포 디 림발초 에 이네비타빌레. 미 아스페토 케 레 벤디테 안누알리 디 퀘스탄노 모스트리노 운 아우멘토 술로 스코르소 안노 세 콘티누이아모 아드 아우멘타레 레 노스트레 벤디테.",
+     "네, 하지만 이런 반동은 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 늘어날 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 표 = 지난 3년 매출과 올해 예상 / 오른쪽 표 = 올해 10월까지의 월별 매출 추세(4월·8월 캠페인 효과와 5월·9월 반동).",
+   "tips": [
+    "‘andamento’는 흐름·추세, ‘rimbalzo’는 반동입니다. 발표에서는 “l’andamento delle vendite”가 굳어진 표현입니다.",
+    "‘saldamente aumentate’(확실히 증가한), “piuttosto efficaci”(꽤 효과적인)처럼 부사를 앞세워 정도를 조절합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어(브라질판)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "12번",
+   "dur": "3:08",
+   "url": "https://www.youtube.com/watch?v=vV6sbdUtlx8",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상에는 ‘스크립트’ 패널이 나타나지 않아(자동 자막 없음) 브라질판 대사를 확인할 수 없었습니다. 확인된 다른 언어판의 흐름에 맞춰 브라질 포르투갈어로 복원했고, 유럽식과 달라지는 부분은 아래 메모에 정리했습니다.",
+   "q": [
+    "Um homem está apresentando o desempenho de vendas da sua empresa em uma reunião. Quais dois gráficos ele está usando na apresentação?",
+    "움 오멩 에스타 아프레젠탄두 우 데셈페뉴 데 벤다스 다 수아 엠프레자 엠 우마 헤우니앙. 콰이스 도이스 그라피쿠스 엘레 에스타 우산두 나 아프레젠타상?",
+    "남자가 회의에서 자기 회사의 매출 실적을 발표하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Por favor, olhem o material distribuído. O gráfico da esquerda mostra as vendas da nossa empresa nos últimos três anos e a previsão de vendas para este ano. E o gráfico da direita mostra a variação mensal das vendas até outubro deste ano.",
+     "포르 파보르, 올렝 우 마테리아우 지스트리부이두. 우 그라피쿠 다 이스케르다 모스트라 아스 벤다스 다 노사 엠프레자 노스 우우티무스 트레스 아누스 이 아 프레비장 지 벤다스 파라 에스테 아누. 이 우 그라피쿠 다 지레이라 모스트라 아 바리아상 멘사우 다스 벤다스 아테 옥투브루 지스테 아누.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 변화를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Agora, por favor, olhem o gráfico da esquerda primeiro. Ele mostra que as vendas vêm crescendo de forma constante nos últimos três anos. E se conseguirmos continuar aumentando as vendas, o total de vendas deste ano será maior do que no ano passado.",
+     "아고라, 포르 파보르, 올렝 우 그라피쿠 다 이스케르다 프리메이루. 엘레 모스트라 키 아스 벤다스 벵 크레센두 지 포르마 콘스탄치 누스 우우티무스 트레스 아누스. 이 시 콘세기르무스 콘티누아르 아우멘탄두 아스 벤다스, 우 토타우 지 벤다스 지스테 아누 세라 마이오르 두 키 누 아누 파사두.",
+     "이제 왼쪽 그래프를 먼저 보십시오. 지난 3년간 매출이 꾸준히 늘어 왔음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 커질 것입니다."
+    ],
+    [
+     "발표자",
+     "Agora olhem o gráfico da direita. O gráfico da direita mostra que as campanhas que fizemos em abril e agosto foram bastante eficazes.",
+     "아고라 올렝 우 그라피쿠 다 지레이라. 우 그라피쿠 다 지레이라 모스트라 키 아스 캉파냐스 키 피제무스 엥 아브릴 이 아고스투 포랑 바스탄치 에피카지스.",
+     "이제 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Entendi, mas as vendas caíram em maio e setembro, logo depois das campanhas.",
+     "엔텐지, 마스 아스 벤다스 카이랑 엥 마이우 이 세템브루, 로구 데포이스 다스 캉파냐스.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Sim, mas esse tipo de recuo é inevitável. Espero que as vendas anuais deste ano sejam maiores do que no ano passado se continuarmos aumentando as vendas.",
+     "싱, 마스 에시 지푸 지 헤쿠우 에 이네비타베우. 이스페루 키 아스 벤다스 아누아이스 지스테 아누 세장 마이오레스 두 키 누 아누 파사두 시 콘티누아르무스 아우멘탄두 아스 벤다스.",
+     "네, 하지만 이런 물러섬은 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 클 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(o gráfico da esquerda) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(o gráfico da direita).",
+   "tips": [
+    "브라질식은 “está crescendo”(진행형)지만, 유럽식은 “está a crescer”처럼 ‘estar a + 동사원형’을 씁니다. 또 브라질은 “a gente”를 자주 쓰고 유럽은 “nós”를 씁니다.",
+    "브라질식 ‘gráfico’, ‘reunião’는 유럽식에서도 같지만 발음이 다릅니다(브라질 “헤우니앙”, 유럽 “후니앙”). 유럽식은 도표를 ‘o gráfico à esquerda’처럼 à를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "7번",
+   "dur": "2:59",
+   "url": "https://www.youtube.com/watch?v=4DKgSjgMbHE",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 오른쪽 그래프 설명을 “la chute des ventes”(매출 하락)로 받아썼으나, 영어·독일어판의 ‘월별 매출 추세’에 해당하는 부분이라 [l’évolution]으로 바로잡았습니다.",
+   "q": [
+    "Un homme fait un rapport sur les performances de vente de son entreprise lors d’une réunion. Quels sont les deux graphiques qu’il utilise pour sa présentation?",
+    "엉 옴 페 엉 라포르 쉬르 레 페르포르망스 드 방트 드 송 장트르프리즈 로르 뒌 레위니옹. 켈 송 레 되 그라피크 킬 위틸리즈 푸르 사 프레장타시옹?",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Regardez le document, s’il vous plaît. Le graphique de gauche montre les ventes de l’entreprise sur les trois dernières années et les prévisions de vente pour l’année présente. Le graphique de droite montre l’évolution des ventes jusqu’au mois d’octobre de cette année.",
+     "르가르데 르 도퀴망, 실 부 플레. 르 그라피크 드 고슈 몽트르 레 방트 드 랑트르프리즈 쉬르 레 트루아 데르니에르 아네 에 레 프레비지옹 드 방트 푸르 라네 프레장트. 르 그라피크 드 드루아트 몽트르 레볼뤼시옹 데 방트 주스코 무아 독토브르 드 세트 아네.",
+     "자료를 봐 주십시오. 왼쪽 그래프는 지난 3년간 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 매출 변화를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Maintenant, revenons au graphique de gauche. Il montre que les ventes ont augmenté progressivement sur les trois dernières années. Si nous pouvons maintenir l’augmentation des ventes, cette année on dépassera le total des ventes de l’an passé.",
+     "맹트낭, 르브농 오 그라피크 드 고슈. 일 몽트르 크 레 방트 온토그망테 프로그레시브망 쉬르 레 트루아 데르니에르 아네. 시 누 푸봉 맹트니르 로그망타시옹 데 방트, 세트 아네 온 데파스라 르 토탈 데 방트 드 랑 파세.",
+     "이제 왼쪽 그래프로 돌아갑시다. 지난 3년간 매출이 점진적으로 늘었음을 보여 줍니다. 매출 증가를 유지할 수 있다면 올해는 지난해 총매출을 넘어설 것입니다."
+    ],
+    [
+     "발표자",
+     "Regardons encore le graphique de droite. Il montre que les campagnes que nous avons faites en avril et août ont été plutôt efficaces.",
+     "르가르동 앙코르 르 그라피크 드 드루아트. 일 몽트르 크 레 캉파뉴 크 누 자봉 페트 앙 아브릴 에 우트 온테 플뤼토 에피카스.",
+     "오른쪽 그래프도 봅시다. 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Je vois, mais les ventes ont décliné en mai et septembre juste après les campagnes.",
+     "주 부아, 메 레 방트 온 데클리네 앙 메 에 셉탕브르 주스트 아프레 레 캉파뉴.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Oui, mais ce genre de rebond est inévitable. Je pense que les ventes annuelles pour cette année vont dépasser celles de l’an passé si nous continuons sur cette lancée.",
+     "위, 메 스 장르 드 르봉 에티네비타블. 주 팡스 크 레 방트 아뉘엘 푸르 세트 아네 봉 데파세 셀 드 랑 파세 시 누 콩티뉭 쉬르 세트 랑세.",
+     "네, 하지만 이런 반동은 불가피합니다. 이 흐름을 이어 간다면 올해 연매출은 지난해를 넘어설 것이라고 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상 / 오른쪽 그래프 = 올해 10월까지의 월별 매출 변화(le graphique de gauche · de droite).",
+   "tips": [
+    "‘l’évolution des ventes’가 매출 변화·추이입니다. ‘une chute’(하락)와 헷갈리기 쉬운데, 여기서는 ‘변화’의 뜻입니다.",
+    "“plutôt efficaces”(꽤 효과적인), “ce genre de rebond est inévitable”(이런 반동은 불가피하다)처럼 회의 발표에 자주 쓰는 완곡 표현을 익혀 두세요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "9번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=QDjKAHG8ly8",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 네덜란드어로 복원한 대본입니다.",
+   "q": [
+    "Een man geeft tijdens een vergadering een presentatie over de omzet van zijn bedrijf. Welke twee grafieken gebruikt hij in zijn presentatie?",
+    "언 만 헤프트 테이던스 언 페르하더링 언 프레젠타시 업 뎌 옴제트 반 자인 버드레이프. 벨커 트베이 흐라피컨 흐브뤽트 하이 인 자인 프레젠타시?",
+    "남자가 회의 중에 자기 회사의 매출을 발표하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Kijk alstublieft naar de uitgedeelde handout. De linker grafiek laat de omzet van ons bedrijf van de afgelopen drie jaar zien en de omzetprognose voor dit jaar. En de rechter grafiek laat de maandelijkse omzetontwikkeling tot oktober van dit jaar zien.",
+     "카이크 알스트위블리프트 나르 더 아우트헤덜더 핸드아웃. 더 링커 흐라피크 라트 더 옴제트 반 온스 버드레이프 반 더 아프헐로픈 드리 야르 진 언 더 옴제트프로흐노저 푸어 디트 야르. 언 더 레흐터 흐라피크 라트 더 만덜럭서 옴제트온트비컬링 톷 옥토버 반 디트 야르 진.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Kijk nu eerst naar de linker grafiek. Daaruit blijkt dat de omzet de afgelopen drie jaar gestaag is gestegen. En als we de omzet zo blijven opvoeren, zal de totale omzet dit jaar hoger uitvallen dan vorig jaar.",
+     "카이크 뉘 에이르스트 나르 더 링커 흐라피크. 다라우트 블라익트 닷 더 옴제트 더 아프헐로픈 드리 야르 헤스탁 이스 헤스테헌. 언 알스 버 더 옴제트 조 블라이번 업푸런, 잘 더 토털레 옴제트 디트 야르 호허르 아우트팔런 단 포리흐 야르.",
+     "먼저 왼쪽 그래프를 보십시오. 지난 3년간 매출이 꾸준히 늘었다는 것을 알 수 있습니다. 이렇게 계속 매출을 늘리면 올해 총매출은 지난해보다 높게 나올 것입니다."
+    ],
+    [
+     "발표자",
+     "Kijk vervolgens naar de rechter grafiek. De rechter grafiek laat zien dat de campagnes die we in april en augustus hebben gevoerd behoorlijk effectief waren.",
+     "카이크 페르볼헌스 나르 더 레흐터 흐라피크. 더 레흐터 흐라피크 라트 진 닷 더 캄파뉴 디 버 인 아프릴 언 아우휘스튀스 헤번 푸르트 버호를라익 에펙티프 바런.",
+     "다음으로 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Ik zie het, maar de omzet daalde in mei en september, direct na de campagnes.",
+     "익 지 헛, 마르 더 옴제트 달더 인 메이 언 셉템버, 디렉트 나 더 캄파뉴.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Ja, maar zo’n terugslag is onvermijdelijk. Ik verwacht dat de jaaromzet dit jaar hoger zal uitvallen dan vorig jaar als we de omzet zo blijven laten groeien.",
+     "야, 마르 존 터뤽슬라흐 이스 온버마이덜러익. 익 페르바흐트 닷 더 야롬제트 디트 야르 호허르 잘 아우트팔런 단 포리흐 야르 알스 버 더 옴제트 조 블라이번 라턴 흐루인.",
+     "네, 하지만 이런 반동은 불가피합니다. 이렇게 계속 매출을 늘리면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(de linker grafiek) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(de rechter grafiek).",
+   "tips": [
+    "‘omzet’이 매출, ‘terugslag’가 반동입니다. “hoger uitvallen”은 ‘더 높게 나오다’라는 발표용 표현입니다.",
+    "네덜란드어는 동사가 문장 끝으로 가는 경우가 많습니다(“die we … hebben gevoerd”). 어순을 눈여겨보세요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "10번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=Kgbky0RO_IE",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 노르웨이어(보크몰)로 복원한 대본입니다.",
+   "q": [
+    "En mann presenterer salgstallene til bedriften sin i et møte. Hvilke to grafer bruker han i presentasjonen?",
+    "엔 만 프레젠테레르 살그스탈레네 틸 버드리프텐 신 이 에트 뫼테. 빌케 투 그라페르 브루케르 한 이 프레젠타숀엔?",
+    "남자가 회의에서 자기 회사의 매출 수치를 발표하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Vennligst se på det utdelte materialet. Grafen til venstre viser selskapets salg de siste tre årene og salgsprognosen for i år. Og grafen til høyre viser den månedlige salgsutviklingen fram til oktober i år.",
+     "벤리스트 세 포 데 우트델테 마테리아레. 그라펜 틸 벤스트레 비세르 셀스카베츠 살그 데 시스테 트레 오레네 오 살그스프로그노센 포 이 오르. 오 그라펜 틸 회이레 비세르 덴 모네들리게 살그스우트비클링엔 프람 틸 옥토베르 이 오르.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Se først på grafen til venstre. Den viser at salget har økt jevnt de siste tre årene. Og hvis vi klarer å fortsette å øke salget, vil det totale salget i år bli høyere enn i fjor.",
+     "세 퍼르스트 포 그라펜 틸 벤스트레. 덴 비세르 아트 살게 하르 외크 예브느트 데 시스테 트레 오레네. 오 비스 비 클라레로 포르트세테 오 외케 살게, 빌 데 토탈레 살게 이 오르 블리 회이에레 엔 이 피오르.",
+     "먼저 왼쪽 그래프를 보십시오. 지난 3년간 매출이 고르게 늘었다는 것을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 높아질 것입니다."
+    ],
+    [
+     "발표자",
+     "Se så på grafen til høyre. Grafen til høyre viser at kampanjene vi hadde i april og august var ganske effektive.",
+     "세 소 포 그라펜 틸 회이레. 그라펜 틸 회이레 비세르 아트 캄파뉴네 비 하데 이 아프릴 오 아우구스트 바르 간스케 에펙티베.",
+     "그다음 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Jeg ser det, men salget gikk ned i mai og september rett etter kampanjene.",
+     "예이 세르 데, 멘 살게 깍 네드 이 마이 오 셉템베르 레트 에테르 캄파뉴네.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 내려갔습니다."
+    ],
+    [
+     "발표자",
+     "Ja, men en slik tilbakegang er uunngåelig. Jeg forventer at årsomsetningen i år blir høyere enn i fjor hvis vi fortsetter å øke salget.",
+     "야, 멘 엔 슬릭 틸바케강 에르 우운고엘리. 예이 포르벤테르 아트 오르솜세트닝엔 이 오르 블리 회이에레 엔 이 피오르 비스 비 포르트세테르 오 외케 살게.",
+     "네, 하지만 이런 후퇴는 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(grafen til venstre) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(grafen til høyre).",
+   "tips": [
+    "‘salg’이 매출(판매), ‘omsetning’이 매출액입니다. 일상에서는 salg을, 회계·보고서에서는 omsetning을 씁니다.",
+    "‘uunngåelig’은 ‘피할 수 없는’이라는 뜻입니다. 철자가 어렵지만 발표·기사에 자주 나옵니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "4번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=g2qyOHHpaws",
+   "badge": "영상 재생 불가 · 흐름 복원",
+   "note": "재생목록 4번에 남아 있지만 2026-11-16 확인 시 “이 동영상을 더 이상 재생할 수 없습니다”로 재생 불가였습니다. 대사를 들을 수 없어 같은 흐름으로 덴마크어를 복원했습니다(이전 편의 덴마크어판 어휘·표현 기준).",
+   "q": [
+    "En mand fortæller om sin virksomheds salgstal på et møde. Hvilke to grafer bruger han i sin præsentation?",
+    "엔 만 포르텔레르 옴 신 비르크솜헤츠 살그스탈 포 에트 뫼데. 빌케 토 그라페르 브루게르 한 이 신 프레젠타숀?",
+    "남자가 회의에서 자기 회사의 매출 수치를 이야기하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Se venligst på det udleverede materiale. Grafen til venstre viser vores virksomheds salg de sidste tre år og salgsprognosen for i år. Og grafen til højre viser den månedlige salgsudvikling frem til oktober i år.",
+     "세 벤리스트 포 데 우틀레버더 마테리알레. 그라펜 틸 벤스트레 비세르 보레스 비르크솜헤츠 살 데 시스테 트레 오르 오 살그스프로그노센 포 이 오르. 오 그라펜 틸 회이레 비세르 덴 모네들리게 살그스우트비클링 프렘 틸 옥토버 이 오르.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Se først på grafen til venstre. Den viser, at salget er steget støt de sidste tre år. Og hvis vi kan blive ved med at øge salget, vil det samlede salg i år være højere end sidste år.",
+     "세 퍼르스트 포 그라펜 틸 벤스트레. 덴 비세르 아트 살게 에르 스타이엣 스퇴트 데 시스테 트레 오르. 오 비스 비 칸 블리베 베드 메드 아트 외예 살게, 빌 데 삼레데 살 이 오르 베레 회이에레 엔 시스테 오르.",
+     "먼저 왼쪽 그래프를 보십시오. 지난 3년간 매출이 꾸준히 올랐음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Se så på grafen til højre. Grafen til højre viser, at de kampagner, vi kørte i april og august, var ret effektive.",
+     "세 소 포 그라펜 틸 회이레. 그라펜 틸 회이레 비세르 아트 디 캄파뉴르 비 쾨르테 이 아프릴 오 아우구스트 바르 레트 에펙티베.",
+     "그다음 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Jeg kan se det, men salget faldt i maj og september lige efter kampagnerne.",
+     "야이 칸 세 데, 멘 살게 팔트 이 마이 오 셉템베르 리예 에프테르 캄파뉴르네.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Ja, men den slags tilbageslag er uundgåeligt. Jeg forventer, at årsomsætningen i år bliver højere end sidste år, hvis vi fortsætter med at øge salget.",
+     "야, 멘 덴 슬락스 틸바게슬라 우운고엘리트. 야이 포르벤테르 아트 오르솜세트닝엔 이 오르 블리버 회이에레 엔 시스테 오르, 비스 비 포르트세테르 메드 아트 외예 살게.",
+     "네, 하지만 이런 반동은 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(grafen til venstre) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(grafen til højre).",
+   "tips": [
+    "‘salg’은 판매·매출, ‘omsætning’은 매출액입니다. “årsomsætning”이 연매출입니다.",
+    "‘tilbageslag’은 반동·후퇴, ‘uundgåeligt’는 불가피하다는 뜻입니다. 덴마크어는 d와 g를 거의 발음하지 않아 철자와 소리가 크게 다릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "13번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=cEi-p2hlSUY",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 스웨덴어로 복원한 대본입니다.",
+   "q": [
+    "En man presenterar företagets försäljning på ett möte. Vilka två diagram använder han i sin presentation?",
+    "엔 만 프레센테라르 푀레타게츠 푀르살이닝 포 에트 뫼테. 빌카 트보 디아그람 안벤데르 한 이 신 프레센타숀?",
+    "남자가 회의에서 회사의 매출을 발표하고 있습니다. 그가 발표에 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Titta gärna på det utdelade materialet. Diagrammet till vänster visar vårt företags försäljning de senaste tre åren och försäljningsprognosen för i år. Och diagrammet till höger visar den månatliga försäljningsutvecklingen fram till oktober i år.",
+     "팃타 예르나 포 데 우트델라데 마테리알레트. 디아그람메트 틸 벤스테르 비사르 보르트 푀레타그스 푀르살이닝 데 세나스테 트레 오렌 오 푀르살이닝스프로그노센 포 이 오르. 오 디아그람메트 틸 회게르 비사르 덴 모나틀리가 푀르살이닝스우트베클링엔 프람 틸 옥토베르 이 오르.",
+     "나눠 드린 자료를 보십시오. 왼쪽 도표는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 도표는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Titta först på diagrammet till vänster. Det visar att försäljningen har ökat stadigt de senaste tre åren. Och om vi kan fortsätta att öka försäljningen kommer den totala försäljningen i år att bli högre än i fjol.",
+     "팃타 퍼르스트 포 디아그람메트 틸 벤스테르. 데 비사르 아트 푀르살이닝엔 하르 외카트 스타디트 데 세나스테 트레 오렌. 오 옴 비 칸 포르트세타 아트 외카 푀르살이닝엔 콤메르 덴 토탈라 푀르살이닝엔 이 오르 아트 블리 회그레 엔 이 피올.",
+     "먼저 왼쪽 도표를 보십시오. 지난 3년간 매출이 꾸준히 늘었음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 높아질 것입니다."
+    ],
+    [
+     "발표자",
+     "Titta sedan på diagrammet till höger. Diagrammet till höger visar att kampanjerna vi körde i april och augusti var ganska effektiva.",
+     "팃타 세단 포 디아그람메트 틸 회게르. 디아그람메트 틸 회게르 비사르 아트 캄파녜르나 비 셰르데 이 아프릴 오 아우구스티 바르 간스카 에펙티바.",
+     "그다음 오른쪽 도표를 보십시오. 오른쪽 도표는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Jag ser det, men försäljningen minskade i maj och september direkt efter kampanjerna.",
+     "야 세르 데, 멘 푀르살이닝엔 민스카데 이 마이 오 셉템베르 디렉트 에프테르 캄파녜르나.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Ja, men den här typen av återfall är oundviklig. Jag räknar med att årsförsäljningen i år blir högre än i fjol om vi fortsätter att öka försäljningen.",
+     "야, 멘 덴 헤르 튀펜 아브 오테르팔 에르 운드비클리. 야 레크나르 메드 아트 오르스푀르살이닝엔 이 오르 블리 회그레 엔 이 피올 옴 비 포르트세테르 아트 외카 푀르살이닝엔.",
+     "네, 하지만 이런 되돌림은 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 도표 = 지난 3년 매출과 올해 예상(diagrammet till vänster) / 오른쪽 도표 = 올해 10월까지의 월별 매출(diagrammet till höger).",
+   "tips": [
+    "‘diagram’은 도표, ‘försäljning’은 판매·매출입니다. 스웨덴어는 정관사가 낱말 끝에 붙습니다(diagram → diagrammet).",
+    "‘oundviklig’은 불가피한, ‘räkna med’는 ‘예상하다’입니다. “i fjol”은 ‘지난해’라는 뜻의 관용 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자 (þ, ð, æ, ö)",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 같은 발표 장면(매출 두 그래프)을 아이슬란드어로 새로 썼습니다.",
+   "q": [
+    "Maður er að gera grein fyrir sölutölum fyrirtækisins síns á fundi. Hvaða tveimur gröfum er hann að nota í kynningunni?",
+    "마뒤르 에르 아다 게라 그레인 피리르 솔뤼퇴룸 피리르티에키신스 신스 아 푄디. 크바다 트베이뭄 그뢰붐 에르 한 아다 노타 이 친닝운니?",
+    "남자가 회의에서 자기 회사의 매출 수치를 설명하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Vinsamlegast lítið á úthlutaða efnið. Grafið til vinstri sýnir sölu fyrirtækisins síðustu þrjú ár og söluspá fyrir þetta ár. Og grafið til hægri sýnir mánaðarlega þróun sölunnar fram í október á þessu ári.",
+     "빈삼레가스트 리티드 아 우트흘뤼타다 에브니드. 그라비드 틸 빈스트리 시니르 솔뤼 피리르티에키신스 시두스튀 트리외 아르 오 솔뤼스파 피리르 베타 아르. 오 그라비드 틸 하이그리 시니르 마우나다를레가 트로운 솔룬나르 프람 이 옥토베르 아 베수 아리.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Lítið fyrst á grafið til vinstri. Það sýnir að salan hefur aukist jafnt og þétt síðustu þrjú ár. Og ef okkur tekst að halda áfram að auka söluna mun heildarsalan í ár verða hærri en í fyrra.",
+     "리티드 피르스트 아 그라비드 틸 빈스트리. 다우 시니르 아 솔란 헤뷔르 외위키스트 잡트 오 뎃트 시두스튀 트리외 아르. 오 에프 오퀴르 텍스트 아 할다 아프람 아 외위카 솔루나 문 헤일다르살란 이 아르 베르다 하이리 엔 이 피라.",
+     "먼저 왼쪽 그래프를 보십시오. 지난 3년간 매출이 고르게 늘었다는 것을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 높아질 것입니다."
+    ],
+    [
+     "발표자",
+     "Lítið svo á grafið til hægri. Grafið til hægri sýnir að herferðirnar sem við fórum í í apríl og ágúst voru nokkuð árangursríkar.",
+     "리티드 소 아 그라비드 틸 하이그리. 그라비드 틸 하이그리 시니르 아 헤르페르디르나르 섬 비 포룸 이 이 아프릴 오 아우구스트 보루 노쿠드 아우랑위르스리카르.",
+     "그다음 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Ég sé það, en salan dróst saman í maí og september rétt eftir herferðirnar.",
+     "예게 세 다드, 엔 살란 드로스트 사만 이 마이 오 셉템베르 레트 에프티르 헤르페르디르나르.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Já, en svona bakslag er óhjákvæmilegt. Ég geri ráð fyrir að heildarsala ársins í ár verði hærri en í fyrra ef við höldum áfram að auka söluna.",
+     "야우, 엔 소바 박슬라그 에르 오햐우크바이밀레그트. 예게 게리 라우드 피리르 아 헤일다르살라 아르신스 이 아르 베르디 하이리 엔 이 피라 에프 비 훌둠 아프람 아 외위카 솔루나.",
+     "네, 하지만 이런 반동은 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(grafið til vinstri) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(grafið til hægri).",
+   "tips": [
+    "þ는 ‘ㅆ’에 가까운 무성음(think의 th), ð는 ‘ㄷ’에 가까운 유성음(this의 th)입니다. ‘þrjú’는 ‘ㅆ리위’, ‘grafið’는 ‘그라비드’로 읽습니다.",
+    "‘söluspá’는 매출 예상, ‘bakslag’는 반동입니다. 아이슬란드어는 정관사를 낱말 끝에 붙입니다(graf → grafið)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자 (ą, ę, ł, ś, ź, ż)",
+   "src": "11번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=vsuzyVFlgxo",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 폴란드어로 복원한 대본입니다.",
+   "q": [
+    "Mężczyzna przedstawia wyniki sprzedaży swojej firmy na spotkaniu. Których dwóch wykresów używa w prezentacji?",
+    "멘지즈나 프셰드스타비아 비니키 스프셰다지 스보예이 피르미 나 스포트카니우. 크투르흐 드부흐 비크레수프 우지바 브 프레젠타치?",
+    "남자가 회의에서 자기 회사의 매출 실적을 발표하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Proszę spojrzeć na rozdany materiał. Wykres po lewej pokazuje sprzedaż naszej firmy z ostatnich trzech lat i prognozę sprzedaży na ten rok. A wykres po prawej pokazuje miesięczne zmiany sprzedaży do października tego roku.",
+     "프로셰 스포이제치 나 로즈다니 마테리아우. 비크레스 포 레베이 포카주예 스프셰다시 나셰이 피르미 지 오스타트니흐 트셰흐 라트 이 프로그노제 스프셰다지 나 텐 로크. 아 비크레스 포 프라베이 포카주예 미에셴치네 즈미아니 스프셰다지 도 파즈지에르니카 테고 로쿠.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 변화를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Proszę najpierw spojrzeć na wykres po lewej. Widać, że sprzedaż stale rosła przez ostatnie trzy lata. A jeśli uda nam się nadal zwiększać sprzedaż, całkowita sprzedaż w tym roku będzie wyższa niż w zeszłym roku.",
+     "프로셰 나이피에르프 스포이제치 나 비크레스 포 레베이. 비다치, 제 스프셰다시 스탈레 로스와 프셰즈 오스타트니에 트셰 라타. 아 옐리 우다 남 시엥 나달 즈비엥크샤치 스프셰다시, 차우코비타 스프셰다시 브 티 로쿠 벵지 비주샤 니시 브 제스위 로쿠.",
+     "먼저 왼쪽 그래프를 보십시오. 지난 3년간 매출이 꾸준히 늘었음을 알 수 있습니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Teraz proszę spojrzeć na wykres po prawej. Wykres po prawej pokazuje, że kampanie, które przeprowadziliśmy w kwietniu i w sierpniu, były dość skuteczne.",
+     "테라즈 프로셰 스포이제치 나 비크레스 포 프라베이. 비크레스 포 프라베이 포카주예, 제 캄파니에, 크투레 프셰프로바지리시므이 브 크비에트니우 이 브 시에르프니우, 비위 도시치 스쿠테치네.",
+     "이제 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 진행한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Rozumiem, ale sprzedaż spadła w maju i we wrześniu zaraz po kampaniach.",
+     "로주미엠, 알레 스프셰다시 스파드와 브 마유 이 베 브제시니우 자라즈 포 캄파니아흐.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Tak, ale takie odbicie jest nieuniknione. Oczekuję, że roczna sprzedaż w tym roku będzie wyższa niż w zeszłym roku, jeśli utrzymamy ten wzrost.",
+     "타크, 알레 타키에 오드비치에 예스트 니에우니크니오네. 오체쿠옝, 제 로치나 스프셰다시 브 티 로쿠 벵지 비주샤 니시 브 제스위 로쿠, 옐리 우트시마미 텐 브조스트.",
+     "네, 하지만 이런 반등은 불가피합니다. 이 성장세를 유지한다면 올해 연매출은 지난해보다 높아질 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(wykres po lewej) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(wykres po prawej).",
+   "tips": [
+    "ą·ę는 비모음(코로 울리는 소리)입니다. ‘sprzedaż’의 rz는 ‘ㅈ’, ‘sz’는 ‘ㅅ’, ‘cz’는 ‘ㅊ’로 읽습니다.",
+    "‘odbicie’는 반등, ‘nieuniknione’은 불가피한입니다. “uda nam się”는 ‘우리가 해낼 수 있다면’이라는 조건 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자",
+   "src": "6번",
+   "dur": "3:11",
+   "url": "https://www.youtube.com/watch?v=WFkNmULVdDU",
+   "badge": "자동 자막 확인",
+   "note": "",
+   "q": [
+    "Mies raportoi yrityksensä myyntituloksesta kokouksessa. Mitä kahta taulukkoa hän käyttää presentaatiossaan?",
+    "미에스 라포르토이 위리튁센서 뮈은티툴록세스타 코쿠크세사. 미태 카흐타 타울루코아 한 캐위태 프레센타티오사안?",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Katsokaa monistetta, olkaa hyvä. Vasen taulukko näyttää yrityksemme myynnin viimeisen kolmen vuoden ajalta ja myyntiennusteen kuluvalle vuodelle. Oikea taulukko näyttää kuukausittaisen erittelyn myynneissä tämän vuoden lokakuulle asti.",
+     "캇소카 모니스테타, 올카아 휘배. 바센 타울루코 내튜태 위리튁셈메 뮈윈닌 비메이센 콜멘 부오덴 아얄타 야 뮈은티엔누스테엔 쿨루발레 부오델레. 오이케아 타울루코 내튜태 쿠카우시타이센 에리텔뤼 뮈윈네이사 태만 부오덴 로카쿨레 아스티.",
+     "나눠 드린 자료를 보십시오. 왼쪽 표는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 표는 올해 10월까지의 월별 매출 내역을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Nyt katsokaapa vasenta taulukkoa. Se näyttää, että myynnit ovat kasvaneet vakaasti viimeisen kolmen vuoden aikana. Ja jos voimme yhä kasvattaa myyntiämme, tämän vuoden kokonaismyynti tulee osoittamaan kasvua viime vuodesta.",
+     "뉘트 캇소카파 바센타 타울루코아. 세 내튜태, 에태 뮈윈니트 오바트 카스바네트 바카아스티 비메이센 콜멘 부오덴 아이카나. 야 요스 보임메 위해 카스바타 뮈은티엠메, 태만 부오덴 코코나이스뮈은티 툴레 오소이타만 카스부아 비메 부오데스타.",
+     "이제 왼쪽 표를 보십시오. 지난 3년간 매출이 꾸준히 늘었다는 것을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 늘어날 것입니다."
+    ],
+    [
+     "발표자",
+     "Seuraavaksi katsokaa oikeaa taulukkoa. Oikea taulukko näyttää, että kampanjat, jotka ajoimme huhti- ja elokuussa, olivat melko tehokkaita.",
+     "세우라아박시 캇소카 오이케아 타울루코아. 오이케아 타울루코 내튜태, 에태 캄파냐트, 요트카 아요임메 훗티 야 엘로쿠사, 오리바트 멜코 테호카이타.",
+     "다음으로 오른쪽 표를 보십시오. 오른쪽 표는 4월과 8월에 진행한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Ymmärrän, mutta myynnit vähenivät touko- ja syyskuussa kampanjoiden jälkeen.",
+     "읍매랜, 무타 뮈윈니트 배헤니배트 토우코 야 쉬스쿠사 캄파뇨이덴 얠켄.",
+     "알겠습니다. 그런데 캠페인 이후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Kyllä, mutta tämän kaltainen vaihtelu on väistämätöntä. Odotan tämän vuoden myyntituloksen näyttävän kasvua viime vuodesta, jos voimme jatkaa myyntiemme kasvattamista.",
+     "퀼래, 무타 태만 칼타이넨 바이흐텔루 온 배이스태매퇸태. 오도탄 태만 부오덴 뮈은티툴록센 내튜태번 카스부아 비메 부오데스타, 요스 보임메 얏카아 뮈은티엠메 카스바타미스타.",
+     "네, 하지만 이런 변동은 불가피합니다. 계속 매출을 늘릴 수 있다면 올해 매출 실적은 지난해보다 늘어날 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 표 = 지난 3년 매출과 올해 예상(vasen taulukko) / 오른쪽 표 = 올해 10월까지의 월별 매출(oikea taulukko).",
+   "tips": [
+    "‘taulukko’가 표, ‘käyrä’가 그래프입니다. 핀란드어는 격변화가 많아 “vasen → vasenta”처럼 형태가 바뀝니다.",
+    "‘väistämätön’은 불가피한입니다. “huhti- ja elokuussa”처럼 달 이름을 붙여 쓸 때는 앞의 -kuu가 줄어듭니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자 (fada á é í ó ú)",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 같은 발표 장면을 아일랜드어로 새로 썼습니다.",
+   "q": [
+    "Tá fear ag tabhairt tuairisce ar fheidhmíocht díolacháin a chuideachta ag cruinniú. Cé na dhá ghraf atá á n-úsáid aige ina chur i láthair?",
+    "타 파르 에그 타우르트 투아리스케 어르 에임비옥트 디올라카인 어 쿠데아크타 에그 크린누. 케 나 가 프라프 아타 아 누사드 에그 어나 쿠르 이 라허르?",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Féach, le do thoil, ar an mbileog a roinneadh amach. Taispeánann an graf ar chlé díolachán ár gcuideachta le trí bliana anuas agus réamhaisnéis díolacháin na bliana seo. Agus taispeánann an graf ar dheis treocht mhíosúil an díolacháin go dtí Deireadh Fómhair na bliana seo.",
+     "페어크, 레 도 홀, 에르 언 밀레오그 어 린너드 아마크. 타슈퍼넌 언 그라프 에르 클레 디올라카인 아르 구데아크타 레 트리 블리아나 어누어스 아구스 레어바스네슈 디올라카인 나 블리아나 쇼. 아구스 타슈퍼넌 언 그라프 에르 예스 트로크 비오수얼 언 디올라카인 고 디 데러드 포어르 나 블리아나 쇼.",
+     "나눠 드린 자료를 봐 주세요. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 흐름을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Anois, féach ar an graf ar chlé ar dtús. Taispeánann sé go bhfuil an díolachán ag méadú go seasta le trí bliana anuas. Agus má éiríonn linn leanúint leis an méadú sin, beidh an díolachán iomlán i mbliana níos airde ná anuraidh.",
+     "어노시, 페어크 에르 언 그라프 에르 클레 에르 두스. 타슈퍼넌 셰 고 불 언 디올라카인 에그 메아두 고 샤스타 레 트리 블리아나 어누어스. 아구스 마 어리언 린 렌운트 레스 언 메아두 신, 베 프 언 디올라카인 이믈란 이 믈리아나 니스 아르데 나 어누리그.",
+     "이제 왼쪽 그래프를 먼저 봐 주세요. 지난 3년간 매출이 꾸준히 늘고 있다는 것을 보여 줍니다. 그 증가를 계속 이어 간다면 올해 총매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Ansin, féach ar an graf ar dheis. Taispeánann an graf ar dheis go raibh na feachtais a dheineamar i Mí Aibreáin agus i Mí Lúnasa sách éifeachtach.",
+     "언신, 페어크 에르 언 그라프 에르 예스. 타슈퍼넌 언 그라프 에르 예스 고 레브 나 파크타스 어 예너머르 이 미 아브란 아구스 이 미 루너사 사크 에파크타크.",
+     "그다음 오른쪽 그래프를 봐 주세요. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Feicim sin, ach thit an díolachán i Mí na Bealtaine agus i Mí Mheán Fómhair díreach i ndiaidh na bhfeachtas.",
+     "페킴 신, 아크 히트 언 디올라카인 이 미 나 발타너 아구스 이 미 반 포어르 디레크 이 니어 나 바크타스.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Is ea, ach tá a leithéid d’aiseag dosheachanta. Táim ag súil go mbeidh díolachán bliana i mbliana níos airde ná anuraidh má choinnímid an fás seo.",
+     "이스 아, 아크 타 어 레헤드 대셔그 더셰컨타. 타임 에그 수일 고 메 프 디올라카인 블리아나 이 믈리아나 니스 아르데 나 어누리그 마 쿠닌미드 언 파스 쇼.",
+     "네, 하지만 그런 반동은 불가피합니다. 이 성장을 유지한다면 올해 연매출은 지난해보다 높을 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(an graf ar chlé) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(an graf ar dheis).",
+   "tips": [
+    "fada 부호(á é í ó ú)는 모음을 길게 늘여 읽습니다. ‘díolachán’은 ‘디올라카인’처럼 길게, ‘Mí’는 ‘미’(달)입니다.",
+    "아일랜드어는 동사가 문장 맨 앞에 옵니다(VSO 어순). “Taispeánann an graf …”는 ‘그래프가 …를 보여 준다’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "고전 라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Latina classica",
+   "script": "로마자 (장모음 ā ē ī ō ū)",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 같은 발표 장면을 고전식 발음(c=[k], v=[w], 장모음 표기)으로 새로 썼습니다.",
+   "q": [
+    "Vir in conventu de venditionibus societatis suae refert. Quibus duabus graphiis in oratione sua utitur?",
+    "위르 인 콘웬투 데 웬디티오니부스 소키에타티스 수아이 레페르트. 크위부스 두아부스 그라피이스 인 오라티오네 수아 우티투르?",
+    "남자가 회의에서 자기 회사의 매출에 대해 보고하고 있습니다. 그가 발표에서 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Quaesō, tabulam distribūtam aspicite. Graphium sinistrum vendītiōnēs societātis nostrae per triennium praeteritum et praevīsiōnem huius annī ostendit. Graphium autem dextrum cursum mēnstruum vendītiōnum usque ad Octōbrem huius annī ostendit.",
+     "크와이소, 타불람 디스트리부탐 아스피키테. 그라피움 시니스트룸 웬디티오네스 소키에타티스 노스트라이 페르 트리엔니움 프라이테리툼 에트 프라이위시오넴 후이우스 안니 오스텐디트. 그라피움 아우템 덱스트룸 쿠르숨 멘스트루움 웬디티오눔 우스크웨 아드 옥토브렘 후이우스 안니 오스텐디트.",
+     "나눠 드린 표를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사의 매출과 올해의 예상을 보여 줍니다. 오른쪽 그래프는 올해 10월까지의 월별 매출 흐름을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Nunc graphium sinistrum prīmum aspicite. Ostendit vendītiōnēs per triennium praeteritum cōnstanter crēvisse. Quod sī vendītiōnēs augēre pergere poterimus, vendītiōnēs tōtae huius annī maiōrēs quam superiōre annō erunt.",
+     "눙크 그라피움 시니스트룸 프리뭄 아스피키테. 오스텐디트 웬디티오네스 페르 트리엔니움 프라이테리툼 콘스탄테르 크레위세. 크워드 시 웬디티오네스 아우게레 페르게레 포테리무스, 웬디티오네스 토타이 후이우스 안니 마이오레스 크왕 수페리오레 안노 에룬트.",
+     "이제 왼쪽 그래프를 먼저 보십시오. 지난 3년간 매출이 꾸준히 늘었음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 클 것입니다."
+    ],
+    [
+     "발표자",
+     "Deinde graphium dextrum aspicite. Ostendit expedītiōnēs, quās Aprīlī et Augustō fēcimus, satis efficācēs fuisse.",
+     "데인데 그라피움 덱스트룸 아스피키테. 오스텐디트 엑스페디티오네스, 크와스 아프릴리 에트 아우구스토 페키무스, 사티스 에피카케스 푸이세.",
+     "다음으로 오른쪽 그래프를 보십시오. 4월과 8월에 한 캠페인이 충분히 효과가 있었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Intellegō, sed vendītiōnēs Maiō et Septembrī, statim post expedītiōnēs, minūtae sunt.",
+     "인텔레고, 세드 웬디티오네스 마이오 에트 셉템브리, 스타팀 포스트 엑스페디티오네스, 미누타이 순트.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Ita vērō, sed huiusmodī regressiō vītārī nōn potest. Spērāmus vendītiōnēs annuās huius annī maiōrēs quam superiōre annō fore, sī crēscere pergēmus.",
+     "이타 웨로, 세드 후이우스모디 레그레시오 위타리 논 포테스트. 스페라무스 웬디티오네스 안누아스 후이우스 안니 마이오레스 크왕 수페리오레 안노 포레, 시 크레스케레 페르게무스.",
+     "그렇습니다. 하지만 이런 되돌림은 피할 수 없습니다. 계속 성장한다면 올해 연매출은 지난해보다 클 것으로 기대합니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(graphium sinistrum) / 오른쪽 그래프 = 10월까지의 월별 매출(graphium dextrum).",
+   "tips": [
+    "고전식 발음은 c=[k], v=[w], ae=[아이]입니다. ‘venditio’는 ‘웬디티오’, ‘cursus’는 ‘쿠르수스’로 읽습니다.",
+    "장모음(ā ē ī ō ū)은 두 박자로 길게 읽습니다. ‘vendītiōnēs’는 ‘웬디-티-오-네-스’처럼 늘여 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 같은 발표 장면을 아프리칸스어로 새로 썼습니다.",
+   "q": [
+    "’n Man doen verslag oor sy maatskappy se verkope by ’n vergadering. Watter twee grafieke gebruik hy in sy aanbieding?",
+    "언 만 둔 페르슬라흐 오어 세이 마츠캅피 세 페르코페 베이 언 페르하더링. 바터 트베이 흐라피커 헤브뤽 하이 인 세이 안비딩?",
+    "남자가 회의에서 자기 회사의 매출을 보고하고 있습니다. 그가 발표에 쓰는 두 그래프는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Kyk asseblief na die uitgedeelde dokument. Die grafiek links wys ons maatskappy se verkope oor die afgelope drie jaar en die verkoopsvoorspelling vir hierdie jaar. En die grafiek regs wys die maandelikse verkoopstendens tot Oktober van hierdie jaar.",
+     "카이크 아서블리프 나 다이 아우트헤델더 도퀴멘트. 디 흐라피크 링크스 베이스 온스 마츠캅피 세 페르코페 오어 디 아프헐로픈 드리 야르 언 디 페르콥스푸어르스펠링 피어 히르디 야르. 언 디 흐라피크 렉스 베이스 디 만덜릭서 페르콥스텐덴스 톷 옥토버 반 히르디 야르.",
+     "나눠 드린 서류를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Kyk nou eers na die grafiek links. Dit wys dat die verkope die afgelope drie jaar bestendig gegroei het. En as ons die verkope kan aanhou verhoog, sal die totale verkope vir hierdie jaar ’n toename bo verlede jaar toon.",
+     "카이크 나우 에이어스 나 디 흐라피크 링크스. 디트 베이스 닷 디 페르코페 디 아프헐로픈 드리 야르 베스텐디히 헤흐로이 헤트. 언 아스 온스 디 페르코페 칸 안하우 페르호흐, 살 디 토탈레 페르코페 피어 히르디 야르 언 투나메 보 페를레더 야르 톤.",
+     "먼저 왼쪽 그래프를 보십시오. 지난 3년간 매출이 꾸준히 늘었다는 것을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 늘어날 것입니다."
+    ],
+    [
+     "발표자",
+     "Kyk volgende na die grafiek regs. Die grafiek regs wys dat die veldtogte wat ons in April en Augustus geloods het, redelik doeltreffend was.",
+     "카이크 폴헌더 나 디 흐라피크 렉스. 디 흐라피크 렉스 베이스 닷 디 펠트호흐터 바트 온스 인 아프릴 언 아우휘스튀스 헐루츠 헤트, 레델릭 둘트레펜트 바스.",
+     "다음으로 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 시작한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Ek sien, maar die verkope het in Mei en September gedaal ná die veldtogte.",
+     "엑 신, 마르 디 페르코페 헤트 인 메이 언 셉템버 허다알 나 디 펠트호흐터.",
+     "알겠습니다. 그런데 캠페인 이후인 5월과 9월에 매출이 줄었습니다."
+    ],
+    [
+     "발표자",
+     "Ja, maar hierdie soort terugslag is onvermydelik. Ek verwag dat die jaarlikse verkope vir hierdie jaar ’n toename bo verlede jaar sal toon as ons die verkope kan aanhou verhoog.",
+     "야, 마르 히르디 소르트 테뤽슬라흐 이스 온페르메이덜릭. 엑 페르바흐 닷 디 야를릭서 페르코페 피어 히르디 야르 언 투나메 보 페를레더 야르 살 톤 아스 온스 디 페르코페 칸 안하우 페르호흐.",
+     "네, 하지만 이런 반동은 불가피합니다. 계속 매출을 늘릴 수 있다면 올해 연매출은 지난해보다 늘어날 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(die grafiek links) / 오른쪽 그래프 = 올해 10월까지의 월별 매출(die grafiek regs).",
+   "tips": [
+    "아프리칸스어는 ‘v’를 ‘ㅍ/ㅂ’, ‘w’를 ‘ㅂ/우’로 읽습니다. ‘verkope’는 ‘페르코퍼’, ‘grafiek’는 ‘흐라픽’입니다.",
+    "‘terugslag’는 반동, ‘onvermydelik’은 불가피한입니다. 네덜란드어와 달리 동사가 문장 둘째 자리에 오는 규칙이 단순합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "普通话 (Pǔtōnghuà)",
+   "script": "간체자 + 병음·성조",
+   "src": "14번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=oOZ4il6XocM",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 보통화로 복원하고 병음·성조를 달았습니다.",
+   "q": [
+    "一个男人在会议上汇报公司的销售业绩。他在报告中使用的两张图表是什么？",
+    "Yí ge nánrén zài huìyì shàng huìbào gōngsī de xiāoshòu yèjì. Tā zài bàogào zhōng shǐyòng de liǎng zhāng túbiǎo shì shénme?",
+    "이거 난런 짜이 후이이 상 후이바오 꿍쓰 더 샤오서우 예지. 타 짜이 바오가오 중 스융 더 량장 투비아오 스 선머?",
+    "남자가 회의에서 회사의 매출 실적을 보고하고 있습니다. 그가 보고서에서 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "请大家看一下发下来的资料。左边的图表显示了我们公司过去三年的销售额和今年的销售预测。右边的图表显示了到今年十月为止的月度销售趋势。",
+     "Qǐng dàjiā kàn yíxià fā xiàlái de zīliào. Zuǒbiān de túbiǎo xiǎnshì le wǒmen gōngsī guòqù sān nián de xiāoshòu’é hé jīnnián de xiāoshòu yùcè. Yòubiān de túbiǎo xiǎnshì le dào jīnnián shíyuè wéizhǐ de yuèdù xiāoshòu qūshì.",
+     "칭 따지아 칸 이샤 파 시아라이 더 쯔랴오. 쭤비앤 더 투비아오 시앤스 러 워먼 꿍쓰 궈취 싼 니앤 더 샤오서우어 허 진니앤 더 샤오서우 위처. 요우비앤 더 투비아오 시앤스 러 따오 진니앤 스위에 웨이즈 더 위에두 샤오서우 취스.",
+     "다 같이 나눠 드린 자료를 봐 주세요. 왼쪽 도표는 우리 회사의 지난 3년 매출액과 올해 매출 예상을 보여 주고, 오른쪽 도표는 올해 10월까지의 월별 매출 추세를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "首先请看左边的图表。可以看到过去三年销售额一直在稳步增长。如果我们继续保持这样的增长，今年的总销售额预计会比去年更高。",
+     "Shǒuxiān qǐng kàn zuǒbiān de túbiǎo. Kěyǐ kàndào guòqù sān nián xiāoshòu’é yìzhí zài wěnbù zēngzhǎng. Rúguǒ wǒmen jìxù bǎochí zhèyàng de zēngzhǎng, jīnnián de zǒng xiāoshòu’é yùjì huì bǐ qùnián gèng gāo.",
+     "서우시앤 칭 칸 쭤비앤 더 투비아오. 커이 칸따오 궈취 싼 니앤 샤오서우어 이즈 짜이 원부 쯩장. 루궈 워먼 지쉬 바오츠 저양 더 쯩장, 진니앤 더 쫑 샤오서우어 위지 후이 비 취니앤 껑 까오.",
+     "먼저 왼쪽 도표를 보세요. 지난 3년간 매출액이 꾸준히 늘어 왔음을 알 수 있습니다. 이런 성장을 계속 유지한다면 올해 총매출은 지난해보다 더 높을 것으로 예상됩니다."
+    ],
+    [
+     "발표자",
+     "接下来请看右边的图表。右边的图表显示，我们今年四月和八月做的促销活动相当有效。",
+     "Jiēxiàlái qǐng kàn yòubiān de túbiǎo. Yòubiān de túbiǎo xiǎnshì, wǒmen jīnnián sìyuè hé bāyuè zuò de cùxiāo huódòng xiāngdāng yǒuxiào.",
+     "지에시아라이 칭 칸 요우비앤 더 투비아오. 요우비앤 더 투비아오 시앤스, 워먼 진니앤 쓰위에 허 바위에 쭤 더 추샤오 훠똥 시앙당 요우샤오.",
+     "다음으로 오른쪽 도표를 보세요. 오른쪽 도표는 우리가 올해 4월과 8월에 한 판촉 활동이 꽤 효과가 있었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "我明白了，不过在活动之后的五月和九月，销售额下降了。",
+     "Wǒ míngbai le, búguò zài huódòng zhīhòu de wǔyuè hé jiǔyuè, xiāoshòu’é xiàjiàng le.",
+     "워 밍바이 러, 부궈 짜이 훠똥 즈허우 더 우위에 허 지우위에, 샤오서우어 시아지앙 러.",
+     "알겠습니다. 그런데 활동 이후인 5월과 9월에 매출액이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "是的，但这种回落是不可避免的。如果保持现在的增长势头，我们预计今年的全年销售额会超过去年。",
+     "Shì de, dàn zhè zhǒng huíluò shì bùkě bìmiǎn de. Rúguǒ bǎochí xiànzài de zēngzhǎng shìtóu, wǒmen yùjì jīnnián de quánnián xiāoshòu’é huì chāoguò qùnián.",
+     "스 더, 딴 저 중 후이루오 스 부커 비미앤 더. 루궈 바오츠 시앤짜이 더 쩡장 스토우, 워먼 위지 진니앤 더 취앤니앤 샤오서우어 후이 차오궈 취니앤.",
+     "네, 하지만 이런 하락은 피할 수 없습니다. 지금의 성장세를 유지한다면 올해 연간 매출은 지난해를 넘어설 것으로 예상합니다."
+    ]
+   ],
+   "ans": "왼쪽 도표 = 지난 3년 매출액 + 올해 예상(左边的图表) / 오른쪽 도표 = 올해 10월까지의 월별 매출(右边的图表).",
+   "tips": [
+    "‘图表(túbiǎo)’가 도표, ‘销售趋势(xiāoshòu qūshì)’가 매출 추세입니다. 4성 ‘shòu(售)’와 2성 ‘shóu’를 구별해 읽으세요.",
+    "‘不可避免(bùkě bìmiǎn)’은 ‘불가피하다’, ‘增长势头(zēngzhǎng shìtóu)’는 ‘성장세’입니다. 중국어 발표에서는 4글자 성어가 자주 쓰입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話 (Gwóngdūngwá)",
+   "script": "홍콩 번체 + 월병(Jyutping) 6성",
+   "src": "15번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=1ZJaWMzc33I",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 홍콩 광둥어(번체·월병 6성)로 복원했습니다.",
+   "q": [
+    "一個男人喺會議度匯報公司嘅銷售業績。佢喺報告入面用嘅兩張圖表係咩？",
+    "Jat1 go3 naam4 jan4 hai2 wui6 ji5 dou6 wui6 bou3 gung1 si1 ge3 siu1 sau6 jip6 zik1. Keoi5 hai2 bou3 gou3 jap6 min6 jung6 ge3 loeng5 zoeng1 tou4 biu2 hai6 me1?",
+    "잣 고 남얀 하이 우이이 도우 우이보우 궁시 게 시우서우 입직. 커이 하이 보우가우 얍민 융 게 렁정 토우비우 하이 메?",
+    "남자가 회의에서 회사의 매출 실적을 보고하고 있습니다. 그가 보고서에서 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "請大家睇下發落嚟嘅資料。左邊個圖表顯示我哋公司過去三年嘅銷售額同今年嘅銷售預測。右邊個圖表就顯示到今年十月為止嘅每月銷售趨勢。",
+     "Cing2 daai6 gaa1 tai2 haa5 faat3 lok6 lai4 ge3 zi1 liu2. Zo2 bin1 go3 tou4 biu2 hin2 si6 ngo5 dei6 gung1 si1 gwo3 heoi3 saam1 nin4 ge3 siu1 sau6 ngaak6 tung4 gam1 nin4 ge3 siu1 sau6 jyu6 cak1. Jau6 bin1 go3 tou4 biu2 zau6 hin2 si6 dou3 gam1 nin4 sap6 jyut6 wai4 zi2 ge3 mui5 jyut6 siu1 sau6 ceoi1 si6.",
+     "칭 다이가 타이 하 파록 라이 게 지리우. 쫘빈 고 토우비우 힌시 응오데이 궁시 궈허이 삼닌 게 시우서우악 퉁 감닌 게 시우서우 유착. 야우빈 고 토우비우 자우 힌시 도우 감닌 삽윗 와이지 게 무이윗 시우서우 최시.",
+     "다 같이 나눠 드린 자료를 봐 주세요. 왼쪽 도표는 우리 회사의 지난 3년 매출액과 올해 매출 예상을 보여 주고, 오른쪽 도표는 올해 10월까지의 월별 매출 추세를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "首先睇下左邊個圖表。可以看到過去三年銷售額一直穩定咁增長。如果我哋繼續保持呢個增長，今年嘅總銷售額預計會高過舊年。",
+     "Sau2 sin1 tai2 haa5 zo2 bin1 go3 tou4 biu2. Ho2 ji5 tai2 dou3 gwo3 heoi3 saam1 nin4 siu1 sau6 ngaak6 jat1 zik6 wan2 ding6 gam2 zang1 coeng4. Jyu4 gwo2 ngo5 dei6 gai3 zuk1 bou2 ci4 ni1 go3 zang1 coeng4, gam1 nin4 ge3 zung2 siu1 sau6 ngaak6 jyu6 gai3 wui5 gou1 gwo3 gau6 nin4.",
+     "서우신 타이 하 쫘빈 고 토우비우. 허이 타이 도우 궈허이 삼닌 시우서우악 얏직 완딩 감 쟁청. 유궈 응오데이 가이족 보우치 니 고 쟁청, 감닌 게 쫑 시우서우악 유가이 우이 궈우 궈 가우닌.",
+     "먼저 왼쪽 도표를 보세요. 지난 3년간 매출액이 꾸준히 늘어 왔음을 알 수 있습니다. 이런 성장을 계속 유지한다면 올해 총매출은 지난해보다 높을 것으로 예상됩니다."
+    ],
+    [
+     "발표자",
+     "跟住睇下右邊個圖表。右邊個圖表顯示我哋今年四月同八月做嘅推廣活動相當有效。",
+     "Gan1 zyu6 tai2 haa5 jau6 bin1 go3 tou4 biu2. Jau6 bin1 go3 tou4 biu2 hin2 si6 ngo5 dei6 gam1 nin4 sei3 jyut6 tung4 baat3 jyut6 zou6 ge3 teoi1 gwong2 wut6 dung6 soeng1 dong1 jau5 haau6.",
+     "간쥐 타이 하 야우빈 고 토우비우. 야우빈 고 토우비우 힌시 응오데이 감닌 세이윗 퉁 바트윗 조우 게 퇴광 웃똥 성동 야우하우.",
+     "다음으로 오른쪽 도표를 보세요. 오른쪽 도표는 우리가 올해 4월과 8월에 한 판촉 활동이 꽤 효과가 있었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "我明白，但活動之後嘅五月同九月，銷售額跌咗。",
+     "Ngo5 ming4 baak6, daan6 wut6 dung6 zi1 hau6 ge3 ng5 jyut6 tung4 gau2 jyut6, siu1 sau6 ngaak6 dit3 zo2.",
+     "응오 밍박, 단 웃똥 지하우 게 응윗 퉁 가우윗, 시우서우악 딛 조.",
+     "알겠습니다. 그런데 활동 이후인 5월과 9월에 매출액이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "係呀，但呢種回落係無可避免嘅。如果保持而家嘅增長勢頭，我哋預計今年嘅全年銷售額會超過舊年。",
+     "Hai6 aa3, daan6 ni1 zung2 wui4 lok6 hai6 mou4 ho2 bei6 min5 ge3. Jyu4 gwo2 bou2 ci4 ji4 gaa1 ge3 zang1 coeng4 sai3 tau4, ngo5 dei6 jyu6 gai3 gam1 nin4 ge3 cyun4 nin4 siu1 sau6 ngaak6 wui5 ciu1 gwo3 gau6 nin4.",
+     "하이 아, 단 니쫑 우이록 하이 모우허 베이민 게. 유궈 보우치 이가 게 쟁청 사이타우, 응오데이 유가이 감닌 게 췬닌 시우서우악 우이 치우궈 가우닌.",
+     "네, 하지만 이런 하락은 피할 수 없습니다. 지금의 성장세를 유지한다면 올해 연간 매출은 지난해를 넘어설 것으로 예상합니다."
+    ]
+   ],
+   "ans": "왼쪽 도표 = 지난 3년 매출액 + 올해 예상(左邊個圖表) / 오른쪽 도표 = 올해 10월까지의 월별 매출(右邊個圖表).",
+   "tips": [
+    "월병의 숫자는 성조입니다(1 고평, 2 상승, 3 중간, 4 하강, 5 낮은 평, 6 저평). 6성 ‘si6(是)’와 2성 ‘si2(史)’를 구별해 읽으세요.",
+    "‘無可避免(mou4 ho2 bei6 min5)’은 ‘불가피하다’, ‘勢頭(sai3 tau4)’는 ‘기세·성장세’입니다. 광둥어 회화는 我哋(우리)·佢(그) 같은 대명사를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어·방언입니다. 같은 발표 장면을 스코틀랜드어(Scots)로 새로 썼습니다.",
+   "q": [
+    "A man is reportin on his company’s sales performance at a meetin. Whilk twa chairts is he uisin for his presentation?",
+    "어 만 이즈 리포턴 온 히즈 컴퍼니즈 세일즈 퍼포먼스 앳 어 미턴. 휠크 트와 체어츠 이즈 히 유진 포 히즈 프레젠테이션?",
+    "남자가 회의에서 자기 회사의 매출 실적을 보고하고 있습니다. 그가 발표에 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Please hae a look at the haund-oot. The chairt on the left shows the sales o oor company ower the past three year, an the sales forecast for this year. An the chairt on the right shows the monthlie sales trend up tae October this year.",
+     "플리즈 헤 어 룩 앳 더 한드우트. 더 체어트 온 더 레프트 쇼즈 더 세일즈 오 우어 컴퍼니 오어 더 패스트 스리 이어, 언 더 세일즈 포캐스트 포 디스 이어. 언 더 체어트 온 더 라이트 쇼즈 더 먼슬리 세일즈 트렌드 업 태 옥토버 디스 이어.",
+     "자료를 봐 주세요. 왼쪽 도표는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 도표는 올해 10월까지의 월별 매출 추이를 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Noo, tak a look at the left chairt first. It shows that sales hae been growin steidy ower the past three years. An gin we can keep growin oor sales, the hail sales for this year will be up on last year.",
+     "누, 탁 어 룩 앳 더 레프트 체어트 퍼스트. 잇 쇼즈 댓 세일즈 헤 빈 그로윈 스테이디 오어 더 패스트 스리 이어스. 언 긴 위 캔 킵 그로윈 우어 세일즈, 더 헤일 세일즈 포 디스 이어 윌 비 업 온 라스트 이어.",
+     "자, 먼저 왼쪽 도표를 보세요. 지난 3년간 매출이 꾸준히 늘어 왔음을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 전체 매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Neist, hae a look at the right chairt. The right chairt shows that the campaigns we ran in Aprile an August war gey effective.",
+     "니스트, 헤 어 룩 앳 더 라이트 체어트. 더 라이트 체어트 쇼즈 댓 더 캠페인즈 위 란 인 에이프릴 언 오거스트 워 게이 이펙티브.",
+     "다음으로 오른쪽 도표를 보세요. 오른쪽 도표는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "A see, but sales drappit in Mey an September richt efter the campaigns.",
+     "어 시, 벗 세일즈 드라핏 인 메이 언 셉템버 리히트 에프터 더 캠페인즈.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Aye, but that kind o backlash is nae avoidable. A expeck the annual sales for this year will be up on last year gin we keep growin oor sales.",
+     "아이, 벗 댓 카인드 오 백래시 이즈 네 어보이다블. 어 익스펙트 디 애뉴얼 세일즈 포 디스 이어 윌 비 업 온 라스트 이어 긴 위 킵 그로윈 우어 세일즈.",
+     "네, 하지만 그런 반동은 피할 수 없습니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 높을 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 도표 = 지난 3년 매출과 올해 예상(the chairt on the left) / 오른쪽 도표 = 올해 10월까지의 월별 매출(the chairt on the right).",
+   "tips": [
+    "스코츠의 표지: o = of, oor = our, hae = have, gin = if, tae = to, an = and, nae = not/없는, gey = 꽤, drappit = dropped.",
+    "‘hail’은 ‘전체의’, ‘steidy’는 ‘꾸준한’입니다. 스코츠는 영어와 어휘가 겹치지만 표기와 발음이 크게 다릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney (London)",
+   "script": "로마자 (슬랭 표기)",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 말투입니다. 같은 발표 장면을 런던 코크니 슬랭과 생략 발음으로 새로 썼습니다.",
+   "q": [
+    "A bloke’s givin’ it the old sales spiel at a meetin’. What two charts is ’e usin’ for ’is presentation?",
+    "어 블로크스 기빈 잇 디 올드 세일즈 스필 앳 어 미턴. 왓 투 차츠 이즈 이 유진 포 이즈 프레젠테이션?",
+    "남자가 회의에서 매출 이야기를 늘어놓고 있습니다. 그가 발표에 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Right, ’ave a butcher’s at the ’andout. The chart on the left shows our firm’s sales for the last free years an’ the forecast for this year. The one on the right shows the monthly sales up to October.",
+     "라이트, 해브 어 부처스 앳 디 핸드아웃. 더 차트 온 더 레프트 쇼즈 아우어 펌즈 세일즈 포 더 라스트 프리 이어스 언 더 포캐스트 포 디스 이어. 더 원 온 더 라이트 쇼즈 더 먼슬리 세일즈 업 투 옥토버.",
+     "자, 자료를 한번 봐. 왼쪽 도표는 지난 3년간 우리 회사 매출이고, 올해 예상치도 있어. 오른쪽은 10월까지의 월별 매출이야."
+    ],
+    [
+     "발표자",
+     "Now, ’ave a look at the left one first. Sales ’ave been goin’ up steady for free years. If we keep it up, we’ll be quids in this year compared to last.",
+     "나우, 해브 어 룩 앳 더 레프트 원 퍼스트. 세일즈 해브 빈 고잉 업 스테디 포 프리 이어스. 이프 위 킵 잇 업, 윌 비 퀴즈 인 디스 이어 컴페어드 투 라스트.",
+     "먼저 왼쪽 것을 봐. 3년 내내 매출이 꾸준히 올랐어. 이대로 가면 올해는 작년보다 돈을 벌 거야."
+    ],
+    [
+     "발표자",
+     "Next, the right chart. It shows the campaigns we ran in April an’ August went down a treat.",
+     "넥스트, 더 라이트 차트. 잇 쇼즈 더 캠페인즈 위 랜 인 에이프릴 언 오거스트 웬트 다운 어 트리트.",
+     "다음, 오른쪽 도표. 4월이랑 8월에 한 캠페인이 아주 잘 먹혔다는 걸 보여 줘."
+    ],
+    [
+     "동료",
+     "I see it, but sales took a nosedive in May an’ September after the campaigns.",
+     "아이 시 잇, 벗 세일즈 툭 어 노즈다이브 인 메이 언 셉템버 애프터 더 캠페인즈.",
+     "알겠는데, 캠페인 뒤인 5월이랑 9월에 매출이 곤두박질쳤잖아."
+    ],
+    [
+     "발표자",
+     "Yeah, but that’s par for the course, innit. I reckon we’ll still be up on last year if we keep the sales growin’.",
+     "예어, 벗 댓츠 파 포 더 코스, 이닛. 아이 레컨 윌 스틸 비 업 온 라스트 이어 이프 위 킵 더 세일즈 그로윈.",
+     "그래, 그런 건 원래 다 그런 거지. 계속 매출을 늘리면 올해도 작년보다는 높을 거라고 봐."
+    ]
+   ],
+   "ans": "왼쪽 도표 = 지난 3년 매출과 올해 예상 / 오른쪽 도표 = 10월까지의 월별 매출 (the chart on the left · the one on the right).",
+   "tips": [
+    "코크니 슬랭: butcher’s hook → look(butcher’s), quids in → 돈을 벌다, went down a treat → 아주 잘 먹혔다, par for the course → 원래 그런 것.",
+    "h 발음을 떨어뜨리고(’ave, ’andout, ’is), th를 f로 바꿉니다(free = three). “innit”은 isn’t it의 코크니식 줄임말입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "17번",
+   "dur": "—",
+   "url": "https://www.youtube.com/watch?v=E2mr86RODZo",
+   "badge": "자막 미확인 · 흐름 복원",
+   "note": "이번에는 이 영상의 자막을 직접 확인하지 못했습니다. 확인된 다른 언어판과 같은 흐름에 맞춰 러시아어로 복원한 대본입니다.",
+   "q": [
+    "Мужчина на совещании рассказывает о продажах своей компании. Какие две диаграммы он использует в презентации?",
+    "무시나 나 소베샤니 라스카지바예트 아 프로다자흐 스보예이 콤파니. 카키예 드베 디아그람미 온 이스폴주예트 브 프레젠타치?",
+    "남자가 회의에서 자기 회사의 매출에 대해 이야기하고 있습니다. 그가 발표에서 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Пожалуйста, посмотрите на розданные материалы. График слева показывает продажи нашей компании за последние три года и прогноз продаж на этот год. А график справа показывает месячную динамику продаж до октября этого года.",
+     "파좔루스타, 파스마트리테 나 로즈다니예 마테리알리. 그라피크 슬레바 파카지바예트 프라다지 나셰이 콤파니 자 파슬레드니예 트리 고다 이 프라그노스 프라다시 나 에타트 고드. 아 그라피크 스프라바 파카지바예트 메샤치누유 디나미쿠 프라다시 다 악탸브랴 에타바 고다.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 흐름을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "А теперь посмотрите сначала на левый график. Видно, что продажи стабильно росли последние три года. И если мы продолжим наращивать продажи, общий объём продаж в этом году будет выше, чем в прошлом.",
+     "아 티페리 파스마트리테 스나찰라 나 레비 그라피크. 비드나, 슈토 프라다지 스타빌나 로슬리 파슬레드니예 트리 고다. 이 예슬리 미 프라돌짐 나라시바트 프라다지, 옵시 오뵴 프라다시 브 에탐 고두 부제트 비셰, 쳄 브 프로슐롬.",
+     "이제 왼쪽 그래프를 먼저 보십시오. 지난 3년간 매출이 꾸준히 늘었다는 것을 알 수 있습니다. 계속 매출을 늘려 간다면 올해 총매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Далее посмотрите на правый график. Правый график показывает, что кампании, которые мы провели в апреле и августе, были довольно эффективными.",
+     "달레예 파스마트리테 나 프라비 그라피크. 프라비 그라피크 파카지바예트, 슈토 캄파니, 카토리예 미 프라벨리 브 아프렐레 이 아브구스테, 빌리 다볼나 에펙티브니미.",
+     "다음으로 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 진행한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Понятно, но продажи упали в мае и сентябре сразу после кампаний.",
+     "파냐트나, 노 프라다지 우팔리 브 마예 이 센탸브레 스라주 폴슬레 캄파니.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Да, но такой откат неизбежен. Я ожидаю, что годовой объём продаж в этом году будет выше, чем в прошлом, если мы продолжим наращивать продажи.",
+     "다, 노 타코이 앗캇 니이즈베젠. 야 아지다유, 슈토 가다보이 오뵴 프라다시 브 에탐 고두 부제트 비셰, 쳄 브 프로슐롬, 예슬리 미 프라돌짐 나라시바트 프라다지.",
+     "네, 하지만 이런 되돌림은 피할 수 없습니다. 계속 매출을 늘린다면 올해 연간 매출은 지난해보다 높을 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(график слева) / 오른쪽 그래프 = 10월까지의 월별 매출(график справа).",
+   "tips": [
+    "‘продажи’가 매출(판매), ‘объём продаж’가 매출 규모입니다. 강세 악센트를 놓치면 뜻이 달라지므로 ‘прода́жи’처럼 강세를 기억하세요.",
+    "‘откат’은 되돌림·반동, ‘неизбежен’은 불가피하다입니다. 러시아어 발표에서는 “как вы видите”(보시는 바와 같이)가 자주 붙습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자 (і, ї, є, ґ)",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 같은 발표 장면을 우크라이나어로 새로 썼습니다.",
+   "q": [
+    "Чоловік на нараді розповідає про продажі своєї компанії. Які дві діаграми він використовує у презентації?",
+    "초로빅 나 나라디 로스포비다예 프로 프로다지 스보예이 콤파니. 야키 드비 디아흐라미 빈 비코리스토부예 우 프레젠타치?",
+    "남자가 회의에서 자기 회사의 매출에 대해 이야기하고 있습니다. 그가 발표에서 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Будь ласка, подивіться на роздані матеріали. Графік ліворуч показує продажі нашої компанії за останні три роки та прогноз продажів на цей рік. А графік праворуч показує місячну динаміку продажів до жовтня цього року.",
+     "부드 라스카, 포디비치차 나 로즈다니 마테리알리. 흐라픽 리보루치 포카주예 프로다지 나쇼이 콤파니 자 오스탄니 트리 로키 타 프로흐노스 프로다지우 나 체이 리크. 아 흐라픽 프라보루치 포카주예 미샤치누 디나미쿠 프로다지우 도 조우트냐 초호 로쿠.",
+     "나눠 드린 자료를 보십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 흐름을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "А тепер подивіться спочатку на лівий графік. Видно, що продажі стабільно зростали останні три роки. І якщо ми продовжимо нарощувати продажі, загальний обсяг продажів цього року буде вищим, ніж торік.",
+     "아 테페르 포디비치차 스포찻쿠 나 리비 흐라픽. 비드노, 슈초 프로다지 스타빌노 즈로스탈리 오스탄니 트리 로키. 이 약쇼 미 프로도우지모 나로슈바티 프로다지, 자할니 오브샤 프라다지우 초호 로쿠 부데 비심, 니주 토릭.",
+     "이제 왼쪽 그래프를 먼저 보십시오. 지난 3년간 매출이 꾸준히 늘었다는 것을 알 수 있습니다. 계속 매출을 늘려 간다면 올해 총매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Далі подивіться на правий графік. Правий графік показує, що кампанії, які ми провели у квітні та серпні, були досить ефективними.",
+     "달리 포디비치차 나 프라비 흐라픽. 프라비 흐라픽 포카주예, 슈초 캄파니, 야키 미 프로벨리 우 크비트니 타 세르프니, 불리 도싯 에펙티브니미.",
+     "다음으로 오른쪽 그래프를 보십시오. 오른쪽 그래프는 4월과 8월에 진행한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Зрозуміло, але продажі впали в травні та вересні одразу після кампаній.",
+     "즈로주밀로, 알레 프로다지 우팔리 브 트라우니 타 베레스니 오드라주 피슬랴 캄파니.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Так, але такий відкат неминучий. Я очікую, що річний обсяг продажів цього року буде вищим, ніж торік, якщо ми продовжимо нарощувати продажі.",
+     "타크, 알레 타키 비드캇 네미누치. 야 오치쿠유, 슈초 리치니 오브샤 프라다지우 초호 로쿠 부데 비심, 니주 토릭, 약쇼 미 프로도우지모 나로슈바티 프로다지.",
+     "네, 하지만 이런 되돌림은 피할 수 없습니다. 계속 매출을 늘린다면 올해 연간 매출은 지난해보다 높을 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(графік ліворуч) / 오른쪽 그래프 = 10월까지의 월별 매출(графік праворуч).",
+   "tips": [
+    "우크라이나어는 і(и), ї(이), є(예), ґ(ㄱ)를 씁니다. 러시아어의 ы·э·ъ 대신 і·є를 쓰고, ‘и’는 러시아어 ‘ы’에 가깝게 읽습니다.",
+    "‘відкат’은 되돌림, ‘неминучий’은 불가피한입니다. “торік”은 ‘지난해’라는 뜻으로 회화에서 자주 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자 (악센트 포함)",
+   "src": "—",
+   "dur": "—",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 같은 발표 장면을 그리스어로 새로 썼습니다(악센트 표기 포함).",
+   "q": [
+    "Ένας άντρας παρουσιάζει τις πωλήσεις της εταιρείας του σε μια συνάντηση. Ποιους δύο πίνακες χρησιμοποιεί στην παρουσίασή του;",
+    "에나스 안드라스 파루시아지 티스 폴리시스 티스 에테리아스 투 세 미아 시난디시. 피우스 디오 피나케스 흐리시모피이 스틴 파루시아시 투?",
+    "남자가 회의에서 자기 회사의 매출을 발표하고 있습니다. 그가 발표에 쓰는 두 도표는 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "Ρίξτε μια ματιά στο υλικό που μοιράστηκε, παρακαλώ. Το γράφημα στα αριστερά δείχνει τις πωλήσεις της εταιρείας μας τα τελευταία τρία χρόνια και την πρόβλεψη πωλήσεων για φέτος. Και το γράφημα στα δεξιά δείχνει τη μηνιαία πορεία των πωλήσεων μέχρι τον Οκτώβριο φέτος.",
+     "릭스테 미아 마티아 스토 일리코 푸 미라스티케, 파라칼로. 토 그라피마 스타 아리스테라 디크니 티스 폴리시스 티스 에테리아스 마스 타 텔레프테아 트리아 흐로니아 케 틴 프로블레프시 폴리세온 야 페토스. 케 토 그라피마 스타 데크시아 디크니 티 미니애아 포리아 톤 폴리세온 메흐리 톤 옥토브리오 페토스.",
+     "나눠 드린 자료를 봐 주십시오. 왼쪽 그래프는 지난 3년간 우리 회사 매출과 올해 매출 예상을 보여 주고, 오른쪽 그래프는 올해 10월까지의 월별 매출 흐름을 보여 줍니다."
+    ],
+    [
+     "발표자",
+     "Τώρα, κοιτάξτε πρώτα το γράφημα στα αριστερά. Δείχνει ότι οι πωλήσεις αυξάνονταν σταθερά τα τελευταία τρία χρόνια. Και αν καταφέρουμε να συνεχίσουμε να αυξάνουμε τις πωλήσεις, οι συνολικές πωλήσεις φέτος θα είναι υψηλότερες από πέρυσι.",
+     "토라, 키탁스테 프로타 토 그라피마 스타 아리스테라. 디크니 오티 이 폴리시스 아프새논단 스타테라 타 텔레프테아 트리아 흐로니아. 케 안 카타페루메 나 시네히수메 나 아프새누메 티스 폴리시스, 이 시놀리케스 폴리시스 페토스 타 이네 읍실로테레스 아포 페리시.",
+     "이제 왼쪽 그래프를 먼저 봐 주십시오. 지난 3년간 매출이 꾸준히 늘었다는 것을 보여 줍니다. 계속 매출을 늘릴 수 있다면 올해 총매출은 지난해보다 높을 것입니다."
+    ],
+    [
+     "발표자",
+     "Στη συνέχεια, κοιτάξτε το γράφημα στα δεξιά. Το γράφημα στα δεξιά δείχνει ότι οι καμπάνιες που κάναμε τον Απρίλιο και τον Αύγουστο ήταν αρκετά αποτελεσματικές.",
+     "스티 시네히아, 키탁스테 토 그라피마 스타 데크시아. 토 그라피마 스타 데크시아 디크니 오티 이 캄바녜스 푸 카나메 톤 아프릴리오 케 톤 아브구스토 이탄 아르케타 아포텔레스마티케스.",
+     "다음으로 오른쪽 그래프를 봐 주십시오. 오른쪽 그래프는 4월과 8월에 한 캠페인이 꽤 효과적이었음을 보여 줍니다."
+    ],
+    [
+     "동료",
+     "Καταλαβαίνω, αλλά οι πωλήσεις έπεσαν τον Μάιο και τον Σεπτέμβριο αμέσως μετά τις καμπάνιες.",
+     "카타라베노, 알라 이 폴리시스 에페산 톤 마이오 케 톤 셉템브리오 아메소스 메타 티스 캄바녜스.",
+     "알겠습니다. 그런데 캠페인 직후인 5월과 9월에 매출이 떨어졌습니다."
+    ],
+    [
+     "발표자",
+     "Ναι, αλλά μια τέτοια υποχώρηση είναι αναπόφευκτη. Περιμένω ότι οι ετήσιες πωλήσεις φέτος θα είναι υψηλότερες από πέρυσι αν συνεχίσουμε να αυξάνουμε τις πωλήσεις.",
+     "네, 알라 미아 테티아 이포호리시 이네 아나포펩크티. 페리메노 오티 이 에티시에스 폴리시스 페토스 타 이네 읍실로테레스 아포 페리시 안 시네히수메 나 아프새누메 티스 폴리시스.",
+     "네, 하지만 이런 후퇴는 불가피합니다. 계속 매출을 늘린다면 올해 연매출은 지난해보다 높을 것으로 봅니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출과 올해 예상(το γράφημα στα αριστερά) / 오른쪽 그래프 = 10월까지의 월별 매출(το γράφημα στα δεξιά).",
+   "tips": [
+    "악센트(΄)가 있는 모음을 강하게 읽습니다. ‘πωλήσεις(폴리시스)’는 ‘ㅍ’ 발음이 아니라 ‘폴리-시스’로 부드럽게 읽습니다.",
+    "‘υποχώρηση’는 후퇴·하락, ‘αναπόφευκτη’는 불가피한입니다. 그리스어는 정관사가 성·수에 따라 바뀝니다(ο/η/το)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "16번",
+   "dur": "3:38",
+   "url": "https://www.youtube.com/watch?v=uJb7K2ZT50I",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 질문과 대화를 모두 정확히 인식해 그대로 썼습니다.",
+   "q": [
+    "男の人が、会議で売上実績について説明しています。男の人がプレゼンで使っている２つのグラフはどれですか。",
+    "오토코노 히토가, 카이기데 우리아게 짓세키니 츠이테 세츠메이시테이마스. 오토코노 히토가 프레젠데 츠캇테이루 후타츠노 구라후와 도레데스카.",
+    "남자가 회의에서 매출 실적에 대해 설명하고 있습니다. 그가 발표에서 쓰는 두 그래프는 어느 것입니까?"
+   ],
+   "lines": [
+    [
+     "발표자",
+     "では、お配りした資料をご覧ください。左側のグラフは、過去3年間の弊社の売上高の推移と、今年の実績予想となっております。また、右側が、今年10月までの月別売上高の推移を示したものです。",
+     "데와, 오쿠바리시타 시료오 고란 쿠다사이. 히다리가와노 구라후와, 카코 산넨칸노 헤이샤노 우리아게다카노 스이이토, 코토시노 짓세키 요소오토 낫테 오리마스. 마타, 미기카와가, 코토시 주가츠마데노 츠키베츠 우리아게다카노 스이이오 시메시타 모노데스.",
+     "자, 나눠 드린 자료를 봐 주십시오. 왼쪽 그래프는 지난 3년간 저희 회사 매출액의 추이와 올해 실적 예상입니다. 또 오른쪽은 올해 10월까지의 월별 매출액 추이를 나타낸 것입니다."
+    ],
+    [
+     "발표자",
+     "まず、左のグラフをご覧いただきますと、過去3年間、順調に売上は伸びていることがわかります。また、今年もこのまま順調に推移しますと、昨年よりも売上はさらに伸びると予想されます。",
+     "마즈, 히다리노 구라후오 고란 이타다키마스토, 카코 산넨칸, 준초오니 우리아게와 노비테이루 코토가 와카리마스. 마타, 코토시모 코노 마마 준초오니 스이이시마스토, 사쿠넨요리모 우리아게와 사라니 노비루토 요소오 사레마스.",
+     "먼저 왼쪽 그래프를 보시면, 지난 3년간 매출이 순조롭게 늘고 있음을 알 수 있습니다. 또 올해도 이대로 순조롭게 흘러가면 지난해보다 매출이 더 늘어날 것으로 예상됩니다."
+    ],
+    [
+     "발표자",
+     "次に、右のグラフを見てください。今年4月と8月に行ったキャンペーンの効果が十分に出ていることがわかります。",
+     "츠기니, 미기노 구라후오 미테 쿠다사이. 코토시 시가츠토 하치가츠니 오코낫타 캰페엔노 코오카가 주분니 데테이루 코토가 와카리마스.",
+     "다음으로 오른쪽 그래프를 보십시오. 올해 4월과 8월에 한 캠페인의 효과가 충분히 나타난 것을 알 수 있습니다."
+    ],
+    [
+     "동료",
+     "なるほど。ただ、その反動で、どうしても5月と9月の売上は下がってしまいますね。",
+     "나루호도. 타다, 소노 한다오데, 도오시테모 고가츠토 쿠가츠노 우리아게와 사갓테 시마이마스네.",
+     "그렇군요. 다만 그 반동으로 5월과 9월 매출은 어쩔 수 없이 떨어지고 마네요."
+    ],
+    [
+     "발표자",
+     "そうですね。それは、多少仕方ないことかと思います。今年の年間売上の予想としては、このままいきますと、昨年を上回ると予想しています。",
+     "소오데스네. 소레와, 타쇼오 시카타나이 코토카토 오모이마스. 코토시노 넨칸 우리아게노 요소오토 시테와, 코노 마마 이키마스토, 사쿠넨오 우와마와루토 요소오 시테이마스.",
+     "그렇네요. 그건 어느 정도 어쩔 수 없는 일이라고 생각합니다. 올해 연간 매출 예상으로는 이대로 간다면 지난해를 웃돌 것으로 예상하고 있습니다."
+    ]
+   ],
+   "ans": "왼쪽 그래프 = 지난 3년 매출액 추이 + 올해 실적 예상(左側のグラフ) / 오른쪽 그래프 = 올해 10월까지의 월별 매출액 추이(右側のグラフ).",
+   "tips": [
+    "‘売上高(우리아게다카)’는 매출액, ‘推移(스이이)’는 추이입니다. 발표에서는 “〜となっております”처럼 정중한 정형 표현을 씁니다.",
+    "‘上回る(우와마와루)’는 ‘웃돌다’, ‘反動(한다오)’은 ‘반동’입니다. 비즈니스 일본어의 핵심 동사입니다."
+   ],
+   "pitch": [
+    "資料 (しりょう)",
+    "しH · りょL · うL",
+    "グラフ",
+    "グH · ラL · フL",
+    "売上 (うりあげ)",
+    "うL · りH · あH · げH",
+    "売上高 (うりあげだか)",
+    "うL · りH · あH · げH · だH · かH",
+    "推移 (すいい)",
+    "すH · いL · いL",
+    "予想 (よそう)",
+    "よL · そH · うH",
+    "左 (ひだり)",
+    "ひL · だH · りH",
+    "右 (みぎ)",
+    "みH · ぎL",
+    "順調 (じゅんちょう)",
+    "じゅL · んH · ちH · ょH · うH",
+    "伸びる (のびる)",
+    "のL · びH · るL",
+    "反動 (はんどう)",
+    "はL · んH · どH · うH",
+    "上回る (うわまわる)",
+    "うL · わH · まH · わH · るL"
+   ]
+  }
+ ]
+}

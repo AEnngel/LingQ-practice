@@ -1,0 +1,1286 @@
+{
+ "id": "abs-1-5",
+ "level_key": "abs",
+ "level": "완전초보자",
+ "level_en": "absolute",
+ "level_en_name": "Absolute Beginner",
+ "lesson": "1-5",
+ "title": "사진 보기",
+ "title_en": "Looking At a Photograph",
+ "pdf": "완전초보자-1-5-사진-보기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "69번",
+   "dur": "1:29",
+   "url": "https://www.youtube.com/watch?v=8KJnGB6XsVQ",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막의 도입부 10초가 영어 내레이션으로 오인식되었고(\"how are Korean List…\"), \"이야이 아 팀에서\"처럼 어절이 붙어 받아써진 곳은 문장 경계를 바로잡아 그대로 옮겼습니다.",
+   "q": [
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?",
+    "—",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "이거 너네 아들 축구팀 사진이지?",
+     "—",
+     "이거 네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "누가 너네 아들이야?",
+     "—",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "이야, 이 애가 팀에서 키가 가장 크네.",
+     "—",
+     "이야, 이 애가 팀에서 키가 가장 크네."
+    ],
+    [
+     "남자",
+     "나보다도 키가 더 커.",
+     "—",
+     "나보다도 키가 더 크다."
+    ]
+   ],
+   "ans": "아들이 뛰는 축구팀 사진 — 네 사람 가운데 축구공을 든 축구팀 사진입니다.",
+   "tips": [
+    "‘너네’는 ‘너희들’의 준말입니다. 가족·친한 사이에서 ‘너네 집’, ‘너네 아빠’처럼 씁니다.",
+    "‘이야’는 놀라움을 나타내는 감탄사입니다. 영어의 Wow, 일본어의 わあ에 해당합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어(영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "로마자",
+   "src": "70번",
+   "dur": "1:24",
+   "url": "https://www.youtube.com/watch?v=jnTMkLv83Tg",
+   "badge": "자동 자막 확인",
+   "note": "원본 영상은 미국식 영어입니다. 이 책의 표준 순서에 따라 영국식 RP 표기로 옮겨 적었습니다.",
+   "q": [
+    "A woman and a man are looking at a photograph. Which photo are they looking at?",
+    "어 우먼 앤 더 맨 아 루킹 앳 어 포토그래프. 윗치 포토 아 데이 루킹 앳?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "This is a photo of the football team your son plays for, isn’t it?",
+     "디스 이즈 어 포토 오브 더 풋볼 팀 유어 선 플레이즈 포, 이즌트 잇",
+     "이거 네 아들이 뛰는 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Which one is your son?",
+     "윗치 원 이즈 유어 선",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "This one.",
+     "디스 원",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Oh, he’s the tallest in the team. He’s even taller than me!",
+     "오, 히즈 더 톨리스트 인 더 팀. 히즈 이븐 톨러 댄 미",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "A photo of the football team her son plays for — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "문장 끝의 ‘isn’t it?’은 상대의 동의를 구하는 부가의문문(tag question)입니다. 한국어의 ‘~이지?’에 해당합니다.",
+    "‘even taller than me’의 even은 ‘더욱더’라는 뜻으로 비교급을 강조합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "71번",
+   "dur": "1:31",
+   "url": "https://www.youtube.com/watch?v=cdaaYT6bOW0",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(de/asr)입니다. 도입부 질문만 ASR이 일부 잘랐습니다.",
+   "q": [
+    "Eine Frau und ein Mann schauen sich eine Fotografie an. Nach welchem Foto schauen sie?",
+    "아이네 프라우 운트 아인 만 샤우엔 지히 아이네 포토크라피 안. 나흐 벨힘 포토 샤우엔 지?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Das ist ein Foto des Fußballteams, in dem Ihr Sohn spielt, oder?",
+     "다스 이스트 아인 포토 데스 푸스발팀스, 인 뎀 이어 조른 슈필트, 오더",
+     "이거 아드님 축구팀 사진이지요?"
+    ],
+    [
+     "남자",
+     "Welcher davon ist Ihr Sohn?",
+     "벨허 다폰 이스트 이어 조른",
+     "그중에서 어느 사람이 아드님이세요?"
+    ],
+    [
+     "여자",
+     "Ihr Sohn? Dieser hier.",
+     "이어 조른? 디저 히어",
+     "아드님이요? 여기 있는 이 사람이요."
+    ],
+    [
+     "남자",
+     "Oh, er ist der größte. Ja, er ist sogar größer als ich.",
+     "오, 에어 이스트 데어 크뤼스테. 야, 에어 이스트 조가어 크뤼서 알스 이히",
+     "이야, 걔가 제일 크네. 그래, 나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Ein Foto des Fußballteams, in dem ihr Sohn spielt — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘in dem … spielt’는 ‘~에서 뛰고 있는’이라는 관계절입니다. Fußball + Team이 합쳐진 Fußballteam은 한 단어로 씁니다.",
+    "‘sogar größer als ich’의 sogar는 ‘심지어·더군요’의 뜻으로 비교를 강조합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어(멕시코)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "로마자",
+   "src": "73번",
+   "dur": "1:36",
+   "url": "https://www.youtube.com/watch?v=8QubjCfRQw8",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(es/asr)입니다. 가족끼리의 대화라 tu(반말) 존칭을 씁니다.",
+   "q": [
+    "Una mujer y un hombre están viendo una foto. ¿Qué foto están viendo?",
+    "우나 무헤르 이 운 옴브레 에스탄 비엔도 우나 포토. 께 포토 에스탄 비엔도?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Es una foto del equipo de fútbol de tu hijo, ¿no es así?",
+     "에스 우나 포토 델 에뀌포 데 풋볼 뎌 투 이호, 노 에스 아시",
+     "이거 네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "¿Cuál es tu hijo?",
+     "꼘알 에스 투 이호",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Este.",
+     "에스떼",
+     "이 사람."
+    ],
+    [
+     "남자",
+     "¡Ay, él es el más alto del equipo! ¡Él es más alto que yo!",
+     "아이, 엘 에스 엘 마스 알또 델 에뀌포. 엘 에스 마스 알또 께 요",
+     "이야, 걔가 팀에서 제일 크네! 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "Una foto del equipo de fútbol de su hijo — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘¿no es así?’는 ‘~이지, 그렇지?’라는 부가의문입니다. 가족끼리는 ‘¿o no?’로 줄여 말하기도 합니다.",
+    "‘el más alto’는 ‘가장 큰’이라는 최상급입니다. 비교급은 ‘más alto que …’(~보다 더 큰)입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "76번",
+   "dur": "1:23",
+   "url": "https://www.youtube.com/watch?v=im8-Sn--j1w",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(it/asr)입니다. 이 영상은 영어 자동 더빙 트랙이 붙어 들리는 경우가 있어 댓글에서 언급되었으나, 원음은 이탈리아어입니다.",
+   "q": [
+    "Un uomo e una donna stanno guardando una foto. Che foto stanno guardando?",
+    "운 우오모 에 우나 돈나 스타노 구르한다고 우나 포토. 케 포토 스타노 구르한다고?",
+    "남자와 여자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "È la foto della squadra di calcio di tuo figlio, no?",
+     "에 라 포토 델라 스꽈드라 디 칼초 디 투오 피리오, 노",
+     "이거 네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Qual è tuo figlio?",
+     "꽈르 에 투오 피리오",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Questo.",
+     "꾜스토",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Ah, lui è il più alto della squadra! È più alto di me!",
+     "아, 루이 에 일 피우 알또 델라 스꽈드라. 에 피우 알또 디 메",
+     "이야, 걔가 팀에서 제일 크네! 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "La foto della squadra di calcio di suo figlio — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘no?’는 문장 끝에 붙어 동의를 구합니다. 영어의 isn’t it?, 한국어의 ‘~이지?’에 해당합니다.",
+    "‘il più alto’는 최상급, ‘più alto di me’는 ‘나보다 더 큰’이라는 비교급입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어(브라질)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "80번",
+   "dur": "1:29",
+   "url": "https://www.youtube.com/watch?v=xqFQdAvumZI",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 포르투갈어가 아니라 깨진 영어로 오인식되어(\"a malaria WOM in Stonewall on DOMA photo…\") 대화 부분을 그대로 쓸 수 없었습니다. 댓글 두 건이 실제 대사의 일부를 짚어 줍니다(@maianhtran6063: 부가의문에 ‘né’가 나온다는 뜻, @bloom3578: \"É, ele é mais alto do que eu também\" 인용). 그것을 근거로 대화 흐름을 복원했고, 유럽식 차이는 표현 메모에 적었습니다.",
+   "q": [
+    "Uma mulher e um homem estão olhando para uma foto. Que foto eles estão olhando?",
+    "우마 물례르 이 웅 오멩 이스탕 올랜두 파라 우마 포투. 끼 포투 엘리스 이스탕 올랜두?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Essa é a foto do time de futebol em que seu filho joga, né?",
+     "에싸 에 아 포투 두 치미 지 푸치벨 엥 기 세우 피료 지가, 네",
+     "이거 네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Qual é o seu filho?",
+     "꽈르 에 우 세우 피료",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Esse.",
+     "에시",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "É, ele é o mais alto do time. É, ele é mais alto do que eu também.",
+     "에, 엘리 에 우 마이스 아우투 두 치미. 에, 엘리 에 마이스 아우투 두 끼 에우 땅벵",
+     "그래, 걔가 팀에서 제일 크네. 그래, 나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "A foto do time de futebol em que o filho joga — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "유럽식 포르투갈어 차이: 브라질의 ‘time de futebol’은 유럽에서는 equipa de futebol이고, ‘né?’ 대신 ‘não é?’를 온전히 씁니다.",
+    "‘né?’는 ‘não é?’가 줄어든 말로, ‘~이지?’라는 부가의문입니다. 일본어의 ね와 비슷하게 쓰입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "75번",
+   "dur": "1:26",
+   "url": "https://www.youtube.com/watch?v=MuIDjNabt8Q",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 프랑스어가 아니라 영어로만 생성되어(en/asr) 프랑스어 대화 부분을 그대로 쓸 수 없었습니다. 댓글이 실제 질문 문장을 인용하고 있어(@theiapetrichor5897: \"Quelle photo regardent-ils?\") 그것을 근거로 대화 흐름을 복원했습니다.",
+   "q": [
+    "Une femme et un homme regardent une photo. Quelle photo regardent-ils ?",
+    "윈 팜 에 테 놈 르가르드 윈 포토. 켈 포토 르가르드 틸?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "C’est la photo de l’équipe de foot où ton fils joue, non ?",
+     "세 라 포토 드 레낍 드 푸트 우 톤 피스 주, 논",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Lequel est ton fils ?",
+     "뢰켈 에 톤 피스",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Celui-ci.",
+     "쑬뤼시",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Oh, il est le plus grand de l’équipe ! Il est même plus grand que moi !",
+     "오, 일 에 르 쁠뤼 그랑 드 레낍. 일 에 멈 쁠뤼 그랑 케 무아",
+     "이야, 걔가 팀에서 제일 크네! 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "La photo de l’équipe de foot où son fils joue — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 grand로 씁니다. haute는 건물·산의 높이에 씁니다. ‘le plus grand’는 ‘가장 키가 큰’입니다.",
+    "‘non ?’는 문장 끝의 부가의문입니다. 격식을 갖추려면 ‘n’est-ce pas ?’를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "77번",
+   "dur": "1:33",
+   "url": "https://www.youtube.com/watch?v=J9sDeJ_eeZM",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(nl/asr)입니다. 대사에서 je zoon(반말)과 uw zoon(존칭)이 섞여 나오는데, ASR 표기를 그대로 두었습니다.",
+   "q": [
+    "Een vrouw en een man kijken naar een foto. Naar welke foto kijken zij?",
+    "언 브라우 언 언 만 케이켄 나르 언 포토. 나르 벨커 포토 케이켄 자이?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Dit is toch een foto van het voetbalteam waar je zoon in speelt?",
+     "딧 이스 토흐 언 포토 판 헷 푸트발팀 바르 예 조언 인 스플트",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Welke is uw zoon?",
+     "벨커 이스 우 조언",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Deze.",
+     "데제",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Oh, hij is de langste. Ja, hij is nog langer dan ik.",
+     "오, 하이 이스 더 랑스테. 야, 하이 이스 토흐 랑허 단 익",
+     "이야, 걔가 제일 크네. 그래, 나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Een foto van het voetbalteam waarin haar zoon speelt — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "키는 lang으로 씁니다. ‘de langste’는 ‘가장 키가 큰’입니다. hoog는 건물·산의 높이입니다.",
+    "문장 중간의 ‘toch’는 ‘그렇지, 그렇잖아’라는 뉘앙스를 더하는 작은 부사로, 영어로는 딱 옮기기 어렵습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "78번",
+   "dur": "1:28",
+   "url": "https://www.youtube.com/watch?v=I8KMzvgw58Q",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "이 영상에는 자동 자막 트랙이 하나도 없습니다(설명 더보기에도 ‘스크립트 표시’ 버튼이 뜨지 않고, 플레이어에 ‘자막 사용 불가’ 표시). 같은 채널의 나머지 언어판 대화 흐름에 맞춰 노르웨이어 표준 표기(bokmål)로 복원했습니다.",
+   "q": [
+    "En kvinne og en mann ser på et bilde. Hvilket bilde ser de på?",
+    "엔 크비네 오 엔 만 세르 포 에 빌데. 빌케 빌데 세르 데 포?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Dette er et bilde av fotballaget gutten din spiller på, ikke sant?",
+     "데떼 에르 에 빌데 아브 푸트발라고 구튼 딘 스플레르 포, 이케 산트",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Hvor er sønnen din?",
+     "부르 에르 쓰넨 딘",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Han der.",
+     "한 데르",
+     "저 사람이요."
+    ],
+    [
+     "남자",
+     "Se der, han er høyest på laget. Han er til og med høyere enn meg.",
+     "세 데르, 한 에르 휴예스트 포 라고. 한 에르 틸 오 메드 휴예레 엔 메이",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Et bilde av fotballaget gutten spiller på — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘ikke sant?’는 ‘그렇지 않아?~이지?’라는 부가의문으로, 노르웨이어 회화의 상징 같은 표현입니다.",
+    "키도 høy로 씁니다. ‘høyest på laget’는 ‘팀에서 가장 큰’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "72번",
+   "dur": "1:25",
+   "url": "https://www.youtube.com/watch?v=AmWEU_PgG5s",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(da/asr)입니다. 도입부 내레이션만 영어로 오인식되었고 질문·대화는 덴마크어로 정확히 받아써졌습니다.",
+   "q": [
+    "En kvinde og en mand kigger på et billede. Hvilket billede kigger de på?",
+    "엔 크비네드 오 엔 만 키거 포 에 빌레. 벨케 빌레 키거 데 포?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Dette er et billede af det fodboldhold, din søn spiller på, ikke?",
+     "데떼 에르 에 빌레 아 데 푸드볼트홀, 딘 쓰른 스플레르 포, 이케",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Hvilken er din søn?",
+     "벨켄 에르 딘 쓰른",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Ham her.",
+     "함 헤어",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Åh, han er den højeste. Ja, han er endda højere end mig.",
+     "오, 한 에르 덴 휘에스떼. 야, 한 에르 엔다 휘에레 엔 마이",
+     "이야, 걔가 제일 크네. 그래, 나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Et billede af det fodboldhold, hendes søn spiller på — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "덴마크어는 사람의 키도 høj로 씁니다. ‘den højeste’는 ‘가장 키가 큰 사람’입니다.",
+    "문장 끝의 ‘ikke?’는 ‘그렇지?’라는 부가의문입니다. 노르웨이어·스웨덴어의 ikke sant?·eller?와 같은 자리입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "81번",
+   "dur": "1:27",
+   "url": "https://www.youtube.com/watch?v=II5gBPFCnKU",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "이 영상의 자동 자막이 스웨덴어가 아니라 네덜란드어로 오인식되어(\"en trina ook een man dit bad fotografie wie liket voert tot ipod apple\") 그대로 쓸 수 없었습니다. 질문 첫머리만 겨우 알아볼 수 있어 그 흐름과 다른 언어판의 실제 대사에 맞춰 복원했습니다.",
+   "q": [
+    "En kvinna och en man tittar på ett fotografi. Vilket foto tittar de på?",
+    "엔 크비나 오크 엔 만 티타르 포 에트 포토크라피. 빌켓 포토 티타르 데 포?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Det här är ett foto av fotbollslaget som din son spelar i, eller?",
+     "데 헤르 에르 에트 포토 아브 푸트볼슬라고 숨 딘 손 스펠라르 이, 엘레르",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Vilken är din son?",
+     "빌켄 에르 딘 손",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Den här.",
+     "덴 헤르",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Åh, han är längst i laget. Ja, han är till och med längre än jag.",
+     "오, 한 에르 렝스트 이라고. 야, 한 에르 틸 오크 메드 렝레 엔 야",
+     "이야, 걔가 팀에서 제일 크네. 그래, 나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Ett foto av fotbollslaget som sonen spelar i — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "스웨덴어에서 사람의 키는 längd(lång)로 씁니다. ‘längst i laget’는 ‘팀에서 가장 크다’입니다.",
+    "문장 끝의 ‘eller?’는 ‘아니면(그렇지?)’이 줄어 부가의문이 된 것입니다. 노르웨이어의 ‘ikke sant?’와 같은 자리입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자(þ, ð)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-5의 대화 흐름(사진 보기 → 아들 축구팀 사진인지 묻기 → 아들이 팀에서 가장 크다는 말)에 맞춰 아이슬란드어로 새로 작성했습니다.",
+   "q": [
+    "Kona og karl eru að skoða ljósmynd. Hvaða ljósmynd eru þau að skoða?",
+    "코나 오크 카르틀 에루 아드 스코다 옐로스민드. 크바다 옐로스민드 에루 타우 아드 스코다?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Þetta er ljósmynd af knattspyrnuliðinu sem sonur þinn leikur í, er það ekki?",
+     "태타 에르 옐로스민드 아브 크나트스피르눌리디누 셈 소뒤르 틴 레이큐르 이, 에르 타드 에끼?",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Hver er sonur þinn?",
+     "크베르 에르 소뒤르 틴",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Sá hér.",
+     "사우 히에르",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Vá, hann er hæstur í liðinu. Hann er jafnvel hærri en ég!",
+     "바우, 한 에르 하이스튀르 이 리디누. 한 에르 야푼벨 하이리 엔 예",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "Ljósmynd af knattspyrnuliðinu sem sonurinn leikur í — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "þ는 영어 think의 th(무성음), ð는 this의 th(유성음)입니다. þetta는 ‘태타’, að는 ‘아드’처럼 읽습니다.",
+    "아이슬란드어에서 축구는 knattspyrna입니다. fótbolti라는 말도 있지만 knattspyrna가 표준어입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자(ą, ę, ł, ś, ź, ż)",
+   "src": "79번",
+   "dur": "1:37",
+   "url": "https://www.youtube.com/watch?v=b393raUwPS0",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(pl/asr)입니다. 댓글(@batgirlp5561)이 ‘рассматривают(자세히 보다)’·‘выше(더 크다)’ 어휘를 확인해 주고 있습니다.",
+   "q": [
+    "Kobieta i mężczyzna patrzą na zdjęcie. Na jakie zdjęcie patrzą?",
+    "코비에타 이 멘쉬즈나 파창 나 즈드잔치에. 나 야케 즈드잔치에 파창?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "To jest zdjęcie drużyny piłkarskiej twojego syna, prawda? Który to twój syn?",
+     "토 예스트 즈드잔치에 드루지니 피우칸스키에이 토보고 시나, 프라우다? 크토리 토 트부이 시나",
+     "이거 너네 아들 축구팀 사진이지? 그중에서 누가 너네 아들이야?"
+    ],
+    [
+     "남자",
+     "Ten.",
+     "텐",
+     "이 사람."
+    ],
+    [
+     "여자",
+     "O, jest najwyższy w drużynie.",
+     "오, 예스트 나위프시 브 드루지네",
+     "이야, 걔가 팀에서 제일 크네."
+    ],
+    [
+     "남자",
+     "Jest wyższy nawet ode mnie.",
+     "예스트 비시 나페트 오데 므니에",
+     "나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Zdjęcie drużyny piłkarskiej, w której gra syn — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 wysoki(높다)로 씁니다. ‘najwyższy’는 ‘가장 키가 큰’입니다. ą·ę는 비음 모음입니다.",
+    "‘prawda?’는 ‘진실이지?~이지?’라는 부가의문입니다. 회화에서는 ‘co nie?’로도 줄입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자",
+   "src": "74번",
+   "dur": "1:42",
+   "url": "https://www.youtube.com/watch?v=f43UhxkUMJc",
+   "badge": "자동 자막 확인",
+   "note": "1-3 때와 달리 이 영상의 자동 자막은 핀란드어로 정상 생성(fi/asr)되어 직접 확인했습니다.",
+   "q": [
+    "Nainen ja mies katsovat valokuvaa. Mitä kuvaa he katsovat?",
+    "나이넨 야 미에스 카쯔소발 발로쿠바아. 미타 쿠바아 헤 카쯔소발?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Tämä on valokuva jalkapallojoukkueesta, jossa poikasi on, eikö niin?",
+     "태마 온 발로쿠바 요칼파팔로요우쿠에스타, 요싸 포이카시 온, 에이쾨 닌",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Kuka on sinun poikasi?",
+     "쿠카 온 시눈 포이카시",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Tämä.",
+     "태마",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Voi ei, hän on pisin joukkueessa. Hän on jopa pidempi kuin minä!",
+     "보이 에이, 헨 온 피신 요우쿠에싸. 헨 온 요파 피뎀피 퀸 미나",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "Valokuva jalkapallojoukkueesta, jossa poika on — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 pitkä(길다)로 씁니다. ‘pisin’은 ‘가장 키가 큰’입니다. 건물·산은 korkea를 씁니다.",
+    "‘eikö niin?’는 ‘그렇지 않니?~이지?’라는 부가의문입니다. 문장 끝의 -kö가 의문을 만듭니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자(fada)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-5의 대화 흐름에 맞춰 아일랜드어로 새로 작성했습니다. 장모음 fada(á, é, í, ó, ú)를 모두 표기했습니다.",
+   "q": [
+    "Tá bean agus fear ag féachaint ar ghrianghraif. Cén ghrianghraf a bhfuil siad ag féachaint air?",
+    "타우 뱐 아거스 파르 에그 페아흐킨트 어르 그린라프. 켄 그린라프 아 부일 시아드 에그 페아흐킨트 에르?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Sin grianghraf den fhoireann sacair ina bhfuil do mhac á imirt, nach bhfuil?",
+     "시 그린라프 덴 이린 사커 이나 부일 도 바크 아우 이미르트, 나흐 부일",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Céacuí do mhac é?",
+     "케아퀴 도 바크 에",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Anseo é.",
+     "난쇼 에",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Á, is é an duine is mó san fhoireann é! Tá sé níos mó ná mise fiú!",
+     "아우, 이쉬 에 언 디네 이스 모 산 이린 에. 타우 세 니스 모 나우 미셰 퓨",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "Grianghraf den fhoireann sacair ina imríonn a mac — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 fada(긴)로 씁니다. ‘an duine is mó’는 문자 그대로 ‘가장 큰 사람’입니다. 건물·산은 ard를 씁니다.",
+    "fada는 장모음 표지입니다. mó는 ‘모-’처럼 길게, mise는 ‘미셰’처럼 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "라틴어(고전)",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자 + 장모음",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 고전 라틴어(장모음 표기)로 1-5 대화를 새로 작성했습니다. ‘사진(사진술)’은 photōgraphia, ‘축구팀’은 pīlae pedālis societās(발로 하는 공 놀이의 무리)로 옮겼습니다.",
+   "q": [
+    "Fēmina et vir photōgraphiam spectant. Quam photōgraphiam spectant?",
+    "페미나 에트 비르 포토그라피암 스펙탄트. 콰암 포토그라피암 스펙탄트?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Haec photōgraphia societātis pīlae pedālis est, in quā fīlius tuus ludit, nōnne?",
+     "하이크 포토그라피아 소키에타티스 필레 페달리스 에스트, 인 콰아 필리우스 투우스 루딧, 논네",
+     "이거 아드님이 뛰는 축구팀 사진이지요?"
+    ],
+    [
+     "남자",
+     "Uter fīlius tuus est?",
+     "우테르 필리우스 투우스 에스트",
+     "그중에서 어느 사람이 너네 아들이냐?"
+    ],
+    [
+     "여자",
+     "Hic.",
+     "히크",
+     "이 사람입니다."
+    ],
+    [
+     "남자",
+     "Eheu, longissimus in societāte est! Etiam quam mē longior est!",
+     "에헤우, 롱기시무스 인 소키에타테 에스트. 에티암 콰암 메 론기오르 에스트",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "Photōgraphia societātis pīlae pedālis, in quā fīlius ludit — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "장모음(ā ē ī ō ū)은 두 박자 길게 읽습니다. photōgraphia는 ‘포-토-그라-피-아’처럼 ō를 길게 늘입니다.",
+    "‘nōnne?’는 긍정의 대답을 기대하는 의문(‘~이지 않소?’)입니다. 고전 라틴어에서 이중모음 ae는 ‘아이’로 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-5의 대화 흐름에 맞춰 아프리칸스어로 새로 작성했습니다.",
+   "q": [
+    "’n Vrou en ’n man kyk na ’n foto. Watter foto kyk hulle na?",
+    "언 브라우 언 언 만 케이크 나 언 포투. 바터르 포투 케이크 휠러 나?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Dit is toch ’n foto van die sokkerspan waarin jou seun speel, nè?",
+     "딧 이스 토흐 언 포투 판 디 소커르스판 바린 요우 스어른 스플, 네",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Watter een is jou seun?",
+     "바터르 이언 이스 요우 스어른",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Dié een.",
+     "디 이언",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Nou ja, hy is die langste in die span. Ja, hy is selfs langer as ek!",
+     "노우 야, 하이 이스 디 랑스테 인 디 스판. 야, 하이 이스 셀프스 랑허르 아스 에크",
+     "이야, 걔가 팀에서 제일 크네. 그래, 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "’n Foto van die sokkerspan waarin haar seun speel — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "문장 끝의 ‘nè?’는 ‘그렇지?~이지?’라는 부가의문입니다. 네덜란드어의 ‘toch?’, 노르웨이어의 ‘ikke sant?’와 같은 자리입니다.",
+    "‘selfs’는 ‘심지어’입니다. ‘langer as ek’처럼 비교급 뒤에는 as(~보다)를 씁니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文 (普通话)",
+   "script": "간체자 + 병음",
+   "src": "85번",
+   "dur": "1:27",
+   "url": "https://www.youtube.com/watch?v=KnbwC17O4TI",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "제목이 ‘Reading a Chinese Journal’로 잘못 붙었지만, 문제 그림(축구팀 사진 네 장 선택지)과 시리즈 구성상 1-5 사진 묶음의 중국어판이 맞습니다. 자동 자막 트랙이 하나도 없어(captions 없음, 플레이어 ‘자막 사용 불가’) 대사를 읽을 수 없었고, 같은 채널·같은 시리즈의 확인된 다른 언어판 흐름에 맞춰 보통화 표기(간체자·병음·성조)로 복원했습니다.",
+   "q": [
+    "一位女士和一位男士正在看一张照片。他们在看哪张照片？",
+    "yí wèi nǚshì hé yí wèi nánshì zhèngzài kàn yì zhāng zhàopiàn. tāmen zài kàn nǎ zhāng zhàopiàn?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "这是你儿子参加的足球队的照片，对吧？",
+     "zhè shì nǐ érzi cānjiā de zúqiúduì de zhàopiàn, duì ba?",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "哪个是你儿子？",
+     "nǎ ge shì nǐ érzi?",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "这个。",
+     "zhè ge.",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "哇，他是队里个子最高的。他比我还高呢！",
+     "wā, tā shì duì lǐ gèzi zuì gāo de. tā bǐ wǒ hái gāo ne!",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "儿子参加的足球队的照片 — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 个子高(gèzi gāo)로 씁니다. ‘最高’는 ‘가장 높다’, ‘比我还高’는 ‘나보다 더 크다’입니다.",
+    "문장 끝의 ‘对吧？(duì ba)’는 ‘~이지?’라는 부가의문입니다. ‘吧’가 추측·확인의 어기조사입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話 (Cantonese)",
+   "script": "번체자 + 월병",
+   "src": "84번",
+   "dur": "1:25",
+   "url": "https://www.youtube.com/watch?v=WhNUMmhDtB8",
+   "badge": "자막 오인식 · 흐름 복원",
+   "note": "자동 자막이 광둥어가 아니라 깨진 영어로 오인식되어(\"title taken yet John Sam Cody taken pin…\") 그대로 쓸 수 없었습니다. 댓글(@hclim2183)이 0:58 구간 실제 대사 ‘呢張係你個仔隊足球隊嘅相呀？’를 인용하고 있어 그것을 근거로 홍콩식 광둥어 표기(번체자·월병·6성)로 복원했습니다.",
+   "q": [
+    "一個女人同一個男人睇緊一張相。佢哋睇緊邊張相呀？",
+    "jat go neoi5 jan4 tung4 jat go naam4 jan4 tai2 gan2 jat1 zoeng1 soeng3. keoi5 dei6 tai2 gan2 bin1 zoeng1 soeng3 aa3?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "呢張係你個仔喺足球隊嘅相呀？",
+     "ni1 zoeng1 hai6 nei5 go3 zai2 hai2 zuk1 kau4 deoi2 ge3 soeng3 aa3?",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "邊個係你個仔呀？",
+     "bin1 go3 hai6 nei5 go3 zai2 aa3?",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "呢個。",
+     "ni1 go3.",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "嘩，佢係成隊最高嗰個喎。佢仲高過我呀！",
+     "waa4, keoi5 hai6 sing4 deoi2 zeoi3 gou1 go2 go3 wo3. keoi5 zung6 gou1 gwo3 ngo5 aa3!",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "個仔喺足球隊嘅相 — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "광둥어에서 사람의 키는 高(gou1)로 씁니다. ‘最高’가 ‘가장 크다’, ‘仲高過我(더 크다)’입니다.",
+    "문장 끝의 ‘呀？(aa3)’는 부드럽게 묻는 어기조사입니다. ‘喎(wo3)’는 상대에게 알려 주는 느낌을 더합니다. 월병 6성: 1 고평·2 고상·3 중평·4 저평·5 저상·6 저평(저평입)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 스코틀랜드 저지대의 스코츠어(Scots)로 1-5 대화를 새로 작성했습니다.",
+   "q": [
+    "A wuman an a man are leukin at a photie. whit photie are they leukin at?",
+    "어 우먼 안 어 만 아르 뤼킨 앳 어 포티. 휫 포티 아르 데이 뤼킨 앳?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "That’s a photie o the fitba team yer loon plays for, isnae it?",
+     "대츠 어 포티 오 더 피트바 팀 예르 룬 플레이즈 포르, 이즈네 잇",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Whilk ane is yer loon?",
+     "휠크 에인 이스 예르 룬",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "That ane there.",
+     "대트 에인 데르",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Och, he’s the tawlest on the team. He’s even tawler nor me!",
+     "오크, 히즈 더 톨리스트 온 더 팀. 히즈 이븐 톨러 노르 미",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "A photie o the fitba team her loon plays for — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘loon’은 스코츠어로 ‘남자아이’, ‘quine’은 ‘여자아이’입니다. ‘fitba’는 football이 스코츠 발음으로 굳은 말입니다.",
+    "‘isnae’는 is not이 준 말입니다. 비교급 뒤에는 영어 than 대신 ‘nor’를 씁니다(tawler nor me)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney Rhyming Slang",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어·방언(런던 동부 코크니)입니다. 1-5 대화를 코크니 말투와 운율 슬랭으로 새로 작성했습니다.",
+   "q": [
+    "A mum and her mate are ’avin a butchers at a piccie. Which one are they lookin’ at?",
+    "어 머 앤 허 메이트 아르 아빙 어 부처스 앳 어 피키. 윗치 원 아르 데이 루킨 앳?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "That’s your boy’s footie team, innit? ’Ave a butchers.",
+     "대츠 요어 보이즈 푸티 팀, 이닛. 애브 어 부처스",
+     "이거 너네 아들 축구팀 사진이지? 한번 보세요."
+    ],
+    [
+     "남자",
+     "Which one’s my boy then?",
+     "윗치 원즈 마이 보이 젠",
+     "어느 사람이 우리 아들이야?"
+    ],
+    [
+     "여자",
+     "That one there, aint it.",
+     "대트 원 데어, 에인트 잇",
+     "저기 있는 거요, 그렇지요."
+    ],
+    [
+     "남자",
+     "Blimey, he’s the tallest in the team! Towers over me, he does!",
+     "블라이미, 히즈 더 톨리스트 인 더 팀. 타워스 오버 미, 히 더즈",
+     "이야, 걔가 팀에서 제일 크네! 나보다 한참 크다고!"
+    ]
+   ],
+   "ans": "A piccie of her boy’s footie team — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘’ave a butchers’는 ‘butcher’s hook = look(보다)’에서 온 운율 슬랭입니다. 뒷단어를 떼고 앞단어만 씁니다.",
+    "‘innit?’는 isn’t it이 준 부가의문입니다. h를 떼는 말투(’avin, ’alf)와 ‘blimey(김칫독 놀랍다)’가 코크니의 표지입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "82번",
+   "dur": "1:33",
+   "url": "https://www.youtube.com/watch?v=BzvBCUBpPxY",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(ru/asr)입니다. 댓글(@batgirlp5561)이 ‘рассматривают(자세히 보다)’·‘выше(더 크다)’ 어휘를 짚어 주고 있습니다.",
+   "q": [
+    "Мужчина и женщина рассматривают фотографию. На какую фотографию они смотрят?",
+    "무쉬나 이 젠시나 라스마트리바윳 파타그라피유. 나 카쿠유 파타그라피유 아니 스마트랴트?",
+    "남자와 여자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Это фотография футбольной команды твоего сына, не так ли? Который из них твой сын?",
+     "에타 파타그라피야 푸트볼나이 코만디 트바보 시나, 네 타크 리? 카토리이 이즈 니흐 트보이 시н",
+     "이거 너네 아들 축구팀 사진이지? 그중에서 누가 너네 아들이야?"
+    ],
+    [
+     "남자",
+     "Вот этот.",
+     "보트 에따트",
+     "이 사람이야."
+    ],
+    [
+     "여자",
+     "О, он самый высокий в команде.",
+     "오, 온 사미이 브시소키 프 카만데",
+     "이야, 걔가 팀에서 제일 크네."
+    ],
+    [
+     "남자",
+     "Он даже выше, чем я.",
+     "온 다제 브시셰, 첨 야",
+     "나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Фотография футбольной команды сына — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 высокий(높다)로 씁니다. ‘самый высокий’가 ‘가장 큰’, ‘выше, чем я’가 ‘나보다 크다’입니다.",
+    "‘не так ли?’는 ‘그렇지 않은가’라는 부가의문입니다. 회화에서는 ‘правда?’(~이지?)가 더 흔합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자(і, ї, є, ґ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-5의 대화 흐름에 맞춰 우크라이나어로 새로 작성했습니다.",
+   "q": [
+    "Жінка та чоловік розглядають фотографію. На яку фотографію вони дивляться?",
+    "진카 타 촐로비크 로즈그랴다윳 포토크라피유. 나 야쿠 포토크라피유 보니 디블랴댜?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Це фотографія футбольної команди твого сина, чи не так? Которий з них твій син?",
+     "체 포토크라피야 푸트볼노이 코만디 트보고 시나, 치 네 타크? 코토리이 즈 니흐 트비이 시나",
+     "이거 너네 아들 축구팀 사진이지? 그중에서 누가 너네 아들이야?"
+    ],
+    [
+     "남자",
+     "Ось цей.",
+     "오시 처이",
+     "이 사람이야."
+    ],
+    [
+     "여자",
+     "Він найвищий у команді.",
+     "빈 나이비시 우 코만디",
+     "걔가 팀에서 제일 크네."
+    ],
+    [
+     "남자",
+     "Він навіть вищий за мене.",
+     "빈 나빗 비시 자 메네",
+     "나보다도 더 크잖아."
+    ]
+   ],
+   "ans": "Фотографія футбольної команди сина — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "‘чи не так?’는 ‘그렇지 않습니까’라는 부가의문입니다. 일상에서는 ‘так?’(~이지?)가 흔합니다.",
+    "і는 ‘이’, ї는 ‘이(yi)’, є는 ‘예’입니다. вищий(더 큰)의 и는 러시아어 и와 소리가 다릅니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 1-5의 대화 흐름에 맞춰 현대 그리스어로 새로 작성했습니다. 악센트(τόνος)를 모두 표기했습니다.",
+   "q": [
+    "Μια γυναίκα και ένας άντρας κοιτούν μια φωτογραφία. Ποια φωτογραφία κοιτούν;",
+    "먀 기네카 케 에나스 안드라스 퀴툰 먀 포토크라피아. 피야 포토크라피아 퀴툰?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "Αυτή είναι η φωτογραφία της ποδοσφαιρικής ομάδας του γιου σου, έτσι δεν είναι;",
+     "아프티 이네 이 포토크라피아 티스 포도스페리키스 오미다스 투 요우 수, 에치 뎐 이네",
+     "이거 너네 아들 축구팀 사진이지?"
+    ],
+    [
+     "남자",
+     "Ποιος είναι ο γιος σου;",
+     "피오스 이네 오 요스 수",
+     "어느 사람이 너네 아들이야?"
+    ],
+    [
+     "여자",
+     "Αυτός εδώ.",
+     "아프토스 에도",
+     "이 사람이요."
+    ],
+    [
+     "남자",
+     "Γεια σου, είναι ο ψηλότερος στην ομάδα! Είναι πιο ψηλός κι από μένα!",
+     "예아 수, 이네 오 실로테로스 스튼 오미다. 이네 피오 실로스 키 아포 메나",
+     "이야, 걔가 팀에서 제일 크네! 나보다도 더 크잖아!"
+    ]
+   ],
+   "ans": "Η φωτογραφία της ποδοσφαιρικής ομάδας του γιου — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "사람의 키는 ψηλός(높다)로 씁니다. ‘ο ψηλότερος’가 ‘가장 키가 큰 사람’입니다. 건물·산은 ψηλός가 아니라 υψηλός 계열 표현을 씁니다.",
+    "‘έτσι δεν είναι;’는 ‘그렇지 않니?~이지?’라는 부가의문입니다. 강세 악센트(τόνος)가 붙은 음절을 세게 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "83번",
+   "dur": "1:30",
+   "url": "https://www.youtube.com/watch?v=4FuD8pYK2mc",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막이 정상(ja/asr)입니다. 댓글(@Hanyamanusiabiasa, @terebiomimasu)이 ‘高い’와 ‘(サッ)カーチーム’를 듣고 정답을 맞혔다고 적어 둔 것이 대사 확인의 보조 근거입니다.",
+   "q": [
+    "女の人と男の人が写真を見ています。どの写真を見ていますか。",
+    "온나노 히토와 오토코노 히토 토 샤신오 미테이마스. 도노 샤신오 미테이마스카?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+   ],
+   "lines": [
+    [
+     "여자",
+     "息子さんのサッカーチームの写真ですね。",
+     "무스코산노 사카카치무노 샤신데스네",
+     "아드님 축구팀 사진이군요."
+    ],
+    [
+     "남자",
+     "息子さんはどれですか。",
+     "무스코산와 도레데스카",
+     "어느 사람이 아드님이에요?"
+    ],
+    [
+     "여자",
+     "これです。",
+     "코레데스",
+     "이 사람입니다."
+    ],
+    [
+     "남자",
+     "わあ、一番背が高いですね。私より高いですよ。",
+     "와아, 이치반 세가 타카이데스네. 와타시요리 타카이데스요",
+     "이야, 팀에서 제일 크네. 나보다도 크잖아."
+    ]
+   ],
+   "ans": "息子さんのサッカーチームの写真 — 아들이 뛰는 축구팀 사진.",
+   "tips": [
+    "일본어에서 사람의 키는 背が高い(세가타카이)로 씁니다. ‘一番背が高い’가 ‘가장 크다’입니다. 山が高い은 산의 높이입니다.",
+    "문장 끝의 ‘ですね’는 상대의 동의를 구는 말입니다. ‘~じゃないですか’로도 바꿔 쓸 수 있습니다."
+   ],
+   "pitch": [
+    "息子さんの",
+    "むL すL こL さH んL さH んL のL",
+    "サッカーチームの",
+    "さH っL かL ーL ちH ィL ーL むL のL",
+    "写真ですね",
+    "しゃL しL んL でL すL ねL",
+    "息子さんは",
+    "むL すL こL さH んL わL",
+    "どれですか",
+    "どL れL でL すL かL",
+    "これです",
+    "こH れL でL すL",
+    "わあ、",
+    "わH あL",
+    "一番",
+    "いL ちH ばL んL",
+    "背が高いですね",
+    "せL がL たH かL いL でL すL ねL",
+    "私より",
+    "わL たL しL よL りL",
+    "高いですよ",
+    "たH かL いL でL すL よL"
+   ]
+  }
+ ]
+}

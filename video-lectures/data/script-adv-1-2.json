@@ -1,0 +1,1627 @@
+{
+ "id": "adv-1-2",
+ "level_key": "adv",
+ "level": "상급자",
+ "level_en": "advanced",
+ "level_en_name": "Advanced",
+ "lesson": "1-2",
+ "title": "헬스장 등록하기",
+ "title_en": "Getting a Gym Membership",
+ "pdf": "상급자-1-2-헬스장-등록하기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "18번",
+   "dur": "4:17",
+   "url": "https://www.youtube.com/watch?v=ymQpD5JunCg",
+   "badge": "자동 자막 확인",
+   "note": "도입부와 맺음말이 영어로 섞여 인식되었고, ‘직원에게·일반 회원·야간·가기 전에’를 ASR이 ‘이회에·일반 회어·야감·가기적인’으로 받아썼습니다. 문맥으로 바로잡았고, 마지막 문장의 ‘이 회원 등급’은 앞의 설명에 맞춰 ‘일반 회원 등급’으로 복원했습니다.",
+   "q": [
+    "남자가 스포츠 센터에 등록하고 직원에게 안내를 받고 있습니다. 남자는 어떤 회원 등급을 선택할 것입니까?",
+    "—",
+    "남자가 스포츠 센터에 등록하고 직원에게 안내를 받습니다. 그가 고를 회원 등급은 무엇입니까?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "먼저 저희 센터의 회원 등급 종류에 대해서 안내 책자를 보면서 설명해 드릴게요. 일반 회원은 요일에 상관없이 언제나 이용하실 수 있습니다. 반면에 이른 아침에만 이용할 수 있는 조조 회원 등급, 그리고 저녁에만 오실 수 있는 분들을 위한 야간 회원 등급도 있습니다.",
+     "—",
+     "먼저 저희 센터의 회원 등급을 안내 책자를 보면서 설명해 드릴게요. 일반 회원은 요일과 상관없이 언제나 이용하실 수 있습니다. 반면에 이른 아침에만 이용할 수 있는 조조 회원, 저녁에만 오실 수 있는 분을 위한 야간 회원 등급도 있습니다."
+    ],
+    [
+     "남자",
+     "조조 회원들의 이용 시간은 어떻게 되나요?",
+     "—",
+     "조조 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "조조 회원 등급이신 분들은 아침 6시부터 10시까지 운동 시설을 사용하실 수 있고, 야간 회원 등급이신 분들은 저녁 6시부터 밤 11시까지 사용하실 수 있습니다. 조조 회원 등급은 9시부터 5시까지 일하시는 분들에게 인기가 많습니다. 그리고 헬스 클럽이나 수영장 중 한 시설만 이용할 수 있는 회원 등급도 마련되어 있습니다.",
+     "—",
+     "조조 회원은 아침 6시부터 10시까지, 야간 회원은 저녁 6시부터 밤 11시까지 운동 시설을 쓰실 수 있습니다. 조조 등급은 9시부터 5시까지 일하는 분들에게 인기가 많고, 헬스장이나 수영장 중 하나만 쓰는 등급도 있습니다."
+    ],
+    [
+     "남자",
+     "그렇군요. 그럼 조조 회원 등급인 사람들은 출근하는 길에 들러서 운동 시설을 이용할 수 있겠네요. 저는 헬스클럽이랑 수영장 둘 다 이용하고 싶어요. 평일에는 회사에 가기 전에 아침에 들러서 운동하고 주말에는 수영장을 이용할 것 같은데, 혹시 주중엔 조조로, 주말에는 하루 종일 사용할 수 있는 회원 등급이 있나요?",
+     "—",
+     "그렇군요. 그러면 조조 회원은 출근길에 들러서 운동할 수 있겠네요. 저는 헬스장과 수영장을 둘 다 쓰고 싶어요. 평일에는 출근 전에 아침에 들러서 운동하고 주말에는 수영장을 쓸 것 같은데, 주중에는 조조로, 주말에는 종일 쓸 수 있는 등급이 있나요?"
+    ],
+    [
+     "직원",
+     "죄송하지만 그런 회원 등급은 없습니다.",
+     "—",
+     "죄송하지만 그런 회원 등급은 없습니다."
+    ],
+    [
+     "남자",
+     "알겠습니다. 주말에 일찍 일어날 수가 없을 것 같으니 일반 회원 등급을 선택할게요.",
+     "—",
+     "알겠습니다. 주말에 일찍 일어나기는 어려울 것 같으니 일반 회원 등급으로 할게요."
+    ]
+   ],
+   "ans": "일반 회원 등급. 조조(6~10시)·야간(18~23시)은 시간 제한이 있고, “주중 조조 + 주말 종일” 등급은 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓸 수 있는 일반 회원을 고릅니다.",
+   "tips": [
+    "‘조조(早朝)’는 이른 아침이라는 한자어입니다. 회원 등급 이름으로 쓰일 때는 “출근 전에 오는 사람”을 겨냥한 등급이라는 뜻입니다.",
+    "‘반동(反動)’은 어떤 움직임 뒤에 반대로 오는 힘입니다. 캠페인 뒤 매출이 줄어드는 현상을 가리킬 때도 씁니다(1-1 발표 편)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어 (영국식 RP)",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English (RP)",
+   "script": "Latin",
+   "src": "21번",
+   "dur": "3:19",
+   "url": "https://www.youtube.com/watch?v=t8IruFRrO50",
+   "badge": "자동 자막 확인",
+   "note": "원본은 미국판(English USA)입니다. 요청하신 표준 순서에 맞춰 영국식 RP 표기로 옮겼습니다 — gym / swimming pool / at any time on any day of the week / 9-to-5. 미국판 원문은 “the gym and the pool”, “6 a.m. to 10 a.m.”처럼 같은 대화를 씁니다.",
+   "q": [
+    "A man is joining a sports club and getting information on its policies. What type of membership will he choose?",
+    "어 맨 이즈 조이닝 어 스포츠 클럽 앤 게팅 인포메이션 온 이츠 폴리시즈. 왓 타입 오브 멤버십 윌 히 추즈?",
+    "남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "Staff",
+     "Let me start by explaining our club’s different membership options, as described in this brochure. Regular members can use the gym and the swimming pool at any time on any day of the week. But we also offer early-morning memberships, where people can use the facilities only in the early morning, and evening memberships for people who only want to come in the evening.",
+     "레 미 스타트 바이 익스플레이닝 아우어 클럽스 디프런트 멤버십 옵션즈, 애즈 디스크라이브드 인 디스 브로슈어. 레귤러 멤버스 캔 유즈 더 짐 앤 더 스위밍 풀 앳 애니 타임 온 애니 데이 오브 더 위크. 벗 위 올소 오퍼 얼리 모닝 멤버십스, 웨어 피플 캔 유즈 더 퍼실리티즈 온리 인 디 얼리 모닝, 앤 이브닝 멤버십스 포 피플 후 온리 원트 투 컴 인 디 이브닝.",
+     "이 클럽의 회원권 종류를 안내 책자대로 설명해 드릴게요. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 그 밖에 이른 아침에만 시설을 쓸 수 있는 조조 회원권, 저녁에만 오는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "Man",
+     "What are the hours for the early-morning members?",
+     "왓 아 더 아워즈 포 디 얼리 모닝 멤버스?",
+     "조조 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "Staff",
+     "Early-morning members can use the facilities from six to ten in the morning, and evening members from six to eleven at night. The early-morning type is popular with people in nine-to-five jobs. And we also offer memberships for just the gym or just the pool, if you only want to use one of them.",
+     "얼리 모닝 멤버스 캔 유즈 더 퍼실리티즈 프롬 식스 투 텐 인 더 모닝, 앤 이브닝 멤버스 프롬 식스 투 일레븐 앳 나이트. 디 얼리 모닝 타입 이즈 파퓰러 위드 피플 인 나인 투 파이브 잡스. 앤 위 올소 오퍼 멤버십스 포 저스트 더 짐 오어 저스트 더 풀, 이프 유 온리 원트 투 유즈 원 오브 뎀.",
+     "조조 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 조조형은 9시부터 5시까지 일하는 분들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 이용하는 회원권도 있습니다."
+    ],
+    [
+     "Man",
+     "I see. So early-morning members can stop by on their way to work and use the facilities. I want to use both the gym and the pool. I think I’ll use the gym in the early morning before work on weekdays, and the pool at the weekend. Do you have a membership that covers early mornings on weekdays but all day at the weekend?",
+     "아이 시. 소 얼리 모닝 멤버스 캔 스톱 바이 온 데어 웨이 투 워크 앤 유즈 더 퍼실리티즈. 아이 원트 투 유즈 보스 더 짐 앤 더 풀. 아이 싱크 아일 유즈 더 짐 인 디 얼리 모닝 비포 워크 온 위크데이즈, 앤 더 풀 앳 더 위켄드. 두 유 해브 어 멤버십 댓 커버즈 얼리 모닝즈 온 위크데이즈 벗 올 데이 앳 더 위켄드?",
+     "그렇군요. 그러면 조조 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장을 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "Staff",
+     "We’re sorry, but we don’t offer a membership like that, sir.",
+     "위어 쏘리, 벗 위 돈트 오퍼 어 멤버십 라이크 댓, 서.",
+     "죄송하지만 그런 회원권은 없습니다, 손님."
+    ],
+    [
+     "Man",
+     "That’s all right. I don’t think I can get up that early at the weekend, so I’ll choose this membership.",
+     "댓츠 올 라이트. 아이 돈트 싱크 아이 캔 겟 업 댓 얼리 앳 더 위켄드, 소 아일 추즈 디스 멤버십.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "Regular membership(일반 회원권). 주중 아침 + 주말 종일을 함께 덮는 회원권이 없다고 했으므로, 시간·요일 제한 없이 gym과 pool을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "RP에서는 ‘at the weekend’가 미국식 ‘on the weekend’에 해당합니다. ‘9-to-5 job’은 “아홉 시부터 다섯 시까지 하는 일”, 곧 정시 출퇴근을 뜻합니다.",
+    "‘stop by’는 지나가는 길에 잠깐 들른다는 뜻입니다. ‘swimming pool’이 격식 있는 표기이고 회원권 안내에서는 ‘the pool’로 줄여 말합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "Latin",
+   "src": "19번",
+   "dur": "4:39",
+   "url": "https://www.youtube.com/watch?v=7rE54etfrqQ",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막에서 ‘Feier abendmgliedschaft’를 ‘Feierabendmitgliedschaft’로, ‘6R bis 10’을 ‘6 bis 10 Uhr’로 바로잡았습니다. 동영상 댓글에서도 “마지막 두 선택지가 애매하다”는 논쟁이 많은 편인데, 정답 화면은 일반 회원입니다.",
+   "q": [
+    "Ein Mann möchte Mitglied in einem Sportverein werden und bekommt gerade Informationen über dessen Richtlinien. Welche Art der Mitgliedschaft wird er nehmen?",
+    "아인 만 뫼히테 미트글리트 인 아이넴 슈포르트페라인 베르덴 운트 베콤트 게라데 인포르마치오넨 위버 데센 리히트리니엔. 벨헤 아르트 데어 미트글리트샤프트 비르트 에어 네멘?",
+    "한 남자가 스포츠 클럽 회원이 되려고 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Lassen Sie mich mit der Erklärung über die verschiedenen Mitgliedschaftsoptionen beginnen, wie sie in der Broschüre beschrieben sind. Das reguläre Mitglied kann die Sporthalle und das Schwimmbecken jeden Tag rund um die Uhr benutzen. Wir bieten jedoch auch die sogenannte Frühaufstehermitgliedschaft an, mit der man die Einrichtung nur in der Früh benutzen kann, und die Feierabendmitgliedschaft für Personen, die nur am Abend kommen wollen.",
+     "라센 지 미히 미트 데어 에어클레룽 위버 디 페어쉬데넨 미트글리트샤프츠옵치오넨 베기넨, 비 지 인 데어 브로슈어 베슈리벤 진트. 다스 레굴레레 미트글리트 칸 디 슈포르트할레 운트 다스 슈빔베켄 예덴 타크 룬트 움 디 우어 베누첸. 비어 비텐 예도흐 아우흐 디 게난테 프뤼아우프슈테어미트글리트샤프트 안, 미트 데어 만 디 아인리히퉁 누어 인 데어 프뤼 베누첸 칸, 운트 디 피어아벤트미트글리트샤프트 퓌어 페어조넨, 디 누어 암 아벤트 코멘 볼렌.",
+     "회원권 종류를 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제나 헬스장과 수영장을 쓸 수 있습니다. 그 밖에 이른 아침에만 시설을 쓸 수 있는 ‘조조 회원권’, 저녁에만 오려는 분을 위한 ‘퇴근 후 회원권’도 있습니다."
+    ],
+    [
+     "남자",
+     "Wann kann man als Frühaufstehermitglied die Einrichtung nutzen?",
+     "반 칸 만 알스 프뤼아우프슈테어미트글리트 디 아인리히퉁 누첸?",
+     "조조 회원은 언제 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Frühaufstehermitglieder können die Anlage von 6 bis 10 Uhr benutzen, Feierabendmitglieder von 18 bis 23 Uhr. Der Mitgliedschaftstyp Frühaufsteher wird sehr gern von Büroangestellten genutzt, die von 9 bis 17 Uhr arbeiten. Wir bieten außerdem Mitgliedschaften an, bei denen man entweder nur die Sporthalle oder nur das Schwimmbecken benutzen kann, falls Sie nur eines von beiden nutzen wollen.",
+     "프뤼아우프슈테어미트글리더 쾨넨 디 안라게 폰 젝스 비스 체인 우어 베누첸, 피어아벤트미트글리더 폰 아흐트첸 비스 드라이운트츠반치히 우어. 데어 미트글리트샤프츠튑 프뤼아우프슈테어 비르트 제어 게른 폰 뷔로앙게슈텔텐 게누츠트, 디 폰 노인 비스 지프첸 우어 아르바이텐. 비어 비텐 아우서뎀 미트글리트샤프텐 안, 바이 데넨 만 엔트베더 누어 디 슈포르트할레 오더 누어 다스 슈빔베켄 베누첸 칸, 팔스 지 누어 아인스 폰 바이덴 베누첸 볼렌.",
+     "조조 회원은 6시부터 10시까지, 퇴근 후 회원은 18시부터 23시까지 시설을 쓸 수 있습니다. 조조형은 9시부터 17시까지 일하는 사무직에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 이용하는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ich verstehe. Also können Frühaufstehermitglieder auf dem Weg zur Arbeit vorbeikommen und die Anlagen nutzen. Ich würde gerne beides, sowohl Sporthalle als auch das Schwimmbecken, benutzen. Ich glaube, ich werde die Sporthalle wochentags am frühen Morgen benutzen, bevor ich zur Arbeit gehe, und dann das Schwimmbecken am Wochenende. Bieten Sie eventuell eine Mitgliedschaft an, mit der man werktags nur am Morgen und am Wochenende den ganzen Tag die Einrichtungen nutzen kann?",
+     "이히 페어슈테어. 알소 쾨넨 프뤼아우프슈테어미트글리더 아우프 뎀 베크 추어 아르바이트 포어바이코멘 운트 디 안라겐 누첸. 이히 뷔르데 게르네 바이데스, 조볼 슈포르트할레 알스 아우흐 다스 슈빔베켄, 베누첸. 이히 글라우베, 이히 베르데 디 슈포르트할레 보헨탁스 암 프뤼엔 모르겐 베누첸, 베보어 이히 추어 아르바이트 게에, 운트 단 다스 슈빔베켄 암 보헨엔데. 비텐 지 에벤투엘 아이네 미트글리트샤프트 안, 미트 데어 만 베르크탁스 누어 암 모르겐 운트 암 보헨엔데 덴 간첸 타크 디 아인리히퉁엔 누첸 칸?",
+     "그렇군요. 그러면 조조 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일 이른 아침에 출근 전 헬스장을, 주말에는 수영장을 쓸 생각입니다. 평일은 아침만, 주말은 종일 시설을 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Tut mir leid, eine solche Mitgliedschaft bieten wir nicht an.",
+     "투트 미어 라이트, 아이네 졸헤 미트글리트샤프트 비텐 비어 니히트 안.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Okay. Ich glaube nicht, dass ich am Wochenende so früh aufstehen kann, darum nehme ich diese Mitgliedschaft.",
+     "오케이. 이히 글라우베 니히트, 다스 이히 암 보헨엔데 조 프뤼 아우프슈테엔 칸, 다룸 네메 이히 디제 미트글리트샤프트.",
+     "알겠습니다. 주말에 그렇게 일찍 일어날 수는 없을 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "das reguläre Mitglied(일반 회원). Frühaufsteher(조조)는 6~10시, Feierabend(퇴근 후)는 18~23시로 제한이 있고, 주중 아침 + 주말 종일 조합은 없다고 했으므로 일반 회원을 고릅니다.",
+   "tips": [
+    "Frühaufsteher는 직역하면 ‘일찍 일어나는 사람’, Feierabend는 ‘퇴근 후 여유 시간’입니다. 회원권 이름에 붙어 시간대를 나타냅니다.",
+    "독일어는 동사가 문장 끝으로 가는 경우가 많습니다(… benutzen kann). 소리로 들을 때는 문장 끝 동사를 먼저 예상하며 듣습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어 (멕시코판)",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español (México)",
+   "script": "Latin",
+   "src": "22번",
+   "dur": "4:12",
+   "url": "https://www.youtube.com/watch?v=SZvm3rIU8lg",
+   "badge": "자동 자막 확인",
+   "note": "멕시코판 자막을 그대로 옮겼습니다. 수영장은 스페인에서 ‘piscina’, 멕시코에서는 ‘alberca’입니다. ‘de 6 a a 10 a’처럼 끊긴 시간 표기는 ‘de 6 a.m. a 10 a.m.’으로, ‘nu9 a cco’는 ‘de nueve a cinco’로 바로잡았습니다.",
+   "q": [
+    "Un hombre se está enrolando a un club deportivo y está obteniendo información sobre sus políticas. ¿Qué tipo de membresía va a elegir?",
+    "운 옴브레 세 에스타 엔롤란도 아 운 클루브 데포르티보 이 에스타 오브테니엔도 인포르마시온 소브레 수스 폴리티카스. 케 티포 데 멤브레시아 바 아 엘레히르?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Déjeme empezar explicándole nuestros diferentes tipos de membresías, como se describe en el folleto. Miembros regulares pueden usar el gimnasio y la alberca a cualquier hora, en cualquier día de la semana. Pero también ofrecemos membresías matutinas, en las que la gente puede usar las instalaciones solo en la mañana. También tenemos membresías nocturnas para la gente que quiere venir solo en la noche.",
+     "데헤메 엠페사르 엑스플리칸돌레 누에스트로스 디페렌테스 티포스 데 멤브레시아스, 코모 세 데스크리베 엔 엘 폴레토. 미엠브로스 레굴라레스 푸에덴 우사르 엘 힘나시오 이 라 알베르카 아 쿠알키에르 오라, 엔 쿠알키에르 디아 데 라 세마나. 페로 탐비엔 오프레세모스 멤브레시아스 마투티나스, 엔 라스 케 라 헨테 푸에데 우사르 라스 인스탈라시오네스 솔로 엔 라 마냐나. 탐비엔 테네모스 멤브레시아스 녹투르나스 파라 라 헨테 케 키에레 베니르 솔로 엔 라 노체.",
+     "회원권 종류를 안내 책자대로 설명해 드릴게요. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 조조 회원권도 있고, 저녁에만 오려는 분을 위한 야간 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "¿Cuáles son los horarios para las membresías matutinas?",
+     "쿠알레스 손 로스 오라리오스 파라 라스 멤브레시아스 마투티나스?",
+     "조조 회원권의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Los miembros matutinos pueden usar las instalaciones de 6 a.m. a 10 a.m., y los miembros nocturnos pueden usarlas de 6 p.m. a 11 p.m. El tipo de membresía matutino es popular entre la gente que trabaja de nueve a cinco. Y también ofrecemos membresías solo para el gimnasio o solo para la alberca, si es que solo quiere hacer uso de uno de ellos.",
+     "로스 미엠브로스 마투티노스 푸에덴 우사르 라스 인스탈라시오네스 데 세이스 아.엠. 아 디에스 아.엠., 이 로스 미엠브로스 녹투르노스 푸에덴 우사를라스 데 세이스 피.엠. 아 온세 피.엠. 엘 티포 데 멤브레시아 마투티노 에스 포풀라르 엔트레 라 헨테 케 트라바하 데 누에베 아 신코. 이 탐비엔 오프레세모스 멤브레시아스 솔로 파라 엘 힘나시오 오 솔로 파라 라 알베르카, 시 에스 케 솔로 키에레 아세르 우소 데 우노 데 엘료스.",
+     "조조 회원은 오전 6시부터 10시까지, 야간 회원은 오후 6시부터 11시까지 시설을 쓸 수 있습니다. 조조형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 이용하는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ya veo. Entonces los miembros matutinos pueden llegar y usar las instalaciones de camino al trabajo. Yo quiero usar ambos, el gimnasio y la alberca. Creo que usaré el gimnasio temprano en la mañana antes de ir a trabajar entre semana, y voy a hacer uso de la alberca los fines de semana. ¿Tienen membresías que cubran horario matutino entre semana y todo el día los fines de semana?",
+     "야 베오. 엔톤세스 로스 미엠브로스 마투티노스 푸에덴 예가르 이 우사르 라스 인스탈라시오네스 데 카미노 알 트라바호. 요 키에로 우사르 암보스, 엘 힘나시오 이 라 알베르카. 크레오 케 우사레 엘 힘나시오 템프라노 엔 라 마냐나 안테스 데 이르 아 트라바하르 엔트레 세마나, 이 보이 아 아세르 우소 데 라 알베르카 로스 피네스 데 세마나. 티에넨 멤브레시아스 케 쿠브란 오라리오 마투티노 엔트레 세마나 이 토도 엘 디아 로스 피네스 데 세마나?",
+     "그렇군요. 그러면 조조 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Lo sentimos, señor, pero no ofrecemos ese tipo de membresías.",
+     "로 센티모스, 세뇨르, 페로 노 오프레세모스 에세 티포 데 멤브레시아스.",
+     "죄송합니다, 손님. 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Está bien. No creo poderme levantar temprano los fines de semana, así que elegiré esta opción de membresía.",
+     "에스타 비엔. 노 크레오 포데르메 레반타르 템프라노 로스 피네스 데 세마나, 아시 케 엘레히레 에스타 옵시온 데 멤브레시아.",
+     "알겠습니다. 주말에 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "일반 회원권(membresía regular). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "멕시코에서는 수영장을 alberca라고 합니다. 스페인에서는 piscina, 남미 일부에서는 pileta를 씁니다.",
+    "‘entre semana’는 평일, ‘los fines de semana’는 주말입니다. ‘de nueve a cinco’는 정시 출퇴근을 가리키는 관용 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "Latin",
+   "src": "26번",
+   "dur": "3:57",
+   "url": "https://www.youtube.com/watch?v=sfVLtXFXmFw",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막에서 ‘si sta esprimendo’를 ‘si sta iscrivendo’로, ‘solo di siero’를 ‘solo di sera’로, ‘un iscrizione’을 ‘un’iscrizione’으로 바로잡았습니다.",
+   "q": [
+    "Un uomo si sta iscrivendo a uno sport club e si sta informando sul regolamento. Che tipo di iscrizione sceglie?",
+    "운 우오모 시 스타 이스크리벤도 아 우노 스포르트 클럽 에 시 스타 인포르만도 술 레골라멘토. 케 티포 디 이스크리치오네 셸리에?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정을 알아보고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Mi faccia iniziare spiegandole le varie opzioni di iscrizione al nostro club, come descritto in questo depliant. I soci normali possono usare la palestra e la piscina in qualsiasi orario di qualunque giorno della settimana. Ma noi offriamo anche iscrizioni per la fascia oraria mattutina, con la quale le persone possono usare le attrezzature solo al mattino presto, e iscrizioni per la fascia serale, per le persone che vogliono venire solo di sera.",
+     "미 파차 이니치아레 스피에간돌레 레 바리에 오치오니 디 이스크리치오네 알 노스트로 클럽, 코메 데스크리토 인 퀘스토 데플리안트. 이 소치 노르말리 포소노 우사레 라 팔레스트라 에 라 피시나 인 쿠알시아시 오라리오 디 쿠알룬케 조르노 델라 세티마나. 마 노이 오프리아모 안케 이스크리치오니 페르 라 파샤 오라리아 마투티나, 콘 라 콸레 레 페르소네 포소노 우사레 레 아트레차투레 솔로 알 마티노 프레스토, 에 이스크리치오니 페르 라 파샤 세랄레, 페르 레 페르소네 케 볼리오노 베니레 솔로 디 세라.",
+     "회원권 종류를 이 안내 책자대로 설명해 드릴게요. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 기구를 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Quali sono gli orari per i soci della fascia mattutina?",
+     "콸리 소노 리 오라리 페르 이 소치 델라 파샤 마투티나?",
+     "오전 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "I soci del mattino possono usare le attrezzature dalle 6 alle 10; i soci serali le possono usare dalle 18 alle 23. Il tipo della fascia oraria mattutina è molto popolare tra le persone che lavorano dalle 9 alle 17. Inoltre offriamo anche iscrizioni solo per la palestra o solo per la piscina, se lei vuole usufruire solo di una delle due.",
+     "이 소치 델 마티노 포소노 우사레 레 아트레차투레 달레 세이 알레 디에치; 이 소치 세랄리 레 포소노 우사레 달레 디치오토 알레 벤티트레. 일 티포 델라 파샤 오라리아 마투티나 에 몰토 포폴라레 트라 레 페르소네 케 라보라노 달레 노베 알레 디치아셋테. 이놀트레 오프리아모 안케 이스크리치오니 솔로 페르 라 팔레스트라 오 솔로 페르 라 피시나, 세 레이 볼레 우수프루이레 솔로 디 우나 델레 두에.",
+     "오전 회원은 6시부터 10시까지, 저녁 회원은 18시부터 23시까지 기구를 쓸 수 있습니다. 오전형은 9시부터 17시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 이용하는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Capisco. Quindi i soci del mattino possono passare e usare le attrezzature prima di andare al lavoro. Io voglio usare sia la palestra che la piscina. Penso che usufruirò della palestra di primo mattino prima di andare al lavoro nei giorni feriali, e che userò la piscina nel fine settimana. Avete un’iscrizione che copra la fascia mattutina nei giorni feriali ma tutto il giorno nel fine settimana?",
+     "카피스코. 퀸디 이 소치 델 마티노 포소노 파사레 에 우사레 레 아트레차투레 프리마 디 안다레 알 라보로. 이오 볼리오 우사레 시아 라 팔레스트라 케 라 피시나. 펜소 케 우수프루이로 델라 팔레스트라 디 프리모 마티노 프리마 디 안다레 알 라보로 네이 조르니 페리알리, 에 케 우제로 라 피시나 넬 피네 세티마나. 아베테 운 이스크리치오네 케 코프라 라 파샤 마투티나 네이 조르니 페리알리 마 투토 일 조르노 넬 피네 세티마나?",
+     "그렇군요. 그러면 오전 회원은 출근 전에 들러서 기구를 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 오전만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Ci dispiace, signore, ma non offriamo un’iscrizione del genere.",
+     "치 디스피아체, 시뇨레, 마 논 오프리아모 운 이스크리치오네 델 제네레.",
+     "죄송합니다, 손님. 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Va bene. Non penso di riuscire ad alzarmi tanto presto al mattino durante i fine settimana, quindi scelgo questa opzione di iscrizione.",
+     "바 베네. 논 펜소 디 리우시레 아드 알차르미 탄토 프레스토 알 마티노 두란테 이 피네 세티마나, 퀸디 셸고 퀘스타 오치오네 디 이스크리치오네.",
+     "알겠습니다. 주말에는 그렇게 일찍 일어나기 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "iscrizione per soci normali(일반 회원). 오전 회원 6~10시, 저녁 회원 18~23시로 제한이 있고, 평일 오전 + 주말 종일 조합은 없다고 했으므로 일반 회원을 고릅니다.",
+   "tips": [
+    "palestra는 헬스장(체육관), piscina는 수영장입니다. ‘fascia oraria’는 시간대를 뜻해 회원권 설명에 자주 나옵니다.",
+    "‘usufruire di’는 ‘(혜택을) 누리다, 이용하다’입니다. ‘fare un salto’는 잠깐 들르다는 뜻입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어 (브라질판)",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "Latin",
+   "src": "29번",
+   "dur": "3:29",
+   "url": "https://www.youtube.com/watch?v=aBEZDk1bM0g",
+   "badge": "자동 자막 확인",
+   "note": "브라질판만 있어 브라질판을 수록하고 유럽식 차이를 함께 적었습니다(요청하신 비교 학습용). ASR의 ‘de manã’는 ‘de manhã’, ‘dess tipo’는 ‘desse tipo’로 바로잡았습니다.",
+   "q": [
+    "Um homem está se inscrevendo numa academia e perguntando sobre as políticas da academia. Que tipo de plano ele vai escolher?",
+    "운 오멩 이스타 시 인스크레벤두 누마 아카데미아 이 페르군탄두 소브리 아스 폴리티카스 다 아카데미아. 케 치푸 지 플라누 엘레 바이 에스콜례르?",
+    "한 남자가 헬스장에 등록하면서 규정을 묻고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Eu vou começar explicando as diferentes opções de planos, como você pode ver nesse folheto. O plano básico inclui musculação e piscina a qualquer hora e dia. Mas nós também temos um plano matinal, onde as pessoas podem usar nossos equipamentos somente pelas manhãs, e um plano noturno para pessoas que preferem vir só à noite.",
+     "에우 보이 코메사르 이스플리칸두 아스 지페렌치스 오포이스 지 플라누스, 코무 보세 포지 베르 네시 폴례투. 우 플라누 바지쿠 인클루이 무스쿨라상 이 피시나 아 콸케르 오라 이 지아. 마스 노이스 탐벵 테모스 웅 플라누 마치나우, 온지 아스 페소아스 포뎅 우사르 노소스 에키파멘투스 소멘치 펠라스 마냥스, 이 웅 플라누 노투르누 파라 페소아스 케 프레페렝 비르 소 아 노이치.",
+     "회원권 종류를 이 안내 책자대로 설명해 드릴게요. 기본 회원권은 요일·시간과 상관없이 헬스장과 수영장을 씁니다. 아침에만 기구를 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 야간 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Quais são as horas para o plano matinal?",
+     "콰이스 상 아스 오라스 파라 우 플라누 마치나우?",
+     "오전 회원권의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "No plano matinal você pode usar nossos equipamentos das 6 às 10 da manhã, e no plano noturno é das 6 às 11 da noite. O plano matinal é popular entre as pessoas que trabalham das 9 às 5. E nós também temos planos que incluem somente a sala de musculação ou a piscina, se você quiser usar só um deles.",
+     "누 플라누 마치나우 보세 포지 우사르 노소스 에키파멘투스 다스 세이스 아스 데스 다 마냥, 이 누 플라누 노투르누 에 다스 세이스 아스 온지 다 노이치. 우 플라누 마치나우 에 포풀라르 엔트리 아스 페소아스 케 트라바량 다스 노비 아스 신쿠. 이 노이스 탐벵 테모스 플라누스 케 인클루엥 소멘치 아 살라 지 무스쿨라상 오 아 피시나, 시 보세 키제르 우사르 소 웅 델레스.",
+     "오전 회원권은 아침 6시부터 10시까지, 야간 회원권은 밤 6시부터 11시까지 기구를 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Entendi. Então no plano matinal eu posso vir e usar as máquinas antes de ir pro trabalho. Eu quero usar a sala de musculação e a piscina. Acho que vou vir fazer musculação de manhã cedo antes de ir para o trabalho durante a semana, e usar a piscina no final de semana. Você tem algum plano em que eu posso usar academia de manhã durante a semana, mas usar o dia inteiro no final de semana?",
+     "엔텐지. 엔탕 누 플라누 마치나우 에우 포수 비르 이 우사르 아스 마키나스 안테스 지 이르 프로 트라바류. 에우 케루 우사르 아 살라 지 무스쿨라상 이 아 피시나. 아슈 케 보이 비르 파제르 무스쿨라상 지 마냥 세두 안테스 지 이르 파라 우 트라바류 두란치 아 세마나, 이 우사르 아 피시나 누 피나우 지 세마나. 보세 텡 아군 플라누 엥 케 에우 포수 우사르 아카데미아 지 마냥 두란치 아 세마나, 마스 우사르 우 지아 인테이루 누 피나우 지 세마나?",
+     "알겠습니다. 그러면 오전 회원권이면 출근 전에 와서 기구를 쓸 수 있겠네요. 저는 헬스장과 수영장을 둘 다 쓰고 싶습니다. 평일에는 출근 전 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Me desculpe, mas nós não temos nenhum plano desse tipo.",
+     "미 지스쿠피, 마스 노이스 낭 텡 네눙 플라누 데시 치푸.",
+     "죄송합니다, 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Tudo bem. Eu acho que eu não consigo acordar tão cedo no final de semana, então vou ficar com esse outro plano.",
+     "투두 벵. 에우 아슈 케 에우 낭 콘시구 아코르다르 탐 세두 누 피나우 지 세마나, 엔탕 보이 피카르 콩 에시 오트루 플라누.",
+     "알겠습니다. 주말에는 그렇게 일찍 일어나기 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "plano básico(기본 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 기본 회원권을 고릅니다.",
+   "tips": [
+    "유럽식 차이: academia(헬스장) → ginásio, final de semana → fim de semana, 6시·18시는 ‘às 6h / às 18h’로 읽습니다. 유럽식은 você 대신 o senhor를 씁니다.",
+    "musculação은 근력 운동(웨이트), sala de musculação은 웨이트장입니다. ‘ficar com’은 ‘~로 하다, 고르다’입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "Latin",
+   "src": "25번",
+   "dur": "3:29",
+   "url": "https://www.youtube.com/watch?v=F7V_OlWfVWI",
+   "badge": "자동 자막 확인",
+   "note": "자동 자막에서 ‘les journées complètent’을 ‘les journées complètes’로, ‘n’oferons’을 ‘n’offrons’으로 바로잡았습니다.",
+   "q": [
+    "Un homme va dans un club de sport pour demander des informations sur les inscriptions. Quel genre d’adhésion va-t-il choisir?",
+    "앙 옴 바 당 앙 클뤼브 드 스포르 뿌르 드망데 데 캉포르마시옹 쉬르 레 진스크립시옹. 켈 장르 다데시옹 바 틸 슈아지르?",
+    "한 남자가 등록 안내를 받으러 스포츠 클럽에 갔습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Tout d’abord, laissez-moi vous expliquer les différentes options d’adhésion, comme décrit dans cette brochure. Les membres ordinaires peuvent utiliser la salle de sport et la piscine tous les jours. Mais nous offrons aussi des adhésions pour les matinées, pour ceux qui peuvent venir seulement très tôt le matin, et des adhésions soirées pour ceux qui peuvent venir seulement tard le soir.",
+     "투 다보르, 레세 무아 부 엑스플리케 레 디페랑트 옵시옹 다데시옹, 콤 데크리 당 세트 브로슈르. 레 망브르 오르디네르 퓌브 틸리제 라 살 드 스포르 에 라 피신 투 레 주르. 메 누 제프롱 오시 데 자데시옹 뿌르 레 마티네, 뿌르 스 케 퓌브 브니르 쉴르망 트레 토 르 마탱, 에 데 자데시옹 스와레 뿌르 스 케 퓌브 브니르 쉴르망 타르 르 스와르.",
+     "회원권 종류를 이 안내 책자대로 설명해 드릴게요. 일반 회원은 요일과 상관없이 매일 헬스장과 수영장을 쓸 수 있습니다. 아주 이른 아침에만 올 수 있는 분을 위한 오전 회원권, 늦은 저녁에만 올 수 있는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Quels sont les horaires pour les séances du matin?",
+     "켈 손 레 조레르 뿌르 레 세앙스 뒤 마탱?",
+     "아침 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Les sessions matinales se déroulent de six heures du matin à dix heures, et celles du soir de dix-huit heures à vingt-trois heures. Ce type d’adhésion est assez populaire parmi les gens qui travaillent de neuf heures à dix-sept heures. Et nous offrons aussi des adhésions seulement pour la salle de sport ou la piscine, si vous ne voulez faire qu’une seule de ces options.",
+     "레 세시옹 마티날 스 데룰 드 시즈 외르 뒤 마탱 아 디즈 외르, 에 셀즈 뒤 스와르 드 디즈위트 외르 아 뱅트루아즈 외르. 스 티프 다데시옹 에트 아세 포퓔레르 파르미 레 장 키 트라바이 드 뇌프 외르 아 디제트 외르. 에 누 제프롱 오시 데 자데시옹 쉴르망 뿌르 라 살 드 스포르 우 라 피신, 시 부 네 불레 페르 켄 쇨 드 세즈 옵시옹.",
+     "아침 회원은 6시부터 10시까지, 저녁 회원은 18시부터 23시까지 이용합니다. 이 회원권은 9시부터 17시까지 일하는 사람들에게 꽤 인기가 있습니다. 하나만 하실 거라면 헬스장만 또는 수영장만 이용하는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Je vois. Donc les adhérents du matin peuvent faire un saut et s’entraîner avant d’aller au travail. Je veux utiliser les deux, la salle de sport et la piscine. Je pense que j’utiliserai la salle de sport le matin avant le travail en semaine, et j’utiliserai la piscine le week-end. Est-ce que vous avez une adhésion qui couvre le matin seulement les jours de semaine, mais les journées complètes les week-ends?",
+     "주 부아. 동크 레 자데랑 뒤 마탱 푀브 페르 앙 소 에 상트레네 아방 달레 오 트라바이. 주 뵈 틸리제 레 두, 라 살 드 스포르 에 라 피신. 주 팡스 크 주 틸리즈레레 라 살 드 스포르 르 마탱 아방 르 트라바이 앙 스멘, 에 주 틸리즈레레 라 피신 르 위캉드. 에스크 부 자베 윤 자데시옹 키 쿠브르 르 마탱 쉴르망 레 주르 드 스멘, 메 레 주르네 콩플레트 레 위캉드?",
+     "그렇군요. 그러면 아침 회원은 출근 전에 잠깐 들러서 운동할 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Nous sommes désolés, mais nous n’offrons pas ce genre d’adhésion, monsieur.",
+     "누 솜 데졸레, 메 누 네프롱 파 스 장르 다데시옹, 먀시외.",
+     "죄송합니다, 손님. 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "D’accord. Je ne pense pas pouvoir me lever si tôt les week-ends, donc je vais choisir cette option.",
+     "다코르. 주 느 팡스 파 푸부아르 므 르베 시 토 레 위캉드, 동크 주 베 슈아지르 세트 옵시옹.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "일반 회원권(adhésion ordinaire). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "salle de sport는 헬스장, piscine은 수영장입니다. ‘faire un saut’는 잠깐 들르다, ‘s’entraîner’는 운동하다입니다.",
+    "프랑스어 숫자 18·23은 dix-huit, vingt-trois로 읽습니다. 시간 안내에서는 ‘de … à …’(…부터 …까지) 틀을 그대로 외워 두면 좋습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "Latin",
+   "src": "27번",
+   "dur": "3:53",
+   "url": "https://www.youtube.com/watch?v=AL2d8LXah2Q",
+   "badge": "자동 자막 확인",
+   "note": "네덜란드어판 자막은 ASR이 문장을 엉켜 받아써(’ochtend wit maatschap’ → ’ochtendlidmaatschap’ 등) 문맥으로 바로잡아 옮겼습니다. 네덜란드어판은 수영장을 het zwembad, 헬스장을 de fitnessruimte(운동실)라고 부릅니다.",
+   "q": [
+    "Een man wil lid worden van een sportvereniging en vraagt om informatie naar de voorwaarden. Wat voor een soort lidmaatschap kiest hij?",
+    "엔 만 워르트 리트 판 엔 스포르트클뤼프 엔 크레이흐트 위틀레흐 오버 헛 벨레이드. 벨크 티퍼 리트마트샤프 하트 히 키즌?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Laat ik beginnen met de verschillende lidmaatschappen van onze club uit te leggen, zoals in deze brochure staat. Reguliere leden kunnen de sportschool en het zwembad op elk moment van de dag gebruiken, elke dag van de week. Daarnaast hebben we een ochtendlidmaatschap, waarbij mensen alleen ’s ochtends vroeg gebruik kunnen maken van de faciliteiten, en een avondlidmaatschap voor mensen die alleen ’s avonds willen komen.",
+     "라트 이크 베히넨 메트 더 페르스힐렌데 리트마트샤펜 판 온저 클뤼프 위트 테 레헌, 조알스 인 데저 브로슈어 스타트. 레훌리르 레던 퀴넨 더 스포르트스홀 엔 헛 즈웸바트 업 엘크 모멘트 판 더 다흐 헤브라위컨, 엘커 다흐 판 더 베이크. 다르나스트 헤벤 베이 엔 오흐텐트리트마트샤프, 바르바이 멘센 알렌 ’스 오흐텐츠 프룩 헤브라위크 퀴넨 마컨 판 더 파실리테이텐, 엔 엔 아폰트리트마트샤프 푸르 멘센 디 알렌 ’스 아폰츠 빌렌 코멘.",
+     "이 클럽의 회원권 종류를 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 아침 일찍만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Hoe laat kunnen de ochtendleden de faciliteiten gebruiken?",
+     "후 라트 퀴넨 더 오흐텐트레던 더 파실리테이텐 헤브라위컨?",
+     "오전 회원은 몇 시에 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Ochtendleden kunnen de faciliteiten van zes tot tien uur ’s ochtends gebruiken, en avondleden van zes tot elf uur ’s avonds. Het ochtendtype is erg populair bij mensen met een baan van negen tot vijf. We hebben ook lidmaatschappen voor alleen de sportschool of alleen het zwembad, als u maar één van de twee wilt gebruiken.",
+     "오흐텐트레던 퀴넨 더 파실리테이텐 판 제스 톳 티 운 ’스 오흐텐츠 헤브라위컨, 엔 아폰트레던 판 제스 톳 엘프 운 ’스 아폰츠. 헛 오흐텐트리퍼 이스 에르흐 포퓔레르 베이 멘센 메트 엔 반 판 네헌 톳 베이프. 베이 헤벤 오크 리트마트샤펜 푸르 알렌 더 스포르트스홀 오프 알렌 헛 즈웸바트, 알스 위 마르 엔 판 더 트베이 빌트 헤브라위컨.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ik zie het. Dus ochtendleden kunnen onderweg naar hun werk langskomen en de faciliteiten gebruiken. Ik wil zowel de sportschool als het zwembad gebruiken. Ik denk dat ik doordeweeks ’s ochtends vroeg de sportschool gebruik voordat ik naar mijn werk ga, en in het weekend het zwembad. Heeft u een lidmaatschap waarbij ik doordeweeks alleen ’s ochtends kan en in het weekend de hele dag?",
+     "이크 지 헛. 뒤스 오흐텐트레던 퀴넨 온더베흐 나르 휜 베르크 랑스코멘 엔 더 파실리테이텐 헤브라위컨. 이크 빌 조벨 더 스포르트스홀 알스 헛 즈웸바트 헤브라위컨. 이크 덩크 다트 이크 도르더베익스 ’스 오흐텐츠 프룩 더 스포르트스홀 헤브라위크 포르다트 이크 나르 마인 베르크 하, 엔 인 헛 비켄트 헛 즈웸바트. 헤프트 위 엔 리트마트샤프 바르바이 이크 도르더베익스 알렌 ’스 오흐텐츠 칸 엔 인 헛 비켄트 더 헬러 다흐?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Het spijt me, maar zo’n lidmaatschap bieden wij niet aan.",
+     "헛 스파이트 미, 마르 존 리트마트샤프 비던 베이 니트 안.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Oké. Ik denk niet dat ik in het weekend zo vroeg kan opstaan, dus ik neem dit lidmaatschap.",
+     "오케. 이크 덩크 니트 다트 이크 인 헛 비켄트 조 프룩 칸 업스탄, 뒤스 이크 네임 디트 리트마트샤프.",
+     "알겠습니다. 주말에 그렇게 일찍 일어날 수는 없을 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "regulier lidmaatschap(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "sportschool은 헬스장, zwembad는 수영장입니다. ‘doordeweeks’는 평일, ‘in het weekend’는 주말입니다.",
+    "네덜란드어는 동사가 둘째 자리에 오는 어순(V2)입니다. “Ik denk dat ik … kan opstaan”처럼 종속절에서는 동사가 끝으로 갑니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk (bokmål)",
+   "script": "Latin",
+   "src": "33번",
+   "dur": "3:30",
+   "url": "https://www.youtube.com/watch?v=M0zFR0IDKSg",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "노르웨이어판은 영상은 정상 재생되지만 자동 자막 트랙이 아예 없어(2026-11-16 브라우저에서 직접 확인) ‘스크립트 표시’ 패널이 나오지 않았습니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 노르웨이어(보크몰)로 복원했습니다.",
+   "q": [
+    "En mann melder seg inn i en treningsklubb og får informasjon om reglene. Hvilken type medlemskap kommer han til å velge?",
+    "엔 만 멜데르 세이 인니 이 엔 트레닝스클루브 오 파르 인포르마숀 옴 레글레네. 빌켄 튀페 메들렘스카프 코메르 한 틸 오 벨게?",
+    "한 남자가 헬스클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "La meg først forklare de forskjellige medlemskapstypene våre, slik det står i denne brosjyren. Vanlige medlemmer kan bruke treningssenteret og bassenget når som helst, alle dager i uken. Men vi tilbyr også et morgenmedlemskap, der man bare kan bruke anlegget tidlig om morgenen, og et kveldsmedlemskap for dem som bare vil komme om kvelden.",
+     "라 메이 퍼르스트 포르클라레 데 포르셸리예 메들렘스캅스튀페네 보레, 실리크 데 스토르 이 덴네 브로셰렌. 반리에 메들레메르 칸 브루케 트레닝센테레트 오 바센게트 노르 솜 헬스트, 알레 다게르 이 우켄. 멘 비 틸뷔르 오소 에트 모르겐메들렘스카프, 데르 만 바레 칸 브루케 안렛게트 틸릭 옴 모르겐렌, 오 에트 크벨스메들렘스카프 포르 뎀 솜 바레 빌 코메 옴 크벨렌.",
+     "회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 사람을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Når kan morgenmedlemmene bruke anlegget?",
+     "노르 칸 모르겐메들레메네 브루케 안렛게트?",
+     "오전 회원은 언제 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Morgenmedlemmer kan bruke anlegget fra seks til ti om morgenen, og kveldsmedlemmer fra seks til elleve om kvelden. Morgentypen er populær blant folk som jobber fra ni til fem. Vi har også medlemskap bare for treningssenteret eller bare for bassenget, hvis du vil bruke bare én av dem.",
+     "모르겐메들레메르 칸 브루케 안렛게트 프라 섹스 틸 티 옴 모르겐렌, 오 크벨스메들레메르 프라 섹스 틸 엘레베 옴 크벨렌. 모르겐튀펜 에르 포퓔레르 블란트 폴크 솜 요베르 프라 니 틸 펨. 비 하르 오소 메들렘스카프 바레 포르 트레닝센테레트 엘레 바레 포르 바센게트, 비스 두 빌 브루케 바레 엔 아브 뎀.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Jeg skjønner. Så morgenmedlemmer kan stikke innom på vei til jobb og bruke anlegget. Jeg vil bruke både treningssenteret og bassenget. Jeg tror jeg bruker treningssenteret tidlig om morgenen før jobb på ukedagene, og bassenget i helgen. Har dere et medlemskap der jeg kan bruke bare morgenen på ukedager og hele dagen i helgen?",
+     "예이 셰네르. 소 모르겐메들레메르 칸 스티케 인놈 포 베이 틸 요브 오 브루케 안렛게트. 예이 빌 브루케 보데 트레닝센테레트 오 바센게트. 예이 트로르 예이 브루케르 트레닝센테레트 틸릭 옴 모르겐렌 퍼르 요브 포 우케다게네, 오 바센게트 이 헬겐. 하르 데레 에트 메들렘스카프 데르 예이 칸 브루케 바레 모르겐렌 포 우케다게르 오 헬레 다겐 이 헬겐?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Beklager, men et slikt medlemskap tilbyr vi ikke.",
+     "베클라게르, 멘 에트 슬릭트 메들렘스카프 틸뷔르 비 이케.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Greit. Jeg tror ikke jeg klarer å stå opp så tidlig i helgen, så jeg tar dette medlemskapet.",
+     "그레이트. 예이 트로르 이케 예이 클라레르 오 스토 옵 소 틸릭 이 헬겐, 소 예이 타르 데테 메들렘스카페트.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "vanlig medlemskap(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "treningssenter는 헬스장, basseng은 수영장입니다. ‘på vei til jobb’는 출근길, ‘i helgen’은 주말입니다.",
+    "‘å stikke innom’은 잠깐 들르다입니다. 노르웨이어는 동사 원형이 문장 끝에 오는 경우가 많아, 들을 때 끝까지 들어야 뜻이 완성됩니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "Latin",
+   "src": "20번",
+   "dur": "3:29",
+   "url": "https://www.youtube.com/watch?v=J2q7Uca_-vk",
+   "badge": "자동 자막 확인",
+   "note": "덴마크어 ASR은 낱말을 이어 붙여 인식합니다. ‘klubsforskellige’를 ‘klub’s forskellige’, ‘morgenmeditation’을 ‘morgenmedlemskab’으로 바로잡았습니다.",
+   "q": [
+    "En mand er ved at melde sig ind i en sportsklub og hører om dens regler. Hvilken type medlemskab vil han vælge?",
+    "엔 만 에르 베르 아 멜시 시 인 이 엔 스포르츠클루브 오 훠러 움 덴스 레글레르. 벨리켄 튀페 메들렘스카브 빌 한 벨게?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 듣고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Lad mig starte med at forklare vores klub’s forskellige medlemskabsmuligheder, som forklaret i denne her brochure. Normale medlemmer kan bruge motionscentret og poolen på hvilket som helst tidspunkt på hvilken som helst dag i ugen. Men vi tilbyder også et tidligt morgenmedlemskab, hvor man kun kan bruge faciliteterne tidligt om morgenen, og et aftenmedlemskab for folk, der kun kommer om aftenen.",
+     "라 미 스타르테 메 아 포클라레 보아스 클루스 포르셸리에 메들렘스카브스물리헤데르, 솀 포클라레트 이 덴네 헤어 브로슈레. 노르말레 메들레머 칸 브루게 모치온스센트레트 오 푸렌 포 빌켓 솀 헬스트 티스푼크트 포 빌켄 솀 헬스트 다이 이 우겐. 멘 비 틀뷔예르 오소 에 틸릭 모르겐메들렘스카브, 보르 만 쿤 칸 브루게 파실리테테르네 틸릭 옴 모르겐렌, 오 에 아븐메들렘스카브 포르 폴크 데르 쿤 코메르 옴 아븐넨.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 운동센터와 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Hvad er tiderne for de tidlige morgenmedlemmer?",
+     "베드 에르 티더네 포르 데 틸릴레 모르겐메들레머?",
+     "오전 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Morgenmedlemmer kan bruge faciliteterne fra klokken seks til ti om morgenen, og aftenmedlemmer fra seks til elleve om aftenen. Morgentypen er populær blandt folk, der arbejder fra ni til fem. Vi tilbyder også medlemskab kun til motionscentret eller kun til poolen, hvis du kun vil bruge én af dem.",
+     "모르겐메들레머 칸 브루게 파실리테테르네 프라 클로켄 섹스 틸 티 옴 모르겐렌, 오 아븐메들레머 프라 섹스 틸 엘레베 옴 아븐넨. 모르겐튀펜 에르 포퓔레르 블란트 폴크 데르 아르베이르 프라 니 틸 펨. 비 틀뷔예르 오소 메들렘스카브 쿤 틸 모치온스센트레트 엘레 쿤 틸 푸렌, 비스 두 쿤 빌 브루게 엔 아브 뎀.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 운동센터만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Jeg forstår. Så tidlige morgenmedlemmer kan kigge forbi og bruge faciliteterne på vej til arbejde. Jeg vil gerne bruge både motionscentret og poolen. Jeg tror, jeg vil bruge motionscentret tidligt om morgenen før arbejde i hverdage, og poolen i weekenden. Har I et medlemskab, der dækker tidlig morgen i hverdage, men hele dagen i weekenden?",
+     "예 포르스토르. 소 틸릴레 모르겐메들레머 칸 키게 포르비 오 브루게 파실리테테르네 포 바이 틸 아르베이데. 예 빌 게르네 브루게 보데 모치온스센트레트 오 푸렌. 예 트로르, 예 빌 브루게 모치온스센트레트 틸릭 옴 모르겐렌 퍼르 아르베이데 이 베르다게, 오 푸렌 이 베켄덴. 하르 이 에 메들렘스카브 데르 데커 틸릭 모르겐 이 베르다게, 멘 헬레 다겐 이 베켄덴?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 운동센터와 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 운동센터를, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Desværre, men vi tilbyder ikke et sådant medlemskab.",
+     "데스베르레, 멘 비 틀뷔예르 이케 에 소단 메들렘스카브.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Okay, jeg tror ikke, jeg kan stå så tidligt op i weekenden, så jeg vælger dette medlemskab.",
+     "오케이, 예 트로르 이케, 예 칸 스토 소 틸릭트 업 이 베켄덴, 소 예 벨게르 데테 메들렘스카브.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "normalt medlemskab(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 운동센터와 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "motionscenter는 운동센터(헬스장), pool은 수영장입니다. ‘hverdag’는 평일, ‘weekend’는 주말입니다.",
+    "덴마크어는 받아쓰기보다 말할 때 끝을 삼키는(stød) 언어입니다. 표기와 소리가 크게 다른 언어라, 발음 칸을 먼저 소리 내어 읽고 원문을 보는 순서를 권합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "Latin",
+   "src": "32번",
+   "dur": "3:41",
+   "url": "https://www.youtube.com/watch?v=dDyg4qdif58",
+   "badge": "자동 자막 확인",
+   "note": "스웨덴어판 자막에서 ASR이 ’tidiga månader’(이른 달)를 ’tidiga morgnar’(이른 아침)로, ’och polen’을 ’och poolen’으로 받아쓴 것을 바로잡았습니다. nio-till-fem-jobb는 9시~5시 일을 가리킵니다.",
+   "q": [
+    "En man ska skaffa ett medlemskap hos en träningsanläggning och får information om dess policy. Vilken typ av medlemskap kommer han att välja?",
+    "엔 만 홀레르 포 아트 블리 메들렘 이 엔 이드로트스클루브 오크 포르 인포르마치온 옴 데라스 폴리시. 빌켄 티프 아브 메들렘스카프 코메르 한 아트 볼야?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Låt mig börja med att förklara våra olika medlemskapsalternativ, så som det beskrivs i detta häfte. Ordinarie medlemmer kan använda gymmet och poolen när som helst, vilken dag i veckan som helst. Men vi erbjuder också ett morgonmedlemskap, där man bara kan använda anläggningen tidigt på morgonen, och ett kvällsmedlemskap för dem som bara vill komma på kvällen.",
+     "로트 메이 뵈랴 메 아트 푀르클라라 보라 올리카 메들렘스카프스알테르나티브, 소 솀 데 베스크리브스 이 데타 헤페테. 오르디나리에 메들레메르 칸 안뵌다 위메트 오 풀렌 노르 솀 헬스트, 빌켄 다그 이 베칸 솀 헬스트. 멘 비 에르뷔데르 오쇼 에트 모론메들렘스카프, 데르 만 바라 칸 안뵌다 안레그닝엔 티드리트 포 모로넨, 오 에트 크벨스메들렘스카프 푀르 뎀 솜 바라 빌 코마 포 크벨렌.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Vilka tider gäller för morgonmedlemmarna?",
+     "빌카 티델 옐르 푀르 모론메들레마르나?",
+     "오전 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Morgonmedlemmar kan använda anläggningen från klockan sex till tio på morgonen, och kvällsmedlemmar från sex till elva på kvällen. Morgontypen är populär bland folk som jobbar nio till fem. Vi erbjuder också medlemskap som bara omfattar gymmet eller bara poolen, om du bara vill använda en av dem.",
+     "모론메들레마르 칸 안뵌다 안레그닝엔 프란 클로칸 섹스 틸 티오 포 모로넨, 오 크벨스메들레마르 프란 섹스 틸 엘바 포 크벨렌. 모론튀펜 에르 포퓔레르 블란트 폴크 솜 요바르 니오 틸 펨. 비 에르뷔데르 오쇼 메들렘스카프 솜 바라 옴파타르 위메트 엘레 바라 풀렌, 움 두 바라 빌 안뵌다 엔 아브 뎀.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Jag förstår. Så morgonmedlemmar kan stanna till på väg till jobbet och använda anläggningen. Jag vill använda både gymmet och poolen. Jag tror att jag använder gymmet tidigt på morgonen före jobbet på vardagarna, och poolen på helgerna. Har ni ett medlemskap som täcker tidig morgon på vardagar men hela dagen på helgerna?",
+     "야 푀르스토르. 소 모론메들레마르 칸 스타나 틸 포 베이 틸 요베트 오 안뵌다 안레그닝엔. 야 빌 안뵌다 보데 위메트 오 풀렌. 야 트로르 아트 야 안뵌데르 위메트 티드리트 포 모로넨 퓨레 요베트 포 바르다가르나, 오 풀렌 포 헬게르나. 하르 니 에트 메들렘스카프 솜 테커 티드리그 모론 포 바르다가르 멘 헬라 다겐 포 헬게르나?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Tyvärr, men vi erbjuder inte ett sådant medlemskap.",
+     "튀베르, 멘 비 에르뷔데르 인테 에트 소단 메들렘스카프.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Okej. Jag tror inte att jag kan gå upp så tidigt på helgerna, så jag väljer detta medlemskap.",
+     "오케이. 야 트로르 인테 아트 야 칸 고 업 소 티드리트 포 헬게르나, 소 야 볼예르 데타 메들렘스카프.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "ordinarie medlemskap(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "gymmet은 헬스장, poolen은 수영장입니다. ‘vardagar’는 평일, ‘helger’는 주말입니다.",
+    "스웨덴어는 문장 끝의 조동사(inte, kan)를 액센트로 듣는 것이 핵심입니다. ‘att gå upp’는 일어나다, ‘stanna till’은 들르다입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "Latin (þ, ð, æ, á…)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 아이슬란드어로 새로 작성했습니다. 특수문자 þ(영어 th의 기운 센 소리), ð(부드러운 th), æ(아이아) 발음에 유의하세요.",
+   "q": [
+    "Maður er að skrá sig í íþróttafélag og fær upplýsingar um reglur þess. Hvaða tegund af félagsaðild ætlar hann að velja?",
+    "마더 에르 아 스크라 시그 이 이스로타펠라그 오 파이르 업릴싱가르 움 렐루르 세스. 바다 테건드 아브 피악사다일드 아이틀라르 한 아 벨야?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Láttu mig byrja á að útskýra mismunandi félagsmöguleika okkar, eins og þeir eru lýst í þessu eintaki. Venjulegir félagsmenn geta notað lyftingu og sundlaugina hvenær sem er, alla daga vikunnar. En við erum líka með morgunfélag, þar sem fólk getur aðeins notað aðstöðuna snemma á morgnana, og kvöldfélag fyrir þá sem vilja aðeins koma á kvöldin.",
+     "라우트 미 뷔르야 아 아 우스키라 미스무난디 피악스뢰퀼레이카 우카르, 에인스 오 세이르 에루 리스트 이 세스와 에인타퀴. 벤위울레기르 피악스멘 게타 노타드 리프팅구 온 순드뢰이기나 크베나이르 셈 에르, 알라 다가 비쿠나르. 엔 비 에림 리카 메 모르군피악, 사르 셈 포크 게투르 아이데인스 노타드 아스퇴드위나 스네마 아 모르그나나, 온 크뵐드피악 퓌르 샤 셈 빌야 아이데인스 코마 아 크뵐딘.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 사람을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Hvenær geta morgunfeðgar notað aðstöðuna?",
+     "크베나이르 게투르 모르군페드가르 노타드 아스퇴드위나?",
+     "오전 회원은 언제 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Morgunfeðgar geta notað aðstöðuna frá klukkan sex til tíu á morgnana, og kvöldfeðgar frá sex til ellefu á kvöldin. Morguntegundin er vinsæl meðal fólks sem vinnur frá níu til fimm. Við erum einnig með félag sem tekur aðeins til lyftingar eða sundlaugarinnar, ef þú vilt aðeins notað eitt af þeim.",
+     "모르군페드가르 게타 노타드 아스퇴드위나 프라 클루칸 섹스 틸 티우 아 모르그나나, 온 크뵐드페드가르 프라 섹스 틸 엘뷔 아 크뵐딘. 모르군테건딘 에르 빈사일 메달 포크스 셈 빈우르 프라 니우 틸 피름. 비 에림 에이드니그 메 피악 션 테쿠르 아이데인스 틸 리프팅가르 에다 순드뢰이가리나르, 에프 두 빌트 아이데인스 노타드 에이트 아프 세임.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ég skil. Þá geta morgunfeðgar staldrað við á vinnuleiðinni og notað aðstöðuna. Ég vil nota bæði lyftinguna og sundlaugina. Ég held að ég muni nota lyftinguna snemma á morgnana fyrir vinnu á virkum dögum, og sundlaugina um helgar. Eruð þið með félag sem tekur til snemmarganga á virkum dögum en allan daginn um helgar?",
+     "예 스질. 샤 게투르 모르군페드가르 스탈드라드 비드 아 빈울레이디니 오 노타드 아스퇴드위나. 예 빌 노타드 바이다 리프팅위나 온 순드뢰이기나. 예 헬드 아드 예 뮈니 노타드 리프팅위나 스네마 아 모르그나나 퓌르 비누 아 비르쿰 뢰굄, 온 순드뢰이기나 움 헬가르. 에루드 시드 메 피악 션 테쿠르 틸 스네마르간가 아 비르쿰 뢰굄 엔 알란 다긴 움 헬가르?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Því miður, en við erum ekki með slíkt félag.",
+     "스비 미더, 엔 비 에림 에끼 메 슬리흐트 피악.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Í lagi. Ég held að ég geti ekki vaknað svo snemma um helgar, svo ég vel þetta félag.",
+     "이 라기. 예 헬드 아드 예 게티 에끼 바크나드 스보 스네마 움 헬가르, 스보 예 벨 세타 피악.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "venjulegt félag(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "lyfting(웨이트장)은 ‘lift’에서 왔고, sundlaug은 수영장입니다. sund는 수영, laug는 온천·욕장입니다.",
+    "아이슬란드어는 þ(기운 센 th), ð(부드러운 th)를 구별합니다. ‘að’는 [아드], ‘þú’는 [두에 가까운 두]입니다. 장모음 á는 [아우]로 소리 납니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "Latin (ą, ę, ł, ś, ź, ż)",
+   "src": "28번",
+   "dur": "3:52",
+   "url": "https://www.youtube.com/watch?v=aovOA6jjWls",
+   "badge": "자동 자막 확인",
+   "note": "폴란드어판 자막에서 ASR이 ’członkowstwo’를 ’członkostwo’로(댓글에서도 지적된 오류), ’mogą wpaść’를 ’mogą wystąpić’로 받아쓴 것을 바로잡았습니다. siłownia는 헬스장, basen은 수영장입니다.",
+   "q": [
+    "Mężczyzna jest w klubie sportowym i rozmawia z pracownikiem klubu o warunkach członkostwa. Jaki rodzaj członkostwa wybierze?",
+    "므슈치즈나 자피부예 시에 도 클루부 스포르토보에고 이 옵추무예 인포르마치에 오 이에고 자와다흐. 야키 로자이 치운코스트바 비비에르제?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Pozwoli pan, że zacznę od wyjaśnienia różnych opcji członkostwa w naszym klubie, tak jak opisano je w tej broszurze. Członkowie zwykli mogą korzystać z siłowni i basenu o każdej porze dnia, w każdy dzień tygodnia. Oferujemy również członkostwo poranne, w ramach którego można korzystać z obiektu tylko wczesnym rankiem, oraz członkostwo wieczorne dla osób, które chcą przychodzić tylko wieczorem.",
+     "포즈볼리 판, 제 자치네 오드 바이샤니에냐 루즈니흐 옵치 위 치운코스트바 프 나심 클루비에, 타크 야크 오피사노 예 프 테이 브로슈레. 치운코비에 즈위클리 모간 코리스타치 지 시우오브니 이 바세누 오 카즈다이 포르즈 드니아, 프 바즈키 데이 그드니아. 오페루예미에 루브니에시 치운코스트보 포란네, 프 라마흐 케고 모즈나 코리스타치 지 오비옥투 툴코 프체스님 란키엠, 오라지 치운코스트보 비에체르네 돌라 오수브, 코트레 흐치아 프리호지치 툴코 비에체롬.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "W jakich godzinach członkowie poranni mogą korzystać z obiektu?",
+     "프 야키흐 고지나흐 치운코비에 포란니 모간 코리스타치 지 오비옥투?",
+     "오전 회원은 몇 시에 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Członkowie poranni mogą korzystać z obiektu od godziny szóstej do dziesiątej rano, a wieczorni od szóstej do jedenastej wieczorem. Typ poranny jest popularny wśród osób pracujących od dziewiątej do siedemnastej. Oferujemy również członkostwo tylko na siłownię lub tylko na basen, jeśli pan chce korzystać tylko z jednego z nich.",
+     "치운코비에 포란니 모간 코리스타치 지 오비옥투 오드 고지니 슈스테이 도 지에시옹테이 라노, 아 비에체르니 오드 슈스테이 도 예데나스테이 비에체롬. 티프 포란니 예스트 포퓔라르니 프슈드 오수브 프라추야치흐 오드 지에비옹테이 도 시에드엄나스테이. 오페루예미에 루브니에시 치운코스트보 툴코 나 시우오브니에 루브 툴코 나 바센, 옐리 판 흐체 코리스타치 툴코 지 예드네고 즈 니흐.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 17시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Rozumiem. Więc członkowie poranni mogą wpaść w drodze do pracy i korzystać z obiektu. Chcę korzystać zarówno z siłowni, jak i z basenu. Myślę, że będę korzystać z siłowni wcześnie rano przed pracą w dni robocze, a z basenu w weekend. Czy mają państwo członkostwo, które obejmuje wczesny ranek w dni robocze, ale cały dzień w weekend?",
+     "로주미엠. 비에치 치운코비에 포란니 모간 프파슁 프 드로즈제 도 프라치 이 코리스타치 지 오비옥투. 흐치엥 코리스타치 자르비노 즈 시우오브니, 야크 이 즈 바세누. 미슐렝, 제 뷔덩 코리스타치 지 시우오브니 프체스니 란코 프랏 프라촹 프 데이 로보체, 아 즈 바세누 프 비켄드. 치 마융 판스트보 치운코스트보, 케토 오비이무예 프체스니 란케크 프 데이 로보체, 알레 칠리 데이 그드 프 비켄드?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Przykro mi, ale nie oferujemy takiego członkostwa.",
+     "프시크로 미, 알레 니에 오페루예미에 타키에고 치운코스트바.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Dobrze. Nie sądzę, żebym mógł tak wcześnie wstać w weekend, więc wybiorę to członkostwo.",
+     "도브제. 니에 송제, 쥐봉 무고트 타크 프체스니 스타츰 프 비켄드, 비에츠 비비오레 토 치운코스트보.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "członkostwo zwykłe(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "siłownia는 헬스장, basen은 수영장입니다. ‘wpaść’는 잠깐 들르다, ‘dni robocze’는 평일입니다.",
+    "ą, ę은 비음 모음(끝의 코 소리), ł는 [우]처럼, ś·ź는 부드러운 소리, ż는 [쥬]입니다. 낱글자를 정확히 발음해야 뜻이 구분됩니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "Latin",
+   "src": "23번",
+   "dur": "4:37",
+   "url": "https://www.youtube.com/watch?v=nGysI5LVQjc",
+   "badge": "자동 자막 확인",
+   "note": "핀란드어판 자막에서 ASR이 ’kuesta’를 ’kello kuudesta’로, ’uimaallasta’를 ’uima-allasta’로 받아쓴 것을 바로잡았습니다. kuntosali는 헬스장(체육관), uima-allas는 수영장입니다.",
+   "q": [
+    "Mies on liittymässä urheiluseuraan ja saa tietoa sen käytännöistä. Minkälaisen jäsenyyden hän valitsee?",
+    "미에스 리티 뷔 이르헤일우세우라안 야 사아 티에토아 센 사에니스타. 밀라이스타 예세뉘뤼타 한 툴레에 발리츠마안?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Antakaa minun aloittaa selittämällä erilaisia jäsenyysvaihtoehtojamme, kuten tässä esitteessä kerrotaan. Tavalliset jäsenet voivat käyttää kuntosalta ja uima-allasta milloin tahansa, mihin päivään viikosta tahansa. Tarjoamme myös aamujäsenyyttä, jossa voi käyttää tiloja vain varhain aamulla, sekä iltajäsenyyttä niille, jotka haluavat tulla vain illalla.",
+     "안타카아 미눈 알로이따아 셀리타메랼랴 에릴라이시아 예세뉘스바이흐토에흐토얌메, 쿠텐 타샤 에시떼에스 케로르따안. 타발리세트 예세네트 보이바트 쾨위따아 쿤토살탈타 야 우이마알라스타 밀로인 타한사, 미힌 파이번 비이코스타 타한사. 타르요아메 모쏘 아무예세뉘뤼타, 요사 보이 쾨위따아 틸로야 바인 바르하인 아물라, 셰카 일타예세뉘뤼타 닐레, 요콧 하루아바트 툴라 바인 일랄라.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Milloin aamujäsenet voivat käyttää tiloja?",
+     "밀로인 아무예세네트 보이바트 쾨위따아 틸로야?",
+     "오전 회원은 언제 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Aamujäsenet voivat käyttää tiloja kello kuudesta kymmenen aamulla, ja iltajäsenet kello kuudesta yksitoista illalla. Aamatyyppi on suosittu ihmisten keskuudessa, jotka työskentelevät yhdeksästä viiteen. Tarjoamme myös jäsenyyksiä vain kuntosalille tai vain uima-altaalle, jos haluatte käyttää vain yhtä niistä.",
+     "아무예세네트 보이바트 쾨위따아 틸로야 켈로 쿠데스타 퀴메넨 아물라, 야 일타예세네트 켈로 쿠데스타 윅시토이사 일랄라. 아마튀피 온 수이시투 임히스텐 케스쿠데사, 요콧 퀘스켄텔레베트 유흐데크샤스타 비이텐. 타르요아메 모쏘 예세뉘스키에 바인 쿤토살릴레 타이 바인 우이마알타알레, 요스 하루아떼 쾨위따아 바인 유타 니스타.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ymmärrän. Eli aamujäsenet voivat pysähtyä matkalla töihin ja käyttää tiloja. Haluan käyttää sekä kuntosalilta että uima-allasta. Luulen, että käytän kuntosalilta varhain aamulla ennen töitä arkipäivinä, ja uima-allasta viikonloppuna. Onko teillä jäsenyyttä, joka kattaa varhaisen aamun arkipäivinä, mutta koko päivän viikonloppuna?",
+     "윔마르렌. 엘리 아무예세네트 보이바트 퀘사흐튀아 마탈라 퇴이힌 야 쾨위따아 틸로야. 하루안 쾨위따아 셰카 쿤토살탈타 에따 우이마알라스타. 루울렌, 에따 쾨위탄 쿤토살탈타 바르하인 아물라 엔넨 퇴이타 아르키파이비내, 야 우이마알라스타 비이콘로푸나. 온코 테일래 예세뉘뤼타, 요카 카따아 바르하이센 아문 아르키파이비내, 무타 코코 파이번 비이콘로푸나?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Kammekin, mutta emme tarjoa tällaista jäsenyyttä.",
+     "캄메킨, 무타 엠메 타르요아 틸라이스타 예세뉘뤼타.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Selvä. En luule, että herään niin aikaisin viikonloppuisin, joten valitsen tämän jäsenyyden.",
+     "셀베. 엔 룰레, 에따 헤리아앤 닌 아이카이신 비이콘로푸이신, 요텐 발리츠센 타만 예세뉘뉘덴.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "tavallinen jäsenyys(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "kuntosali는 헬스장(체육관), uima-allas는 수영장입니다. ‘arkipäivä’는 평일, ‘viikonloppu’는 주말입니다.",
+    "핀란드어는 격어미(case)로 뜻을 나타냅니다. ‘kuntosalilta’는 헬스장에서(탈격), ‘kuntosalille’는 헬스장으로(받격)입니다. 단어 끝이 뜻을 바꾸므로 끝을 집중해서 듣습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "Latin (fada: á, é, í, ó, ú)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 아일랜드어로 새로 작성했습니다. fada(  )가 붙은 모음은 길게 소리 납니다 — seomra (방)와 seomra (헬스장)를 구별하세요.",
+   "q": [
+    "Tá fear ag clárú i gclub spóirt agus tá eolas á fháil aige ar a gcuid rialacha. Cén cineál ballraíochta a roghnóidh sé?",
+    "타 파르 에그 클라루 이 클럽 스포르트 아구스 타 올라스 아 아일 아이게 에르 아 구이드 리알라하. 켄 키냘 발리흐타 아 로으노이 시에?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Ceada dom tús a chur le míniú ar na roghanna ballraíochta éagsúla atá againn, mar a thuairiscítear sa bhallóid seo. Is féidir le baill ghnáth úsáid a bhaint as an giomnáisiam agus an linn snámha ag aon am ar bith, aon lá den tseachtain. Ach tá ballraíocht maidin againn freisin, a cheadaíonn do dhaoine na háiseanna a úsáid go luath ar maidin, agus ballraíocht oíche dóibh siúd ar mian leo teacht san oíche amháin.",
+     "케다 돔 투스 아 쿠르 레 미니우 에르 나 로하나 발리흐타 에구술라 아타 아게인, 마르 아 후아리스테르 사 발라그 셔. 이스 페이됴르 레 발리 그나트 우사이드 아 반트 아스 안 쇼므라 짐 아구스 안 스나브인이시 아그 아온 암 아르 비흐, 아온 라우 덴 타흐타인. 아흐 타 발리흐트 마딘 아게인 프레이신, 아 케다이언 도 이네 나 하이샤나 아 우사이드 고 루아르 에르 마딘, 아구스 발리흐트 이체 도이브 시우드 에르 미안 레오 테흐트 산 이체 아와인.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 사람을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Cén t-am a bhfuil cead ag baill na maidine na háiseanna a úsáid?",
+     "켄 탐 아 븸 키아드 에그 발리 나 마지네 나 하이샤나 아 우사이드?",
+     "오전 회원은 몇 시에 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Is féidir le baill na maidine na háiseanna a úsáid ó a sé go dtí a deich ar maidin, agus baill na hoíche ó a sé go dtí a haon déag san oíche. Tá an cineál maidin coitianta i measc daoine a oibríonn ó naoi go cúig. Táimid ag tairiscint ballraíochta don ghiomnáisiam amháin nó don linn snámha amháin freisin, más mian leat ach ceann acu a úsáid.",
+     "이스 페이됴르 레 발리 나 마지네 나 하이샤나 아 우사이드 오 아 셰흐 고 띠 아 데흐 에르 마딘, 아구스 발리 나 호이체 오 아 셰흐 고 띠 아 하운 데이그 산 이체. 타 에 키냘 마딘 코찌안타 이 먀스크 디네 아 오브리언 오 나오이 고 쿠이그. 타미드 에그 타리스킨트 발리흐트 돈 쇼므라 짐 아와인 노 돈 스나브인이시 아와인 프레이신, 마스 미안 레트 아흐 켄 아쿠 아 우사이드.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Tuigim. Mar sin, is féidir le baill na maidine stad ar an mbealach chun na háiseanna a úsáid ar an mbealach chun na háiseanna a úsáid ar an mbealach chun na háiseanna a úsáid. Ba mhaith liom an giomnáisiam agus an linn snámha a úsáid araon. Sílim go n-úsáidfidh mé an seomra gym go luath ar maidin roimh an obair laethanta na seachtaine, agus an snámhainis ag an deireadh seachtaine. An bhfuil ballraíocht agaibh a chlúdaíonn maidin luath na laethanta oibre ach an lá ar fad ag an deireadh seachtaine?",
+     "티깅. 마르 신, 이스 페이됴르 레 발리 나 마지네 스타드 에르 엔 말라흐 훈 나 하이샤나 아 우사이드. 바 바이 리옴 안 쇼므라 짐 아구스 안 스나브인이시 아 우사이드 아라운. 실림 고 누사이드이 메 안 쇼므라 짐 고 루아르 에르 마딘 로브 엔 오바르 라이한타 나 샤크타네, 아구스 안 스나브인이시 에그 엔 데레드 샤크타네. 엔 븸 발리흐트 아가이브 아 클루다이언 마딘 루아트 나 라이한타 오브레 아흐 엔 라우 에르 파드 에그 엔 데레드 샤크타네?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Tá brón orainn, ach ní thairgimid ballraíocht den sórt sin.",
+     "타 브론 오린, 아흐 니 히 타리스킨트 발리흐트 덴 소르트 신.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Go raibh maith agat. Níl sílim go bhfuil mé in ann éirí chomh luath sin ag an deireadh seachtaine, mar sin roghnóidh mé an ballraíocht seo.",
+     "고 로브 바이 아가트. 닐 실림 고 븸 메 인 안 에이리 커우 루아트 신 에그 엔 데레드 샤크타네, 마르 신 로으노이드 메 안 발리흐트 쇼.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "ballraíocht ghnáth(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "giomnáisiam은 헬스장, linn snámha는 수영장입니다. ‘laethanta na seachtaine’는 주중, ‘deireadh seachtaine’는 주말입니다.",
+    "fada(  )가 붙으면 모음이 길어집니다. ‘ballraíocht’는 [발리흐트], seomra는 [쇼므라]입니다. 아일랜드어는 VSO 어순(동사가 문장 맨 앞)이라, 첫 동사를 먼저 찾으면 문장이 빨리 잡힙니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "고전 라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latīna",
+   "script": "Latin (장모음 ā ē ī ō ū)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 고전 라틴어로 새로 작성했습니다. 장모음(ā ē ī ō ū)은 두 박자로 길게 발음합니다(고전식 발음: c=[k], v=[w]).",
+   "q": [
+    "Vir in sodalitātem athleticam nōmen suum refert et dē ratiōnibus eius certior fit. Quem modum societātis hēns ōnsūris est?",
+    "위르 인 소달리타템 아틀레티캄 노멘 수움 레페르트 에트 데 라티오니부스 에이우스 케르티오르 핏. 쿠움 모둠 소키타티스 한 온수리스 에스트?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Incipiam explicāre vāriās societātis ratiōnēs nostrās, ut in hāc chartulā scrīptum est. Sociī ordināriī palaestrā et natātōriō quālibet hōrā quōlibet diē ūtī possunt. Praetereā offerimus societātem mātūtīnam, quā hominēs aedificiō sōlum mane ūtī possunt, et societātem vesperīnam iīs quī sōlum vesperī venīre volunt.",
+     "데신, 엑스플리케무스 볼비스 바리아스 소키타티스 라티오네스 노스트리스, 웃 인 하크 타불라 데스크립툼 에스트. 소키이 오르디나리이 팔레스트람 에트 나타토리암 옴니 호라 옴니부스 데부스 우티 포수능트. 프라에테레아 오페리무스 소키타템 마투티남, 쿠아 호미네스 아이디피키움 솔룸 마네 우티 포수능트, 에트 소키타템 베스페리남 이이스 키 솔룸 베스페리 베니레 볼룬트.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 사람을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Quandō sociī mātūtīnī aedificiō ūtī possunt?",
+     "콴돔 소키이 마투티니 아이디피키움 우티 포수능트?",
+     "오전 회원은 언제 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Sociī mātūtīnī ā hōrā sextā ad decimam mane aedificiō ūtī possunt, sociī vesperīnī ā sextā ad undecimam vesperī. Hic modus apud eōs quī ā hōrā nōnā ad quīntam labōrant grātus est. Praetereā offerimus societātēs quae sōlum palaestram aut sōlum natātōrium amplectuntur, sī alterum tantum ūtī vīs.",
+     "소키이 마투티니 아 호라 섹스타 아드 데키맘 마네 아이디피키오 우티 포수능트, 소키이 베스페리니 아 섹스타 아드 운데키맘 베스페리. 히크 모두스 아푸드 에오스 키 아 호라 노나 아드 킨타탐 라보란트 그라투스 에스트. 프라에테레아 오페리무스 소키타템 콰이에 솔룸 팔레스트람 아우트 나타토리암 인클루디트, 시 우눔 에오룸 우티 비스.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Intellegō. Igitur sociī mātūtīnī iter suum interrumpere et aedificiō ūtī possunt. Et palaestram et natātōriam ūtī volō. Putō mē palaestrā hōrā prīmā diēbus fēriālibus ante labōrem ūtūrum esse, natātōriō autem diēbus sabbatī. Estne vōbīs societās quae mātūtīnum tantum diēbus fēriālibus, tōtum autem diem diēbus sabbatī amplectitur?",
+     "인텔레고. 이기투르 소키이 마투티니 이테르 파키엔스 수프시스테레 에트 아이디피키오 우티 포수능트. 에트 팔레스트람 에트 나타토리암 우티 볼로. 푸토 메 팔레스트라 마누 마누 호라 안테 라보렘 디에부스 페리알리스 우투룸 에쎄, 에트 나타토리아 디에부스 삽바티. 에스트네 볼비스 소키타스 콰이에 마네 솔룸 디에부스 페리알리부스, 세드 토툼 디엠 디에부스 삽바티 콤플레크티투르?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Doleō, sed tālem societātem nōn offerimus.",
+     "도레오, 세드 탈렘 소키타템 논 오페리무스.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Bene. Nōn putō mē tam mane sabbatī surgere posse, itaque hanc societātem ēligō.",
+     "베네 에스트. 논 푸토 메 탐 마네 삽바티 수스피카레 포쎄, 이타퀴에 한크 소키타템 엘리고.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "societās ordināria(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "palaestra는 헬스장(체육장), natātōrium은 수영장입니다. ‘diēs fēriālēs’는 평일, ‘diēs sabbatī’는 주말(토요일)입니다.",
+    "라틴어는 어순이 자유롭고 굴절어미가 뜻을 결정합니다. SOV 어순(동사가 끝)이 일반적이라, 문장 끝 동사를 기다리며 듣습니다. 장모음을 짧게 읽으면 뜻이 바뀝니다(malus 나쁜 ↔ mālus 사과나무)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "Latin",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 아프리칸스어로 새로 작성했습니다.",
+   "q": [
+    "’n Man sluit aan by ’n sportklub en kry inligting oor sy reëls. Watter tipe lidmaatskap gaan hy kies?",
+    "엔 만 슬레이트 안 바이 엔 스포르트클루프 엔 크레이 인리흐팅 우르 세이 렐스. 바터 티퍼 리트마트스카프 하르 하이 키스?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Laat ek begin deur ons verskillende lidmaatskapopsies te verduidelik, soos in hierdie brosjure beskryf. Gewone lede kan die gym en die swembad enige tyd gebruik, enige dag van die week. Ons bied ook ’n oggendlidmaatskap aan, waar mense die fasiliteite slegs vroeg in die oggend kan gebruik, en ’n aandlidmaatskap vir mense wat slegs saans wil kom.",
+     "라트 에크 베하인 되르 온스 페르스킬렌데 리트마트스카프옵시스 테 페르되이다릭, 소오스 인 히르디 브로슈뤼르 베스크레이프. 헤보네 레데 칸 더 힘 엔 더 스벰바트 아이너 흐테이트 헤브루익, 아이너 다흐 판 더 빅. 온스 빗 오크 엔 오헨트리트마트스카프 안, 바르 멘세 더 파실리테이테 실스 프룩 인 더 오헨트 칸 헤브루익, 엔 엔 안트리트마트스카프 페르 멘세 바트 실스 사안스 빌 콤.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Watter tye geld vir die oggendlede?",
+     "바터 타여 헬드 페르 더 오헨트레데?",
+     "오전 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Oggendlede kan die fasiliteite van ses tot tiener in die oggend gebruik, en aandleders van ses tot elfuur saans. Die oggendtipe is gewild onder mense wat van nege tot vyf werk. Ons bied ook lidmaatskappe aan net vir die gym of net vir die swembad, as jy net een van hulle wil gebruik.",
+     "오헨트레데 칸 더 파실리테이테 판 세스 톳 티너 인 더 오헨트 헤브루익, 엔 안트레데르 판 세스 톳 엘리 흐테 사안스. 더 오헨트타이퍼 이스 헤빌트 온더 멘세 바트 판 네 헤흐 톳 파이프 베르크. 온스 빗 오크 리트마트스카페 안 네트 페르 더 힘 오프 네트 페르 더 스벰바트, 아스 야이 네트 엔 판 훌러 빌 헤브루익.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ek verstaan. Dus kan oggendlede onderweg na hul werk inloer en die fasiliteite gebruik. Ek wil beide die gym en die swembad gebruik. Ek dink ek sal die gym vroeg in die oggend gebruik voor werk op weekdae, en die swembad oor die naweek. Het julle ’n lidmaatskap wat vroeë oggende op weekdae dek, maar die hele dag oor die naweek?",
+     "에크 페르스탄. 뒤스 칸 오헨트레데 온더베크 나 훌 베르크 인루이르 엔 더 파실리테이테 헤브루익. 에크 빌 바이더 더 힘 엔 더 스벰바트 헤브루익. 에크 둔크 에크 살 더 힘 프룩 인 더 오헨트 헤브루익 푸르 베르크 오프 빅다이, 엔 더 스벰바트 우르 더 나빅. 헤트 율러 엔 리트마트스카프 바트 프루에 오헨테 오프 빅다이 데크, 마르 더 헤일러 다흐 우르 더 나빅?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 이른 아침, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Ek is jammer, maar ons bied nie so ’n lidmaatskap nie.",
+     "에크 이스 야메르, 마르 온스 빗 니 소 엔 리트마트스카프 니.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Dis reg. Ek dink nie ek kan so vroeg oor die naweek opstaan nie, so ek kies hierdie lidmaatskap.",
+     "디스 레흐. 에크 둔크 니 에크 칸 소 프룩 우르 더 나빅 업스안 니, 소 에크 키스 히르디 리트마트스카프.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "gewone lidmaatskap(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "gym은 그대로 쓰고, swembad는 수영장(수영 연못)입니다. ‘weekdag’는 평일, ‘naweek’는 주말입니다.",
+    "아프리칸스는 이중 부정(nie … nie)이 특징입니다. “Ek kan nie so vroeg opstaan nie”처럼 문장 끝에도 nie가 한 번 더 옵니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어 (보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "普通话 (简体)",
+   "script": "漢字 (간체) · 병음 · 성조",
+   "src": "24번",
+   "dur": "3:45",
+   "url": "https://www.youtube.com/watch?v=kT2nAeiead4",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "중국어판은 영상은 정상 재생되지만 자동 자막 트랙이 아예 없어(2026-11-16 브라우저에서 직접 확인) ‘스크립트 표시’ 패널이 나오지 않았습니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 보통화(간체·병음·성조)로 복원했습니다.",
+   "q": [
+    "一个男人正在加入一个体育俱乐部,并正在了解其政策。他会选择哪种会员类型?",
+    "이그 난런 정자이 자루 이거 티위 쥐러부, 빙 정자이 랴오제 치 정차. 타 후이 쉰자 나 중 후이위안 뤼싱?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "请允许我先介绍一下我们俱乐部的各种会员选项,正如这本手册中所描述的。普通会员可以在任何时间、任何一天使用健身房和游泳池。但我们也提供晨间会员,人们只能在清晨使用设施;还有为只想晚上来的人提供的夜间会员。",
+     "칭 윈쉬 우 세 밴 먼 지에샤오 이하 우먼 쥐러부 더 거중 후이위안 쉬안샹, 정루 제 본 슈서중 수오 미아오슈 더. 푸퉁 후이위안 커이 이짜이 러허 스지엔、러허 이톈 스용 젠선펑 허 위용츠. 단 우먼 여 티궁 첸젠 후이위안, 런먼 쯔넝 짜이 칭천 스용 셔스; 하이 유 웨이 쯔샹 완상 래 더 런 티궁 예젠 후이위안.",
+     "이 클럽의 회원권 종류를 이 안내 책자대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 오전 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "晨间会员的开放时间是什么时候?",
+     "천젠 후이위안 더 카이팡 스지엔 스 선머 스터?",
+     "오전 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "晨间会员可以在早上 6 点到 10 点之间使用设施,夜间会员可以从晚上 6 点到 11 点使用。晨间类型在朝九晚五工作的人群中很受欢迎。我们还提供仅限健身房或仅限游泳池的会员,如果您只想使用其中一个。",
+     "천젠 후이위안 커이 짜이 자오상 뤠우 뎈으 다오 스 뎈으 스용 셔스, 예젠 후이위안 커이 이 짜이 완상 뤠우 다오 스이이뒈 스용. 첸젠 뤼싱 짜이 차오지우 완우 궁조 더 런춘중 헨 수우 환잉. 우먼 하이 티궁 진시에 젠선펑 훈 시위용츠 더 후이위안, 루궈 닌 쯔샹 스용 치중 이거.",
+     "오전 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 오전형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "我明白了。那么晨间会员可以在上班路上顺便来使用设施。我想同时使用健身房和游泳池。我想我会在工作日早上上班前去健身房,周末去游泳池。你们有没有一种会员,平日只覆盖早晨,周末可以全天使用?",
+     "우오 밍바이 러. 나머 첸젠 후이위안 커이 짜이 샤방 루 상 볜 래 스용 셔스. 우오 샹 퉁스 스용 젠선펑 허 위용츠. 우오 샹 우오 후이 짜이 궁줘 뤼 자오상 샤방 첸 취 젠선펑, 저우모 취 위용츠. 니먼 요우 메이유 이중 후이위안, 핑뤼 쯔 카오가이 첸천, 저우모 커이이 췬톈 스용?",
+     "그렇군요. 그러면 오전 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "很抱歉,我们不提供这种会员。",
+     "헌 바오치안, 우먼 부 티궁 제중 후이위안.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "好吧。我想我周末起不了那么早,所以我选择这种会员。",
+     "하오바. 우오 샹 우오 저우모 치부랴오 나머 자오, 수오이 우오 쉰자 제중 후이위안.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "普通会员(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 헬스장과 수영장을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "健身房(헬스장)은 ‘체조방’이고 游泳池(수영장)은 ‘수영 못’입니다. 会员는 회원권을 가리킵니다.",
+    "병음 4성조: jīn(1성 높게 평평), jín(2성 올라가), jǐn(3성 내렸다 올라), jìn(4성 내려찍기). 문장 말미의 성조가 뜻을 바꾸므로, 낱말보다 성조를 먼저 귀에 담습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어 (홍콩 번체)",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "粵語 (香港繁體)",
+   "script": "漢字 (번체) · 월병 · 6성",
+   "src": "31번",
+   "dur": "3:50",
+   "url": "https://www.youtube.com/watch?v=XvvsGxffU2Y",
+   "badge": "자막 없음 · 흐름 복원",
+   "note": "광둥어판은 영상은 정상 재생되지만 자동 자막 트랙이 아예 없어(2026-11-16 브라우저에서 직접 확인) ‘스크립트 표시’ 패널이 나오지 않았습니다. 다만 댓글(KellyW)에서 “평일 아침만 주말은 종일인 회원권은 없다고 했다”는 실제 대화 흐름이 확인되어, 같은 여덟 마디 흐름으로 홍콩 번체·월병·6성으로 복원했습니다.",
+   "q": [
+    "一個男人喺健身室報名,了解緊會籍安排。佢會揀邊種會員?",
+    "야트고 네옴얀 하이 깐산삿 뽀우밍, 류가이 칸 우이직 안파이. 쾨이 우이 깐 빈중 우이윈?",
+    "한 남자가 헬스장에 등록하면서 회원권 안내를 듣고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "首先等我介紹吓我哋會所嘅各種會籍計劃,小冊子入面都有詳細說明。普通會員任何時間、任何日子都可以使用健身房同游泳池。但我哋亦都提供晨早會籍,會員只可以喺朝早使用設施;仲有夜間會籍,畀啲淨係想夜晚先嚟嘅會員。",
+     "사우빈 당 응오 데이 가아이 시우 하 응오 데이 우이소 게 곡중 우이직 개과이, 시우차지 얍민 도우 자우 최장 싸이 씻밍. 뽀우통 우이윈 얌호 시간, 얌호 야트지 도우 호 이 싸이중 긴산퐁 퉁 자우징치. 다안 응오 데이 이크 도우 타이쿵 산초 우이직, 우이윈 지 호 이 하이 지우초 싸이중 칫사이; 중 자우 여간 우이직, 베이 디 창시 소엥 여만 신 라이 게 우이윈.",
+     "이 클럽의 회원권 종류를 제가 먼저 소개해 드릴게요, 안내 책자에도 자세히 나와 있습니다. 일반 회원은 시간·요일과 상관없이 헬스장과 수영장을 쓸 수 있습니다. 아침에만 시설을 쓸 수 있는 아침 회원권도 있고, 저녁에만 오려는 분을 위한 야간 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "晨早會籍嘅開放時間係幾多點?",
+     "산초 우이직 게 호이퐁 시간 하이 게이도 딤?",
+     "아침 회원권의 이용 시간은 몇 시부터 몇 시인가요?"
+    ],
+    [
+     "직원",
+     "晨早會籍嘅會員可以喺朝早六點至十點使用設施,夜間會籍就係下晝六點至夜晚十一點。",
+     "우이윈 호 이 하이 지우초 룩 딤 지 삽 딤 싸이중 칫사이, 여간 우이직 자우 하이 하자우 룩 딤 지 여만 삽야트 딤.",
+     "아침 회원은 아침 6시부터 10시까지, 야간 회원은 오후 6시부터 밤 11시까지 시설을 쓸 수 있습니다."
+    ],
+    [
+     "남자",
+     "我明白了。咁晨早會籍嘅會員可以喺返工途中順便過嚟使用設施。我想健身房同游泳池都用。我諗平日朝早返工之前會去健身房,週末就去泳池。你哋有冇一種會籍係平日覆蓋朝早,週末可以全日使用嘅?",
+     "응오 밍바크 리우. 감 산초 우이직 게 우이윈 호 이 하이 판궁 투중 슨빈 과 라이 싸이중 칫사이. 응오 소엥 긴산퐁 퉁 자우징치 도우 중. 응오 남 핑얏 지우초 판궁 지 친 우이 흐 긴산퐁, 자우믓 자우 흐 자우징치. 네이 데이 자우 모우 야트 중 우이직 하이 핑얏 푹고이 지우초, 자우믓 호 이 췐얏 싸이중 게?",
+     "알겠습니다. 그러면 아침 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "唔好意思,我哋冇呢種會籍。",
+     "엠 호우 이 시, 응오 데이 모우 니 중 우이직.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "好吧。我諗我週末起唔到咁早,所以我揀呢種會籍。",
+     "호우 바. 응오 남 응오 자우믓 하이 엠 도 감 초, 소 이 응오 간 니 중 우이직.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "普通會員(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 시간·요일 제한 없이 健身房과 游泳池을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "香港식 어휘: 健身室/健身房은 헬스장, 游泳池은 수영장, 會籍는 회원권입니다. 평일은 平日, 주말은 週末입니다.",
+    "월병(粵拼) 6성: 1높은 평음(詩 si1), 2상승(史 si2), 3중간 평음(試 si3), 4내림(時 si4), 5낮은 상승(市 si5), 6낮은 평음(是 si6). 문말 입성音 -p/-t/-k는 짧게 끊습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "Latin",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어·방언입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 스코츠로 새로 작성했습니다. 스코츠는 영어의 방언이 아니라 별개 게르만 언어 계통으로, 표기 자체가 다릅니다.",
+   "q": [
+    "A bodie is jynin a sport club an gettin information anent its rules. Whit kynd o membership wull he wale?",
+    "어 보디 이스 자이닌 어 스포르트 클럽 안 게틴 인포메이션 어네트 이츠 룰스. 휏 카인드 오 멤버십 월 히 웰?",
+    "한 사람이 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "Staff",
+     "Let me stert bi explainin oor club’s different membership options, as descriev’d in this pamphlet. Ordinary members can uise the gym an the puil at ony time on ony day o the week. But we offer early-mornin memberships tae, whaur fowk can uise the facilities anely in the early mornin, an a nicht membership for fowk that anely want tae come in the evening.",
+     "레트 미 스타르트 비 익스플레이닌 우어 클럽스 디페런트 멤버십 옵션스, 애즈 디스크라이브드 인 디스 팜플렛. 오디너리 멤버스 캔 아이즈 더 짐 안 더 퍼일 앳 오니 타임 온 오니 데이 오 더 위크. 벗 위 오퍼 얼리 모어닌 멤버십스 테, 휘어 포크 캔 아이즈 더 퍼실리티즈 에넬리 인 디 얼리 모어닌, 안 어 니흐트 멤버십 포 포크 댓 에넬리 원트 테 컴 인 디 이브닝.",
+     "이 클럽의 회원권 종류를 이 안내책에 나온 대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제나 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 아침 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "Man",
+     "Whit are the hours for the early-mornin members?",
+     "휏 아 더 아워스 포 디 얼리 모어닌 멤버스?",
+     "아침 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "Staff",
+     "Early-mornin members can uise the facilities frae sax tae ten in the mornin, an nicht members frae sax tae eleiven at nicht. The early-mornin type is popular wi fowk that wirk nine-tae-five. We offer memberships for juist the gym or juist the puil tae, gif ye anely want tae uise ane o them.",
+     "얼리 모어닌 멤버스 캔 아이즈 더 퍼실리티즈 프레 색스 테 텐 인 더 모어닌, 안 니흐트 멤버스 프레 색스 테 엘리이븐 앳 니흐트. 디 얼리 모어닌 타입 이스 파퓰러 위 포크 댓 워크 나인테파이브. 위 오퍼 멤버십스 포 지우스트 더 짐 오어 지우스트 더 퍼일 테, 기프 예 에넬리 원트 테 아이즈 에인 오 뎀.",
+     "아침 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 아침형은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "Man",
+     "I see. Sae early-mornin members can stap by on the way tae wirk an uise the facilities. I want tae uise baith the gym an the puil. I think A’ll uise the gym in the early mornin afore wirk on weekdays, an the puil at the weekend. Dae ye hae a membership that covers early mornins on weekdays but aw day at the weekend?",
+     "아이 시. 세 얼리 모어닌 멤버스 캔 스탭 바이 온 더 웨이 테 워크 안 아이즈 더 퍼실리티즈. 아이 원트 테 아이즈 베스 더 짐 안 더 퍼일. 아이 띵크 알 아이즈 더 짐 인 디 얼리 모어닌 아포어 워크 온 위크데이즈, 안 더 퍼일 앳 더 위켄드. 데 예 헤 어 멤버십 댓 커버즈 얼리 모어닌즈 온 위크데이즈 벗 아우 데이 앳 더 위켄드?",
+     "그렇군요. 그러면 아침 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "Staff",
+     "We’re sorry, but we dinnae offer a membership like that, sir.",
+     "위어 쏘리, 벗 위 디내 오퍼 어 멤버십 라이크 댓, 서.",
+     "죄송하지만 그런 회원권은 없습니다, 손님."
+    ],
+    [
+     "Man",
+     "That’s aw richt. A dinnae think A can get up that early at the weekend, sae A’ll wale this membership.",
+     "댓츠 아우 리흐트. 어 디내 띵크 어 캔 겟 업 댓 얼리 앳 더 위켄드, 세 알 웰 디스 멤버십.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "Ordinary membership(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 gym과 puil을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "스코츠 낱말: uise(쓰다, use), puil(수영장, pool), fowk(사람들, folk), bairn(아이), aye(그래), dinnae(~하지 않는다, do not), aw richt(괜찮다).",
+    "스코츠는 ‘wh’를 [f]로 소리 내는 지역이 많습니다(whit=휏). 영어와 어순은 비슷하지만 낱말이 달라, 읽을 때는 영어를 덜어내듯 낱말만 바꿔 보면 됩니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney & British Slang",
+   "script": "Latin",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어·방언입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 런던 코크니 구어체로 새로 작성했습니다. 코크니는 어미 -ing을 -in’으로 줄이고 h를 떨어뜨리는(’ave) 발음이 특징입니다.",
+   "q": [
+    "A bloke’s joinin’ a sports club an’ gettin’ the lowdown on its rules. Which membership is ’e gonna go for?",
+    "어 블록스 조이닌 어 스포츠 클럽 안 게틴 더 로다운 온 이츠 룰스. 휘치 멤버십 이즈 이 고나 고 포?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "Staff",
+     "Right, let me start by explainin’ the club’s different membership options, as described in this ’ere brochure. Regular members can use the gym an’ the swimmin’ pool at any time, any day o’ the week. But we also do an early-mornin’ membership, where punters can only use the facilities bright an’ early, an’ an evening one for those who only fancy comin’ down at night.",
+     "라이트, 렛 미 스타트 바이 익스플레이닌 더 클럽스 디페런트 멤버십 옵션즈, 애즈 디스크라이브드 인 디스 이어 브로슈어. 레귤러 멤버스 캔 유즈 더 짐 안 더 스위미닌 풀 앳 에니 타임, 에니 데이 오 더 위크. 벗 위 올소 두 언 얼리 모어닌 멤버십, 웨어 펀터스 캔 온리 유즈 더 퍼실리티즈 브라이트 안 얼리, 안 언 이브닌 원 포 도우즈 후 온리 팬시 커민 다운 앳 나이트.",
+     "자, 이 클럽의 회원권 종류를 이 안내책에 나온 대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제나 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 아침 회원권, 저녁에만 오고 싶은 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "Man",
+     "What are the hours for the early-mornin’ lot?",
+     "왓 아 더 아워스 포 디 얼리 모어닌 로트?",
+     "아침 회원의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "Staff",
+     "Early-mornin’ members can use the facilities from six till ten in the mornin’, an’ evenin’ members from six till eleven at night. The early-mornin’ one’s dead popular with the nine-to-five crowd. We also do memberships for just the gym or just the pool, if you only fancy usin’ one of ’em.",
+     "얼리 모어닌 멤버스 캔 유즈 더 퍼실리티즈 프롬 식스 틸 텐 인 더 모어닌, 안 이브닌 멤버스 프롬 식스 틸 일레븐 앳 나이트. 디 얼리 모어닌 원즈 데드 파퓰러 위스 더 나인투파이브 크라우드. 위 올소 두 멤버십스 포 저스트 더 짐 오어 저스트 더 풀, 이프 유 온리 팬시 유즈닌 원 오 엠.",
+     "아침 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다. 아침형은 9시부터 5시 일하는 사람들에게 정말 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "Man",
+     "I see. So early-mornin’ members can pop in on the way to work an’ use the facilities. I fancy usin’ both the gym an’ the pool. I reckon I’ll ’ave a go in the gym early doors before work on weekdays, an’ ’it the pool at the weekend. D’you ’ave a membership that covers early mornins on weekdays but all day at the weekend?",
+     "아이 시. 소 얼리 모어닌 멤버스 캔 팝 인 온 더 웨이 투 워크 안 유즈 더 퍼실리티즈. 아이 팬시 유즈닌 보스 더 짐 안 더 풀. 아이 레컨 아일 해브 어 고 인 더 짐 얼리 도어스 비포 워크 온 위크데이즈, 안 잇 더 풀 앳 더 위켄드. 쥬 해브 어 멤버십 댓 커버즈 얼리 모어닌즈 온 위크데이즈 벗 올 데이 앳 더 위켄드?",
+     "그렇군요. 그러면 아침 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "Staff",
+     "Sorry, guv, but we don’t do memberships like that.",
+     "쏘리, 거브, 벗 위 돈트 두 멤버십스 라이크 댓.",
+     "죄송합니다, 손님. 그런 회원권은 없습니다."
+    ],
+    [
+     "Man",
+     "Alright then. I don’t reckon I can drag meself up that early at the weekend, so I’ll go for this one.",
+     "올라이트 덴. 아이 돈트 레컨 아이 캔 드래그 미셀프 업 댓 얼리 앳 더 위켄드, 소 아일 고 포 디스 원.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "Regular membership(일반 회원). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 gym과 pool을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "코크니 슬랭: guv(governor의 준말, 손님·상사 호칭), dead popular(정말 인기 있는), fancy(~하고 싶다), pop in(잠깐 들르다), early doors(아침 일찍), reckon(생각하다).",
+    "코크니는 h를 떨어뜨리고(’ave), -ing을 -in’으로, 어말 자음을 성문 파열음으로 바꿉니다(gym → gi’). 라임 슬랭(dog and bone = phone)은 두 단어 운율로 다른 뜻을 가리키는 코크니 특유의 말장난입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "30번",
+   "dur": "4:09",
+   "url": "https://www.youtube.com/watch?v=d5ds7L7Iil0",
+   "badge": "자동 자막 확인",
+   "note": "러시아어판 자막에서 ASR이 ’различных абонементах в’을 ’абонемент в’으로, ’тренажёрным залом’을 ’тренажёрным залам’으로 받아쓴 것을 바로잡았습니다. 러시아어에서 정기 이용권은 абонемент이라고 합니다.",
+   "q": [
+    "Мужчина становится членом спортивного клуба и получает информацию о правилах в клубе. Какой вид абонемента он выберет?",
+    "무시나 스타노비차 메즈놈 스포르티보나고 클루바 이 팔루차옛 인파르마치유 오 프라빌라흐 프 클루베. 카코이 비드 아보네멘타 온 비베레트?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Для начала разрешите мне рассказать о различных абонементах в нашем клубе, как описано в этой брошюре. Обычный абонемент предусматривает посещение тренажёрного зала и бассейна в любое время и в любой день недели. Мы также предлагаем утренний абонемент — это когда люди могут пользоваться тренажёрным залом и бассейном только рано утром, и вечерний абонемент для людей, которые хотят приходить только вечером.",
+     "달 나찰라 라즈레리떼 므네 라스까자뜨 오 라즈리치느임 아보네멘타흐 프 나솀 클루베, 까스 아피사노 프 에따 브로쉬유레. 아뷰치느이 아보네멘트 프레드스마뜨리바예트 파세셰니예 뜨레나제르나보 잘라 이 바쎄이나 프 류보예 브레먀 이 프 류보이 데니 네델리. 머 타꺼 제 프레들라가임 우뜨레니이 아보네멘트 — 에따 까그다 류디 모굿 뽈리조바뜨샤 뜨레나제르느임 잘롬 이 바쎄이남 톨리까 라노 우뜨롬, 이 베체르니이 아보네멘트 둘랴 류데이, 까또리예 호뱃 뿌리호디뜨 톨리까 베체롬.",
+     "이 클럽의 회원권 종류를 이 안내 책자에 나온 대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 아침 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Какое время для утреннего абонемента?",
+     "카코예 브레먀 둘랴 우뜨레니보 아보네멘타?",
+     "아침 회원권의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Утренний абонемент предусматривает использование клуба с 6 до 10 утра, а вечерний — с 6:00 до 11:00 вечера.",
+     "우뜨레니이 아보네멘트 프레드스마뜨리바예트 이스폴조바니예 클루바 스 셰스티 도 데씨 우뜨라, 아 베체르니이 — 스 셰스티 도 오딘나치 베체라.",
+     "아침 회원권은 아침 6시부터 10시까지, 저녁 회원권은 밤 6시부터 11시까지 시설을 쓸 수 있습니다."
+    ],
+    [
+     "남자",
+     "Понятно. Значит, пользователи утреннего абонемента могут заскочить в спортзал по пути на работу.",
+     "파냐트나. 즈나칫, 팔레조바뚤리 우뜨레니보 아보네멘타 모굿 자스까치츠 프 스포르잘 뽀 뿌찌 나 라보투.",
+     "그렇군요. 그러면 아침 회원은 출근길에 들러서 시설을 쓸 수 있겠네요."
+    ],
+    [
+     "직원",
+     "Именно так. Утренний абонемент пользуется популярностью среди людей, которые работают с 9:00 утра до 5:00 вечера. И мы также предлагаем абонемент только в тренажёрный зал или только в бассейн, если вы хотите пользоваться чем-то одним.",
+     "이메나 타크. 우뜨레니이 아보네멘트 뽈리주예차 포퓔랴르노스튜 스레디 류데이, 까또리예 라보따유 스 데뱌치 우뜨라 도 피티 베체라. 이 머 타꺼 제 프레들라가임 아보네멘트 톨리까 프 뜨레나제르느이 잘 아리 톨리까 프 바쎄인, 예슬리 비 호띠떼 뽈리조바뜨샤 첨또 아드님.",
+     "정확합니다. 아침 회원권은 9시부터 5시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Я хочу пользоваться как тренажёрным залом, так и бассейном. Я думаю, что буду ходить в спортзал рано утром перед выходом на работу в будние дни, а в бассейн — по выходным. У вас есть абонемент, который бы покрывал, например, раннее утро по будням и весь день в выходные?",
+     "야 호치 뽈리조바뜨샤 깍 뜨레나제르느임 잘롬, 타크 이 바쎄이남. 야 두마유, 쏘 부두 호지츠 프 스포르잘 라노 우뜨롬 페레드 비호돔 나 라보투 프 부드니에 드니, 아 프 바쎄인 — 뽀 비호드느임. 우 바스 옙쯔 아보네멘트, 까또리이 븟 뽀끄리발, 나프리메르, 라니에 우뜨로 뽀 부드냐임 이 베스 뎐 프 비호드니에?",
+     "저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "К сожалению, у нас нет такого абонемента.",
+     "카 소잘레니유, 우 나스 네트 타보고 아보네멘타.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Ладно. Я не думаю, что смогу вставать так рано по выходным, так что я возьму вот этот абонемент.",
+     "라드노. 야 네 두마유, 쏘 스모구 프스타바뜨 타크 라노 뽀 비호드느임, 타크 쏘 야 바즈무 보뜨 에따 아보네멘트.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "обычный абонемент(일반 회원권). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 тренажёрный зал과 бассейн을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "абонемент은 정기 이용권을 가리키는 외래어입니다. тренажёрный зал은 헬스장(운동기구방), бассейн은 수영장입니다.",
+    "러시아어는 문장 속 단어 강세가 뜻을 결정합니다(мука 가루 ↔ мукá 고문). ‘по будням’은 평일에, ‘по выходным’은 주말에라는 전치사 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자 (і, ї, є, ґ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 우크라이나어로 새로 작성했습니다. і·ї·є·ґ는 러시아어에 없는 우크라이나어 고유 글자입니다.",
+   "q": [
+    "Чоловік стає членом спортивного клубу та отримує інформацію про правила клубу. Який вид абонементу він обере?",
+    "철로비크 스타예 첼놈 스포르티보나고 클루부 타 오트리무예 인포르마치유 프로 프라빌라 클루부. 야키이 비드 아보네멘투 빈 오베레?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Дозвольте мені спочатку розповісти про різні абонементи нашого клубу, як описано в цій брошурі. Звичайні члени можуть користуватися тренажерним залом і басейном будь-коли, будь-якого дня тижня. Але ми також пропонуємо ранковий абонемент — це коли люди можуть користуватися залом і басейном тільки рано-вранці, та вечірній абонемент для тих, хто хоче приходити тільки ввечері.",
+     "도즈볼리테 메니 스포차트쿠 로즈포비스티 프로 리즈니 아보네멘티 나쇼고 클루부, 야크 오피사노 츠이 브로슈리. 즈비차이니 칼레니 모굿 코리스투바띠샤 뜨레나제르님 잘롬 이 바세이님 부디-콜리, 부디-야코고 드냐 티즈냐. 알레 미 타죽 프로포누예모 란코비이 아보네멘트 — 체 콜리 류디 모굿 코리스투바띠샤 잘롬 이 바세이님 틸키 라노-브란치, 타 베치르니이 아보네멘트 돌랴 티흐, 흐토 호체 프리호디티 틸키 브베체리.",
+     "이 클럽의 회원권 종류를 이 안내 책자에 나온 대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 아침 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Коли можна користуватися за ранковим абонементом?",
+     "콜리 모즈나 코리스투바띠샤 자 란코비임 아보네멘또무?",
+     "아침 회원권으로는 언제 시설을 쓸 수 있나요?"
+    ],
+    [
+     "직원",
+     "Ранковий абонемент передбачає користування клубом з 6 до 10 ранку, а вечірній — з 18:00 до 23:00.",
+     "란코비이 아보네멘트 페레드바차예 코리스투반냐 클루봄 즈 셰스뜨 도 데스야뜨 란쿠, 아 베치르니이 — 즈 비스야트나쯔야뜨 도 드바츠쯔 삼 흐달리누.",
+     "아침 회원권은 아침 6시부터 10시까지, 저녁 회원권은 18시부터 23시까지 시설을 쓸 수 있습니다."
+    ],
+    [
+     "남자",
+     "Зрозуміло. Тобто власники ранкового абонементу можуть завітати до спортзалу дорогою на роботу.",
+     "즈로즐로. 또브토 블라스니끼 란코보고 아보네멘투 모굿 자비타티 도 스포르즈알루 도로고위 나 로보투.",
+     "그렇군요. 그러면 아침 회원은 출근길에 들러서 시설을 쓸 수 있겠네요."
+    ],
+    [
+     "직원",
+     "Саме так. Ранковий абонемент користується популярністю серед людей, які працюють з 9:00 до 17:00. Ми також пропонуємо абонемент тільки на тренажерний зал або тільки на басейн, якщо ви хочете користуватися чимось одним.",
+     "사메 타크. 란코비이 아보네멘트 코리스투예뜨샤 포퓔랴르니스튜 세레드 류데이, 야키 프라치유윳 즈 데뱌뜨 고진 에 데스야뜨 사요드나. 미 타죽 프로포누예모 아보네멘트 틸키 나 뜨레나제르니이 잘 아보 틸키 나 바세인, 야크쇼 비 호체떼 코리스투바띠샤 침소씨 오드니.",
+     "정확합니다. 아침 회원권은 9시부터 17시까지 일하는 사람들에게 인기가 많습니다. 하나만 쓰실 거라면 헬스장만 또는 수영장만 쓰는 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Я хочу користуватися і тренажерним залом, і басейном. Думаю, що ходитиму в зал рано-вранці перед роботою в будні, а в басейн — у вихідні. У вас є абонемент, який покривав би, скажімо, ранній ранок у будні та весь день у вихідні?",
+     "야 호치 코리스투바띠샤 이 뜨레나제르님 잘롬, 이 바세이님. 두마유, 쇼 호지티무 바 잘 라노-브란치 페레드 로보투 프 부드니, 아 바 바세인 — 우 비흐드니. 우 바스 옙 아보네멘트, 야키이 포끄리바브 비, 스까조모, 란니이 라노크 우 부드니 타 베스 뎐 우 비흐드니?",
+     "저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "На жаль, у нас немає такого абонементу.",
+     "나 잘, 우 나스 네마에 타코고 아보네멘투.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Гаразд. Не думаю, що зможу вставати так рано у вихідні, тож візьму ось цей абонемент.",
+     "하라즈드. 네 두마유, 쇼 즈모주 브스타티 타크 라노 우 비흐드니, 토즈 비즈무 오세 츠이 아보네멘트.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "звичайний абонемент(일반 회원권). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 тренажерний зал과 басейн을 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "우크라이나어 고유 글자: і([이]), ї([예] 앞에 ㅣ 붙은 소리), є([예]), ґ([그]). 러시아어 и·е·г와 대응되지만 발음이 다릅니다.",
+    "спортзал은 헬스장, басейн은 수영장입니다. ‘у вихідні’는 주말에, ‘у будні’는 평일에라는 표현입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자 (악센트: ά έ ή ί ό ύ ώ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어입니다. 확인된 언어판이 공유하는 여덟 마디 흐름을 따라 그리스어로 새로 작성했습니다. 모음 위의 악센트는 강세가 오는 음절을 표시합니다.",
+   "q": [
+    "Ένας άνδρας γίνεται μέλος αθλητικού συλλόγου και παίρνει πληροφορίες για τους κανόνες του. Ποιο είδος συνδρομής θα επιλέξει;",
+    "에나스 안드라스 예네떼 메로스 아슬리티쿠 실로구 케 페르니 플리로포리에스 야 투스 카노네스 투. 피오 이도스 신드로미스 떼 에필렉시?",
+    "한 남자가 스포츠 클럽에 가입하면서 규정 안내를 받고 있습니다. 그는 어떤 회원권을 고를까요?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "Επιτρέψτε μου να ξεκινήσω εξηγώντας τις διάφορες επιλογές συνδρομής του συλλόγου μας, όπως περιγράφεται σε αυτό το φυλλάδιο. Τα τακτικά μέλη μπορούν να χρησιμοποιούν το γυμναστήριο και την πισίνα οποιαδήποτε ώρα, οποιαδήποτε μέρα της εβδομάδας. Προσφέρουμε όμως και πρωινή συνδρομή, με την οποία οι άνθρωποι μπορούν να χρησιμοποιούν τις εγκαταστάσεις μόνο νωρίς το πρωί, και βραδινή συνδρομή για όσους θέλουν να έρχονται μόνο το βράδυ.",
+     "에피트렙스테 무 나 크세키니소 엑시건타스 티스 디아포레스 에필로게스 신드로미스 투 실로구 마스, 오초스 페리그페떼 세 아우토 토 피랄라디오. 타 타크티카 멜레 보룬 나 크시모포이운 토 힘나스테리오 케 팀 피시나 오피아디포테 오라, 오피아디포테 메라 티스 에브도마다스. 프로스페루메 오모스 케 프로이니 신드로미, 메 팀 오포이아 이 안쓰로피 보룬 나 크시모포이운 티스 에가타스타세이스 모노 노리스 토 프로이, 케 브라디니 신드로미 야 오수스 뗄룬 나 에르혼떼 모노 토 브라디.",
+     "이 클럽의 회원권 종류를 이 안내 책자에 나온 대로 설명해 드리겠습니다. 일반 회원은 요일과 상관없이 언제든 헬스장과 수영장을 쓸 수 있습니다. 이른 아침에만 시설을 쓸 수 있는 아침 회원권, 저녁에만 오려는 분을 위한 저녁 회원권도 있습니다."
+    ],
+    [
+     "남자",
+     "Ποιες είναι οι ώρες για την πρωινή συνδρομή;",
+     "피에스 이네 이 오레스 야 팀 프로이니 신드로미?",
+     "아침 회원권의 이용 시간은 어떻게 되나요?"
+    ],
+    [
+     "직원",
+     "Τα μέλη με πρωινή συνδρομή μπορούν να χρησιμοποιούν τις εγκαταστάσεις από τις 6 έως τις 10 το πρωί, και με βραδινή συνδρομή από τις 6 έως τις 11 το βράδυ.",
+     "타 멜레 메 프로이니 신드로미 보룬 나 크시모포이운 티스 에가타스타세이스 아포 티스 6 에오스 티스 10 토 프로이, 케 메 브라디니 신드로미 아포 티스 6 에오스 티스 11 토 브라디.",
+     "아침 회원은 아침 6시부터 10시까지, 저녁 회원은 밤 6시부터 11시까지 시설을 쓸 수 있습니다."
+    ],
+    [
+     "남자",
+     "Καταλαβαίνω. Άρα τα μέλη με πρωινή συνδρομή μπορούν να κάνουν μια στάση και να χρησιμοποιήσουν τις εγκαταστάσεις στον δρόμο για τη δουλειά. Θέλω να χρησιμοποιώ και το γυμναστήριο και την πισίνα. Νομίζω θα χρησιμοποιώ το γυμναστήριο νωρίς το πρωί πριν τη δουλειά τις καθημερινές, και την πισίνα το σαββατοκύριακο. Έχετε συνδρομή που καλύπτει νωρίς το πρωί τις καθημερινές, αλλά όλη μέρα το σαββατοκύριακο;",
+     "까따라바이노. 아라 타 멜레 메 프로이니 신드로미 보룬 나 카눈 미아 스타시 케 나 크시모포이이순 티스 에가타스타세이스 스토르 드로모 야 티 두레아. 뗄로 나 크시모포이오 케 토 힘나스테리오 케 팀 피시나. 노미조 떼 크시모포이오 토 힘나스테리오 노리스 토 프로이 프린 티 두레아 티스 까떼메리네스, 케 팀 피시나 토 사바또뀨리아코. 에테떼 신드로미 뿌 깔류ㅍ티 노리스 토 프로이 티스 까떼메리네스, 알라 올리 메라 토 사바또뀨리아코?",
+     "그렇군요. 그러면 아침 회원은 출근길에 들러서 시설을 쓸 수 있겠네요. 저는 헬스장과 수영장 둘 다 쓰고 싶습니다. 평일에는 출근 전 이른 아침에 헬스장을, 주말에는 수영장을 쓸 것 같습니다. 평일은 아침만, 주말은 종일 쓸 수 있는 회원권이 있나요?"
+    ],
+    [
+     "직원",
+     "Λυπάμαι, αλλά δεν προσφέρουμε τέτοια συνδρομή.",
+     "리파메, 알라 뎅 프로스페루메 떼또리아 신드로미.",
+     "죄송하지만 그런 회원권은 없습니다."
+    ],
+    [
+     "남자",
+     "Εντάξει. Δεν νομίζω ότι μπορώ να ξυπνήσω τόσο νωρίς το σαββατοκύριακο, οπότε θα επιλέξω αυτή τη συνδρομή.",
+     "엔다지. 뎅 노미조 오티 보로 나 크시프니소 또소 노리스 토 사바또뀨리아코, 오포떼 떼 에필레쏘 아우티 티 신드로미.",
+     "알겠습니다. 주말에 그렇게 일찍 일어나기는 어려울 것 같으니 이 회원권으로 할게요."
+    ]
+   ],
+   "ans": "τακτική συνδρομή(일반 회원권). 평일 아침 + 주말 종일 조합이 없다고 했으므로, 요일·시간 제한 없이 γυμναστήριο와 πισίνα를 모두 쓰는 일반 회원권을 고릅니다.",
+   "tips": [
+    "γυμναστήριο는 헬스장(체육관), πισίνα는 수영장입니다. καθημερινές는 평일, σαββατοκύριακο는 주말입니다.",
+    "그리스어는 강세 음절에 항상 악센트(ά έ ή ί ό ύ ώ)를 찍습니다. 악센트가 어디에 오는지가 뜻을 가르는 경우가 많아(να 연결사와 강세 음절 구별), 악센트 자리를 먼저 읽습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 · 한자 · 고저 악센트",
+   "src": "34번",
+   "dur": "4:06",
+   "url": "https://www.youtube.com/watch?v=bH3bbFXx6Tg",
+   "badge": "자동 자막 확인",
+   "note": "일본어판 자막에서 ASR이 ’事務’を ’ジム’로, ’総長のみ’を ’早朝のみ’로, ’前日利用可能’を ’全日利用可能’로 받아쓴 것을 바로잡았습니다. 비즈니스 상대에게 쓰는 겸양 표현(ご説明いたします)이 많이 나옵니다.",
+   "q": [
+    "男の人がスポーツクラブで入会案内の説明を受けています。男の人はどのタイプの会員を選びますか。",
+    "오토코노 히토가 스포츠클라부데 뉴카이 안나이노 세쓰메이오 우케떼이마스. 오토코노 히토와 도노 타이프노 카이인오 에라비마스카.",
+    "남자가 스포츠 클럽에서 입회 안내를 듣고 있습니다. 남자는 어떤 회원 유형을 고를까요."
+   ],
+   "lines": [
+    [
+     "직원",
+     "まず当クラブの会員の種類についてパンフレットに沿ってご説明いたします。こちらのレギュラー会員はジム及びプールをどの時間帯、どの曜日にもご利用できます。またご利用の時間帯によって、早朝のみご利用可能な早朝会員、夜間のみご利用可能なナイト会員もございます。",
+     "마즈토 코노 클라부노 카이인노 슈루이니 츠이테 판후렛토니 소엣테 고세쓰메이 이타시마스. 코치라노 레규라 카이인와 짐 오요비 푸루오 도노 지칸타이, 도노 요비니모 고리요 데키마스. 마타 고리요노 지칸타이니 요럿테, 소초노미 고리요 카노나 소초 카이인, 야칸노미 고리요 카노나 나잇토 카이인모 고자이마스.",
+     "먼저 저희 클럽의 회원 종류를 안내책자에 따라 설명드리겠습니다. 이쪽의 일반 회원은 헬스장과 수영장을 어떤 시간대, 어떤 요일에도 이용하실 수 있습니다. 이용 시간대에 따라, 이른 아침에만 이용할 수 있는 조조 회원, 밤에만 이용할 수 있는 나이트 회원도 있습니다."
+    ],
+    [
+     "남자",
+     "早朝というのは何時から何時ですか。",
+     "소초도 이우노와 난지까라 난지데스카.",
+     "조조라는 것은 몇 시부터 몇 시입니까."
+    ],
+    [
+     "직원",
+     "6時から10時でございます。夜間は午後6時から11時でございます。",
+     "로쿠지부터 쥬지데 고자이마스. 야칸와 고고로쿠지까라 쥬이치지데 고자이마스.",
+     "6시부터 10시입니다. 야간은 오후 6시부터 11시입니다."
+    ],
+    [
+     "남자",
+     "なるほど。早朝会員だと出勤前に利用できるわけだ。",
+     "나루호도. 소초 카이인다토 슛킨젠니 리요 데키루 웨케다.",
+     "그렇군요. 조조 회원이면 출근 전에 이용할 수 있다는 얘기군요."
+    ],
+    [
+     "직원",
+     "はい。ビジネスマンの方に大変好評でございます。それからジムのみ、またはプールのみをご利用される場合には、それぞれジム会員、プール会員がございます。",
+     "하이. 비즈네스만노 카타니 타이헨 코효 데 고자이마스. 소레까라 짐노미, 마타와 푸루노미오 고리요 사레루 바아이니와, 소레조레 짐 카이인, 푸루 카이인가 고자이마스.",
+     "네. 회사원 분들께 아주 좋은 평가를 받고 있습니다. 그리고 헬스장만, 또는 수영장만 이용하시는 경우에는 각각 짐 회원, 풀 회원이 있습니다."
+    ],
+    [
+     "남자",
+     "僕は両方利用したいんだよね。平日の早朝にジムで汗を流してから出勤して、週末はプールを利用するっていうのが良さそうだけど、平日は早朝のみ、週末は全日利用可能なんていうコースはないんですか。",
+     "보쿠와 료호오 리요시타인다요네. 헤이지츠노 소초니 짐데 아세오 나가시테 카라 슛킨시테, 슈마츠와 푸루오 리요스루 뜨유우노가 요사소오 다케도, 헤이지츠와 소초노미, 슈마츠와 젠짓츠 리요 카노나 난테 이우 코오스와 나이스카.",
+     "저는 둘 다 이용하고 싶은데요. 평일 이른 아침에 헬스장에서 땀 흘리고 나서 출근하고, 주말에는 수영장을 이용하는 게 좋아 보이는데, 평일은 조조만, 주말은 종일 이용 가능한 코스는 없나요."
+    ],
+    [
+     "직원",
+     "申し訳ございません。そういったコースはご用意しておりません。",
+     "모시와케 고자이마센. 소 잇타 코오스와 고요이 시테 오리마센.",
+     "죄송합니다. 그런 코스는 준비되어 있지 않습니다."
+    ],
+    [
+     "남자",
+     "じゃあ仕方ないな。まあ週末は早起きできそうもないから、これにします。",
+     "쟈아 시카타나이나. 마아 슈마츠와 하야오키 데키소오 모나이까라, 코레니 시마스.",
+     "그럼 어쩔 수 없군요. 뭐, 주말에는 일찍 일어날 수 있을 것 같지 않으니, 이걸로 하겠습니다."
+    ]
+   ],
+   "ans": "レギュラー会員(일반 회원). どの時間帯・どの曜日にもジムとプールの両方 — 평일 조조 + 주말 종일 조합 코스가 없다고 했으므로, 일반 회원을 고릅니다.",
+   "tips": [
+    "レギュラー会員은 일반 회원, 早朝会員은 조조 회원, ナイト会員은 야간 회원입니다. ‘ご説明いたします’는 겸양, ‘ございます’는 공손한 존대입니다.",
+    "남자 발화는 남성 구어체(～だよね, ～なんて)이고 직원 발화는 격식체(～でございます)입니다. 같은 대화에서 두 등급의 말투를 비교해 들으면 존댓말 감각이 붙습니다."
+   ],
+   "pitch": [
+    "会員 かいいん",
+    "H L L (①)",
+    "レギュラー れぎゅらー",
+    "L L H H (④)",
+    "ジム じむ",
+    "H L (①)",
+    "プール ぷーる",
+    "H L (①)",
+    "パンフレット ぱんふれっ",
+    "と",
+    "H H H L L (④)",
+    "早朝 そうちょう",
+    "H H L (平板⓪)",
+    "曜日 ようび",
+    "H H L (平板⓪)",
+    "時間帯 じかんたい",
+    "H H H H L (平板⓪)",
+    "出勤 しゅっきん",
+    "H H L (平板⓪)",
+    "平日 へいじつ",
+    "H H L (平板⓪)",
+    "週末 しゅうまつ",
+    "H H H L (平板⓪)",
+    "早起き はやおき",
+    "H L H L (③)",
+    "コース こーす",
+    "H L L (①)"
+   ]
+  }
+ ]
+}
