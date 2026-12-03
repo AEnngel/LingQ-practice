@@ -63,6 +63,30 @@
   .lang .lc{font-size:.62rem;font-weight:800;line-height:1.3;padding:1px 5px;border-radius:999px;background:rgba(255,255,255,.24);flex:none}
   .lang[aria-selected="true"] .lc{background:#e2e8f0;color:#334155}
   @media (max-width:359px){ .lang{font-size:.68rem;padding:4px 7px;gap:3px} .lang .lf{font-size:.76rem} }
+  /* 월 · 날짜(일차) 선택 */
+  .monthbar,.daybar{display:flex;gap:5px;margin-top:9px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .monthbar::-webkit-scrollbar,.daybar::-webkit-scrollbar{display:none}
+  .month,.day{appearance:none;font-family:inherit;cursor:pointer;flex:none;display:inline-flex;align-items:center;gap:5px;
+    font-weight:800;letter-spacing:-.01em;line-height:1.2}
+  .month{padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);
+    color:#c9d7ec;font-size:.74rem}
+  .month[aria-selected="true"]{background:#f0c419;border-color:#f0c419;color:#1b2a4a}
+  .month .mc,.day .dc{font-size:.62rem;font-weight:800;padding:1px 5px;border-radius:999px;background:rgba(255,255,255,.22)}
+  .month[aria-selected="true"] .mc{background:rgba(27,42,74,.18)}
+  .day{padding:6px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);
+    color:#eaf1fb;font-size:.78rem}
+  .day .dw{font-size:.66rem;opacity:.75;font-weight:700}
+  .day[aria-selected="true"]{background:#fff;color:#16233c;border-color:#fff}
+  .day[aria-selected="true"] .dc{background:#e2e8f0;color:#334155}
+  .day.pending{border-style:dashed}
+  /* 오늘의 의사일정 */
+  .pending .agenda{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+  .pending .agenda li{display:flex;gap:9px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe}
+  .pending .af{font-size:1.15rem;line-height:1.35;flex:none}
+  .pending .ab{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .pending .ab b{font-size:.82rem;color:#1e293b}
+  .pending .aw{font-size:.68rem;font-weight:800;color:#0f766e}
+  .pending .at{font-size:.78rem;color:#475569;line-height:1.5}
   /* 같은 언어의 하이라이트 목록 */
   .archive{padding:11px 12px 12px;margin-bottom:12px}
   .archive h3{margin:0 0 8px;font-size:.78rem;font-weight:800;color:#475569;letter-spacing:-.01em}
@@ -199,7 +223,9 @@
     <div class="kicker"><span class="dot"></span>PARLIAMENT HIGHLIGHT</div>
     <h1>세계 의회 하이라이트</h1>
     <p>영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 — 13곳 의회·정부의 공식 연설 원문을, 문장별 한국어 발음과 해석으로 읽습니다.</p>
-    <span class="edition" id="edition">1회차 · 2026-12-02</span>
+    <span class="edition" id="edition">3회차 · 2026-12-03</span>
+    <div class="monthbar" id="monthbar" role="tablist" aria-label="월 선택"></div>
+    <div class="daybar" id="daybar" role="tablist" aria-label="날짜 선택"></div>
     <div class="langs" id="langbar" role="tablist" aria-label="지역 선택"></div>
   </div>
 </header>
@@ -215,6 +241,7 @@
   var app = document.getElementById("app");
   var DATA = null, ITEM = null, rate = 1, queue = [], qi = -1, playing = false;
   var LANG = "en-GB", LANG_LABEL = "영어 (영국식)", PLACE = "";
+  var MONTH = "2026-12", DAY = null;
 
   var SPEEDS = [["0.7","느리게"],["0.85","조금 느리게"],["1","보통"],["1.15","빠르게"]];
   /* 언어별 테스트 문장 — 소리 진단의 ‘테스트 읽기’에 쓴다 */
@@ -591,14 +618,88 @@
     return c;
   }
 
-  /* 한 지역(의회)에 여러 편이 쌓이므로, 지역별 목록을 최신 날짜부터 돌려준다.
+  /* ---------- 범위(월 · 날짜) ----------
+     track:"daily"  이번 달 날짜별 연설 / track:"sample"  이전 하이라이트.
      스코틀랜드·웨일스처럼 TTS 언어(en-GB)가 겹쳐도 지역으로 나뉜다. */
+  function monthOf(it){ return it.month || String(it.date || "").slice(0, 7); }
+  function isDaily(it){ return it.track === "daily"; }
+  function monthItems(){
+    if (!DATA) return [];
+    if (MONTH === "sample") return DATA.items.filter(function(i){ return !isDaily(i); });
+    return DATA.items.filter(function(i){ return isDaily(i) && monthOf(i) === MONTH; });
+  }
+  function scopeItems(){
+    var list = monthItems();
+    if (MONTH !== "sample" && DAY) list = list.filter(function(i){ return i.date === DAY; });
+    return list;
+  }
   function itemsForPlace(place){
-    var out = [];
-    if (!DATA) return out;
-    for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].country === place) out.push(DATA.items[i]);
-    out.sort(function(a, b){ return String(b.date || "").localeCompare(String(a.date || "")); });
-    return out;
+    return scopeItems().filter(function(i){ return i.country === place; });
+  }
+  function firstItem(){
+    var list = scopeItems();
+    if (!list.length) list = monthItems();
+    return list.length ? list[0] : (DATA && DATA.items[0]) || null;
+  }
+  function dayInfo(date){
+    var ds = (DATA && DATA.days) || [];
+    for (var i = 0; i < ds.length; i++) if (ds[i].date === date) return ds[i];
+    return null;
+  }
+  function dayLabelOf(date){
+    var d = dayInfo(date);
+    if (d) return (d.label || date) + (d.weekday ? " (" + d.weekday + ")" : "");
+    return date || "";
+  }
+  function dayList(){ return DATA ? DATA.items.filter(function(i){ return i.date === ITEM.date; }) : []; }
+  function countryHistory(){
+    if (!ITEM) return [];
+    return DATA.items.filter(function(i){
+      if (i.country !== ITEM.country) return false;
+      return MONTH === "sample" ? !isDaily(i) : (isDaily(i) && monthOf(i) === MONTH);
+    });
+  }
+
+  function renderMonths(){
+    var bar = document.getElementById("monthbar");
+    if (!bar || !DATA) return;
+    bar.innerHTML = "";
+    (DATA.months || []).forEach(function(m){
+      var cnt = m.id === "sample"
+        ? DATA.items.filter(function(i){ return !isDaily(i); }).length
+        : DATA.items.filter(function(i){ return isDaily(i) && monthOf(i) === m.id; }).length;
+      var b = el("button", "month", esc(m.label) + '<span class="mc">' + cnt + '</span>');
+      b.type = "button"; b.setAttribute("role", "tab");
+      b.setAttribute("title", m.label + (m.note ? " · " + m.note : ""));
+      b.setAttribute("aria-selected", m.id === MONTH ? "true" : "false");
+      b.addEventListener("click", function(){ selectMonth(m.id); });
+      bar.appendChild(b);
+    });
+  }
+
+  function renderDays(){
+    var bar = document.getElementById("daybar");
+    if (!bar || !DATA) return;
+    bar.innerHTML = "";
+    if (MONTH === "sample"){ bar.setAttribute("hidden", ""); return; }
+    bar.removeAttribute("hidden");
+    var total = monthItems().length;
+    var mk = function(label, cnt, on, cls){
+      var b = el("button", "day" + (cls ? " " + cls : ""), label + '<span class="dc">' + cnt + '</span>');
+      b.type = "button"; b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      return b;
+    };
+    var all = mk("이 달 전체", total, !DAY);
+    all.addEventListener("click", function(){ selectDay(null); });
+    bar.appendChild(all);
+    (DATA.days || []).forEach(function(d){
+      var cnt = DATA.items.filter(function(i){ return i.date === d.date; }).length;
+      var b = mk(esc(d.label) + '<span class="dw">' + esc(d.weekday) + '</span>', cnt || "·", d.date === DAY, d.status === "pending" ? "pending" : "");
+      b.setAttribute("title", d.label + (d.status === "pending" ? " · 속기록 게시 전" : " · " + cnt + "편"));
+      b.addEventListener("click", function(){ selectDay(d.date); });
+      bar.appendChild(b);
+    });
   }
 
   function renderLangBar(){
@@ -606,7 +707,9 @@
     if (!bar || !DATA) return;
     bar.innerHTML = "";
     var seen = {}, order = [];
-    DATA.items.forEach(function(it){
+    var base = scopeItems();
+    if (!base.length) base = monthItems();
+    base.forEach(function(it){
       if (seen[it.country]) return;
       seen[it.country] = 1; order.push(it);
     });
@@ -619,30 +722,80 @@
       b.dataset.place = it.country;
       b.setAttribute("title", it.country + " · " + it.langLabel);
       b.setAttribute("aria-selected", it.country === PLACE ? "true" : "false");
-      b.addEventListener("click", function(){ selectLang(it.country); });
+      b.addEventListener("click", function(){ selectPlace(it.country); });
       bar.appendChild(b);
     });
   }
 
-  function selectLang(place, itemId, skipScroll){
-    if (typeof itemId !== "string"){ skipScroll = itemId; itemId = null; }
-    var list = itemsForPlace(place);
-    if (!list.length) return;
-    var found = list[0];
-    if (itemId) for (var j = 0; j < list.length; j++) if (list[j].id === itemId) found = list[j];
-    if (ITEM && ITEM.id === found.id){ renderLangBar(); return; }
+  function setItem(it, skipScroll){
+    if (!it) return;
     stopAll();
     VOICE = null; lastError = "";
-    ITEM = found;
-    PLACE = ITEM.country;
-    LANG = ITEM.lang;
-    LANG_LABEL = ITEM.langLabel;
-    try { history.replaceState(null, "", "#" + ITEM.id); } catch (e) {}
-    document.title = "세계 의회 하이라이트 — " + ITEM.country + " 의회 연설";
-    renderLangBar();
-    render();
+    ITEM = it; PLACE = it.country; LANG = it.lang; LANG_LABEL = it.langLabel;
+    document.title = "세계 의회 하이라이트 — " + it.country + " 의회 연설";
+    try { history.replaceState(null, "", "#" + it.id); } catch (e) {}
     if (!skipScroll){ try { window.scrollTo({top: 0, behavior: "auto"}); } catch (e) { window.scrollTo(0, 0); } }
     setStatus(LANG_LABEL + " 음성으로 읽습니다.");
+  }
+  function refreshAll(scroll){
+    renderMonths(); renderDays(); renderLangBar(); render(); refreshVoiceInfo();
+    if (scroll){ try { window.scrollTo({top: 0, behavior: "auto"}); } catch (e) { window.scrollTo(0, 0); } }
+  }
+  function selectMonth(id){
+    if (id === MONTH && !DAY) return;
+    MONTH = id; DAY = null; ITEM = null;
+    var it = firstItem();
+    if (it) setItem(it, true);
+    refreshAll(true);
+  }
+  function selectDay(date){
+    DAY = date;
+    var list = scopeItems(), it = null;
+    if (list.length){
+      it = list[0];
+      for (var i = 0; i < list.length; i++) if (PLACE && list[i].country === PLACE) it = list[i];
+    }
+    ITEM = it;
+    if (it) setItem(it, true);
+    else { try { history.replaceState(null, "", "#day-" + date); } catch (e) {} }
+    refreshAll(true);
+  }
+  function selectPlace(place){
+    var list = itemsForPlace(place);
+    if (!list.length){
+      var inMonth = monthItems().filter(function(i){ return i.country === place; });
+      if (!inMonth.length) return;
+      DAY = inMonth[0].date;
+      list = inMonth;
+    }
+    if (ITEM && ITEM.country === place && ITEM.id === list[0].id){ renderLangBar(); return; }
+    setItem(list[0]);
+    refreshAll(false);
+  }
+  function selectItem(id){
+    var found = null;
+    for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].id === id) found = DATA.items[i];
+    if (!found) return;
+    if (isDaily(found)){ MONTH = "2026-12"; DAY = found.date; }
+    else { MONTH = "sample"; DAY = null; }
+    setItem(found);
+    refreshAll(false);
+  }
+  /* 오늘(속기록 게시 전)일 때는 의사일정 카드만 보여 준다 */
+  function renderPending(){
+    var d = dayInfo(DAY) || {};
+    var card = el("section", "card pending");
+    var rows = (d.agenda || []).map(function(a){
+      return '<li><span class="af">' + esc(a.flag) + '</span><span class="ab">'
+        + '<b>' + esc(a.country) + ' ' + esc(a.chamber) + '</b>'
+        + '<span class="aw">' + esc(a.when) + '</span>'
+        + '<span class="at">' + esc(a.text) + '</span></span></li>';
+    }).join("");
+    card.innerHTML = '<p class="kicker" style="color:#94a3b8">COMING · ' + esc(d.label || DAY || "") + '</p>'
+      + '<h2 class="topic">' + esc(dayLabelOf(DAY)) + ' — 아직 속기록이 올라오기 전입니다</h2>'
+      + '<p class="lead">' + esc(d.note || "각 의회 속기록은 회의가 끝난 뒤 게시됩니다.") + '</p>'
+      + (rows ? '<ul class="agenda">' + rows + '</ul>' : '');
+    app.appendChild(card);
   }
 
   function render(){
@@ -651,6 +804,28 @@
     if (DATA.edition) document.getElementById("edition").textContent =
       (DATA.edition.no ? DATA.edition.no + "회차 · " : "") + DATA.edition.date
       + (DATA.items && DATA.items.length ? " · " + DATA.items.length + "편" : "");
+
+    if (!item){ renderPending(); return; }
+
+    // 이 날의 연설 — 같은 날 다른 의회 편도 여기서 이어 본다
+    var dl = dayList();
+    if (dl.length > 1){
+      var dsec = el("section", "card archive");
+      dsec.innerHTML = '<h3>📅 ' + esc(dayLabelOf(item.date)) + ' · ' + dl.length + '편</h3>'
+        + dl.map(function(it){
+            return '<button class="hl' + (it.id === item.id ? " on" : "") + '" type="button" data-id="' + esc(it.id) + '">'
+              + '<span class="hd">' + esc(it.flag) + ' ' + esc(it.country) + ' · ' + esc(it.chamber) + '</span>'
+              + '<span class="ht">' + esc(it.topic) + '</span></button>';
+          }).join("");
+      app.appendChild(dsec);
+      var dbs = dsec.querySelectorAll(".hl");
+      for (var di = 0; di < dbs.length; di++){
+        dbs[di].addEventListener("click", function(){
+          var id = this.getAttribute("data-id");
+          if (id && ITEM && ITEM.id !== id) selectItem(id);
+        });
+      }
+    }
 
     // 회의 정보
     var meta = el("section", "card meta");
@@ -669,8 +844,8 @@
       + '</div>';
     app.appendChild(meta);
 
-    // 같은 언어에 쌓인 하이라이트 — 지난 편도 여기서 고른다
-    var hist = itemsForPlace(item.country);
+    // 같은 지역에 쌓인 하이라이트 — 지난 편도 여기서 고른다
+    var hist = countryHistory();
     if (hist.length > 1){
       var arc = el("section", "card archive");
       arc.innerHTML = '<h3>🗂 ' + esc(item.country) + ' 하이라이트 ' + hist.length + '편</h3>'
@@ -684,7 +859,7 @@
       for (var hi = 0; hi < hbs.length; hi++){
         hbs[hi].addEventListener("click", function(){
           var id = this.getAttribute("data-id");
-          if (id && ITEM && ITEM.id !== id) selectLang(item.country, id);
+          if (id && ITEM && ITEM.id !== id) selectItem(id);
         });
       }
     }
@@ -850,25 +1025,32 @@
       DATA = d;
       var want = (location.hash || "").replace("#", "");
       try { want = decodeURIComponent(want); } catch (e) {}
-      var pick = DATA.items[0];
-      /* 해시: 편 id(#us-…) → 지역 이름(#미국) → 예전 언어 코드(#en-GB) 순으로 찾는다 */
-      if (want){
-        var byId = null;
-        for (var wi = 0; wi < DATA.items.length; wi++) if (DATA.items[wi].id === want) byId = DATA.items[wi];
-        if (byId) pick = byId;
-        else {
-          var wl = itemsForPlace(want);
-          if (!wl.length){ for (var wk = 0; wk < DATA.items.length; wk++) if (DATA.items[wk].lang === want) { wl = [DATA.items[wk]]; break; } }
-          if (wl.length) pick = wl[0];
-        }
+      /* 기본: 편이 있는 가장 최근 날짜 */
+      MONTH = "2026-12"; DAY = null;
+      var ds = DATA.days || [];
+      for (var di2 = ds.length - 1; di2 >= 0; di2--){
+        var has = false;
+        for (var hi2 = 0; hi2 < DATA.items.length; hi2++) if (DATA.items[hi2].date === ds[di2].date) { has = true; break; }
+        if (has){ DAY = ds[di2].date; break; }
       }
-      ITEM = pick;
-      PLACE = ITEM.country;
-      LANG = ITEM.lang; LANG_LABEL = ITEM.langLabel;
-      document.title = "세계 의회 하이라이트 — " + ITEM.country + " 의회 연설";
-      renderLangBar();
-      render();
-      refreshVoiceInfo();
+      /* 해시: 편 id → #day-2026-12-01 → #month-2026-12 → 지역 이름 (#미국) */
+      var pick = null, byId = null;
+      for (var wi = 0; wi < DATA.items.length; wi++) if (DATA.items[wi].id === want) byId = DATA.items[wi];
+      if (byId){ pick = byId; if (isDaily(byId)){ MONTH = "2026-12"; DAY = byId.date; } else { MONTH = "sample"; DAY = null; } }
+      else if (want.indexOf("month-") === 0){ MONTH = want.slice(6); DAY = null; }
+      else if (want.indexOf("day-") === 0){ DAY = want.slice(4); }
+      else if (want){
+        for (var wj = 0; wj < DATA.items.length; wj++){
+          if (DATA.items[wj].country === want){ pick = DATA.items[wj]; break; }
+        }
+        if (pick && isDaily(pick)){ MONTH = "2026-12"; DAY = pick.date; }
+        else if (pick){ MONTH = "sample"; DAY = null; }
+      }
+      if (!pick) pick = firstItem();
+      if (DAY && !scopeItems().length) pick = null;
+      if (pick) setItem(pick, true);
+      else { try { history.replaceState(null, "", "#day-" + DAY); } catch (e) {} }
+      refreshAll(false);
     })
     .catch(function(e){
       app.innerHTML = '<div class="err"><b>자료를 불러오지 못했습니다.</b><br>data.json 을 확인해 주세요. (' + esc(e.message) + ')</div>';
