@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>영상·강의 학습 — CS229 · X 여성인권 · 한미 정상회담</title>
-<meta name="description" content="영상·강의를 핵심 정리, 영국식 RP 발음 표현, 확인 퀴즈, 문장별 스크립트로 복습하는 학습 화면입니다.">
+<title>영상·강의 학습 — 20편 영상 대본 · CS229 · X 여성인권 · 한미 정상회담</title>
+<meta name="description" content="영상·강의를 핵심 정리, 영국식 RP 발음 표현, 확인 퀴즈, 문장별 스크립트로 복습하는 학습 화면입니다. 완전초보자·초보자·중급자·상급자 20편 영상 대본을 25개 언어로 보고 원본 PDF도 바로 열 수 있습니다.">
 <meta name="theme-color" content="#1b2a4a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
 <style>
@@ -109,7 +109,17 @@
   .hide{display:none!important}
   .note{font-size:.74rem;color:var(--ink3);margin-top:6px}
   .badge{display:inline-block;font-size:.68rem;font-weight:800;color:#fff;background:var(--accent);border-radius:6px;padding:1px 6px}
-  @media(max-width:359px){body{font-size:14px}.course b{font-size:.86rem}}
+  .s20lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:2px 0 8px}
+  .s20lv .btn{font-size:.74rem;padding:7px 2px;text-align:center;white-space:nowrap;overflow:hidden;letter-spacing:-.03em}
+  .s20lv .btn .ico{font-size:.85rem}
+  .s20lessons{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}
+  .s20lessons .btn{text-align:left;white-space:normal;line-height:1.35;padding:8px 9px;font-size:.8rem}
+  .s20lessons .btn b{color:var(--accent)}
+  .s20lessons .btn.primary b{color:#fff}
+  .s20lessons .btn .meta{color:var(--ink3);font-weight:600}
+  .s20lessons .btn.primary .meta{color:#dbeafe}
+  .sent .no{color:var(--accent)}
+  @media(max-width:359px){body{font-size:14px}.course b{font-size:.86rem}.s20lessons{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="../assets/gnav.css?v=1">
 </head>
@@ -132,7 +142,7 @@
 </script>
 <header class="top">
   <div class="top-in">
-    <h1>🎬 영상·강의 <span class="ver">v2</span></h1>
+    <h1>🎬 영상·강의 <span class="ver">v3</span></h1>
     <span class="sub" id="courseSub">CS229 · X · 한미 정상회담</span>
   </div>
 </header>
@@ -140,6 +150,7 @@
   <div class="card"><p class="desc">불러오는 중…</p></div>
 </main>
 <script src="../assets/fixnotes.js?v=3"></script>
-<script src="app.js?v=4"></script>
+<script src="scripts20.js?v=1"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

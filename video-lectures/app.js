@@ -10,7 +10,9 @@
     { id: 'x-femrights', ico: '🎤', name: 'X 영상 · 여성인권', short: 'X 여성인권',
       sub: '@poiuy890123 · 약 3분 · 표현 15 · 퀴즈 10' },
     { id: 'lww', ico: '🏛️', name: '유튜브 · 한미 정상회담', short: '한미 정상회담',
-      sub: '더리브스 · 3분 53초 · 표현 15 · 퀴즈 10' }
+      sub: '더리브스 · 3분 53초 · 표현 15 · 퀴즈 10' },
+    { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
+      sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
   var state = { course: 'cs229', tab: 'summary', part: 1, scriptPart: 1, q: {}, playing: false, rate: 1 };
   var RATES = [0.7, 1, 1.25, 1.5];
@@ -85,6 +87,12 @@
   /* ---------------- 공통 UI ---------------- */
   function nav() {
     var d = course();
+    if (d.id === 'scripts20') {
+      return '<div class="courses">' + COURSES.map(function (c) {
+        return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
+          '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
+      }).join('') + '</div>';
+    }
     var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + (d.id === 'cs229' ? '20' : '15')], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
     return '<div class="courses">' + COURSES.map(function (c) {
@@ -122,6 +130,7 @@
   }
   function mark() {
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
+    if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
       ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: '스크립트' }[state.tab] || '');
   }
@@ -443,6 +452,15 @@
     if (c.id !== 'cs229' && state.tab === 'script') state.tab = 'summary';
     mark();
     if (subEl) subEl.textContent = c.short;
+    if (c.id === 'scripts20') {
+      stopSpeak();
+      app.innerHTML = nav() + '<div id="s20"></div>';
+      bindCommon(app);
+      if (window.S20) window.S20.mount(document.getElementById('s20'));
+      if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
+      return;
+    }
+    if (window.S20) window.S20.unmount();
     app.innerHTML = nav() + '<div class="card"><p class="desc">불러오는 중…</p></div>';
     load(c.id).then(function (d) {
       var body = '';
