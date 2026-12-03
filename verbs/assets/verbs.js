@@ -42,7 +42,7 @@ function fillLangs() {
 function fillVols() {
   const box = $('#vols');
   const vols = [...new Set(META.verbs.map(v => v.vol))];
-  box.innerHTML = `<button class="chip${state.vol === 0 ? ' on' : ''}" data-vol="0">전체 <span class="n">80</span></button>` +
+  box.innerHTML = `<button class="chip${state.vol === 0 ? ' on' : ''}" data-vol="0">전체 <span class="n">${META.verbs.length}</span></button>` +
     vols.map(v => {
       const n = META.verbs.filter(x => x.vol === v).length;
       return `<button class="chip${state.vol === v ? ' on' : ''}" data-vol="${v}">${v}권 <span class="n">${n}</span></button>`;
@@ -149,7 +149,7 @@ function renderCard(d) {
         <h2><span class="tt">${tn}</span>${sayBtn(rows.map(r => r[2][lang - 1][0]).join(', '), code)}</h2>
         ${rows.map(r => `<div class="trow">
           <div class="who">${MINI[r[1]]}</div>
-          <div>${cell(r[2][lang - 1][0], r[2][lang - 1][1], lang === 1 ? 'ko' : '')}</div>
+          <div>${cell(r[2][lang - 1][0], r[2][lang - 1][1], lang === 1 ? 'ko' : '')}${(lang === 25 || lang === 26) && (lang === 25 ? r[3] : r[4]) ? `<div class="py">${esc(lang === 25 ? r[3] : r[4])}</div>` : ''}</div>
           ${sayBtn(r[2][lang - 1][0], code)}
         </div>`).join('')}
       </section>`;
@@ -168,7 +168,8 @@ function renderCard(d) {
           const cells = TONE.map((tn, t) => {
             const r = d.rows.find(x => x[0] === t && x[1] === p);
             const c = r[2][l.no - 1];
-            return `<td><div class="n">${esc(c[0])}</div>${c[1] ? `<div class="p">${esc(c[1])}</div>` : ''}</td>`;
+            const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? r[3] : r[4])}</div>` : '';
+            return `<td><div class="n">${esc(c[0])}</div>${c[1] ? `<div class="p">${esc(c[1])}</div>` : ''}${tone}</td>`;
           }).join('');
           return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>${cells}</tr>`;
         }).join('')}</tbody>

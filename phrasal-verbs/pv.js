@@ -51,7 +51,7 @@ function render() {
   if (!d) return;
   const idx = DATA.items.findIndex(x => x.i === d.i);
   const prev = DATA.items[idx - 1], next = DATA.items[idx + 1];
-  const lang = state.lang, code = codeOf(lang), lname = langOf(lang).label;
+  const lang = state.lang, L = langOf(lang), code = codeOf(lang), lname = L.label;
   const all = state.view === 'all';
   const wc = d.w[lang - 1], ec = d.e[lang - 1];
 
@@ -89,10 +89,10 @@ function render() {
       <div class="focus">
         <div class="row" style="align-items:flex-start;flex-wrap:nowrap">
           <div style="flex:1">
-            <div class="lname">${lang.no}. ${esc(lang.label)} · 구동사</div>
+            <div class="lname">${lang}. ${esc(lname)} · 구동사</div>
             <div class="word">${esc(wc[0])}</div>
             ${wc[1] ? `<div class="wpron">${esc(wc[1])}</div>` : ''}
-            ${(lang.no === 25 || lang.no === 26) ? `<div class="py">${esc(lang.no === 25 ? d.py : d.jy)}</div>` : ''}
+            ${(lang === 25 || lang === 26) ? `<div class="py">${esc(lang === 25 ? d.py : d.jy)}</div>` : ''}
           </div>
           ${sayBtn(wc[0], code)}
         </div>
@@ -101,7 +101,7 @@ function render() {
             <div class="lead" style="font-size:11px;font-weight:800;color:#8792a6">예문</div>
             <div class="sent">${esc(ec[0])}</div>
             ${ec[1] ? `<div class="spron">${esc(ec[1])}</div>` : ''}
-            ${(lang.no === 25 || lang.no === 26) ? `<div class="py">${esc(lang.no === 25 ? d.epy : d.ejy)}</div>` : ''}
+            ${(lang === 25 || lang === 26) ? `<div class="py">${esc(lang === 25 ? d.epy : d.ejy)}</div>` : ''}
           </div>
           ${sayBtn(ec[0], code)}
         </div>
