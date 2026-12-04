@@ -3,11 +3,157 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-05",
  "edition": {
-  "no": 6,
+  "no": 7,
   "date": "2026-12-05",
-  "label": "6회차"
+  "label": "7회차"
  },
  "items": [
+  {
+   "id": "fr-20261203-coupes-rases-forets",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 3일 제3차 본회의 (생태·사회 그룹 지정일 · 산림 개벌 규제 법안 조문 심의)",
+   "time": "오후 9시 30분 개회(현지) · 이 발언은 오후 11시 20분경",
+   "president": "크리스토프 블랑셰 부의장 (Christophe Blanchet)",
+   "topic": "‘개벌’은 두 단어입니다 — 다 베는 것만 막는 법",
+   "topicOriginal": "Protection des forêts en encadrant les coupes rases — article 1er, amendement n° 15 (zones Natura 2000)",
+   "speaker": "앙드리크 다비",
+   "speakerOriginal": "Hendrik Davi",
+   "role": "생태·사회(EcoS) 그룹 · 지속가능개발·국토개발위원회 보고관 (부슈뒤론) · 산림 연구자 출신",
+   "result": "나투라 2000 구역의 개벌을 ‘전면 금지’에서 ‘사전 허가’로 바꾸는 수정안 제15호 가결 — 찬성 66 · 반대 8(투표 76, 과반 38). 토론은 자정에 끊겨 법안 전체 표결에는 이르지 못했고, 이 법안은 다음 날(12월 4일) 발의자가 철회(Retrait)했습니다.",
+   "lead": "생태·사회 그룹이 하루를 통째로 받은 ‘지정일’의 마지막 회의는 밤 9시 30분에 시작됐습니다. 산림 개벌을 규제하는 법안의 조문 심의가 이어지는 자리에서 정부는 ‘숲을 유리관에 넣으려 한다’고 반대했고, 보고관 앙드리크 다비는 법안 이름의 두 단어를 다시 읽어 달라고 요구합니다. 나무를 베는 일은 그대로 두고 숲을 통째로 베는 일만 다룬다는 것 — 그리고 이 법안은 자정에 토론이 끊긴 채 다음 날 발의자 손으로 철회되었습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19814553_6b11cdd4a4d0e.3eme-seance--diverses-propositions-de-resolution-et-de-loi-dans-le-cadre-de-la-journee-reservee-du--3-decembre-2026",
+   "videoLabel": "국민의회 공식 영상 — 2026-12-03 제3차 본회의",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/troisieme-seance-du-jeudi-03-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral) — 2026-12-03 제3차 본회의",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Je dois m'exprimer après le ministre pour rectifier les imprécisions que j'entends à chaque fois qu'il prend la parole.",
+     "pron": "주 드와 멕스프리메 아프레 르 미니스트르 푸르 렉티피에 레 장프레시종 크 장탕 타 샤크 푸아 킬 프랑 라 파롤.",
+     "ko": "장관이 말할 때마다 나오는 부정확한 설명을 바로잡기 위해, 장관 다음으로 제가 말씀드려야겠습니다."
+    },
+    {
+     "no": 2,
+     "text": "Dans « coupes rases », il y a deux mots : « coupes » et « rases ».",
+     "pron": "당 쿠프 라즈, 일 야 드 모: 쿠프 에 라즈.",
+     "ko": "‘쿠프 라즈(개벌)’에는 두 단어가 있습니다. ‘쿠프(벌목)’와 ‘라즈(밑동까지)’입니다."
+    },
+    {
+     "no": 3,
+     "text": "Rien, dans la proposition de loi, n'interdit de procéder à des coupes dans les forêts situées en zone Natura 2000.",
+     "pron": "리앙, 당 라 프로포지시옹 드 르와, 낭테르디 드 프로세데 아 데 쿠프 당 레 포레 시튀에 앙 존 나투라 되 밀.",
+     "ko": "이 법안 어디에도 나투라 2000 구역의 숲에서 벌목하는 일을 금지하는 조항은 없습니다."
+    },
+    {
+     "no": 4,
+     "text": "Quand vous parlez de mise sous cloche, c'est donc un mensonge !",
+     "pron": "캉 부 파를레 드 미즈 수 클로시, 세 동크 앙 망송주!",
+     "ko": "그러니 숲을 유리관에 넣는다는 말은 거짓입니다!"
+    },
+    {
+     "no": 5,
+     "text": "Nous n'avons jamais dit que nous allions mettre les forêts sous cloche : nous autorisons les coupes, nous interdisons seulement les coupes rases.",
+     "pron": "누 나봉 자메 디 크 누 자리옹 메트르 레 포레 수 클로시: 누 조토리종 레 쿠프, 누 장테르디종 스를망 레 쿠프 라즈.",
+     "ko": "우리는 숲을 유리관에 넣겠다고 한 적이 없습니다. 우리는 벌목을 허용하고, 개벌만 금지합니다."
+    },
+    {
+     "no": 6,
+     "text": "« Coupes rases », deux mots : c'est pourtant facile !",
+     "pron": "쿠프 라즈, 드 모: 세 푸르탕 파실!",
+     "ko": "‘쿠프 라즈’, 두 단어입니다. 그렇게 어렵지 않잖아요!"
+    },
+    {
+     "no": 7,
+     "text": "Un enfant de CM1 doit le comprendre, et même un enfant de CE1 ou de CE2.",
+     "pron": "앙 낭팡 드 세엠앙 드와 르 콩프랑드르, 에 멤 앙 낭팡 드 세외 앙 우 드 세되.",
+     "ko": "초등 4학년(CM1) 아이도 이해할 말이고, 2학년(CE1)이나 3학년(CE2) 아이도 마찬가지입니다."
+    },
+    {
+     "no": 8,
+     "text": "Monsieur le ministre, ce sont les coupes rases qui sont visées ; les coupes, elles, sont autorisées par le texte.",
+     "pron": "므시외 르 미니스트르, 스 송 레 쿠프 라즈 키 송 비제; 레 쿠프, 엘, 송 조토리제 파르 르 텍스트.",
+     "ko": "장관님, 이 법안이 겨냥하는 것은 개벌입니다. 벌목은 이 법안에서도 허용됩니다."
+    },
+    {
+     "no": 9,
+     "text": "Arrêtez donc ces raccourcis, c'est absolument insupportable !",
+     "pron": "아레테 동크 세 라쿠르시, 세 탑솔뤼망 앵쉬포르타블!",
+     "ko": "그러니 그런 식으로 잘라 말하지 마십시오. 정말 견딜 수가 없습니다!"
+    },
+    {
+     "no": 10,
+     "text": "Si j'ai émis un avis favorable sur l'amendement, c'est parce que dans l'esprit de la loi, il s'agit d'être graduel : dans un certain nombre de cas, il faudra solliciter une autorisation.",
+     "pron": "시 제 에미 앙 나비 파보라블 쉬르 라망드망, 세 파르스 크 당 레스프리 드 라 르와, 일 사지 데트르 그라뒤엘: 당 장 세르탱 농브르 드 카, 일 포드라 솔리시테 윈 조토리자시옹.",
+     "ko": "제가 이 수정안에 찬성 의견을 낸 것은 이 법의 정신이 ‘단계적’이기 때문입니다. 경우에 따라서는 허가를 받아야 합니다."
+    },
+    {
+     "no": 11,
+     "text": "Je fais le pari que nos administrations sauront déterminer, pour telle forêt située en zone Natura 2000, s'il est nécessaire ou non d'autoriser la coupe rase.",
+     "pron": "주 페 르 파리 크 노 자드미니스트라시옹 소롱 데테르미네, 푸르 텔 포레 시튀에 앙 존 나투라 되 밀, 실 레 네세세르 우 농 도토리제 라 쿠프 라즈.",
+     "ko": "저는 우리 행정이 나투라 2000 구역에 있는 어느 숲에서 개벌을 허가할 필요가 있는지 없는지 판단할 수 있으리라고 봅니다."
+    },
+    {
+     "no": 12,
+     "text": "Je fais confiance au CNPF, je fais confiance aux acteurs qui seront sollicités pour faire le bon choix : ce ne sera pas une loi décidée depuis Paris ; c'est une proposition de loi transpartisane, dont vous bloquez l'examen depuis le début.",
+     "pron": "주 페 콩피앙스 오 세엔페에프, 주 페 콩피앙스 오 자크퇴르 키 스롱 솔리시테 푸르 페르 르 봉 슈아: 스 느 스라 파 윈 르와 데시데 드퓌 파리; 세 튜느 프로포지시옹 드 르와 트랑스파르티잔, 동 부 블로케 렉자멩 드퓌 르 데뷔.",
+     "ko": "저는 국립산림소유자센터(CNPF)를 믿고, 좋은 판단을 하도록 자문을 받을 주체들을 믿습니다. 파리에서 정하는 법이 아니라, 여러분이 처음부터 심의를 막고 있는 초당파 법안입니다."
+    },
+    {
+     "no": 13,
+     "text": "C'est vraiment triste !",
+     "pron": "세 브레망 트리스트!",
+     "ko": "정말 안타깝습니다!"
+    },
+    {
+     "no": 14,
+     "text": "Ce n'est pas la première fois : cela fait cinq ans que ce gouvernement ne fait que de l'obstruction face à l'ensemble du travail transpartisan du Parlement.",
+     "pron": "스 네 파 라 프르미에르 푸아: 슬라 페 생 캉 크 스 구베르느망 느 페 크 드 롭스트륙시옹 파스 아 랑상블 뒤 트라바이 트랑스파르티잔 뒤 파를르망.",
+     "ko": "처음이 아닙니다. 이 정부는 5년째 의회의 초당파적 작업 전체에 맞서 방해만 하고 있습니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘훈계조’라는 말에 돌아온 대답",
+    "speaker": "마티외 르페브르",
+    "speakerOriginal": "Mathieu Lefèvre",
+    "role": "생태전환 담당 정부위임장관",
+    "note": "같은 자리에서 장관이 받아친 대답입니다. ‘훈계조(paternaliste)’라는 지적과 초등 4학년 이야기에 응수하는 대목이라, 앞 문장과 나란히 읽으면 논쟁의 각이 보입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Je laisse de côté votre ton paternaliste et vous remercie pour les élèves de CM1.",
+      "pron": "주 레스 드 코테 보트르 통 파테르날리스트 에 부 르메르시 푸르 레 제레브 드 세엠앙.",
+      "ko": "훈계조라는 말씀은 접어 두고, 초등 4학년 아이들 이야기에는 감사드립니다."
+     },
+     {
+      "no": 2,
+      "text": "Ne faites pas comme si nous partions d'une page blanche.",
+      "pron": "느 페트 파 콤 시 누 파르시옹 뒨 파주 블랑슈.",
+      "ko": "백지에서 시작하는 것처럼 말씀하지 마십시오."
+     },
+     {
+      "no": 3,
+      "text": "Nous sommes dans un État de droit où des règles existent… et où les coupes forestières font l'objet d'une autorisation préalable.",
+      "pron": "누 솜 당 장 네타 드 르와 우 데 레글 엑지스트... 에 우 레 쿠프 포레스티에르 퐁 로브제 뒨 조토리자시옹 프레알라블.",
+      "ko": "우리는 규칙이 존재하는 법치국가에 살고 있습니다… 그리고 산림 벌목은 사전 허가의 대상입니다."
+     },
+     {
+      "no": 4,
+      "text": "Par ailleurs, la question de la complexité administrative demeure pleine et entière.",
+      "pron": "파르 타외르, 라 케스티옹 드 라 콩플렉시테 아드미니스트라티브 드뫼르 플렌 에 탕티에르.",
+      "ko": "그리고 행정 절차의 복잡성 문제는 여전히 온전히 남아 있습니다."
+     }
+    ]
+   }
+  },
   {
    "id": "gb-20261204-dapo-children",
    "track": "daily",
