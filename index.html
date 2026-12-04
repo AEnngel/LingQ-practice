@@ -208,6 +208,10 @@
   .chip-line { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0 10px; }
   .chip { font-size: 0.72rem; font-weight: 700; border-radius: 999px; padding: 2px 8px; background: var(--primary-light); color: var(--primary); }
   .chip.warn { background: #fef2f2; color: #b91c1c; }
+  .wspk { border: 0; background: transparent; cursor: pointer; font-size: 0.9rem; line-height: 1; padding: 0 5px 0 0; vertical-align: middle; opacity: 0.75; }
+  .wspk:active { opacity: 1; transform: scale(0.92); }
+  .card-speak { border: 0; background: var(--primary-light); color: var(--primary); border-radius: 10px; padding: 2px 9px; font-size: 0.95rem; font-weight: 700; cursor: pointer; margin-left: 6px; vertical-align: middle; }
+  #lq-toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); max-width: 90vw; background: rgba(15,23,42,0.94); color: #fff; padding: 10px 15px; border-radius: 12px; font-size: 0.86rem; font-weight: 600; line-height: 1.45; z-index: 9999; box-shadow: 0 8px 24px rgba(0,0,0,0.25); display: none; text-align: center; }
   @media (max-width: 520px) {
     .orig-text { font-size: 1.22rem; }
     .controls { padding: 10px; }
@@ -630,11 +634,11 @@ function renderCard() {
   var rows = '';
   if (hasTw) {
     for (var r = 0; r < s.w.length; r++) {
-      rows += '<tr><td>' + esc(s.w[r][0]) + '<div style="font-weight:600;color:#475569;">' + esc(s.tw[r] || '') + '</div></td><td>' + formatTags(s.w[r][1]) + '</td><td>' + esc(s.w[r][2]) + '</td></tr>';
+      rows += '<tr><td><button class="wspk" type="button" title="이 단어 듣기" onclick="speakCardWord(' + r + ')">🔊</button>' + esc(s.w[r][0]) + '<div style="font-weight:600;color:#475569;">' + esc(s.tw[r] || '') + '</div></td><td>' + formatTags(s.w[r][1]) + '</td><td>' + esc(s.w[r][2]) + '</td></tr>';
     }
   } else {
     for (var r2 = 0; r2 < s.w.length; r2++) {
-      rows += '<tr><td>' + esc(s.w[r2][0]) + '</td><td>' + formatTags(s.w[r2][1]) + '</td><td>' + esc(s.w[r2][2]) + '</td></tr>';
+      rows += '<tr><td><button class="wspk" type="button" title="이 단어 듣기" onclick="speakCardWord(' + r2 + ')">🔊</button>' + esc(s.w[r2][0]) + '</td><td>' + formatTags(s.w[r2][1]) + '</td><td>' + esc(s.w[r2][2]) + '</td></tr>';
     }
   }
   var th = isKo
@@ -666,7 +670,7 @@ function renderCard() {
       ' <button class="star-btn ' + (isStarred(curSentIdx) ? 'on' : '') + '" onclick="toggleStar()">' + (isStarred(curSentIdx) ? '★ 저장됨' : '☆ 별표') + '</button></span>' +
     '</div>' +
     labelChip +
-    '<div class="orig-text">' + esc(s.o) + fillChip + '</div>' +
+    '<div class="orig-text">' + esc(s.o) + fillChip + '<button class="card-speak" type="button" title="이 문장 듣기" onclick="speakSentence()">🔊</button></div>' +
     trad +
     pyBox +
     (isKo ? '' :
@@ -925,8 +929,8 @@ function setSpeed(v) {
   savePrefs();
 }
 
-/* ---------- 녹음 음원(mp3) — 아이슬란드·아일랜드·웨일스·아프리칸스·라틴 + 스코츠·셔틀랜드·오크니·게일어 ---------- */
-var AUDIO_CODES = { is: 1, ga: 1, cy: 1, af: 1, la: 1, sco: 1, shet: 1, ork: 1, gd: 1 };
+/* ---------- 녹음 음원(mp3) — 아이슬란드·아일랜드·웨일스·아프리칸스·라틴 + 스코츠·셔틀랜드·오크니·게일어 + 핀란드·헝가리·그리스어 ---------- */
+var AUDIO_CODES = { is: 1, ga: 1, cy: 1, af: 1, la: 1, sco: 1, shet: 1, ork: 1, gd: 1, fi: 1, hu: 1, el: 1 };
 var audioIndex = null;
 var audioEl = null;
 var audioCount = 0;
@@ -1004,7 +1008,25 @@ var cachedVoices = [];
 var lastVoiceError = '';
 var speakTimer = null;
 var speakToken = 0;
-var MSG_NO_VOICE = '기기에 해당 언어 음성이 없음 (설정 > 손쉬운 사용 > 말하기 콘텐츠 > 음성에서 추가)';
+var MSG_NO_VOICE = '기기에 이 언어 음성이 없습니다 (설정 > 손쉬운 사용 > 말하기 콘텐츠 > 음성에서 추가하거나, mp3 음원 언어로 들어 보세요)';
+var MSG_DEFAULT_VOICE = '기기에 이 언어 음성이 없어 기본 음성으로 읽습니다';
+
+/* 화면 아래에 짧게 알려 주는 안내 (재생 실패 이유 등) */
+var toastTimer = null;
+function toast(msg, ms) {
+  var el = document.getElementById('lq-toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'lq-toast';
+    el.setAttribute('role', 'status');
+    el.setAttribute('aria-live', 'polite');
+    document.body.appendChild(el);
+  }
+  el.textContent = msg;
+  el.style.display = 'block';
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { el.style.display = 'none'; }, ms || 4200);
+}
 var VOICE_GOOD_WORDS = ['enhanced', 'premium', 'siri', 'natural', 'neural', 'online', 'google'];
 var VOICE_BAD_WORDS = ['compact', 'eloquence', 'espeak', 'pico'];
 var VOICE_ROBOT_NAMES = ['sandy', 'shelley', 'eddy', 'flo', 'grandma', 'grandpa', 'reed', 'rocko',
@@ -1094,7 +1116,7 @@ function refreshVoiceStatus() {
     statusEl.textContent = base;
     statusEl.setAttribute('title', '선택 음성: ' + info.voice.name + ' [' + info.voice.lang + ']');
   } else {
-    statusEl.textContent = MSG_NO_VOICE + (lang.ttsNote ? (' · ' + lang.ttsNote) : '');
+    statusEl.textContent = '♪ ' + MSG_DEFAULT_VOICE + (lang.ttsNote ? (' · ' + lang.ttsNote) : '');
   }
 }
 function refreshQuizVoiceStatus() {
@@ -1110,7 +1132,7 @@ function refreshQuizVoiceStatus() {
   var info = getVoiceMatchInfo(lang.tts);
   if (info.totalVoices === 0) { statusEl.textContent = base; return; }
   if (info.voice) { statusEl.textContent = base; statusEl.setAttribute('title', '선택 음성: ' + info.voice.name + ' [' + info.voice.lang + ']'); }
-  else { statusEl.textContent = MSG_NO_VOICE + (lang.ttsNote ? (' · ' + lang.ttsNote) : ''); }
+  else { statusEl.textContent = '♪ ' + MSG_DEFAULT_VOICE + (lang.ttsNote ? (' · ' + lang.ttsNote) : ''); }
 }
 function getVoiceMatchInfo(langCode) {
   var empty = { voice: null, matched: false, totalVoices: 0, sameLangList: [] };
@@ -1163,11 +1185,11 @@ function speakText(text, lang, rate, statusElId, onEnd) {
   lastVoiceError = '';
   if (speakTimer) { clearTimeout(speakTimer); speakTimer = null; }
   var myToken = ++speakToken;
-  if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) {} }
   stopAudio();
 
   var url = audioUrlFor(text, lang);
   if (url) {
+    if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) {} }
     setVoiceStatus('♪ 녹음 음원(mp3) 재생', lang, statusId);
     playAudioUrl(url, Math.min(2.0, Math.max(0.5, mult)), function () {
       if (myToken !== speakToken) return;
@@ -1181,61 +1203,99 @@ function speakText(text, lang, rate, statusElId, onEnd) {
   return speakSynth(text, lang, mult, statusId, onEnd, myToken);
 }
 
+/* 기기에 읽어 줄 음성 후보 — ① 그 언어 음성 ② 근사 음성 ③ 언어 코드만 지정한 기본 엔진 */
+function ttsCandidateList(lang) {
+  var out = [], seen = {};
+  function addVoice(code) {
+    if (!code) return;
+    var m = getVoiceMatchInfo(code);
+    if (!m.voice) return;
+    var key = String(m.voice.name || '') + '|' + String(m.voice.lang || '');
+    if (seen[key]) return;
+    seen[key] = 1;
+    var want = String(code || '').toLowerCase().replace(/_/g, '-');
+    var got = String(m.voice.lang || '').toLowerCase().replace(/_/g, '-');
+    out.push({ voice: m.voice, code: m.voice.lang || code, exact: got === want });
+  }
+  addVoice(lang.tts);
+  var fb = TTS_FALLBACKS[lang.code] || [];
+  for (var i = 0; i < fb.length; i++) addVoice(fb[i]);
+  var base = String(lang.tts || '').split('-')[0];
+  if (base && base !== lang.tts) addVoice(base);
+  /* 음성 객체 없이 u.lang 만 지정해도 기기 기본 엔진이 읽어 주는 경우가 많다 (삼성 인터넷·안드로이드 WebView) */
+  out.push({ voice: null, code: lang.tts || base || 'en-GB', exact: false });
+  return out;
+}
+
+/* speechSynthesis 로 읽는다 — 음성이 없거나 엔진이 말없이 무시해도 다음 후보로 한 번 더 시도한다 */
 function speakSynth(text, lang, mult, statusId, onEnd, myToken) {
   if (!('speechSynthesis' in window)) {
     alert('현재 뷰어에서는 음성 합성을 지원하지 않습니다. PC 브라우저나 모바일 웹 브라우저(Chrome·Safari 등)에서 열어주세요.');
     return false;
   }
   var synth = window.speechSynthesis;
-  var ttsCode = lang.tts;
-  var info = getVoiceMatchInfo(ttsCode);
-  // 고전 라틴어 → 이탈리아어, 게일어 → 아일랜드어/영국식, 스코츠 계열 → 영국식 음성으로 읽는다
-  var fallbacks = TTS_FALLBACKS[lang.code] || [];
-  for (var fi = 0; fi < fallbacks.length && !info.voice; fi++) {
-    ttsCode = fallbacks[fi];
-    info = getVoiceMatchInfo(ttsCode);
-  }
   var rawText = buildNaturalSpeechText(text, lang.code);
-  if (info.totalVoices > 0 && !info.voice) {
-    setVoiceStatus(MSG_NO_VOICE, lang, statusId);
-    return false;
-  }
+  if (!rawText) return false;
   var useRate = Math.min(2.0, Math.max(0.4, baseSpeechRate(lang) * mult));
+  var cands = ttsCandidateList(lang);
+  var stuck = false;
+  try { stuck = !!(synth.speaking || synth.pending || synth.paused); } catch (e) { stuck = false; }
+  /* 안드로이드 크롬·삼성 인터넷은 cancel() 직후 같은 tick 에서 speak() 하면 무음으로 끝나는 버그가 있다 */
+  if (stuck) { try { synth.cancel(); } catch (e) {} }
 
-  function fire() {
+  var idx = -1, started = false, curUtt = null, failed = '';
+
+  function tryNext(delay) {
     if (myToken !== speakToken) return;
-    if (!('speechSynthesis' in window)) return;
-    if (info.totalVoices === 0) {
-      var lateInfo = getVoiceMatchInfo(ttsCode);
-      if (lateInfo.totalVoices > 0) info = lateInfo;
-      if (info.totalVoices > 0 && !info.voice) { setVoiceStatus(MSG_NO_VOICE, lang, statusId); return; }
+    setTimeout(step, delay || 60);
+  }
+
+  function step() {
+    if (myToken !== speakToken) return;
+    idx++;
+    if (idx >= cands.length) {
+      setVoiceStatus(failed ? ('TTS 오류(' + failed + ') — 🩺 소리 진단을 눌러 확인해 보세요') : MSG_NO_VOICE, lang, statusId);
+      return;
     }
+    var c = cands[idx];
     var u = new SpeechSynthesisUtterance(rawText);
-    u.lang = ttsCode;
-    if (info.voice) u.voice = info.voice;
+    u.lang = c.code;
+    if (c.voice) u.voice = c.voice;
     u.rate = useRate;
     u.pitch = 1.0;
+    curUtt = u;
+    started = false;
+    u.onstart = function () { started = true; };
+    u.onend = function () { if (myToken === speakToken && onEnd) onEnd(); };
     u.onerror = function (ev) {
-      var err = ev && ev.error ? String(ev.error) : '재생 오류';
-      if (err === 'canceled' || err === 'interrupted') return;
+      var err = (ev && ev.error) ? String(ev.error) : '';
+      if (err === 'canceled' || err === 'interrupted') return;   /* 우리가 끊은 것 */
       lastVoiceError = err;
-      setVoiceStatus('TTS 오류(' + err + ')', lang, statusId);
+      if (!started) { failed = err; tryNext(140); }
+      else setVoiceStatus('TTS 오류(' + err + ')', lang, statusId);
     };
-    if (onEnd) {
-      u.onend = function () { if (myToken === speakToken) onEnd(); };
+    if (c.voice) setVoiceStatus('음성: ' + c.voice.name + ' [' + c.voice.lang + ']', lang, statusId);
+    else setVoiceStatus('♪ ' + MSG_DEFAULT_VOICE, lang, statusId);
+    try { if (synth.paused) synth.resume(); } catch (e) {}
+    try {
+      synth.speak(u);
+    } catch (e) {
+      failed = 'speak 실패';
+      tryNext(90);
+      return;
     }
-    if (info.totalVoices === 0) setVoiceStatus('목소리 목록 0개 — 기본 음성으로 시도', lang, statusId);
-    else setVoiceStatus('음성: ' + info.voice.name + ' [' + info.voice.lang + '] (전체 ' + info.totalVoices + '개)', lang, statusId);
-    synth.speak(u);
+    /* 시작 신호가 오지 않으면(삼성 인터넷이 조용히 무시) 다음 후보로 한 번 더 */
+    var wait = idx === 0 ? 1600 : 1200;
+    setTimeout(function () {
+      if (started || myToken !== speakToken || curUtt !== u) return;
+      var busy = false;
+      try { busy = !!(synth.speaking || synth.pending); } catch (e) {}
+      if (busy) return;
+      tryNext(60);
+    }, wait);
   }
 
-  if (synth.speaking || synth.pending) {
-    synth.cancel();
-    if (synth.paused) synth.resume();
-    speakTimer = setTimeout(function () { speakTimer = null; fire(); }, 80);
-  } else {
-    fire();
-  }
+  if (stuck) setTimeout(step, 70); else step();
   return true;
 }
 function speakSentence() {
@@ -1243,6 +1303,17 @@ function speakSentence() {
   if (!lang) return;
   var s = lang.sents[Math.min(curSentIdx, lang.sents.length - 1)];
   speakText(s.o, lang, speed, 'tts-voice-info');
+}
+/* 카드 학습 단어표의 🔊 — 그 단어를 현재 언어 음성(또는 mp3)으로 읽는다 */
+function speakCardWord(r) {
+  var lang = curLang();
+  if (!lang) return;
+  var s = lang.sents[curSentIdx];
+  if (!s || !s.w || !s.w[r]) return;
+  var row = s.w[r];
+  var word = (row && typeof row === 'object') ? (row[0] != null ? row[0] : row.w) : row;
+  if (!word) return;
+  speakText(String(word), lang, speed, 'tts-voice-info');
 }
 function showVoiceDiag() {
   var lang = curLang();
