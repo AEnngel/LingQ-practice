@@ -10,6 +10,8 @@
  "items": [
   {
    "id": "gb-20261204-dapo-children",
+   "track": "daily",
+   "month": "2026-12",
    "date": "2026-12-04",
    "dateLabel": "2026년 12월 4일 (금)",
    "country": "영국",
@@ -115,6 +117,8 @@
   },
   {
    "id": "fr-20261204-adaptation-climat-conforme",
+   "track": "daily",
+   "month": "2026-12",
    "date": "2026-12-04",
    "dateLabel": "2026년 12월 4일 (금)",
    "country": "프랑스",
@@ -220,6 +224,8 @@
   },
   {
    "id": "it-20261204-decreto-190-sicurezza",
+   "track": "daily",
+   "month": "2026-12",
    "date": "2026-12-04",
    "dateLabel": "2026년 12월 4일 (금)",
    "country": "이탈리아",
@@ -1056,6 +1062,8 @@
   },
   {
    "id": "ca-20261203-polytechnique-provost",
+   "track": "daily",
+   "month": "2026-12",
    "date": "2026-12-03",
    "dateLabel": "2026년 12월 3일 (목)",
    "country": "캐나다",
