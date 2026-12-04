@@ -11,14 +11,14 @@
 
 | 화면 | 주소 | 내용 |
 |---|---|---|
-| 🔤 동사 변화 | <https://aenngel.github.io/LingQ-practice/verbs/> | 동사 변화표 1~9권의 동사 **90개**를 26개 언어·7인칭·현재·과거·미래로 = **49,140개 활용형**. 언어 고르기, 동사 검색(`to eat`·`먹다`), 권(1~9권) 고르기, 시제별 7인칭 표, **26개 언어 한눈에**(주어별 표), 칸마다 🔊 듣기 |
+| 🔤 동사 변화 | <https://aenngel.github.io/LingQ-practice/verbs/> | 동사 변화표 1~10권의 동사 **100개**를 26개 언어·7인칭·현재·과거·미래로 = **54,600개 활용형**. 언어 고르기, 동사 검색(`to eat`·`먹다`), 권(1~10권) 고르기, 시제별 7인칭 표, **26개 언어 한눈에**(주어별 표), 칸마다 🔊 듣기 |
 | 🧩 구동사 | <https://aenngel.github.io/LingQ-practice/phrasal-verbs/> | 일상·회화 필수 구동사 **50개**(wake up·look for·give up …)의 뜻·핵심 예문을 26개 언어로(구동사·예문 각 1,300칸). 한국어 발음, 중국어 병음·광둥어 월병 성조, 🔍 검색, **26개 언어 한눈에**, 🔊 듣기 |
 
 - 두 화면 모두 상단 `.gnav`(미니스토리·30개 언어·동사 변화·구동사·감정 단어·미국 스포츠·오디세이·의회·영상·강의)와
   화면 위 `🔤 동사 변화 / 🧩 구동사` 탭으로 오갑니다. 주소 해시로 자리를 지정할 수 있습니다
   (예: `verbs/#v=53&lang=4`, `phrasal-verbs/#p=5&lang=26&view=all`).
-- 자료는 `verbs/data/meta.json` + `verbs/data/v/001~090.json`(동사별 21행×26언어), `phrasal-verbs/data/pv.json` 입니다.
-  원본은 워크스페이스 `build26g1~g9/data_clean_vN.json`·`tones_vN.json`(1~3·4~9권)과 `build26g2/gdata.py`(2권).
+- 자료는 `verbs/data/meta.json` + `verbs/data/v/001~100.json`(동사별 21행×26언어), `phrasal-verbs/data/pv.json` 입니다.
+  원본은 워크스페이스 `build26g1~g10/data_clean_vN.json`·`tones_vN.json`(1~3·4~10권)과 `build26g2/gdata.py`(2권).
 - 다시 만들 때: `verbs-build/build_conj.py` → `verbs-build/pv/build_pv.py` → `verbs-build/deploy.py` → `git push`.
 
 ## 탭 구성
