@@ -1126,7 +1126,10 @@ function refreshQuizVoiceStatus() {
   var lang = byCode(sel ? sel.value : quizState.lang);
   if (!lang) return;
   var qLang = quizState.langObj || lang;
-  if (quizState.sent && audioUrlFor(quizState.sent.o, qLang)) { statusEl.textContent = '♪ mp3 음원'; return; }
+  var typeEl = document.getElementById('quiz-type');
+  var isWordMode = !!(typeEl && typeEl.value === 'word');
+  var probe = isWordMode ? ((wordState && wordState.cur) ? wordState.cur.w : '') : (quizState.sent ? quizState.sent.o : '');
+  if (probe && audioUrlFor(probe, qLang)) { statusEl.textContent = '♪ mp3 음원'; return; }
   var base = voiceStatusBase(lang);
   if (!('speechSynthesis' in window)) { statusEl.textContent = base; return; }
   var info = getVoiceMatchInfo(lang.tts);
@@ -1819,8 +1822,8 @@ function renderWordQuestion(lang, cur, opts) {
     '</div>' + html +
     '<div class="q-feedback" id="q-feedback"></div>';
   updateQuizScore();
-  wordSpeak();
   refreshQuizVoiceStatus();
+  wordSpeak();
 }
 
 function wordSpeak(mult) {
