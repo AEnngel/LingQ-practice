@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>LingQ 미니 스토리 연습장 v18 — 1a~60c · 180편 · 최대 30개 언어</title>
+<title>LingQ 미니 스토리 연습장 v19 — 1a~60c · 180편 · 최대 30개 언어 · 🎤 따라 말하기</title>
 <style>
   :root {
     --bg: #f8fafc;
@@ -218,6 +218,30 @@
   .wspk:active { opacity: 1; transform: scale(0.92); }
   .card-speak { border: 0; background: var(--primary-light); color: var(--primary); border-radius: 10px; padding: 2px 9px; font-size: 0.95rem; font-weight: 700; cursor: pointer; margin-left: 6px; vertical-align: middle; }
   #lq-toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); max-width: 90vw; background: rgba(15,23,42,0.94); color: #fff; padding: 10px 15px; border-radius: 12px; font-size: 0.86rem; font-weight: 600; line-height: 1.45; z-index: 9999; box-shadow: 0 8px 24px rgba(0,0,0,0.25); display: none; text-align: center; }
+  /* ----- 🎤 따라 말하기 (음성 인식 채점) ----- */
+  .btn-mic { background: #fff7ed; color: #9a3412; border-color: #fed7aa; font-weight: 700; }
+  .btn-mic.listening { background: #ea580c; color: #fff; border-color: #ea580c; animation: micPulse 1.15s ease-in-out infinite; }
+  @keyframes micPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(234,88,12,.55); } 50% { box-shadow: 0 0 0 7px rgba(234,88,12,0); } }
+  .card-speak.listening { background: #ea580c; color: #fff; }
+  .asr-box { margin-top: 10px; border: 1px solid #fed7aa; background: #fffbeb; border-radius: 14px; padding: 11px 12px; }
+  .asr-box.err { border-color: #fecaca; background: #fef2f2; }
+  .asr-head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; margin-bottom: 7px; }
+  .asr-title { font-size: 0.79rem; font-weight: 800; color: #9a3412; }
+  .asr-tag { font-size: 0.68rem; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 999px; padding: 1px 7px; margin-left: 3px; }
+  .asr-score { font-size: 0.95rem; font-weight: 800; color: #0f172a; }
+  .asr-score small { font-size: 0.74rem; font-weight: 700; color: #64748b; margin-left: 4px; }
+  .pct-hi { color: #047857; } .pct-mid { color: #b45309; } .pct-low { color: #b91c1c; }
+  .asr-words { font-size: 1.04rem; font-weight: 700; line-height: 1.9; word-break: keep-all; overflow-wrap: anywhere; }
+  .asr-words .ok { color: #047857; }
+  .asr-words .ok-soft { color: #059669; opacity: .58; }
+  .asr-words .miss { color: #dc2626; border-bottom: 2px dotted rgba(220,38,38,.45); }
+  .asr-said { font-size: 0.82rem; color: #475569; margin-top: 6px; line-height: 1.55; }
+  .asr-said b { color: #0f172a; }
+  .asr-note { font-size: 0.79rem; color: #92400e; line-height: 1.55; margin-top: 6px; }
+  .asr-subs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .asr-subs button { font-size: 0.79rem; font-weight: 700; }
+  .asr-close { border: 0; background: transparent; color: #9a3412; font-weight: 800; font-size: 1rem; padding: 0 2px; cursor: pointer; line-height: 1; }
+  .asr-mini { border: 1px solid #fed7aa; background: #fff; color: #9a3412; border-radius: 8px; padding: 3px 8px; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
   @media (max-width: 520px) {
     .orig-text { font-size: 1.22rem; }
     .controls { padding: 10px; }
@@ -271,7 +295,7 @@
 <header>
   <div class="header-inner">
     <div class="title-row">
-      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v18</span> <span class="range">1a~60c · 180편</span></h1>
+      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v19</span> <span class="range">1a~60c · 180편</span></h1>
       <div class="tabs">
         <button class="tab-btn active" data-mode="card">카드 학습</button>
         <button class="tab-btn" data-mode="quiz">퀴즈</button>
@@ -307,6 +331,7 @@
       </div>
       <div class="btn-row" style="justify-content:flex-start;">
         <button class="btn-primary" onclick="speakSentence()">🔊 듣기</button>
+        <button id="btn-mic" class="btn-mic" onclick="toggleSpeak()" title="문장을 마이크로 따라 말하면 단어별로 채점해 줍니다">🎤 말하기</button>
         <button id="btn-playall" onclick="togglePlayAll()" title="이 회차·이 언어의 문장을 처음부터 끝까지">▶️ 전체 듣기</button>
         <button id="btn-playpart" onclick="togglePlayPart()" title="이번 편을 a → b → c 순서로, 지금 회차부터 끊김 없이">🔁 이번 편 이어 듣기</button>
         <button id="btn-playcourse" onclick="togglePlayCourse()" title="지금 회차부터 마지막 60c까지 자동으로 넘기며 연속 재생">🎧 전체 회차 이어 듣기</button>
@@ -322,6 +347,7 @@
     </div>
     <div class="pill-list" id="sent-pills"></div>
     <div class="card" id="card-body"><div class="loading">회차 데이터를 불러오는 중…</div></div>
+    <div id="speak-result"></div>
     <div class="nav-row">
       <button onclick="prevSent()">← 이전 문장</button>
       <span id="sent-counter" style="font-weight:700; color:var(--muted);"></span>
@@ -584,6 +610,7 @@ function applyStory(data, wantLang, sentIdx) {
 function selectStory(id, keepLang) {
   if (!id) return;
   stopAll();
+  asrAbort();
   storyId = id;
   document.getElementById('story-select').value = id;
   document.getElementById('story-chip').textContent = '불러오는 중…';
@@ -623,6 +650,7 @@ function initSelects() {
 
 function selectLang(code) {
   stopAll();
+  asrAbort();
   curLangCode = code;
   curSentIdx = 0;
   buildStorySelect();
@@ -732,7 +760,8 @@ function renderCard() {
       ' <button class="star-btn ' + (isStarred(curSentIdx) ? 'on' : '') + '" onclick="toggleStar()">' + (isStarred(curSentIdx) ? '★ 저장됨' : '☆ 별표') + '</button></span>' +
     '</div>' +
     labelChip +
-    '<div class="orig-text">' + esc(s.o) + fillChip + '<button class="card-speak" type="button" title="이 문장 듣기" onclick="speakSentence()">🔊</button></div>' +
+    '<div class="orig-text">' + esc(s.o) + fillChip + '<button class="card-speak" type="button" title="이 문장 듣기" onclick="speakSentence()">🔊</button>' +
+      (isKo ? '' : '<button id="card-mic" class="card-speak' + (ASR.listening ? ' listening' : '') + '" type="button" title="이 문장 따라 말하기" onclick="toggleSpeak()">' + (ASR.listening ? '🎙️' : '🎤') + '</button>') + '</div>' +
     trad +
     pyBox +
     (isKo ? '' :
@@ -755,10 +784,12 @@ function renderCard() {
 
   refreshVoiceStatus();
   updateStarCount();
+  renderSpeakResult();
 }
 
 function setSent(i) {
   stopAll();
+  asrAbort();
   curSentIdx = i;
   renderCard();
 }
@@ -1395,6 +1426,359 @@ function showVoiceDiag() {
     '- 일치 언어군: ' + sameSummary + '\n- 기기 목소리 샘플: ' + allSample + '\n' +
     (lastVoiceError ? ('- 최근 오류: ' + lastVoiceError + '\n') : '') +
     '\n※ 목소리가 0개이거나 해당 언어 목소리가 없으면 기기 설정(손쉬운 사용 > 말하기 콘텐츠 > 음성)을 확인해 주세요.');
+}
+
+/* =========================================================
+   🎤 따라 말하기 — 브라우저 표준 음성 인식(Web Speech API)으로
+   말한 문장과 원문을 단어 단위로 겹쳐 보고 정확도·맞은 단어·놓친 단어를 보여 준다.
+   (아이폰 Safari: webkitSpeechRecognition / 크롬: SpeechRecognition)
+   지원하지 않는 브라우저·언어, 마이크 권한 거부에서도 카드·퀴즈는 그대로 동작해야 한다.
+   ========================================================= */
+var ASR = {
+  Ctor: (window.SpeechRecognition || window.webkitSpeechRecognition || null),
+  rec: null, listening: false, token: 0,
+  tag: '', subTag: '', langCode: '', langName: '', sentKey: '', target: '', heard: '', err: '',
+  result: null      /* { key, html } — 카드를 다시 그려도 마지막 채점 결과를 유지 */
+};
+
+/* 브라우저 음성 인식이 받아 주는 언어 — 사이트 데이터의 lang.code 기준 */
+var ASR_TAG = {
+  ko: 'ko-KR', en: 'en-GB', de: 'de-DE', es: 'es-ES', it: 'it-IT', pt: 'pt-PT', fr: 'fr-FR',
+  nl: 'nl-NL', no: 'nb-NO', da: 'da-DK', sv: 'sv-SE', is: 'is-IS', pl: 'pl-PL', fi: 'fi-FI',
+  af: 'af-ZA', zh: 'zh-CN', yue: 'zh-HK', nan: 'zh-TW', ru: 'ru-RU', uk: 'uk-UA', el: 'el-GR',
+  ja: 'ja-JP', hu: 'hu-HU', ga: 'ga-IE'
+};
+/* 브라우저 인식이 없는 언어에서 고를 수 있는 가까운 발음 */
+var ASR_NEAR = {
+  la: [{ tag: 'it-IT', label: '🇮🇹 이탈리아어 발음으로' }, { tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  gd: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }, { tag: 'ga-IE', label: '🇮🇪 아일랜드어로' }],
+  cy: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  ga: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  is: [{ tag: 'no', label: '🇳🇴 노르웨이어로' }, { tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  nan: [{ tag: 'zh-TW', label: '🇹🇼 중국어(대만)로' }],
+  sco: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  cockney: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  shet: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }],
+  ork: [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }]
+};
+/* 인식이 약해 점수가 낮게 나올 수 있는 언어 — 결과 아래에 짧게 알려 준다 */
+var ASR_NOTE = {
+  la: '라틴어는 브라우저 음성 인식이 없어 이탈리아어 발음으로 채점해요. 소리 흐름 위주로 보세요.',
+  sco: '스코츠는 영어 인식으로 들어가서, 영어와 철자가 달라 정확도가 낮게 나올 수 있어요.',
+  cockney: '코크니 슬랭은 영어 인식으로 들어가요. 알아듣는 단어만 세니 점수가 낮을 수 있어요.',
+  shet: '셔틀랜드어는 영어 인식으로 들어가요. 방언 철자 때문에 점수가 낮게 나올 수 있어요.',
+  ork: '오크니 스코츠는 영어 인식으로 들어가요. 방언 철자 때문에 점수가 낮게 나올 수 있어요.',
+  nan: '민남어(대만어)는 중국어(대만) 인식으로 채점해요. 발음 차이로 점수가 낮게 나올 수 있어요.',
+  ga: '아일랜드어는 기기에 따라 인식이 막혀요. 막히면 영어(RP)로 바꿔 연습할 수 있어요.',
+  is: '아이슬란드어는 브라우저에 따라 인식이 안 될 수 있어요. 그때는 가까운 발음으로 바꾸세요.'
+};
+function asrKeyOf() { return (storyId || '') + '|' + (curLangCode || '') + '|' + curSentIdx; }
+
+/* 문장부호·괄호 지시문을 걷어 내고 단어(한자·가나·숫자)만 남긴다 */
+function asrDisplayTokens(text, code) {
+  var t = String(text == null ? '' : text);
+  /* 괄호 속 지시문(웃음·인용 표시 등)은 채점에서 뺀다 */
+  t = t.replace(/[(\uFF08\u3010\u005B][^)\uFF09\u3011\u005D]*[)\uFF09\u3011\u005D]/g, ' ');
+  var out = [], i, ch;
+  if (code === 'ja' || code === 'zh' || code === 'yue' || code === 'nan') {
+    /* 띄어쓰기 없는 문자 언어는 한 글자씩 센다 */
+    for (i = 0; i < t.length; i++) {
+      ch = t.charAt(i);
+      if (ch === ' ' || ch === '\u3000' || ch === '\t') continue;
+      if (asrIsPunct(ch)) continue;
+      out.push(ch);
+    }
+    return out;
+  }
+  var parts = t.replace(/\s+/g, ' ').trim().split(' ');
+  for (i = 0; i < parts.length; i++) {
+    var w = '';
+    for (var k = 0; k < parts[i].length; k++) {
+      ch = parts[i].charAt(k);
+      if (asrIsPunct(ch)) continue;
+      w += ch;
+    }
+    if (w) out.push(w);
+  }
+  return out;
+}
+function asrIsPunct(ch) {
+  if ('.,!?;:"\u2018\u2019\u201C\u201D\u2026\u00B7\u3001\u3002\uFF01\uFF1F\uFF1B\uFF1A\uFF08\uFF09()[]{}<>\u00AB\u00BB\u201E\u2013\u2014-~/\\*&%$#@+=|^_`'.indexOf(ch) !== -1) return true;
+  if (ch === '\u300C' || ch === '\u300D' || ch === '\u300E' || ch === '\u300F' || ch === '\uFF0C' || ch === '\uFF0E' || ch === '\uFF5E') return true;
+  return false;
+}
+function asrNormTokens(text, code) {
+  var disp = asrDisplayTokens(text, code), out = [];
+  for (var i = 0; i < disp.length; i++) {
+    var w = disp[i];
+    try { w = w.normalize('NFC'); } catch (e) {}
+    out.push(w.toLowerCase());
+  }
+  return out;
+}
+/* 철자 거리 — 두세 글자 차이는 '거의 맞음'으로 보기 위해 */
+function asrLev(a, b) {
+  a = String(a); b = String(b);
+  var n = a.length, m = b.length;
+  if (!n) return m; if (!m) return n;
+  var prev = [], cur = [], i, j;
+  for (j = 0; j <= m; j++) prev[j] = j;
+  for (i = 1; i <= n; i++) {
+    cur[0] = i;
+    for (j = 1; j <= m; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+    }
+    prev = cur.slice(0);
+  }
+  return prev[m];
+}
+/* 순서를 겹줘(최장 공통 수열) 맞은 단어 / 놓친 단어를 표시 */
+function asrAlign(a, b) {
+  var n = a.length, m = b.length, st = [], i, j;
+  for (i = 0; i < n; i++) st.push('miss');
+  if (!n || !m) return st;
+  var dp = [];
+  for (i = 0; i <= n; i++) { dp.push([]); for (j = 0; j <= m; j++) dp[i].push(0); }
+  for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--) {
+    dp[i][j] = (a[i] === b[j]) ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  }
+  var used = [], x = 0, y = 0;
+  for (j = 0; j < m; j++) used.push(false);
+  while (x < n && y < m) {
+    if (a[x] === b[y]) { st[x] = 'ok'; used[y] = true; x++; y++; }
+    else if (dp[x + 1][y] >= dp[x][y + 1]) x++;
+    else y++;
+  }
+  for (x = 0; x < n; x++) {
+    if (st[x] !== 'miss') continue;
+    var best = -1, bestD = 99;
+    for (y = 0; y < m; y++) {
+      if (used[y]) continue;
+      var d = asrLev(a[x], b[y]);
+      if (d < bestD) { bestD = d; best = y; }
+    }
+    if (best >= 0) {
+      var len = Math.max(a[x].length, b[best].length);
+      if (len >= 3 && bestD <= Math.max(1, Math.floor(len / 3))) { st[x] = 'near'; used[best] = true; }
+    }
+  }
+  return st;
+}
+
+function asrSetMicState(on) {
+  ASR.listening = !!on;
+  var b = document.getElementById('btn-mic');
+  if (b) {
+    b.classList.toggle('listening', !!on);
+    b.textContent = on ? '🎙️ 듣는 중… (누르면 중지)' : '🎤 말하기';
+  }
+  var c = document.getElementById('card-mic');
+  if (c) { c.classList.toggle('listening', !!on); c.textContent = on ? '🎙️' : '🎤'; }
+}
+function asrBox(html, isErr) {
+  return '<div class="asr-box' + (isErr ? ' err' : '') + '">' + html + '</div>';
+}
+function asrHead(title, scoreHtml) {
+  return '<div class="asr-head"><span class="asr-title">🎤 따라 말하기' + (title ? ' · ' + title : '') + '</span>' +
+    (scoreHtml || '') + '<button class="asr-close" type="button" onclick="closeSpeakResult()" title="닫기">✕</button></div>';
+}
+function renderSpeakResult() {
+  var el = document.getElementById('speak-result');
+  if (!el) return;
+  try {
+    el.innerHTML = (ASR.result && ASR.result.key === asrKeyOf()) ? ASR.result.html : '';
+  } catch (e) { el.innerHTML = ''; }
+}
+function closeSpeakResult() {
+  ASR.result = null;
+  renderSpeakResult();
+}
+function asrShowLive(text, listening) {
+  var el = document.getElementById('speak-result');
+  if (!el) return;
+  var lang = curLang() || {};
+  el.innerHTML = asrBox(
+    asrHead(esc(lang.name || '') + ' <span class="asr-tag">' + esc(ASR.tag || '') + '</span>',
+      '<span class="asr-score">🎙️ ' + (listening ? '듣는 중…' : '준비 중…') + '</span>') +
+    '<div class="asr-words" style="color:#475569;font-weight:600;">' +
+      (text ? esc(text) : '<span style="color:#94a3b8;">문장을 또박또박 읽어 보세요 — 다 말하면 자동으로 채점돼요.</span>') + '</div>' +
+    '<div class="asr-note">버튼을 다시 누르면 멈춥니다.</div>');
+}
+function asrErrorBox(msg, lang) {
+  var l = lang || curLang() || {};
+  ASR.result = { key: asrKeyOf(), html: asrBox(
+    asrHead(esc(l.name || ''), '<span class="asr-score pct-low">다시 해 볼까요</span>') +
+    '<div class="asr-note" style="color:#b91c1c;">' + esc(msg) + '</div>' +
+    '<div class="asr-subs"><button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button></div>') };
+  renderSpeakResult();
+}
+function asrSuggest(lang, extraNote) {
+  var l = lang || curLang() || {};
+  var near = ASR_NEAR[l.code] || [{ tag: 'en-GB', label: '🇬🇧 영어(RP)로' }];
+  var btns = '';
+  for (var i = 0; i < near.length; i++) {
+    btns += '<button class="btn-primary" type="button" onclick="asrTryTag(\'' + near[i].tag + '\')">' + near[i].label + '</button>';
+  }
+  ASR.result = { key: asrKeyOf(), html: asrBox(
+    asrHead(esc(l.name || '') + ' (' + esc(l.native || '') + ')') +
+    '<div class="asr-note">' + (extraNote ? esc(extraNote) : '') + '이 언어는 브라우저 음성 인식이 지원되지 않아요. 가장 가까운 발음으로 채점해 볼 수 있어요.</div>' +
+    '<div class="asr-subs">' + btns + '<button class="asr-mini" type="button" onclick="closeSpeakResult()">닫기</button></div>' +
+    '<div class="asr-note" style="color:#64748b;">목소리로 직접 확인하려면 Gemini 음성 대화를 쓰는 방법도 있어요.</div>') };
+  renderSpeakResult();
+}
+function asrRetry() { try { asrStart(ASR.subTag || ''); } catch (e) { asrErrorBox('음성 인식을 시작하지 못했어요.'); } }
+function asrTryTag(tag) { try { asrStart(tag); } catch (e) { asrErrorBox('음성 인식을 시작하지 못했어요.'); } }
+function asrAbort() {
+  ASR.token++;
+  if (ASR.rec) { try { ASR.rec.abort(); } catch (e) {} }
+  ASR.rec = null;
+  ASR.err = '';
+  asrSetMicState(false);
+  renderSpeakResult();
+}
+function toggleSpeak() {
+  try {
+    if (ASR.listening) { asrStop(); return; }
+    asrStart('');
+  } catch (e) {
+    asrSetMicState(false);
+    asrErrorBox('음성 인식을 시작하지 못했어요. 잠시 뒤 다시 눌러 주세요.');
+  }
+}
+function asrStop() {
+  if (ASR.rec) { try { ASR.rec.stop(); } catch (e) { asrAbort(); } }
+  else asrAbort();
+}
+function asrStart(subTag) {
+  var lang = curLang();
+  if (!lang || !STORY) return;
+  var s = lang.sents[Math.min(curSentIdx, lang.sents.length - 1)];
+  if (!s) return;
+  if (!ASR.Ctor) {
+    ASR.result = { key: asrKeyOf(), html: asrBox(
+      asrHead(esc(lang.name || ''), '<span class="asr-score pct-low">지원 안 함</span>') +
+      '<div class="asr-note">이 브라우저는 음성 인식을 지원하지 않아요. 아이폰은 Safari(iOS 14.5 이상), 그 밖에는 Chrome에서 열어 주세요.</div>' +
+      '<div class="asr-note" style="color:#64748b;">듣기·퀴즈는 그대로 쓸 수 있어요.</div>') };
+    renderSpeakResult();
+    return;
+  }
+  var tag = subTag || ASR_TAG[lang.code] || '';
+  if (!tag) { asrSuggest(lang); return; }
+  if (ASR.listening) asrAbort();
+  try { stopAll(); } catch (e) {}
+  var rec;
+  try { rec = new ASR.Ctor(); } catch (e2) { asrErrorBox('음성 인식기를 만들지 못했어요.'); return; }
+  try { rec.lang = tag; } catch (e3) {}
+  try { rec.interimResults = true; } catch (e4) {}
+  try { rec.continuous = false; } catch (e5) {}
+  try { rec.maxAlternatives = 1; } catch (e6) {}
+  ASR.rec = rec;
+  ASR.token++;
+  var myToken = ASR.token;
+  ASR.tag = tag; ASR.subTag = subTag || ''; ASR.langCode = lang.code; ASR.langName = lang.name;
+  ASR.sentKey = asrKeyOf(); ASR.target = s.o; ASR.heard = ''; ASR.err = '';
+  asrSetMicState(true);
+  asrShowLive('', true);
+  rec.onstart = function () { if (myToken === ASR.token) { asrSetMicState(true); asrShowLive('', true); } };
+  rec.onresult = function (ev) {
+    if (myToken !== ASR.token) return;
+    try {
+      var finals = '', interim = '', i, r;
+      for (i = 0; i < ev.results.length; i++) {
+        r = ev.results[i];
+        if (!r) continue;
+        if (r.isFinal) finals += (r[0] && r[0].transcript) || '';
+        else interim += (r[0] && r[0].transcript) || '';
+      }
+      ASR.heard = finals;
+      asrShowLive(finals || interim, true);
+    } catch (e7) {}
+  };
+  rec.onerror = function (ev) {
+    if (myToken !== ASR.token) return;
+    ASR.err = (ev && ev.error) ? String(ev.error) : 'unknown';
+  };
+  rec.onend = function () {
+    if (myToken !== ASR.token) return;
+    var err = ASR.err;
+    ASR.err = '';
+    ASR.rec = null;
+    asrSetMicState(false);
+    try {
+      if (err) { asrHandleErr(err, ASR.langCode); return; }
+      asrFinish(ASR.heard, ASR.target, ASR.langCode, ASR.sentKey);
+    } catch (e8) {
+      asrErrorBox('채점하지 못했어요. 다시 한 번 눌러 주세요.', byCode(ASR.langCode));
+    }
+  };
+  try { rec.start(); } catch (e9) {
+    ASR.rec = null;
+    asrSetMicState(false);
+    asrHandleErr('start-fail', ASR.langCode);
+  }
+}
+function asrHandleErr(err, code) {
+  var lang = byCode(code) || curLang();
+  if (err === 'aborted') { renderSpeakResult(); return; }
+  if (err === 'language-not-supported' || err === 'service-not-allowed') {
+    asrSuggest(lang, '이 기기의 음성 인식이 이 언어를 처리하지 못했어요. ');
+    return;
+  }
+  var msg = {
+    'not-allowed': '마이크 권한이 꺼져 있어요. 아이폰은 설정 > Safari > 마이크(또는 주소창 왼쪽 ᴀA > 웹사이트 설정 > 마이크)에서 “허용”으로 바꿔 주세요.',
+    'permission-denied': '마이크 사용을 허용해 주셔야 따라 말하기를 쓸 수 있어요.',
+    'no-speech': '소리가 잘 안 들렸어요. 마이크에 조금 가까이 대고 다시 한 번 말해 주세요.',
+    'audio-capture': '마이크를 찾지 못했어요. 다른 앱이 마이크를 쓰고 있지 않은지 확인해 주세요.',
+    'network': '음성 인식은 인터넷(서버)에서 처리돼요. 연결을 확인하고 다시 해 주세요.',
+    'start-fail': '음성 인식을 시작하지 못했어요. 잠시 뒤 다시 눌러 주세요.'
+  }[err] || ('음성 인식을 마치지 못했어요 (' + err + '). 다시 한 번 눌러 주세요.');
+  asrErrorBox(msg, lang);
+}
+/* 채점 · 표시 */
+function asrFinish(heard, target, code, key) {
+  var lang = byCode(code) || curLang() || {};
+  var h = String(heard == null ? '' : heard).trim();
+  if (!h) {
+    ASR.result = { key: key || asrKeyOf(), html: asrBox(
+      asrHead(esc(lang.name || ''), '<span class="asr-score pct-mid">못 들었어요</span>') +
+      '<div class="asr-note">아무 말도 들리지 않았어요. 마이크에 조금 가까이 대고 다시 해 보세요.</div>' +
+      '<div class="asr-subs"><button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button></div>') };
+    renderSpeakResult();
+    return;
+  }
+  var disp = asrDisplayTokens(target, code);
+  var a = asrNormTokens(target, code), b = asrNormTokens(h, code);
+  var st = asrAlign(a, b);
+  var ok = 0, nearN = 0, i;
+  for (i = 0; i < st.length; i++) { if (st[i] === 'ok') ok++; else if (st[i] === 'near') nearN++; }
+  var pct = a.length ? Math.round((ok + nearN * 0.7) / a.length * 100) : 0;
+  if (pct > 100) pct = 100;
+  var pctCls = pct >= 85 ? 'pct-hi' : (pct >= 60 ? 'pct-mid' : 'pct-low');
+  var isCjk = (code === 'ja' || code === 'zh' || code === 'yue' || code === 'nan');
+  var words = '';
+  for (i = 0; i < disp.length; i++) {
+    var c = st[i] === 'ok' ? 'ok' : (st[i] === 'near' ? 'ok-soft' : 'miss');
+    words += (i && !isCjk ? ' ' : '') + '<span class="' + c + '">' + esc(disp[i]) + '</span>';
+  }
+  var scoreLine = '<span class="asr-score"><span class="' + pctCls + '">정확도 ' + pct + '%</span>' +
+    '<small>' + ok + '/' + a.length + ' 단어' + (nearN ? ' · 거의 맞음 ' + nearN : '') + '</small></span>';
+  var note = ASR_NOTE[code] ? '<div class="asr-note">' + esc(ASR_NOTE[code]) + '</div>' : '';
+  if (ASR.subTag) {
+    note += '<div class="asr-note" style="color:#64748b;">' + esc(ASR.subTag + ' 인식으로 채점했어요 — 채점은 원문 단어 기준이에요.') + '</div>';
+  }
+  if (pct >= 95) note += '<div class="asr-note" style="color:#047857;">완벽해요! 이 문장은 이제 입에 붙었네요. 👏</div>';
+  else if (pct < 60) note += '<div class="asr-note">🔊 듣기로 한 번 더 듣고, 빨간 단어만 따로 소리 내어 연습해 보세요.</div>';
+  var html = asrBox(
+    asrHead(esc(lang.name || '') + ' <span class="asr-tag">' + esc(ASR.tag || '') + '</span>', scoreLine) +
+    '<div class="asr-words">' + words + '</div>' +
+    '<div class="asr-said">내가 말한 문장: <b>' + esc(h) + '</b>' + (b.length > a.length ? ' <span style="color:#64748b;">(여분 ' + (b.length - a.length) + '단어)</span>' : '') + '</div>' +
+    note +
+    '<div class="asr-subs">' +
+      '<button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button>' +
+      '<button class="asr-mini" type="button" onclick="speakSentence()">🔊 원문 듣기</button>' +
+    '</div>');
+  ASR.result = { key: key || asrKeyOf(), html: html };
+  renderSpeakResult();
 }
 
 /* ---------- 퀴즈 ---------- */
