@@ -498,6 +498,7 @@ function storyEntry(id) {
 /* 이 회차에 그 언어 본문이 있는가 — 30개 언어 회차는 모두, 라틴어 전용 회차는 ko·la만 */
 function langInStory(meta, code) {
   if (!meta) return false;
+  if (meta.codes && meta.codes.length) return meta.codes.indexOf(code) !== -1;
   if ((meta.langs || 30) >= 30) return true;
   return code === 'ko' || code === 'la';
 }
@@ -526,7 +527,7 @@ function renderStoryTitle() {
     if (row[1]) h += '<div class="st-line st-pron"><span class="st-tag">발음</span>' + esc(row[1]) + '</div>';
     if (row[2]) h += '<div class="st-line st-ko"><span class="st-tag">뜻</span>' + esc(row[2]) + '</div>';
   } else if (curLangCode !== 'ko' && !avail) {
-    h += '<div class="st-line st-ko"><span class="st-tag">안내</span>이 회차는 한국어·라틴어로만 있습니다</div>';
+    h += '<div class="st-line st-ko"><span class="st-tag">안내</span>이 회차에는 이 언어 본문이 없습니다</div>';
   }
   box.innerHTML = h;
   box.style.display = 'block';
@@ -680,6 +681,7 @@ function renderCard() {
   var isKo = lang.code === 'ko';
   var isZh = lang.code === 'zh';
   var isYue = lang.code === 'yue';
+  var isNan = lang.code === 'nan';
   var hasTw = isZh && s.tw && s.tw.length === s.w.length;
   var labelChip = '';
   if (s.lb) {
@@ -708,13 +710,17 @@ function renderCard() {
       '<b>보통화 성조(1~4성 + 경성=0성)</b> 1성 [높평] · 2성 [올림] · 3성 [낮꺾] · 4성 [내림] · 경성(0성) [경성]<br>' +
       '<b>광둥어 성조(1~9성)</b> 1성 [높평] · 2성 [높상] · 3성 [중평] · 4성 [낮내] · 5성 [낮상] · 6성 [낮평] · 7·8·9성은 입성이라 1·3·6성 높이로 짧게 끊어 발음' +
       '</div>';
+  } else if (isNan) {
+    legend = '<div class="legend">' +
+      '<b>민남어(대만어) 성조</b> 백화자(白話字) 알파벳 표기의 성조 기호를 그대로 두었습니다 — 1성(성조 없음) · 2성(ˊ) · 3성(ˋ) · 4성(입성) · 5성(ˆ) · 7성(¯) · 8성(입성, ˉ)' +
+      '</div>';
   }
 
   var trad = (isZh && s.o2) ? '<div class="trad-text">번체: ' + esc(s.o2) + '</div>' : '';
   var fillChip = s.fill ? '<span class="fill-chip">보충</span>' : '';
-  var pyBox = (s.py && (isZh || isYue))
+  var pyBox = (s.py && (isZh || isYue || isNan))
     ? '<div class="box">' +
-        '<div class="box-label">' + (isZh ? '한어병음 — 알파벳 성조 표기 (클릭 시 표시/숨김)' : '월병음 Jyutping — 알파벳 성조 숫자 (클릭 시 표시/숨김)') + '</div>' +
+        '<div class="box-label">' + (isZh ? '한어병음 — 알파벳 성조 표기 (클릭 시 표시/숨김)' : (isNan ? '백화자 POJ — 알파벳 성조 표기 (클릭 시 표시/숨김)' : '월병음 Jyutping — 알파벳 성조 숫자 (클릭 시 표시/숨김)')) + '</div>' +
         '<div class="py-text ' + (hideState.pron ? 'hidden-blur' : '') + '" onclick="this.classList.toggle(\'hidden-blur\')">' + esc(s.py) + '</div>' +
       '</div>'
     : '';
@@ -1091,7 +1097,7 @@ var VOICE_ROBOT_NAMES = ['sandy', 'shelley', 'eddy', 'flo', 'grandma', 'grandpa'
 var UK_VOICE_NAMES = ['daniel', 'oliver', 'arthur', 'kate', 'serena', 'martha', 'stephanie', 'libby', 'sonia', 'ryan', 'maisie', 'google uk english'];
 var LANG_ALIASES = { 'nb': ['no'], 'no': ['nb'] };
 /* 기기에 해당 언어 음성이 없을 때 빌려 읽을 음성 (라틴어·게일어·스코츠 계열) */
-var TTS_FALLBACKS = { 'la': ['it-IT'], 'gd': ['ga-IE', 'en-GB'], 'sco': ['en-GB'], 'shet': ['en-GB'], 'ork': ['en-GB'] };
+var TTS_FALLBACKS = { 'la': ['it-IT'], 'gd': ['ga-IE', 'en-GB'], 'sco': ['en-GB'], 'shet': ['en-GB'], 'ork': ['en-GB'], 'nan': ['zh-TW', 'zh-CN'] };
 
 function voiceNameTokens(name) {
   return String(name || '').toLowerCase().replace(/[^a-z]+/g, ' ').trim().split(' ').filter(Boolean);
@@ -1232,7 +1238,7 @@ function buildNaturalSpeechText(text, code) {
 function baseSpeechRate(lang) {
   var baseRate = 0.93;
   if (!lang) return baseRate;
-  if (lang.code === 'zh' || lang.code === 'yue' || lang.code === 'ja') baseRate = 0.9;
+  if (lang.code === 'zh' || lang.code === 'yue' || lang.code === 'nan' || lang.code === 'ja') baseRate = 0.9;
   if (lang.code === 'es' || lang.code === 'it' || lang.code === 'pt' || lang.code === 'fr') baseRate = 0.95;
   return baseRate;
 }
@@ -2054,7 +2060,7 @@ function renderCompare() {
         '<div style="font-size:1.1rem; font-weight:700; margin-bottom:6px; overflow-wrap:anywhere;">' + esc(s.o) + '</div>' +
         (isZh && s.o2 ? '<div class="trad-text">번체: ' + esc(s.o2) + '</div>' : '') +
         '<div class="quiz-audio"><button class="btn-primary" onclick="speakCompare(' + n + ')">🔊 듣기</button></div>' +
-        (s.py && (isZh || lang.code === 'yue') ? '<div class="box"><div class="box-label">' + (isZh ? '한어병음' : '월병음') + '</div><div class="py-text">' + esc(s.py) + '</div></div>' : '') +
+        (s.py && (isZh || lang.code === 'yue' || lang.code === 'nan') ? '<div class="box"><div class="box-label">' + (isZh ? '한어병음' : (lang.code === 'nan' ? '백화자' : '월병음')) + '</div><div class="py-text">' + esc(s.py) + '</div></div>' : '') +
         (isKo ? '' : '<div class="box"><div class="box-label">발음</div><div>' + formatTags(s.p) + '</div></div>') +
         (isKo ? '' : '<div class="box"><div class="box-label">해석</div><div>' + esc(s.k) + '</div></div>') +
       '</div>';
