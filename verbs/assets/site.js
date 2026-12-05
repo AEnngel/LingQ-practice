@@ -279,15 +279,16 @@ const TTS = (() => {
   function gapLeft() { const d = CANCEL_GAP - (Date.now() - cancelledAt); return d > 0 ? d : 0; }
   function retryGap() { return 160; }
   /* text 를 code 음성으로 읽는다. btn 은 진행 표시용 요소. */
-  function say(text, code, btn) {
+  function say(text, code, btn, audioCode) {
     const t = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
     if (!t) return false;
     const lang = code || 'en-GB';
+    const aLang = audioCode || lang;   /* mp3 음원 폴더가 TTS 코드와 다른 언어(셔틀랜드·오크니) */
     /* 듣던 버튼을 다시 누르면 정지 */
     if (curEl && curEl === btn) { stop(); return true; }
     /* 앱에 만들어 둔 음성 파일 우선 */
-    if (MP3.play(t, lang, btn, () => speakNow(t, lang, btn))) return true;
-    MP3.prefetch(lang);
+    if (MP3.play(t, aLang, btn, () => speakNow(t, lang, btn))) return true;
+    MP3.prefetch(aLang);
     return speakNow(t, lang, btn);
   }
   /* 음성이 하나도 없을 때를 대비해 후보를 세 단계로 둔다:
@@ -411,5 +412,5 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-say]');
   if (!b) return;
   e.preventDefault();
-  TTS.say(b.getAttribute('data-say'), b.getAttribute('data-code'), b);
+  TTS.say(b.getAttribute('data-say'), b.getAttribute('data-code'), b, b.getAttribute('data-audio'));
 });

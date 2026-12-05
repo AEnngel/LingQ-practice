@@ -6,6 +6,8 @@ let DATA = null;
 
 function langOf(no) { return DATA.langs.find(l => l.no === no); }
 function codeOf(no) { const l = langOf(no); return l ? l.tts : 'en-GB'; }
+/* mp3 음원 폴더용 언어 코드 — 셔틀랜드·오크니는 화면 TTS 코드(en-GB)와 음원 코드가 다르다 */
+function audioCodeOf(no) { const l = langOf(no); if (!l) return 'en-GB'; return (l.code === 'shet' || l.code === 'ork') ? l.code : l.tts; }
 function verbOf(i) { return DATA.verbs.find(x => x.i === i); }
 function toneLine(arr) { const v = (arr || [])[state.lang - 1]; return v ? `<div class="py">${esc(v)}</div>` : ''; }
 
@@ -33,8 +35,8 @@ function fillLangs() {
   });
 }
 
-function sayBtn(text, code) {
-  return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}" aria-label="듣기" title="듣기">🔊</button>`;
+function sayBtn(text, code, audioCode) {
+  return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}"${audioCode ? ` data-audio="${esc(audioCode)}"` : ''} aria-label="듣기" title="듣기">🔊</button>`;
 }
 
 function renderChips() {
@@ -96,7 +98,7 @@ function render() {
             ${tpy ? `<div class="py">${esc(tpy)}</div>` : ''}
             ${(def && lang > 2) ? `<div class="sent" style="font-size:12.5px;color:#5a6478">${esc(def)}</div>` : ''}
           </div>
-          ${sayBtn(term ? term[0] : '', code)}
+          ${sayBtn(term ? term[0] : '', code, audioCodeOf(lang))}
         </div>
       </div>
       ${d.ex.map((x, k) => `
@@ -116,7 +118,7 @@ function render() {
               ${(x.py && x.py[lang - 1]) ? `<div class="py">${esc(x.py[lang - 1])}</div>` : ''}
               ${wordTable(x.w[lang - 1])}
             </div>
-            ${sayBtn(x.t[lang - 1], code)}
+            ${sayBtn(x.t[lang - 1], code, audioCodeOf(lang))}
           </div>
         </div>`).join('')}`;
   } else {
@@ -132,7 +134,7 @@ function render() {
           return `<div style="margin-top:3px"><div class="n">${esc(s)}</div>${p ? `<div class="p">${esc(p)}</div>` : ''}${py ? `<div class="py">${esc(py)}</div>` : ''}</div>`;
         }).join('');
         return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>
-          <td><div class="nrow"><span class="n">${esc(tm[0])}</span>${sayBtn(tm[0], lc)}</div>${tm[1] ? `<div class="p">${esc(tm[1])}</div>` : ''}</td>
+          <td><div class="nrow"><span class="n">${esc(tm[0])}</span>${sayBtn(tm[0], lc, audioCodeOf(l.no))}</div>${tm[1] ? `<div class="p">${esc(tm[1])}</div>` : ''}</td>
           <td>${exs}</td></tr>`;
       }).join('')}</tbody></table></div>`;
   }
@@ -169,7 +171,7 @@ function renderMission() {
       <div class="lab">3 · 어려운 레벨</div>
       <div class="en">${esc(c.hard_en)} ${sayBtn(c.hard_en, 'en-GB')}</div>
       <div class="ko">${esc(c.hard_ko)}</div>
-      ${(q && lang > 2) ? `<div class="tline">${esc(q)} ${sayBtn(q, code)}</div>` : ''}
+      ${(q && lang > 2) ? `<div class="tline">${esc(q)} ${sayBtn(q, code, audioCodeOf(lang))}</div>` : ''}
       ${qp ? `<div class="tpron">${esc(qp)}</div>` : ''}
       ${qpy ? `<div class="py">${esc(qpy)}</div>` : ''}
     </div>`;
