@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>LingQ 미니 스토리 연습장 v19 — 1a~60c · 180편 · 최대 30개 언어 · 🎤 따라 말하기</title>
+<title>LingQ 미니 스토리 연습장 v20 — 1a~60c · 180편 · 최대 30개 언어 · 🎤 따라 말하기</title>
 <style>
   :root {
     --bg: #f8fafc;
@@ -283,6 +283,7 @@
   <a href="./us-sports-quiz/"><span class="gi">🏀</span><span class="gt">미국 스포츠</span></a>
   <a href="./parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
   <a href="./video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+  <a href="../typing/"><span class="gi">⌨️</span><span class="gt">영어 타자</span></a>
 </nav>
 <script>
 (function(){
@@ -297,7 +298,7 @@
 <header>
   <div class="header-inner">
     <div class="title-row">
-      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v19</span> <span class="range">1a~60c · 180편</span></h1>
+      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v20</span> <span class="range">1a~60c · 180편</span></h1>
       <div class="tabs">
         <button class="tab-btn active" data-mode="card">카드 학습</button>
         <button class="tab-btn" data-mode="quiz">퀴즈</button>
@@ -1442,6 +1443,7 @@ var ASR = {
   Ctor: (window.SpeechRecognition || window.webkitSpeechRecognition || null),
   rec: null, listening: false, token: 0,
   tag: '', subTag: '', langCode: '', langName: '', sentKey: '', target: '', heard: '', err: '',
+  cands: [],        /* 이번에 받은 인식 후보들(maxAlternatives) — 가장 잘 맞는 것을 고른다 */
   result: null      /* { key, html } — 카드를 다시 그려도 마지막 채점 결과를 유지 */
 };
 
@@ -1536,6 +1538,44 @@ function asrLev(a, b) {
   }
   return prev[m];
 }
+/* 발음이 비슷한지 — 짧은 단어·소수 언어에서 조금 더 너그럽게 본다 */
+function asrFold(w) {
+  var s = String(w);
+  try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC'); } catch (e) {}
+  s = s.toLowerCase();
+  s = s.replace(/[\u2019'`\u00B4]/g, '').replace(/ph/g, 'f').replace(/ck/g, 'k');
+  s = s.replace(/(.)\1+/g, '$1');
+  return s;
+}
+var ASR_CHO = ['\u3131', '\u3132', '\u3134', '\u3137', '\u3138', '\u3139', '\u3141', '\u3142', '\u3143', '\u3145', '\u3146', '\u3147', '\u3148', '\u3149', '\u314A', '\u314B', '\u314C', '\u314D', '\u314E'];
+/* 한글은 초성만 남겨 비교 — 받침·모음이 조금 달라도 같은 소리로 본다 */
+function asrChosung(w) {
+  var out = '', i, c;
+  w = String(w);
+  for (i = 0; i < w.length; i++) {
+    c = w.charCodeAt(i);
+    if (c >= 0xAC00 && c <= 0xD7A3) out += ASR_CHO[Math.floor((c - 0xAC00) / 588)];
+    else if (c === 0x20) out += ' ';
+    else out += String.fromCharCode(c);
+  }
+  return out;
+}
+function asrNearOk(a, b) {
+  a = String(a); b = String(b);
+  var la = a.length, lb = b.length, len = Math.max(la, lb);
+  if (!len) return false;
+  var d = asrLev(a, b);
+  if (d === 0) return true;
+  if (len <= 2) return d === 1 && a.charAt(0) === b.charAt(0);
+  var allow = len <= 4 ? 1 : (len <= 7 ? 2 : Math.max(2, Math.floor(len / 3)));
+  if (d <= allow) return true;
+  var fa = asrFold(a), fb = asrFold(b);
+  if (fa === fb) return true;
+  if (asrLev(fa, fb) <= allow) return true;
+  if (asrChosung(a) === asrChosung(b) && Math.abs(la - lb) <= 1) return true;
+  if (len >= 4 && (fa.indexOf(fb) === 0 || fb.indexOf(fa) === 0)) return true;
+  return false;
+}
 /* 순서를 겹줘(최장 공통 수열) 맞은 단어 / 놓친 단어를 표시 */
 function asrAlign(a, b) {
   var n = a.length, m = b.length, st = [], i, j;
@@ -1561,10 +1601,7 @@ function asrAlign(a, b) {
       var d = asrLev(a[x], b[y]);
       if (d < bestD) { bestD = d; best = y; }
     }
-    if (best >= 0) {
-      var len = Math.max(a[x].length, b[best].length);
-      if (len >= 3 && bestD <= Math.max(1, Math.floor(len / 3))) { st[x] = 'near'; used[best] = true; }
-    }
+    if (best >= 0 && asrNearOk(a[x], b[best])) { st[x] = 'near'; used[best] = true; }
   }
   return st;
 }
@@ -1675,24 +1712,45 @@ function asrStart(subTag) {
   try { rec.lang = tag; } catch (e3) {}
   try { rec.interimResults = true; } catch (e4) {}
   try { rec.continuous = false; } catch (e5) {}
-  try { rec.maxAlternatives = 1; } catch (e6) {}
+  /* 인식 후보를 여러 개 받아 원문과 가장 잘 맞는 것을 고른다 (아이폰 Safari는 1개만 줄 때도 있음) */
+  try { rec.maxAlternatives = 5; } catch (e6) {}
+  ASR.cands = [];
   ASR.rec = rec;
   ASR.token++;
   var myToken = ASR.token;
   ASR.tag = tag; ASR.subTag = subTag || ''; ASR.langCode = lang.code; ASR.langName = lang.name;
-  ASR.sentKey = asrKeyOf(); ASR.target = s.o; ASR.heard = ''; ASR.err = '';
+  ASR.sentKey = asrKeyOf(); ASR.target = s.o; ASR.heard = ''; ASR.err = ''; ASR.cands = [];
   asrSetMicState(true);
   asrShowLive('', true);
   rec.onstart = function () { if (myToken === ASR.token) { asrSetMicState(true); asrShowLive('', true); } };
   rec.onresult = function (ev) {
     if (myToken !== ASR.token) return;
     try {
-      var finals = '', interim = '', i, r;
+      var finals = '', interim = '', segs = [], i, k, r, t;
       for (i = 0; i < ev.results.length; i++) {
         r = ev.results[i];
         if (!r) continue;
-        if (r.isFinal) finals += (r[0] && r[0].transcript) || '';
-        else interim += (r[0] && r[0].transcript) || '';
+        if (r.isFinal) {
+          var alts = [];
+          for (k = 0; k < r.length; k++) {
+            t = (r[k] && r[k].transcript) ? String(r[k].transcript) : '';
+            if (t.trim() && alts.indexOf(t) === -1) alts.push(t);
+          }
+          if (alts.length) segs.push(alts);
+          finals += (r[0] && r[0].transcript) || '';
+        } else interim += (r[0] && r[0].transcript) || '';
+      }
+      if (segs.length) {
+        /* 여러 구간이면 같은 순번의 후보끼리 이어 붙여 문장 후보를 만든다 */
+        var maxAlt = 0, cands = [], j;
+        for (i = 0; i < segs.length; i++) maxAlt = Math.max(maxAlt, segs[i].length);
+        for (k = 0; k < maxAlt; k++) {
+          var parts = [];
+          for (i = 0; i < segs.length; i++) parts.push(segs[i][Math.min(k, segs[i].length - 1)]);
+          var joined = parts.join(' ').replace(/\s+/g, ' ').trim();
+          if (joined && cands.indexOf(joined) === -1) cands.push(joined);
+        }
+        if (cands.length) ASR.cands = cands;
       }
       ASR.heard = finals;
       asrShowLive(finals || interim, true);
@@ -1710,7 +1768,7 @@ function asrStart(subTag) {
     asrSetMicState(false);
     try {
       if (err) { asrHandleErr(err, ASR.langCode); return; }
-      asrFinish(ASR.heard, ASR.target, ASR.langCode, ASR.sentKey);
+      asrFinish(ASR.heard, ASR.target, ASR.langCode, ASR.sentKey, ASR.cands);
     } catch (e8) {
       asrErrorBox('채점하지 못했어요. 다시 한 번 눌러 주세요.', byCode(ASR.langCode));
     }
@@ -1723,40 +1781,92 @@ function asrStart(subTag) {
 }
 function asrHandleErr(err, code) {
   var lang = byCode(code) || curLang();
-  if (err === 'aborted') { renderSpeakResult(); return; }
+  if (err === 'aborted') {
+    /* 사용자가 멈춘 경우가 아니면(브라우저가 스스로 끊은 경우) 다시 안내한다 */
+    ASR.result = { key: asrKeyOf(), html: asrBox(
+      asrHead(esc(lang && lang.name || ''), '<span class="asr-score pct-mid">인식이 멈췄어요</span>') +
+      '<div class="asr-note">마이크가 중간에 끊겼어요. 버튼을 다시 누르고 문장을 끝까지 읽어 주세요.</div>' +
+      '<div class="asr-subs"><button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button>' +
+      asrAltButtons(lang) + '</div>' +
+      '<div class="asr-note" style="color:#64748b;">' + esc(asrGeminiHint(lang)) + '</div>') };
+    renderSpeakResult();
+    return;
+  }
   if (err === 'language-not-supported' || err === 'service-not-allowed') {
     asrSuggest(lang, '이 기기의 음성 인식이 이 언어를 처리하지 못했어요. ');
+    return;
+  }
+  if (err === 'no-speech') {
+    ASR.result = { key: asrKeyOf(), html: asrBox(
+      asrHead(esc(lang && lang.name || '') + (ASR.tag ? ' <span class="asr-tag">' + esc(ASR.tag) + '</span>' : ''),
+        '<span class="asr-score pct-mid">못 들었어요</span>') +
+      '<div class="asr-note">소리가 잘 안 들렸어요. 마이크에 조금 가까이 대고, 한 번에 문장을 끝까지 읽어 주세요. (주변 소음이 크면 인식이 잘 안 돼요.)</div>' +
+      '<div class="asr-subs"><button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button>' +
+      '<button class="asr-mini" type="button" onclick="speakSentence()">🔊 원문 듣기</button>' +
+      asrAltButtons(lang) + '</div>' +
+      '<div class="asr-note" style="color:#64748b;">' + esc(asrGeminiHint(lang)) + '</div>') };
+    renderSpeakResult();
     return;
   }
   var msg = {
     'not-allowed': '마이크 권한이 꺼져 있어요. 아이폰은 설정 > Safari > 마이크(또는 주소창 왼쪽 ᴀA > 웹사이트 설정 > 마이크)에서 “허용”으로 바꿔 주세요.',
     'permission-denied': '마이크 사용을 허용해 주셔야 따라 말하기를 쓸 수 있어요.',
-    'no-speech': '소리가 잘 안 들렸어요. 마이크에 조금 가까이 대고 다시 한 번 말해 주세요.',
     'audio-capture': '마이크를 찾지 못했어요. 다른 앱이 마이크를 쓰고 있지 않은지 확인해 주세요.',
     'network': '음성 인식은 인터넷(서버)에서 처리돼요. 연결을 확인하고 다시 해 주세요.',
     'start-fail': '음성 인식을 시작하지 못했어요. 잠시 뒤 다시 눌러 주세요.'
   }[err] || ('음성 인식을 마치지 못했어요 (' + err + '). 다시 한 번 눌러 주세요.');
   asrErrorBox(msg, lang);
 }
-/* 채점 · 표시 */
-function asrFinish(heard, target, code, key) {
-  var lang = byCode(code) || curLang() || {};
-  var h = String(heard == null ? '' : heard).trim();
-  if (!h) {
-    ASR.result = { key: key || asrKeyOf(), html: asrBox(
-      asrHead(esc(lang.name || ''), '<span class="asr-score pct-mid">못 들었어요</span>') +
-      '<div class="asr-note">아무 말도 들리지 않았어요. 마이크에 조금 가까이 대고 다시 해 보세요.</div>' +
-      '<div class="asr-subs"><button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button></div>') };
-    renderSpeakResult();
-    return;
+/* 가까운 발음 단추 — 인식이 안 될 때 바로 바꿔 볼 수 있게 */
+function asrAltButtons(lang) {
+  var l = lang || curLang() || {};
+  var near = ASR_NEAR[l.code] || [];
+  var out = '';
+  for (var i = 0; i < near.length; i++) {
+    out += '<button class="asr-mini" type="button" onclick="asrTryTag(\'' + near[i].tag + '\')">' + near[i].label + '</button>';
   }
-  var disp = asrDisplayTokens(target, code);
-  var a = asrNormTokens(target, code), b = asrNormTokens(h, code);
+  return out;
+}
+function asrGeminiHint(lang) {
+  var l = lang || curLang() || {};
+  return (l.name || '이 언어') + ' 발음이 브라우저 인식에 자꾸 안 잡히면, Gemini 음성 대화(🎧)로 같은 문장을 말해 보며 발음을 확인하는 방법도 있어요.';
+}
+/* 채점 계산 — 원문 단어 기준 정확도 */
+function asrScoreOf(target, heard, code) {
+  var a = asrNormTokens(target, code), b = asrNormTokens(heard, code);
   var st = asrAlign(a, b);
   var ok = 0, nearN = 0, i;
   for (i = 0; i < st.length; i++) { if (st[i] === 'ok') ok++; else if (st[i] === 'near') nearN++; }
   var pct = a.length ? Math.round((ok + nearN * 0.7) / a.length * 100) : 0;
   if (pct > 100) pct = 100;
+  return { pct: pct, ok: ok, nearN: nearN, a: a, b: b, st: st };
+}
+/* 채점 · 표시 */
+function asrFinish(heard, target, code, key, cands) {
+  var lang = byCode(code) || curLang() || {};
+  var h = String(heard == null ? '' : heard).trim();
+  if (!h) {
+    ASR.result = { key: key || asrKeyOf(), html: asrBox(
+      asrHead(esc(lang.name || '') + (ASR.tag ? ' <span class="asr-tag">' + esc(ASR.tag) + '</span>' : ''), '<span class="asr-score pct-mid">못 들었어요</span>') +
+      '<div class="asr-note">아무 말도 들리지 않았어요. 마이크에 조금 가까이 대고 다시 해 보세요.</div>' +
+      '<div class="asr-subs"><button class="asr-mini" type="button" onclick="asrRetry()">🎤 다시 말하기</button>' +
+      '<button class="asr-mini" type="button" onclick="speakSentence()">🔊 원문 듣기</button>' +
+      asrAltButtons(lang) + '</div>' +
+      '<div class="asr-note" style="color:#64748b;">' + esc(asrGeminiHint(lang)) + '</div>') };
+    renderSpeakResult();
+    return;
+  }
+  var disp = asrDisplayTokens(target, code);
+  /* 후보가 여러 개면 원문과 가장 잘 맞는 것을 고른다 */
+  var list = (cands && cands.length) ? cands.slice(0) : [h];
+  if (list.indexOf(h) === -1) list.unshift(h);
+  var best = null, bestText = h, bi;
+  for (bi = 0; bi < list.length; bi++) {
+    var sc = asrScoreOf(target, list[bi], code);
+    if (!best || sc.pct > best.pct || (sc.pct === best.pct && sc.b.length < best.b.length)) { best = sc; bestText = list[bi]; }
+  }
+  h = bestText;
+  var a = best.a, b = best.b, st = best.st, ok = best.ok, nearN = best.nearN, pct = best.pct, i;
   var pctCls = pct >= 85 ? 'pct-hi' : (pct >= 60 ? 'pct-mid' : 'pct-low');
   var isCjk = (code === 'ja' || code === 'zh' || code === 'yue' || code === 'nan');
   var words = '';
@@ -1769,6 +1879,9 @@ function asrFinish(heard, target, code, key) {
   var note = ASR_NOTE[code] ? '<div class="asr-note">' + esc(ASR_NOTE[code]) + '</div>' : '';
   if (ASR.subTag) {
     note += '<div class="asr-note" style="color:#64748b;">' + esc(ASR.subTag + ' 인식으로 채점했어요 — 채점은 원문 단어 기준이에요.') + '</div>';
+  }
+  if (list.length > 1) {
+    note += '<div class="asr-note" style="color:#64748b;">인식 후보 ' + list.length + '개 중 원문과 가장 가까운 것을 골라 채점했어요.</div>';
   }
   if (pct >= 95) note += '<div class="asr-note" style="color:#047857;">완벽해요! 이 문장은 이제 입에 붙었네요. 👏</div>';
   else if (pct < 60) note += '<div class="asr-note">🔊 듣기로 한 번 더 듣고, 빨간 단어만 따로 소리 내어 연습해 보세요.</div>';
