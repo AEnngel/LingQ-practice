@@ -170,15 +170,15 @@
           return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
         }).join('') + '</div>' +
         '<p class="desc" style="margin-top:8px">' + esc(d.one_line) + '</p></div>';
-      h += '<div class="card"><h2>등장인물</h2><div class="map">' + d.characters.map(function (c) {
-        return '<div class="mapline"><div><b>' + esc(c[0]) + '</b></div><div><span>' + esc(c[1]) + '</span></div></div>';
-      }).join('') + '</div></div>';
+      h += '<div class="card"><h2>등장인물</h2>' + d.characters.map(function (c) {
+        return '<div class="blk"><b>' + esc(c[0]) + '</b><p>' + esc(c[1]) + '</p></div>';
+      }).join('') + '</div>';
       h += '<div class="card"><h2>줄거리</h2>' + d.plot.map(function (p) {
         return '<div class="blk"><b>' + esc(p[0]) + '. ' + esc(p[1]) + '</b><p>' + mdInline(p[2]) + '</p></div>';
       }).join('') + '</div>';
-      h += '<div class="card"><h2>장면 안내</h2><div class="map">' + d.scenes.map(function (s) {
-        return '<div class="mapline"><div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></div><div><span>' + esc(s[2]) + '</span></div></div>';
-      }).join('') + '</div></div>';
+      h += '<div class="card"><h2>장면 안내</h2>' + d.scenes.map(function (s) {
+        return '<div class="blk"><b>' + esc(s[0]) + ' · ' + esc(s[1]) + '</b><p>' + esc(s[2]) + '</p></div>';
+      }).join('') + '</div>';
       h += '<div class="card"><h2>명대사</h2>' + d.quotes.map(function (q, i) {
         return '<div class="quote"><div class="en">' + esc(q[0]) + '</div>' +
           '<div class="pron">' + esc(q[1]) + '</div>' +
