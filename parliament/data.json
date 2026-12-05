@@ -3,11 +3,163 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-06",
  "edition": {
-  "no": 8,
+  "no": 9,
   "date": "2026-12-06",
-  "label": "8회차"
+  "label": "9회차"
  },
  "items": [
+  {
+   "id": "es-20261126-dp-retribuciones-belarra",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-11-26",
+   "dateLabel": "2026년 11월 26일 (목)",
+   "country": "스페인",
+   "flag": "🇪🇸",
+   "lang": "es-ES",
+   "langLabel": "스페인어",
+   "chamber": "스페인 하원",
+   "chamberOriginal": "Congreso de los Diputados",
+   "session": "제15대 의회 · 상설위원회(디푸타시온 페르마넨테) 제12차 회의 — 해산 중 긴급법령 승인 심의 · 총선 나흘 전 마지막 회의",
+   "time": "오전 9시 9분 개회(현지) · 이 발언은 정부 제안 설명에 이은 정당별 입장 표명 첫 순서",
+   "president": "프란시나 아르멩골 의장 (Francina Armengol)",
+   "topic": "‘가장 착취적인 고용주는 정부입니다’ — 공무원 4.5% 인상에 던진 반론",
+   "topicOriginal": "Convalidación del Real Decreto-ley 37/2026, de medidas urgentes en materia de retribuciones del personal al servicio del sector público — turno de fijación de posiciones (Grupo Mixto)",
+   "speaker": "이오네 베야라",
+   "speakerOriginal": "Ione Belarra Urteaga",
+   "role": "포데모스(Podemos) · 혼합그룹(GMx) 의원 · 전 사회권 담당 장관(2020~2023)",
+   "result": "긴급법령 37/2026 승인 — 찬성 63 · 반대 0 · 기권 0(투표 63). 같은 날 나머지 긴급법령 4건(38~41/2026)도 차례로 승인, 오후 1시 9분 산회",
+   "lead": "10월 5일 해산령으로 의회가 문을 닫은 뒤, 하원의 일은 상설위원회가 맡습니다. 11월 29일 총선을 나흘 앞둔 마지막 회의의 안건은 공무원 급여 4.5% 인상 긴급법령이었습니다. 정부는 ‘1992년 이후 가장 큰 인상’이라고 했고, 포데모스의 이오네 베야라는 인상 자체에는 찬성하면서 더 큰 문제를 꺼냅니다 — 법을 피해 계약된 공무원 90만 명, 그리고 ‘이 나라에서 가장 착취적인 고용주’라는 말입니다.",
+   "videoUrl": "https://app.congreso.es/AudiovisualCongreso/audiovisualdetalledisponible?codOrgano=500&codSesion=12&fechaSesion=26%2F11%2F2026&idLegislaturaElegida=15",
+   "videoLabel": "하원 공식 영상 — 상설위원회 제12차 회의(2026-11-26) 세션 전체·발언별 구간",
+   "sourceUrl": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-215.PDF",
+   "sourceLabel": "스페인 하원 공식 의사록(Diario de Sesiones, núm. 215) — 2026-11-26 상설위원회 제12차 회의",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Señorías, ministro, antes de nada, diré que Podemos va a votar a favor de este real decreto ley que sube el salario a los empleados y las empleadas públicas, pero pensamos que esa subida debería ser mucho mayor.",
+     "pron": "세뇨리아스, 미니스트로, 안테스 데 나다, 디레 케 포데모스 바 아 보타르 아 파보르 데 에스테 레알 데크레토 레이 케 수베 엘 살라리오 아 로스 엠플레아도스 이 라스 엠플레아다스 푸블리카스, 페로 펜사모스 케 에사 수비다 데베리아 세르 무초 마요르.",
+     "ko": "의원 여러분, 장관님, 우선 말씀드리면 포데모스는 공무원과 공공부문 여성 노동자의 임금을 올리는 이 긴급법령에 찬성표를 던질 것입니다. 다만 그 인상은 훨씬 더 커야 한다고 봅니다."
+    },
+    {
+     "no": 2,
+     "text": "Desde nuestro punto de vista, no es decente que el Gobierno utilice las cuatro últimas semanas que tiene para gastar 20000 millones de euros en armas y tanques porque así lo ha ordenado la OTAN y no para favorecer a quienes son lo más valioso que tiene este país, que son las personas que sostienen los servicios públicos y a los que les hacen una pequeñísima subida, que debería ser mucho mayor a la luz de la disponibilidad presupuestaria que tienen ustedes.",
+     "pron": "데스데 누에스트로 푼토 데 비스타, 노 에스 데센테 케 엘 고비에르노 우틸리세 라스 쿠아트로 울티마스 세마나스 케 티에네 파라 가스타르 베인테 밀 밀리오네스 데 에우로스 엔 아르마스 이 탕케스 포르케 아시 로 아 오르데나도 라 오탄 이 노 파라 파보레세르 아 키에네스 손 로 마스 발리오소 케 티에네 에스테 파이스, 케 손 라스 페르소나스 케 소스티에넨 로스 세르비시오스 푸블리코스 이 아 로스 케 레 아센 우나 페케니시마 수비다, 케 데베리아 세르 무초 마요르 아 라 루스 데 라 디스포니빌리다드 프레수푸에스타리아 케 티에넨 우스테데스.",
+     "ko": "저희가 보기에, 정부가 남은 마지막 네 주 동안 나토가 시킨 대로 무기와 탱크에 200억 유로를 쏟으면서, 이 나라에서 가장 값진 사람들 — 공공서비스를 떠받치는 사람들 — 에게는 아주 작은 인상만 해 주는 것은 떳떳하지 못합니다. 장관님들이 가진 예산 여력에 비추면 훨씬 더 올려야 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Desde nuestro punto de vista, las prioridades políticas no son las correctas.",
+     "pron": "데스데 누에스트로 푼토 데 비스타, 라스 프리오리다데스 폴리티카스 노 손 라스 코레크타스.",
+     "ko": "저희가 보기에는 정치적 우선순위가 잘못됐습니다."
+    },
+    {
+     "no": 4,
+     "text": "Traen una auténtica migaja para la función pública, y lo peor es que lo hacen sin atender el elefante en la habitación.",
+     "pron": "트라엔 우나 아우텐티카 미가하 파라 라 푼시온 푸블리카, 이 로 페오르 에스 케 로 아센 신 아텐데르 엘 엘레판테 엔 라 아비타시온.",
+     "ko": "공직사회에는 말 그대로 부스러기 하나를 가져왔고, 더 나쁜 것은 ‘방 안의 코끼리’를 외면한 채 그렇게 한다는 점입니다."
+    },
+    {
+     "no": 5,
+     "text": "Y creo que sabe perfectamente a qué elefante me voy a referir.",
+     "pron": "이 크레오 케 사베 페르펙타멘테 아 케 엘레판테 메 보이 아 레페리르.",
+     "ko": "그리고 제가 어떤 코끼리를 말하려는지 장관님은 잘 아실 겁니다."
+    },
+    {
+     "no": 6,
+     "text": "¿Quién piensan ustedes, señorías, que es el empresario más explotador de nuestro país?",
+     "pron": "키엔 피엔산 우스테데스, 세뇨리아스, 케 에스 엘 엠프레사리오 마스 엑스플로타도르 데 누에스트로 파이스?",
+     "ko": "의원 여러분, 우리나라에서 가장 착취적인 고용주가 누구라고 생각하십니까?"
+    },
+    {
+     "no": 7,
+     "text": "Está difícil, yo lo sé: ¿Florentino Pérez? ¿Ana Patricia Botín? ¿Juan Roig? ¿Josu Jon Imaz? ¿Cristina Álvarez, la presidenta de El Corte Inglés? ¿La familia del señor Figaredo? —Que no ha venido, claro, no está acostumbrado a trabajar—. La competición está reñida.",
+     "pron": "에스타 디피실, 요 로 세: 플로렌티노 페레스? 아나 파트리시아 보틴? 후안 로이그? 호수 혼 이마스? 크리스티나 알바레스, 라 프레시덴타 데 엘 코르테 잉글레스? 라 파밀리아 델 세뇨르 피가레도? —케 노 아 베니도, 클라로, 노 에스타 아코스툼브라도 아 트라바하르—. 라 콤페티시온 에스타 레니냐.",
+     "ko": "어렵죠, 압니다. 플로렌티노 페레스? 아나 파트리시아 보틴? 후안 로이그? 호수 혼 이마스? 엘코르테 잉글레스 회장 크리스티나 알바레스? 피가레도 씨 일가? (그분은 안 오셨죠. 일하는 데 익숙지 않으니까요.) 접전입니다."
+    },
+    {
+     "no": 8,
+     "text": "Pero son ustedes, señorías del Grupo Socialista; es este Gobierno; es la Administración Pública, y los presidentes y las presidentas de comunidades autónomas del Partido Popular.",
+     "pron": "페로 손 우스테데스, 세뇨리아스 델 그루포 소시알리스타; 에스 에스테 고비에르노; 에스 라 아드미니스트라시온 푸블리카, 이 로스 프레시덴테스 이 라스 프레시덴타스 데 코무니다데스 아우토노마스 델 파르티도 포풀라르.",
+     "ko": "그러나 답은 사회당 의원 여러분입니다. 이 정부, 공공행정, 그리고 국민당(PP)이 이끄는 자치주 지사들입니다."
+    },
+    {
+     "no": 9,
+     "text": "Hay cientos de miles de personas en este país ―900 000― contratadas por la Administración Pública en fraude de ley.",
+     "pron": "아이 시엔토스 데 밀레스 데 페르소나스 엔 에스테 파이스 —노베시엔토스 밀— 콘트라타다스 포르 라 아드미니스트라시온 푸블리카 엔 프라우데 데 레이.",
+     "ko": "이 나라에는 공공행정이 법을 피하는 방식으로 고용한 사람이 수십만 명, 90만 명 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Europa ya no sabe cómo decírnoslo, ministro ―creo que le va a mandar a usted una paloma mensajera en cualquier momento―; no para de tirarnos de las orejas y pronto van a empezar sanciones millonarias que vamos a tener que pagar con el dinero de todos y de todas.",
+     "pron": "에우로파 야 노 사베 코모 데시르노슬로, 미니스트로 —크레오 케 레 바 아 만다르 아 우스테드 우나 팔로마 멘사헤라 엔 쿠알키에르 모멘토—; 노 파라 데 티라르노스 데 라스 오레하스 이 프론토 반 아 엠페사르 산시오네스 밀리오나리아스 케 바모스 아 테네르 케 파가르 콘 엘 디네로 데 토도스 이 데 토다스.",
+     "ko": "유럽은 이제 우리에게 어떻게 말해야 할지 모를 지경입니다, 장관님. 조만간 전서구라도 보낼 것 같습니다. 계속 우리 귀를 잡아당기고 있고, 곧 모든 국민의 돈으로 물어야 할 수백만 유로짜리 제재가 시작될 겁니다."
+    },
+    {
+     "no": 11,
+     "text": "Estamos hablando de muchísimas mujeres que, como decía antes, sostienen nuestros servicios públicos, nos cuidan cuando estamos hospitalizadas y dan clase a nuestros hijos.",
+     "pron": "에스타모스 아블란도 데 무치시마스 무헤레스 케, 코모 데시아 안테스, 소스티에넨 누에스트로스 세르비시오스 푸블리코스, 노스 쿠이단 쿠안도 에스타모스 오스피탈리사다스 이 단 클라세 아 누엗스트로스 이호스.",
+     "ko": "앞서 말했듯이, 우리 공공서비스를 떠받치고, 우리가 입원해 있을 때 돌봐 주고, 우리 아이들에게 수업을 하는 수많은 여성들 이야기입니다."
+    },
+    {
+     "no": 12,
+     "text": "Tanto que hemos hablado de explotación y abuso en la contratación de las empresas privadas y, finalmente, la empresa más abusadora ha sido la Administración pública.",
+     "pron": "탄토 케 에모스 아블라도 데 엑스플로타시온 이 아부소 엔 라 콘트라타시온 데 라스 엠프레사스 프리바다스 이, 피날멘테, 라 엠프레사 마스 아부사도라 아 시도 라 아드미니스트라시온 푸블리카.",
+     "ko": "민간기업의 채용에서 착취와 남용을 그렇게 많이 이야기했는데, 결국 가장 남용을 일삼은 고용주는 공공행정이었습니다."
+    },
+    {
+     "no": 13,
+     "text": "Nosotras tenemos una propuesta, tres en realidad: fijeza ya, fijeza ya, fijeza ya.",
+     "pron": "노소트라스 테네모스 우나 프로푸에스타, 트레스 엔 레알리다드: 피헤사 야, 피헤사 야, 피헤사 야.",
+     "ko": "저희에게는 제안이 있습니다. 사실 세 가지입니다. 지금 당장 정규직으로, 지금 당장 정규직으로, 지금 당장 정규직으로."
+    },
+    {
+     "no": 14,
+     "text": "Ministro, creo que ustedes tienen que explicar por qué han sido incapaces en toda la legislatura de aprobar fijeza para quienes estaban contratados en fraude de ley ―que es gente que ha sostenido los servicios públicos― y, de repente, sí han encontrado dinero ustedes para destinar 20000 millones de euros a gasto militar en las últimas semanas.",
+     "pron": "미니스트로, 크레오 케 우스테데스 티에넨 케 엑스플리카르 포르 케 안 시도 인카파세스 엔 토다 라 레기슬라투라 데 아프로바르 피헤사 파라 키에네스 에스타반 콘트라타도스 엔 프라우데 데 레이 —케 에스 헨테 케 아 소스테니도 로스 세르비시오스 푸블리코스— 이, 데 레펜테, 시 안 엔콘트라도 디네로 우스테데스 파라 데스티나르 베인테 밀 밀리오네스 데 에우로스 아 가스토 밀리타르 엔 라스 울티마스 세마나스.",
+     "ko": "장관님, 이번 임기 내내 법을 피한 계약으로 고용된 사람들 — 공공서비스를 지탱해 온 사람들 — 에게 정규직을 주는 일은 해내지 못하면서, 갑자기 지난 몇 주 사이 군사비로 200억 유로를 쓸 돈은 찾아냈다는 점을 설명하셔야 합니다."
+    },
+    {
+     "no": 15,
+     "text": "Creo que no es decente y que tienen que dar una respuesta antes del 29 de noviembre a todas esas personas que ―insisto― han levantado este país, nos han cuidado a todos y a todas y que, sin embargo, no han tenido reconocimiento ni se les ha reparado esa vulneración de derechos laborales tan profunda que han sufrido.",
+     "pron": "크레오 케 노 에스 데센테 이 케 티에넨 케 다르 우나 레스푸에스타 안테스 델 베인티누에베 데 노비엠브레 아 토다스 에사스 페르소나스 케 —인시스토— 안 레반타도 에스테 파이스, 노스 안 쿠이다도 아 토도스 이 아 토다스 이 케, 신 엠바르고, 노 안 테니도 레코노시미엔토 니 세 레스 아 레파라도 에사 불네라시온 데 데레초스 라보랄레스 탄 프로푼다 케 안 수프리도.",
+     "ko": "떳떳하지 못하다고 봅니다. 그리고 11월 29일 전에, 다시 말씀드리지만 이 나라를 일으켜 세우고 우리 모두를 돌봐 왔으면서도 아무런 인정도, 그 깊은 노동권 침해에 대한 구제도 받지 못한 그 모든 사람에게 답을 주셔야 합니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘1992년 이후 가장 큰 인상’이라던 장관의 마지막 인사",
+    "speaker": "오스카르 로페스 아게다",
+    "speakerOriginal": "Óscar López Águeda",
+    "role": "디지털 전환·공직 담당 장관 · 이번 임기 마지막 발언",
+    "note": "같은 자리에서 정부를 대표해 법령을 설명한 장관의 모두(冒頭)와 마무리입니다. ‘더 할 수 있는가’라는 자문자답으로 끝나는 대목이라, 앞의 반론과 나란히 읽으면 논쟁의 각이 보입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Es un honor dirigirme a ustedes en mi última intervención en esta legislatura para pedirles el voto favorable a la mayor subida de salario a todos los servidores públicos de este país desde el año 1992.",
+      "pron": "에스 운 오노르 디리히르메 아 우스테데스 엔 미 울티마 인테르벤시온 엔 에스타 레기슬라투라 파라 피데르레스 엘 보토 파보라블레 아 라 마요르 수비다 데 살라리오 아 토도스 로스 세르비도레스 푸블리코스 데 에스테 파이스 데스데 엘 아뇨 밀 노베시엔토스 노벤타 이 도스.",
+      "ko": "이번 임기 마지막 발언으로 여러분 앞에 서서, 1992년 이후 이 나라 모든 공무원에게 주는 가장 큰 임금 인상에 찬성표를 부탁드리게 되어 영광입니다."
+     },
+     {
+      "no": 2,
+      "text": "Hoy cumplimos nuestra palabra con bomberos, doctoras, policías, juezas, guardias civiles y trabajadores sociales, que encarnan la radical importancia de lo público.",
+      "pron": "오이 쿰플리모스 누에스트라 팔라브라 콘 봄베로스, 도크토라스, 폴리시아스, 후에사스, 과르디아스 시빌레스 이 트라바하도레스 소시알레스, 케 엔카르난 라 라디칼 임포르탄시아 데 로 푸블리코.",
+      "ko": "오늘 우리는 소방관, 의사, 경찰관, 판사, 과르디아 시빌 대원, 사회복지사와의 약속을 지킵니다. 이들은 공공의 근본적 중요성을 몸으로 보여 주는 사람들입니다."
+     },
+     {
+      "no": 3,
+      "text": "Esto quiere decir, señorías, que, a partir del primer trimestre del año que viene, 3 millones de hogares españoles comenzarán a recibir entre 1400 y 4000 euros brutos más al año.",
+      "pron": "에스토 키에레 데시르, 세뇨리아스, 케, 아 파르티르 델 프리메르 트리메스트레 델 아뇨 케 비에네, 트레스 밀리오네스 데 오가레스 에스파뇰레스 코멘사란 아 레시비르 엔트레 밀 콰트로시엔토스 이 쿠아트로 밀 에우로스 브루토스 마스 알 아뇨.",
+      "ko": "다시 말해, 의원 여러분, 내년 1분기부터 스페인 300만 가구가 연 1,400~4,000유로의 세전 소득을 더 받게 됩니다."
+     },
+     {
+      "no": 4,
+      "text": "¿Se puede hacer más? Sin ninguna duda, se puede hacer mucho más, pero sinceramente creo que los avances de hoy hacen justicia con 3 millones de servidores públicos, que son la mejor garantía del estado de bienestar en nuestro país.",
+      "pron": "세 푸에데 아세르 마스? 신 닝구나 두다, 세 푸에데 아세르 무초 마스, 페로 신세라멘테 크레오 케 로스 아반세스 데 오이 아센 후스티시아 콘 트레스 밀리오네스 데 세르비도레스 푸블리코스, 케 손 라 메호르 가란티아 델 에스타도 데 비엔에스타르 엔 누에스트로 파이스.",
+      "ko": "더 할 수 있습니까? 의심할 여지 없이 훨씬 더 할 수 있습니다. 그러나 오늘의 진전은, 우리 복지국가의 가장 확실한 보증인 300만 공무원에게 정의를 돌려주는 일이라고 저는 생각합니다."
+     }
+    ]
+   }
+  },
   {
    "id": "ca-20261204-c224-natural-health",
    "date": "2026-12-04",
@@ -4002,7 +4154,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 4일 · 날짜별 보기"
+   "note": "12월 1일 ~ 12월 4일 · 11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -4033,6 +4185,12 @@
    "date": "2026-12-04",
    "label": "12월 4일",
    "weekday": "금",
+   "status": "ready"
+  },
+  {
+   "date": "2026-11-26",
+   "label": "11월 26일",
+   "weekday": "목",
    "status": "ready"
   }
  ]
