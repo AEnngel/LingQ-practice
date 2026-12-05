@@ -37,7 +37,9 @@ function fillLangs() {
     store.set('lang', state.lang);
     writeHash();
     TTS.stop();
-    renderCard();
+    /* 지금 보고 있는 동사를 고른 언어로 다시 그린다(자료는 이미 받아 둔 CACHE 에서) */
+    const d = CACHE[state.verb];
+    if (d) renderCard(d); else selectVerb(state.verb);
   });
 }
 function fillVols() {
