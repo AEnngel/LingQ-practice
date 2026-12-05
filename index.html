@@ -223,6 +223,8 @@
   .btn-mic.listening { background: #ea580c; color: #fff; border-color: #ea580c; animation: micPulse 1.15s ease-in-out infinite; }
   @keyframes micPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(234,88,12,.55); } 50% { box-shadow: 0 0 0 7px rgba(234,88,12,0); } }
   .card-speak.listening { background: #ea580c; color: #fff; }
+  .card-btns { display: inline-flex; gap: 4px; vertical-align: middle; white-space: nowrap; margin-left: 6px; }
+  .card-btns .card-speak { margin-left: 0; }
   .asr-box { margin-top: 10px; border: 1px solid #fed7aa; background: #fffbeb; border-radius: 14px; padding: 11px 12px; }
   .asr-box.err { border-color: #fecaca; background: #fef2f2; }
   .asr-head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; margin-bottom: 7px; }
@@ -760,8 +762,10 @@ function renderCard() {
       ' <button class="star-btn ' + (isStarred(curSentIdx) ? 'on' : '') + '" onclick="toggleStar()">' + (isStarred(curSentIdx) ? '★ 저장됨' : '☆ 별표') + '</button></span>' +
     '</div>' +
     labelChip +
-    '<div class="orig-text">' + esc(s.o) + fillChip + '<button class="card-speak" type="button" title="이 문장 듣기" onclick="speakSentence()">🔊</button>' +
-      (isKo ? '' : '<button id="card-mic" class="card-speak' + (ASR.listening ? ' listening' : '') + '" type="button" title="이 문장 따라 말하기" onclick="toggleSpeak()">' + (ASR.listening ? '🎙️' : '🎤') + '</button>') + '</div>' +
+    '<div class="orig-text">' + esc(s.o) + fillChip +
+      '<span class="card-btns"><button class="card-speak" type="button" title="이 문장 듣기" onclick="speakSentence()">🔊</button>' +
+      (isKo ? '' : '<button id="card-mic" class="card-speak' + (ASR.listening ? ' listening' : '') + '" type="button" title="이 문장 따라 말하기" onclick="toggleSpeak()">' + (ASR.listening ? '🎙️' : '🎤') + '</button>') +
+      '</span></div>' +
     trad +
     pyBox +
     (isKo ? '' :
