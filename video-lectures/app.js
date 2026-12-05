@@ -5,6 +5,8 @@
   var subEl = document.getElementById('courseSub');
   var CACHE = {};
   var COURSES = [
+    { id: 'shakespeare', ico: '🎭', name: '셰익스피어 & 해서웨이 S01E01', short: '셰익스피어 1화',
+      sub: 'BBC · 45분 · 대사 429줄 · 영국식 RP' },
     { id: 'cs229', ico: '🧠', name: 'Stanford CS229 · Building LLMs', short: 'CS229 LLM',
       sub: 'Yann Dubois · 1시간 44분 · 스크립트 1,286문장' },
     { id: 'x-femrights', ico: '🎤', name: 'X 영상 · 여성인권', short: 'X 여성인권',
@@ -93,8 +95,10 @@
           '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
       }).join('') + '</div>';
     }
-    var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + (d.id === 'cs229' ? '20' : '15')], ['quiz', '✅ 퀴즈']];
+    var vcount = d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : '15');
+    var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + vcount], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
+    if (d.id === 'shakespeare') tabs.push(['script', '🎬 대본']);
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
@@ -132,7 +136,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: '스크립트' }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: (course().id === 'shakespeare' ? '대본' : '스크립트') }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -160,6 +164,27 @@
       h += '<div class="card"><h2>왜 아직 검색처럼 쓰는가</h2>' + d.why.map(function (t) {
         return '<div class="blk"><b>' + esc(t[0]) + '</b><p>' + mdInline(t[1]) + '</p></div>';
       }).join('') + '</div>';
+    } else if (d.id === 'shakespeare') {
+      h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
+        '<div class="map">' + d.info.map(function (r) {
+          return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
+        }).join('') + '</div>' +
+        '<p class="desc" style="margin-top:8px">' + esc(d.one_line) + '</p></div>';
+      h += '<div class="card"><h2>등장인물</h2><div class="map">' + d.characters.map(function (c) {
+        return '<div class="mapline"><div><b>' + esc(c[0]) + '</b></div><div><span>' + esc(c[1]) + '</span></div></div>';
+      }).join('') + '</div></div>';
+      h += '<div class="card"><h2>줄거리</h2>' + d.plot.map(function (p) {
+        return '<div class="blk"><b>' + esc(p[0]) + '. ' + esc(p[1]) + '</b><p>' + mdInline(p[2]) + '</p></div>';
+      }).join('') + '</div>';
+      h += '<div class="card"><h2>장면 안내</h2><div class="map">' + d.scenes.map(function (s) {
+        return '<div class="mapline"><div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></div><div><span>' + esc(s[2]) + '</span></div></div>';
+      }).join('') + '</div></div>';
+      h += '<div class="card"><h2>명대사</h2>' + d.quotes.map(function (q, i) {
+        return '<div class="quote"><div class="en">' + esc(q[0]) + '</div>' +
+          '<div class="pron">' + esc(q[1]) + '</div>' +
+          '<div class="ko">' + esc(q[2]) + '</div>' +
+          '<div class="acts"><button class="btn sm" data-say="' + i + '">🔊 듣기</button></div></div>';
+      }).join('') + rateBar() + '</div>';
     } else if (d.id === 'x-femrights') {
       h += '<div class="card"><h2>영상 핵심 정리 · 4단계</h2>' +
         d.steps.map(function (s) {
@@ -303,15 +328,17 @@
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
     if (!part) part = d.script[0];
-    var h = '<div class="card"><h2>강의 스크립트</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. 문장을 누르면 그 문장을 읽어 줍니다.</p>' +
+    var drama = d.id === 'shakespeare';
+    var h = '<div class="card"><h2>' + (drama ? '1화 대본 · O Brave New World' : '강의 스크립트') + '</h2>' +
+      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (drama ? '장면 탭으로 나눠 실었고, ' : '') + '문장을 누르면 그 문장을 읽어 줍니다.</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
-        return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">Part ' + s.part + ' · ' + s.sents.length + '</button>';
+        return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (drama ? '장면 ' : 'Part ') + s.part + ' · ' + s.sents.length + '</button>';
       }).join('') + '</div>' + rateBar() +
       '<div class="row"><button class="btn primary" data-playall="' + part.part + '">▶️ 이 파트 이어 듣기</button>' +
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
     h += '<div class="card sents" id="sents">' + part.sents.map(function (s, i) {
-      return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0"><div class="no">' + s[0] + '</div>' +
+      var head = drama ? '<div class="no">' + (i + 1) + ' · <b>' + esc(s[0]) + '</b></div>' : '<div class="no">' + s[0] + '</div>';
+      return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0">' + head +
         '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + scriptText(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
         '<div class="acts"><button class="btn sm" data-playsent="' + i + '">🔊 듣기</button></div></div>';
     }).join('') + '</div>';
@@ -323,7 +350,7 @@
     each(app, '[data-say]', function (b) {
       b.onclick = function () {
         var i = Number(b.getAttribute('data-say'));
-        if (d.id === 'x-femrights') speak(d.quotes[i][0]);
+        if (d.id === 'x-femrights' || d.id === 'shakespeare') speak(d.quotes[i][0]);
       };
     });
   }
@@ -449,7 +476,7 @@
   function render(keepScroll) {
     var y = window.scrollY;
     var c = course();
-    if (c.id !== 'cs229' && state.tab === 'script') state.tab = 'summary';
+    if (c.id !== 'cs229' && c.id !== 'shakespeare' && state.tab === 'script') state.tab = 'summary';
     mark();
     if (subEl) subEl.textContent = c.short;
     if (c.id === 'scripts20') {
