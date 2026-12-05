@@ -45,14 +45,31 @@ function toast(msg, ms) {
 })();
 
 /* ------------------------------------------------------------------ 음성 */
-/* 앱에 실어 둔 음성 파일(아일랜드어·웨일스어) — 26lang-quiz/audio/<폴더>/<텍스트해시>.mp3 */
-const AUDIO_DIR = { 'ga-IE': 'ga', 'cy': 'cy' };
-const AUDIO_BASE = '../26lang-quiz/audio/';
+/* 저장소 루트 audio/<언어>/<텍스트해시>.mp3 — index.json({"hashes":{"cy":[...]}})을 조회한다.
+   미니스토리 화면(index.html)과 같은 해시 규칙(tools/gen_audio.py)을 쓴다. */
+const AUDIO_BASE = '../audio/';
+/* 옛 26lang-quiz 쪽 음원(ga·cy)도 함께 본다 — 루트에 없을 때만 */
+const QUIZ_AUDIO_DIR = { 'ga': 'ga', 'cy': 'cy' };
+const QUIZ_AUDIO_BASE = '../26lang-quiz/audio/';
 const LANG_CODE_FALLBACK = {
   'la': ['it-IT', 'es-ES'], 'sco': ['en-GB'], 'zh-HK': ['yue', 'zh-CN'], 'pt-PT': ['pt-BR', 'es-ES'],
-  'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': ['en-IE', 'en-GB'], 'cy': ['en-GB'], 'is-IS': ['nb-NO', 'da-DK', 'en-GB'],
-  'af-ZA': ['nl-NL', 'en-GB']
+  'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': ['en-IE', 'en-GB'], 'cy': ['en-GB'], 'cy-GB': ['en-GB'],
+  'is-IS': ['nb-NO', 'da-DK', 'en-GB'], 'af-ZA': ['nl-NL', 'en-GB'], 'gd-GB': ['ga-IE', 'en-GB']
 };
+/* 기기 기본 TTS 음성이 없는 소수 언어 — 다른 언어 음성(특히 한국어)으로 대신 읽지 않는다 */
+const STRICT_TTS = { cy: 1, gd: 1, ga: 1, is: 1, la: 1, sco: 1, shet: 1, ork: 1, af: 1 };
+/* mp3 생성기(tools/gen_audio.py)와 해시가 같도록: 앞머리 괄호 주석 제거·공백 정리·스코츠 표기 변환 */
+function audioNorm(text, code) {
+  let t = String(text == null ? '' : text).trim();
+  let s = t.replace(/^\([^)]*\)\s*/, '');
+  if (!s) s = t.replace(/^\(([^)]*)\)\s*$/, '$1');
+  t = s;
+  if (code === 'sco' || code === 'shet' || code === 'ork') {
+    t = t.replace(/\bA\b/g, 'I').replace(/\bme\b/g, 'my').replace(/\btae\b/g, 'to')
+      .replace(/\bwark\b/g, 'work').replace(/\bcaur\b/g, 'car').replace(/\bfae\b/g, 'from');
+  }
+  return t.replace(/^\([^)]*\)\s*/, '').replace(/\s+/g, ' ').trim();
+}
 function hashText(s) {
   const t = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
   let h = 0x811c9dc5;
@@ -60,40 +77,60 @@ function hashText(s) {
     const b = new TextEncoder().encode(t);
     for (let i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
   } else {
-    for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i) & 0xff; h = Math.imul(h, 0x01000193) >>> 0; }
+    for (let i = 0; i < t.length; i++) { h ^= (t.charCodeAt(i) & 0xff); h = Math.imul(h, 0x01000193) >>> 0; }
   }
   return ('0000000' + h.toString(16)).slice(-8);
 }
+const baseCode = c => String(c || '').toLowerCase().split('-')[0];
 const MP3 = (() => {
-  const man = {};
+  let man = null, loading = null;
+  const quizMan = {};
   const el = (typeof Audio === 'function') ? new Audio() : null;
   let tok = 0, curEl = null;
-  function prefetch(code) {
-    const d = AUDIO_DIR[code];
-    if (!d || !el) return;
-    const st = man[code] || (man[code] = { state: 'idle', set: null });
-    if (st.state !== 'idle') return;
-    st.state = 'load';
-    fetch(AUDIO_BASE + d + '/index.json')
+  const CODE_DIR = { nb: 'no', no: 'no' };
+  function dirFor(code) { const b = baseCode(code); return CODE_DIR[b] || b; }
+  function ensure() {
+    if (man) return Promise.resolve();
+    if (loading) return loading;
+    loading = fetch(AUDIO_BASE + 'index.json', { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : null)
-      .then(j => { if (j && Array.isArray(j.h) && j.h.length) { st.set = new Set(j.h); st.state = 'ok'; } else st.state = 'none'; })
-      .catch(() => { st.state = 'none'; });
+      .then(j => {
+        man = {};
+        if (j && j.hashes) for (const c in j.hashes) { if (j.hashes.hasOwnProperty(c)) man[c] = new Set(j.hashes[c] || []); }
+      })
+      .catch(() => { man = {}; });
+    return loading;
   }
-  function has(code, text) {
-    const st = man[code];
-    return !!(st && st.state === 'ok' && text && st.set.has(hashText(text)));
+  function quizHas(dir, key) {
+    const st = quizMan[dir] || (quizMan[dir] = { state: 'idle', set: null });
+    if (st.state === 'idle') {
+      st.state = 'load';
+      fetch(QUIZ_AUDIO_BASE + dir + '/index.json')
+        .then(r => r.ok ? r.json() : null)
+        .then(j => { if (j && Array.isArray(j.h) && j.h.length) { st.set = new Set(j.h); st.state = 'ok'; } else st.state = 'none'; })
+        .catch(() => { st.state = 'none'; });
+      return false;
+    }
+    return !!(st.state === 'ok' && st.set && st.set.has(key));
   }
+  function srcFor(text, code) {
+    if (!text) return null;
+    const dir = dirFor(code), key = hashText(audioNorm(text, baseCode(code)));
+    if (man) {
+      const set = man[dir];
+      if (set && set.has(key)) return AUDIO_BASE + dir + '/' + key + '.mp3';
+    }
+    if (QUIZ_AUDIO_DIR[dir] && quizHas(dir, key)) return QUIZ_AUDIO_BASE + QUIZ_AUDIO_DIR[dir] + '/' + key + '.mp3';
+    return null;
+  }
+  function has(code, text) { return !!srcFor(text, code); }
+  function prefetch(code) { ensure(); const d = dirFor(code); if (QUIZ_AUDIO_DIR[d]) quizHas(d, ''); }
   function stop() {
     tok++;
     if (curEl) { curEl.classList.remove('playing'); curEl = null; }
     if (el) { try { el.pause(); } catch (e) { } try { el.currentTime = 0; } catch (e) { } }
   }
-  function play(text, code, btn, onFail) {
-    const d = AUDIO_DIR[code];
-    if (!d || !el) return false;
-    const st = man[code];
-    if (!st || st.state === 'idle') { prefetch(code); return false; }
-    if (st.state !== 'ok' || !has(code, text)) return false;
+  function start(src, btn, onFail) {
     const t = ++tok;
     if (curEl) curEl.classList.remove('playing');
     curEl = btn || null;
@@ -101,15 +138,35 @@ const MP3 = (() => {
     try {
       el.pause();
       try { el.currentTime = 0; } catch (e) { }
-      el.src = AUDIO_BASE + d + '/' + hashText(text) + '.mp3';
+      el.src = src;
       el.playbackRate = clampi(Number(store.get('rate', 1)) || 1, 0.5, 2);
       el.onended = () => { if (t === tok) { if (curEl) curEl.classList.remove('playing'); curEl = null; } };
-      el.onerror = () => { if (curEl) curEl.classList.remove('playing'); if (onFail) onFail(); };
+      el.onerror = () => { if (t !== tok) return; if (curEl) curEl.classList.remove('playing'); if (onFail) onFail(); };
       const pr = el.play();
       if (pr && pr.catch) pr.catch(() => { if (t !== tok) return; if (curEl) curEl.classList.remove('playing'); if (onFail) onFail(); });
     } catch (e) { if (onFail) onFail(); return false; }
     return true;
   }
+  /* mp3가 있으면 재생하고 true, 없으면 false(TTS로 넘김).
+     index.json 을 아직 못 읽었으면 다 읽은 뒤에 판단한다 — 그사이 TTS(한국어)로 새지 않게. */
+  function play(text, code, btn, onFail) {
+    if (!el) return false;
+    if (!man) {
+      const t = ++tok;
+      if (btn) btn.classList.add('playing');
+      ensure().then(() => {
+        if (t !== tok) return;
+        const src = srcFor(text, code);
+        if (src) start(src, btn, onFail);
+        else { if (btn) btn.classList.remove('playing'); if (onFail) onFail(); }
+      });
+      return true;
+    }
+    const src = srcFor(text, code);
+    if (!src) return false;
+    return start(src, btn, onFail);
+  }
+  if (el) ensure();   /* 스크립트를 읽자마자 목록을 받아 둔다 — 첫 탭부터 mp3가 나가게 */
   return { prefetch, play, stop, has };
 })();
 
@@ -239,10 +296,16 @@ const TTS = (() => {
     const q = speakable(text);
     if (!q) return false;
     const p = pick(lang);
+    const want = CODE_KO[lang] || CODE_KO[baseCode(lang)] || lang;
+    /* 소수 언어는 그 언어 음성이 기기에 없으면 기기 기본 음성(한국어)으로 읽히게 두지 않는다 */
+    if (STRICT_TTS[baseCode(lang)] && (!p || !p.exact)) {
+      toast('이 기기에 ' + want + ' 음성이 없습니다. mp3 음원이 있는 문장은 자동으로 mp3로 재생돼요.', 6200);
+      return false;
+    }
     const cands = [];
     if (p) cands.push({ voice: p.voice });
+    /* 음성 객체 없이 언어 코드만 지정해 보는 마지막 시도 — 없는 언어면 기기 기본 음성으로 읽히므로 위에서 막았다 */
     cands.push({ voice: null });
-    cands.push({ voice: null, plain: true });
     const my = ++gen;
     if (curUtt || synth.speaking || synth.pending) hardCancel();
     if (p && !p.exact) noteFallback(lang, p.voice);
