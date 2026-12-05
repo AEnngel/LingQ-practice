@@ -86,7 +86,7 @@ const MP3 = (() => {
   function stop() {
     tok++;
     if (curEl) { curEl.classList.remove('playing'); curEl = null; }
-    if (el) { try { el.pause(); } catch (e) { } }
+    if (el) { try { el.pause(); } catch (e) { } try { el.currentTime = 0; } catch (e) { } }
   }
   function play(text, code, btn, onFail) {
     const d = AUDIO_DIR[code];
@@ -100,6 +100,7 @@ const MP3 = (() => {
     if (btn) btn.classList.add('playing');
     try {
       el.pause();
+      try { el.currentTime = 0; } catch (e) { }
       el.src = AUDIO_BASE + d + '/' + hashText(text) + '.mp3';
       el.playbackRate = clampi(Number(store.get('rate', 1)) || 1, 0.5, 2);
       el.onended = () => { if (t === tok) { if (curEl) curEl.classList.remove('playing'); curEl = null; } };
@@ -119,6 +120,12 @@ const TTS = (() => {
   const supported = !!synth && typeof SpeechSynthesisUtterance === 'function';
   const waiting = [];
   let voices = [], ready = false, curEl = null, curUtt = null, timer = null;
+  /* 삼성 인터넷(안드로이드)은 speechSynthesis.cancel() 직후 곧바로 speak() 를 부르면 발화를
+     조용히 버린다 — 오류도 없고 speaking 도 false 로 남는다. 그래서 끊은 뒤 CANCEL_GAP 만큼
+     쉬었다 말을 걸고, 시작 신호가 START_WAIT 안에 없으면 같은 음성으로 한 번 더 건 뒤
+     다음 후보(기본 엔진)로 넘어간다. */
+  const CANCEL_GAP = 240, START_WAIT = 900, SAME_TRIES = 2;
+  let gen = 0, cancelledAt = -1e9;   /* 아직 끊은 적 없음 — 첫 발화는 바로 */
   const UA = (typeof navigator !== 'undefined' && navigator.userAgent) || '';
   const inApp = /;\s*wv\)|KAKAOTALK|NAVER\(|DaumApps|Instagram|FBAN|FBAV|Line\/|Snapchat|Twitter/i.test(UA);
   const BLOCKED = '앱 안 브라우저에서는 소리가 막힐 수 있어요. 메뉴(⋮)에서 크롬·삼성 인터넷으로 열어 주세요.';
@@ -184,12 +191,18 @@ const TTS = (() => {
     if (!best) return null;
     return { voice: best, exact: norm(best.lang) === norm(code) };
   }
-  let lastEl = null;
-  function release() {    if (curUtt) { try { synth.cancel(); } catch (e) { } }
+  /* 엔진을 실제로 멈춘다 — 멈춘 시각을 적어 두고 다음 발화를 CANCEL_GAP 뒤로 미룬다 */
+  function hardCancel() {
+    if (!supported) return;
+    try { synth.cancel(); } catch (e) { }
+    cancelledAt = Date.now();
+  }
+  function release() {
     curUtt = null;
     if (curEl) { curEl.classList.remove('playing'); curEl = null; }
+    hardCancel();
   }
-  function stop() { release(); MP3.stop(); }
+  function stop() { gen++; release(); MP3.stop(); }
   const noted = {};
   function noteFallback(lang, voice) {
     const key = lang + '|' + ((voice && voice.lang) || '');
@@ -205,6 +218,8 @@ const TTS = (() => {
       .replace(/[\[\]{}]/g, ' ')
       .replace(/\s+/g, ' ').trim();
   }
+  function gapLeft() { const d = CANCEL_GAP - (Date.now() - cancelledAt); return d > 0 ? d : 0; }
+  function retryGap() { return 160; }
   /* text 를 code 음성으로 읽는다. btn 은 진행 표시용 요소. */
   function say(text, code, btn) {
     const t = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
@@ -217,55 +232,113 @@ const TTS = (() => {
     MP3.prefetch(lang);
     return speakNow(t, lang, btn);
   }
+  /* 음성이 하나도 없을 때를 대비해 후보를 세 단계로 둔다:
+     고른 음성 → 음성 객체 없이 언어 코드만 → 언어 코드도 비운 기본 음성 */
   function speakNow(text, lang, btn) {
     if (!supported) { toast(BLOCKED, 6000); return false; }
     const q = speakable(text);
+    if (!q) return false;
     const p = pick(lang);
     const cands = [];
-    if (p) cands.push(p.voice);
-    cands.push(null);
-    const stuck = !!(synth.speaking || synth.pending);
-    if (stuck) release();
+    if (p) cands.push({ voice: p.voice });
+    cands.push({ voice: null });
+    cands.push({ voice: null, plain: true });
+    const my = ++gen;
+    if (curUtt || synth.speaking || synth.pending) hardCancel();
     if (p && !p.exact) noteFallback(lang, p.voice);
-    let idx = -1, cur = null, started = false;
-    const done = () => { if (btn) btn.classList.remove('playing'); if (curUtt === cur) { curUtt = null; curEl = null; } };
+    let idx = -1, cur = null, started = false, same = 0, closed = false;
+    const clearEl = () => { if (btn) btn.classList.remove('playing'); curEl = null; };
+    const close = () => {
+      if (closed) return;
+      closed = true;
+      clearEl();
+      if (curUtt === cur) curUtt = null;
+    };
     function attempt() {
+      if (closed || my !== gen) return;
       idx++;
-      if (idx >= cands.length) { done(); toast('소리가 나지 않아요. ' + BLOCKED, 6500); return; }
-      const voice = cands[idx];
+      if (idx >= cands.length) { close(); toast('소리가 나지 않아요. 화면을 한 번 더 눌러 보시고, 그래도 조용하면 기기 설정의 TTS 음성을 확인해 주세요.', 7000); return; }
+      const c = cands[idx];
       const u = new SpeechSynthesisUtterance(q);
-      if (voice) { u.voice = voice; u.lang = voice.lang || lang; } else u.lang = lang;
+      if (c.voice) { u.voice = c.voice; u.lang = c.voice.lang || lang; }
+      else if (!c.plain) u.lang = lang;
       u.rate = clampi(Number(store.get('rate', 1)) || 1, 0.5, 2);
       u.pitch = 1;
       cur = u; curUtt = u; curEl = btn || null;
       if (btn) btn.classList.add('playing');
       started = false;
-      u.onstart = () => { started = true; };
-      u.onend = done;
-      u.onerror = ev => {
-        const err = ev && ev.error;
-        done();
-        if (err === 'interrupted' || err === 'canceled') return;
-        if (idx + 1 < cands.length) setTimeout(attempt, 90);
-        else toast(err === 'not-allowed' ? '소리가 막혀 있어요. 화면을 한 번 누른 뒤 다시 눌러 주세요.' : BLOCKED, 6000);
-      };
-      const fire = () => {
-        if (curUtt !== u) return;
+      const watch = () => setTimeout(() => {
+        if (closed || my !== gen || curUtt !== u || started) return;
+        if (synth.speaking || synth.pending) return;   /* 엔진이 실제로 말하는 중이면 그대로 */
+        /* 시작 신호가 없다 — 버려진 발화. 여기서 cancel() 을 또 부르면 삼성 인터넷은 그 발화도
+           버리므로, 아무것도 말하지 않는 지금은 그냥 다시 건다. */
+        if (same < SAME_TRIES) {
+          same++;
+          setTimeout(() => {
+            if (closed || my !== gen) return;
+            curUtt = u; curEl = btn || null;
+            if (btn) btn.classList.add('playing');
+            fire();
+          }, retryGap());
+          return;
+        }
+        same = 0;
+        clearEl();
+        setTimeout(() => { if (!closed && my === gen) attempt(); }, 120);
+      }, START_WAIT);
+      function fire() {
+        if (closed || my !== gen || curUtt !== u) return;
         try { synth.resume(); } catch (e) { }
-        try { synth.speak(u); } catch (e) { done(); return; }
-        setTimeout(() => {
-          if (started || curUtt !== u) return;
-          if (synth.speaking || synth.pending) return;
-          if (idx + 1 < cands.length) attempt();
-        }, 1800);
+        try { synth.speak(u); } catch (e) {
+          clearEl();
+          setTimeout(() => { if (!closed && my === gen) attempt(); }, 120);
+          return;
+        }
+        watch();
+      }
+      u.onstart = () => { started = true; };
+      u.onend = () => { if (my === gen) close(); };
+      u.onerror = ev => {
+        if (my !== gen || closed) return;
+        const err = ev && ev.error;
+        if (err === 'interrupted' || err === 'canceled') return;   /* 우리가 끊은 것 */
+        clearEl();
+        if (err === 'not-allowed') { close(); toast('소리가 막혀 있어요. 화면을 한 번 누른 뒤 다시 눌러 주세요.', 6000); return; }
+        setTimeout(() => { if (!closed && my === gen) attempt(); }, 120);
       };
-      if (stuck && idx === 0) setTimeout(fire, 60); else fire();
+      /* 끊은 직후라면 CANCEL_GAP 만큼 기다렸다 부른다(삼성 인터넷) */
+      const wait = gapLeft();
+      if (wait > 0) setTimeout(fire, wait); else fire();
     }
     attempt();
     return true;
   }
-  return { supported, say, stop, inApp, blockedMsg: BLOCKED, whenReady: cb => { if (ready) cb(); else waiting.push(cb); } };
+  /* 첫 터치에서 엔진을 한 번 깨운다 — 안드로이드·삼성 인터넷은 첫 speak() 를 삼키는 일이 있다.
+     소리 없는 발화라 사용자에게는 들리지 않는다. */
+  let woken = false;
+  function wake() {
+    if (woken || !supported) return;
+    woken = true;
+    try {
+      const u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0; u.rate = 2;
+      synth.speak(u);
+    } catch (e) { }
+    /* 소리 없는 한 글자라 스스로 끝난다 — 여기서 cancel() 하면 곧이어 누른 발화까지 끊긴다 */
+    setTimeout(refresh, 450);
+  }
+  return {
+    supported, say, stop, inApp, blockedMsg: BLOCKED, wake,
+    whenReady: cb => { if (ready) cb(); else waiting.push(cb); }
+  };
 })();
+
+/* 첫 터치·클릭에서 음성 엔진 준비, 화면을 벗어나면 발화 정리(돌아왔을 때 무음 방지) */
+if (typeof document !== 'undefined') {
+  document.addEventListener('pointerdown', () => TTS.wake(), { once: true, passive: true });
+  document.addEventListener('click', () => TTS.wake(), { once: true, passive: true });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) TTS.stop(); });
+}
 
 /* 🔊 버튼 하나로 클릭 위임 — 화면마다 data-say(읽을 글) data-code(음성 코드) */
 document.addEventListener('click', e => {

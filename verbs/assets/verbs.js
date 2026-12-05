@@ -36,6 +36,7 @@ function fillLangs() {
     state.lang = parseInt(sel.value, 10);
     store.set('lang', state.lang);
     writeHash();
+    TTS.stop();
     renderCard();
   });
 }
@@ -91,6 +92,7 @@ function getVerb(i) {
 let loadTok = 0;
 function selectVerb(i, keepList) {
   state.verb = i;
+  TTS.stop();
   writeHash();
   if (!keepList) renderList();
   else renderList();

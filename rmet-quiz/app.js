@@ -153,8 +153,9 @@
     setTimeout(loadVoices, 2500);
   }
 
-  /* 목표 언어에 맞는 음성을 고른다. 로봇·축약 음성은 크게 감점하고 영국식 이름을 우대한다 */
-  function pickVoice(target) {
+  /* 목표 언어에 맞는 음성을 고른다. 로봇·축약 음성은 크게 감점하고 영국식 이름을 우대한다.
+     allowLoose 면 그 언어 음성이 하나도 없을 때 기기의 기본 음성으로라도 읽게 한다(무음 방지). */
+  function pickVoice(target, allowLoose) {
     var voices = allVoices();
     if (!voices.length) return null;
     var chain = VOICE_CHAIN[target] || [target];
@@ -172,7 +173,15 @@
       var sc = (100 - rank * 22) + quality(vName);
       if (sc > bestScore) { bestScore = sc; best = v; bestRank = rank; }
     }
-    if (!best) return null;
+    if (!best) {
+      if (!allowLoose || !voices.length) return null;
+      var dflt = null, dsc = -1e9;
+      for (var k = 0; k < voices.length; k++) {
+        var sc2 = quality(voices[k].name);
+        if (sc2 > dsc) { dsc = sc2; dflt = voices[k]; }
+      }
+      return dflt ? { voice: dflt, exact: false, rank: 99, loose: true } : null;
+    }
     return { voice: best, exact: bestRank === 0, rank: bestRank };
   }
 
@@ -199,38 +208,51 @@
 
   function clearWatchdog() { if (wdTimer) { clearTimeout(wdTimer); wdTimer = null; } }
 
-  /* 음성 1회 재생. 성공하면 true, 해당 언어 음성이 없으면 false */
+  var CANCEL_GAP = 240, START_WAIT = 900;
+  var notedLoose = {};
+
+  /* 음성 1회 재생. 성공하면 true, 음성이 아예 없어 시도조차 못 하면 false */
   function speakOne(rawText, ttsCode, mult, onEnd) {
     if (!('speechSynthesis' in window)) { toast('이 브라우저는 음성 재생을 지원하지 않습니다.'); return false; }
-    var pick = pickVoice(ttsCode);
+    var pick = pickVoice(ttsCode, true);
     var text = speechText(rawText);
     if (!text) return false;
-    if (!pick && !allVoices().length) {
+    if (!allVoices().length) {
       /* 아이폰은 첫 터치 뒤에야 목소리 목록이 채워진다 — 잠시 뒤 한 번만 다시 시도 */
       loadVoices();
       setTimeout(function () {
-        if (pickVoice(ttsCode)) speakOne(rawText, ttsCode, mult, onEnd);
+        if (pickVoice(ttsCode, true)) speakOne(rawText, ttsCode, mult, onEnd);
         else toast('음성 목록을 불러오지 못했습니다. 잠시 뒤 다시 눌러 주세요.');
       }, 420);
       return true;
     }
     if (!pick) { missingVoiceLangs[ttsCode] = 1; return false; }
     delete missingVoiceLangs[ttsCode];
+    /* 기기에 그 언어 음성이 없어 기본 음성으로 읽는 경우 — 조용히 넘어가지 않고 한 번 알린다 */
+    if (pick.loose && !notedLoose[ttsCode]) {
+      notedLoose[ttsCode] = 1;
+      toast('기기에 이 언어 음성이 없어 기본 음성으로 읽어요. 설정 > 언어 및 입력 > TTS에서 음성을 설치하면 정확히 읽습니다.', 4600);
+    }
     var token = ++speakToken;
     if (speakTimer) { clearTimeout(speakTimer); speakTimer = null; }
     clearWatchdog();
     try { window.speechSynthesis.cancel(); } catch (e) {}
     var rate = clamp((BASE_RATE[ttsCode] || 0.93) * (mult || 1), 0.35, 2);
-    speakTimer = setTimeout(function () {
-      speakTimer = null;
+    var tries = 0;
+    var startW = null;
+
+    function fire() {
       if (token !== speakToken) return;
       var u = new SpeechSynthesisUtterance(text);
       try { u.voice = pick.voice; } catch (e) {}
-      u.lang = pick.voice.lang || ttsCode;
+      u.lang = (pick.voice && pick.voice.lang) || ttsCode;
       u.rate = rate;
       u.pitch = 1;
+      var started = false;
+      u.onstart = function () { started = true; if (startW) { clearTimeout(startW); startW = null; } };
       u.onend = function () {
         if (token !== speakToken) return;
+        if (startW) { clearTimeout(startW); startW = null; }
         clearWatchdog();
         if (onEnd) onEnd();
       };
@@ -238,19 +260,39 @@
         if (token !== speakToken) return;
         var err = ev && ev.error ? String(ev.error) : '';
         if (err === 'canceled' || err === 'interrupted') return;
+        if (startW) { clearTimeout(startW); startW = null; }
         clearWatchdog();
         if (onEnd) onEnd();
       };
       try { window.speechSynthesis.speak(u); } catch (e) {
         if (onEnd) onEnd();
+        return;
       }
+      /* 삼성 인터넷은 cancel() 직후 speak() 를 조용히 버린다(오류도 없고 speaking 도 false).
+         시작 신호가 없으면 끊고 잠깐 쉬었다 한 번 더 건다. */
+      startW = setTimeout(function () {
+        startW = null;
+        if (token !== speakToken || started) return;
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) return;
+        /* 지금 아무것도 말하고 있지 않다 — 여기서 cancel() 을 또 부르면 삼성 인터넷은
+           그 발화까지 버리므로 그냥 다시 건다. */
+        if (tries < 2) {
+          tries++;
+          speakTimer = setTimeout(function () { speakTimer = null; fire(); }, 160);
+          return;
+        }
+        if (onEnd) onEnd();
+      }, START_WAIT);
       var est = (900 + text.length * 300) / rate + 4000;
       wdTimer = setTimeout(function () {
         if (token !== speakToken) return;
         try { window.speechSynthesis.cancel(); } catch (e) {}
         if (onEnd) onEnd();
       }, est);
-    }, 70);
+    }
+
+    /* 방금 cancel() 했다면 CANCEL_GAP 만큼 쉬었다 부른다 */
+    speakTimer = setTimeout(function () { speakTimer = null; fire(); }, CANCEL_GAP);
     return true;
   }
 

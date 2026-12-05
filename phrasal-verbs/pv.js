@@ -28,7 +28,7 @@ function fillLangs() {
   sel.addEventListener('change', () => {
     state.lang = parseInt(sel.value, 10);
     store.set('lang', state.lang);
-    writeHash(); render();
+    writeHash(); TTS.stop(); render();
   });
 }
 
@@ -133,6 +133,7 @@ function render() {
 
 function selectItem(i) {
   state.item = i;
+  TTS.stop();
   writeHash();
   renderList(); render();
   const on = document.querySelector('.pvlist .chip.on');

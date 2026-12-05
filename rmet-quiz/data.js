@@ -70,7 +70,7 @@ window.RMET_DATA = {
     "w": "Accusing",
     "p": "어[강]큐징",
     "noun": "the accusation",
-    "np": ""
+    "np": "디 애[강]큐제이션"
    },
    "la": {
     "w": "accūsātōrius / accūsātōria / accūsātōrium",
@@ -118,7 +118,7 @@ window.RMET_DATA = {
     "w": "Affectionate",
     "p": "어[강]펙셔닛",
     "noun": "the affection",
-    "np": ""
+    "np": "디 어[강]펙션"
    },
    "la": {
     "w": "amāns (남·여·중) / amantis (속격)",
@@ -166,7 +166,7 @@ window.RMET_DATA = {
     "w": "Aghast",
     "p": "어[강]가스트",
     "noun": "the dismay",
-    "np": ""
+    "np": "더 디[강]스메이"
    },
    "la": {
     "w": "attonitus / attonita / attonitum",
@@ -214,7 +214,7 @@ window.RMET_DATA = {
     "w": "Alarmed",
     "p": "어[강]람드",
     "noun": "the alarm",
-    "np": ""
+    "np": "디 어[강]람"
    },
    "la": {
     "w": "perterritus / perterrita / perterritum",
@@ -262,7 +262,7 @@ window.RMET_DATA = {
     "w": "Amused",
     "p": "어[강]뮤즈드",
     "noun": "the amusement",
-    "np": ""
+    "np": "디 어[강]뮤즈먼트"
    },
    "la": {
     "w": "oblectātus / oblectāta / oblectātum",
@@ -310,7 +310,7 @@ window.RMET_DATA = {
     "w": "Annoyed",
     "p": "어[강]노이드",
     "noun": "the annoyance",
-    "np": ""
+    "np": "디 어[강]노이언스"
    },
    "la": {
     "w": "offēnsus / offēnsa / offēnsum",
@@ -358,7 +358,7 @@ window.RMET_DATA = {
     "w": "Anticipating",
     "p": "앤[강]티시페이팅",
     "noun": "the anticipation",
-    "np": ""
+    "np": "디 앤티[강]시페이션"
    },
    "la": {
     "w": "exspectāns (남·여·중) / exspectantis (속격)",
@@ -406,7 +406,7 @@ window.RMET_DATA = {
     "w": "Anticipation",
     "p": "앤티시[강]페이션",
     "noun": "the anticipation",
-    "np": ""
+    "np": "디 앤티[강]시페이션"
    },
    "la": {
     "w": "exspectātiō [여]",
@@ -454,7 +454,7 @@ window.RMET_DATA = {
     "w": "Anxious",
     "p": "[강]앵크셔스",
     "noun": "the anxiety",
-    "np": ""
+    "np": "디 앵[강]자이어티"
    },
    "la": {
     "w": "sollicitus / sollicita / sollicitum",
@@ -502,7 +502,7 @@ window.RMET_DATA = {
     "w": "Apologetic",
     "p": "어팔러[강]제틱",
     "noun": "the apology",
-    "np": ""
+    "np": "디 어[강]폴로지"
    },
    "la": {
     "w": "veniam petēns (남·여·중) / veniam petentis (속격)",
@@ -550,7 +550,7 @@ window.RMET_DATA = {
     "w": "Arrogant",
     "p": "[강]애러건트",
     "noun": "the arrogance",
-    "np": ""
+    "np": "디 [강]애러건스"
    },
    "la": {
     "w": "superbus / superba / superbum",
@@ -598,7 +598,7 @@ window.RMET_DATA = {
     "w": "Ashamed",
     "p": "어[강]셰임드",
     "noun": "the shame",
-    "np": ""
+    "np": "더 [강]셰임"
    },
    "la": {
     "w": "pudībundus / pudībunda / pudībundum",
@@ -646,7 +646,7 @@ window.RMET_DATA = {
     "w": "Baffled",
     "p": "[강]배플드",
     "noun": "the bewilderment",
-    "np": ""
+    "np": "더 비[강]윌더먼트"
    },
    "la": {
     "w": "obstupefactus / obstupefacta / obstupefactum",
@@ -694,7 +694,7 @@ window.RMET_DATA = {
     "w": "Bewildered",
     "p": "비[강]윌더드",
     "noun": "the confusion",
-    "np": ""
+    "np": "더 컨[강]퓨전"
    },
    "la": {
     "w": "perturbātus / perturbāta / perturbātum",
@@ -742,7 +742,7 @@ window.RMET_DATA = {
     "w": "Bored",
     "p": "[강]보드",
     "noun": "the boredom",
-    "np": ""
+    "np": "더 [강]보어덤"
    },
    "la": {
     "w": "taediōsus / taediōsa / taediōsum",
@@ -790,7 +790,7 @@ window.RMET_DATA = {
     "w": "Cautious",
     "p": "[강]코셔스",
     "noun": "the caution",
-    "np": ""
+    "np": "더 [강]코션"
    },
    "la": {
     "w": "cautus / cauta / cautum",
@@ -838,7 +838,7 @@ window.RMET_DATA = {
     "w": "Comforting",
     "p": "[강]컴퍼팅",
     "noun": "the comfort",
-    "np": ""
+    "np": "더 [강]컴퍼트"
    },
    "la": {
     "w": "cōnsōlāns (남·여·중) / cōnsōlantis (속격)",
@@ -886,7 +886,7 @@ window.RMET_DATA = {
     "w": "Concerned",
     "p": "컨[강]선드",
     "noun": "the concern",
-    "np": ""
+    "np": "더 컨[강]선"
    },
    "la": {
     "w": "sollicitus / sollicita / sollicitum",
@@ -934,7 +934,7 @@ window.RMET_DATA = {
     "w": "Confident",
     "p": "[강]칸피던트",
     "noun": "the confidence",
-    "np": ""
+    "np": "더 [강]컨피던스"
    },
    "la": {
     "w": "cōnfīdēns (남·여·중) / cōnfīdentis (속격)",
@@ -982,7 +982,7 @@ window.RMET_DATA = {
     "w": "Confused",
     "p": "컨[강]퓨즈드",
     "noun": "the confusion",
-    "np": ""
+    "np": "더 컨[강]퓨전"
    },
    "la": {
     "w": "cōnfūsus / cōnfūsa / cōnfūsum",
@@ -1030,7 +1030,7 @@ window.RMET_DATA = {
     "w": "Contemplative",
     "p": "컨[강]템플러티브",
     "noun": "the contemplation",
-    "np": ""
+    "np": "더 컨템[강]플레이션"
    },
    "la": {
     "w": "contemplātīvus / contemplātīva / contemplātīvum",
@@ -1078,7 +1078,7 @@ window.RMET_DATA = {
     "w": "Contented",
     "p": "컨[강]텐티드",
     "noun": "the contentment",
-    "np": ""
+    "np": "더 컨[강]텐트먼트"
    },
    "la": {
     "w": "contentus / contenta / contentum",
@@ -1126,7 +1126,7 @@ window.RMET_DATA = {
     "w": "Convinced",
     "p": "컨[강]빈스트",
     "noun": "the conviction",
-    "np": ""
+    "np": "더 컨[강]빅션"
    },
    "la": {
     "w": "persuāsus / persuāsa / persuāsum",
@@ -1174,7 +1174,7 @@ window.RMET_DATA = {
     "w": "Curious",
     "p": "[강]큐리어스",
     "noun": "the curiosity",
-    "np": ""
+    "np": "더 큐리[강]오시티"
    },
    "la": {
     "w": "cūriōsus / cūriōsa / cūriōsum",
@@ -1222,7 +1222,7 @@ window.RMET_DATA = {
     "w": "Decisive",
     "p": "디[강]사이시브",
     "noun": "the decision",
-    "np": ""
+    "np": "더 디[강]시전"
    },
    "la": {
     "w": "dēcīsus / dēcīsa / dēcīsum",
@@ -1270,7 +1270,7 @@ window.RMET_DATA = {
     "w": "Defiant",
     "p": "디[강]파이언트",
     "noun": "the defiance",
-    "np": ""
+    "np": "더 디[강]파이언스"
    },
    "la": {
     "w": "contumāx (남·여·중) / contumācis (속격)",
@@ -1318,7 +1318,7 @@ window.RMET_DATA = {
     "w": "Depressed",
     "p": "디[강]프레스트",
     "noun": "the depression",
-    "np": ""
+    "np": "더 디[강]프레션"
    },
    "la": {
     "w": "maestus / maesta / maestum",
@@ -1366,7 +1366,7 @@ window.RMET_DATA = {
     "w": "Desire",
     "p": "디[강]자이어",
     "noun": "the desire",
-    "np": ""
+    "np": "더 디[강]자이어"
    },
    "la": {
     "w": "cupīdō [여]",
@@ -1414,7 +1414,7 @@ window.RMET_DATA = {
     "w": "Despondent",
     "p": "디스[강]판던트",
     "noun": "the despondency",
-    "np": ""
+    "np": "더 디[강]스폰던시"
    },
    "la": {
     "w": "dēiectus / dēiecta / dēiectum",
@@ -1462,7 +1462,7 @@ window.RMET_DATA = {
     "w": "Disappointed",
     "p": "디서[강]포인티드",
     "noun": "the disappointment",
-    "np": ""
+    "np": "디 [강]디서포인트먼트"
    },
    "la": {
     "w": "frūstrātus / frūstrāta / frūstrātum",
@@ -1510,7 +1510,7 @@ window.RMET_DATA = {
     "w": "Dispirited",
     "p": "디[강]스피리티드",
     "noun": "the discouragement",
-    "np": ""
+    "np": "디스[강]커리지먼트"
    },
    "la": {
     "w": "dēmissus / dēmissa / dēmissum",
@@ -1558,7 +1558,7 @@ window.RMET_DATA = {
     "w": "Distrustful",
     "p": "디스[강]트러스트풀",
     "noun": "the distrust",
-    "np": ""
+    "np": "더 디스[강]트러스트"
    },
    "la": {
     "w": "diffīdēns (남·여·중) / diffīdentis (속격)",
@@ -1606,7 +1606,7 @@ window.RMET_DATA = {
     "w": "Dominant",
     "p": "[강]다미넌트",
     "noun": "the dominance",
-    "np": ""
+    "np": "더 [강]도미넌스"
    },
    "la": {
     "w": "domināns (남·여·중) / dominantis (속격)",
@@ -1654,7 +1654,7 @@ window.RMET_DATA = {
     "w": "Doubtful",
     "p": "[강]다우트풀",
     "noun": "the doubt",
-    "np": ""
+    "np": "더 [강]다웃"
    },
    "la": {
     "w": "dubius / dubia / dubium",
@@ -1702,7 +1702,7 @@ window.RMET_DATA = {
     "w": "Embarrassed",
     "p": "임[강]배러스트",
     "noun": "the embarrassment",
-    "np": ""
+    "np": "디 임[강]배러스먼트"
    },
    "la": {
     "w": "ērubēscēns (남·여·중) / ērubēscentis (속격)",
@@ -1750,7 +1750,7 @@ window.RMET_DATA = {
     "w": "Encouraging",
     "p": "인[강]커리징",
     "noun": "the encouragement",
-    "np": ""
+    "np": "디 인[강]커리지먼트"
    },
    "la": {
     "w": "cohortāns (남·여·중) / cohortantis (속격)",
@@ -1798,7 +1798,7 @@ window.RMET_DATA = {
     "w": "Excited",
     "p": "익[강]사이티드",
     "noun": "the excitement",
-    "np": ""
+    "np": "디 익[강]사이트먼트"
    },
    "la": {
     "w": "excitātus / excitāta / excitātum",
@@ -1846,7 +1846,7 @@ window.RMET_DATA = {
     "w": "Fantasizing",
     "p": "[강]팬터사이징",
     "noun": "the fantasy",
-    "np": ""
+    "np": "더 [강]팬터시"
    },
    "la": {
     "w": "somniāns (남·여·중) / somniantis (속격)",
@@ -1894,7 +1894,7 @@ window.RMET_DATA = {
     "w": "Flirtatious",
     "p": "플러[강]테이셔스",
     "noun": "the flirtation",
-    "np": ""
+    "np": "더 플러[강]테이션"
    },
    "la": {
     "w": "lascīvus / lascīva / lascīvum",
@@ -1942,7 +1942,7 @@ window.RMET_DATA = {
     "w": "Flustered",
     "p": "[강]플러스터드",
     "noun": "the fluster",
-    "np": ""
+    "np": "더 [강]플러스터"
    },
    "la": {
     "w": "turbātus / turbāta / turbātum",
@@ -1990,7 +1990,7 @@ window.RMET_DATA = {
     "w": "Friendly",
     "p": "[강]프렌들리",
     "noun": "the friendliness",
-    "np": ""
+    "np": "더 [강]프렌들리니스"
    },
    "la": {
     "w": "amīcus / amīca / amīcum",
@@ -2038,7 +2038,7 @@ window.RMET_DATA = {
     "w": "Grateful",
     "p": "[강]그레이트풀",
     "noun": "the gratitude",
-    "np": ""
+    "np": "더 [강]그래티튜드"
    },
    "la": {
     "w": "grātus / grāta / grātum",
@@ -2086,7 +2086,7 @@ window.RMET_DATA = {
     "w": "Guilty",
     "p": "[강]길티",
     "noun": "the guilt",
-    "np": ""
+    "np": "더 [강]길트"
    },
    "la": {
     "w": "reus / rea / reum",
@@ -2134,7 +2134,7 @@ window.RMET_DATA = {
     "w": "Horrified",
     "p": "[강]호리파이드",
     "noun": "the horror",
-    "np": ""
+    "np": "더 [강]호러"
    },
    "la": {
     "w": "perhorrēscēns (남·여·중) / perhorrēscentis (속격)",
@@ -2182,7 +2182,7 @@ window.RMET_DATA = {
     "w": "Hostile",
     "p": "[강]하스타일",
     "noun": "the hostility",
-    "np": ""
+    "np": "더 호[강]스틸리티"
    },
    "la": {
     "w": "hostīlis (남·여) / hostīle (중)",
@@ -2230,7 +2230,7 @@ window.RMET_DATA = {
     "w": "Impatient",
     "p": "임[강]페이션트",
     "noun": "the impatience",
-    "np": ""
+    "np": "디 임[강]페이션스"
    },
    "la": {
     "w": "impatiēns (남·여·중) / impatientis (속격)",
@@ -2278,7 +2278,7 @@ window.RMET_DATA = {
     "w": "Imploring",
     "p": "임[강]플로링",
     "noun": "the plea",
-    "np": ""
+    "np": "더 [강]플리"
    },
    "la": {
     "w": "implōrāns (남·여·중) / implōrantis (속격)",
@@ -2326,7 +2326,7 @@ window.RMET_DATA = {
     "w": "Incredulous",
     "p": "인[강]크레줄러스",
     "noun": "the disbelief",
-    "np": ""
+    "np": "더 디스빌[강]리프"
    },
    "la": {
     "w": "incrēdulus / incrēdula / incrēdulum",
@@ -2374,7 +2374,7 @@ window.RMET_DATA = {
     "w": "Indecisive",
     "p": "인디[강]사이시브",
     "noun": "the indecision",
-    "np": ""
+    "np": "디 인디[강]시전"
    },
    "la": {
     "w": "incertus / incerta / incertum",
@@ -2422,7 +2422,7 @@ window.RMET_DATA = {
     "w": "Indifferent",
     "p": "인[강]디퍼런트",
     "noun": "the indifference",
-    "np": ""
+    "np": "디 인[강]디퍼런스"
    },
    "la": {
     "w": "indifferēns (남·여·중) / indifferentis (속격)",
@@ -2470,7 +2470,7 @@ window.RMET_DATA = {
     "w": "Insisting",
     "p": "인[강]시스팅",
     "noun": "the insistence",
-    "np": ""
+    "np": "디 인[강]시스턴스"
    },
    "la": {
     "w": "instāns (남·여·중) / instantis (속격)",
@@ -2518,7 +2518,7 @@ window.RMET_DATA = {
     "w": "Interested",
     "p": "[강]인터레스티드",
     "noun": "the interest",
-    "np": ""
+    "np": "디 [강]인터레스트"
    },
    "la": {
     "w": "studiōsus / studiōsa / studiōsum",
@@ -2566,7 +2566,7 @@ window.RMET_DATA = {
     "w": "Irritated",
     "p": "[강]이리테이티드",
     "noun": "the irritation",
-    "np": ""
+    "np": "디 이리[강]테이션"
    },
    "la": {
     "w": "irrītātus / irrītāta / irrītātum",
@@ -2614,7 +2614,7 @@ window.RMET_DATA = {
     "w": "Joking",
     "p": "[강]조킹",
     "noun": "the joke",
-    "np": ""
+    "np": "더 [강]조크"
    },
    "la": {
     "w": "iocāns (남·여·중) / iocantis (속격)",
@@ -2662,7 +2662,7 @@ window.RMET_DATA = {
     "w": "Nervous",
     "p": "[강]너버스",
     "noun": "the nervousness",
-    "np": ""
+    "np": "더 [강]너버스니스"
    },
    "la": {
     "w": "nervōsus / nervōsa / nervōsum",
@@ -2710,7 +2710,7 @@ window.RMET_DATA = {
     "w": "Panicked",
     "p": "[강]패닉트",
     "noun": "the panic",
-    "np": ""
+    "np": "더 [강]패닉"
    },
    "la": {
     "w": "pavidus / pavida / pavidum",
@@ -2758,7 +2758,7 @@ window.RMET_DATA = {
     "w": "Pensive",
     "p": "[강]펜시브",
     "noun": "the pensiveness",
-    "np": ""
+    "np": "더 [강]펜시브니스"
    },
    "la": {
     "w": "cōgitābundus / cōgitābunda / cōgitābundum",
@@ -2806,7 +2806,7 @@ window.RMET_DATA = {
     "w": "Playful",
     "p": "[강]플레이풀",
     "noun": "the playfulness",
-    "np": ""
+    "np": "더 [강]플레이풀니스"
    },
    "la": {
     "w": "iocōsus / iocōsa / iocōsum",
@@ -2854,7 +2854,7 @@ window.RMET_DATA = {
     "w": "Preoccupied",
     "p": "프리[강]아큐파이드",
     "noun": "the preoccupation",
-    "np": ""
+    "np": "더 프리오큐[강]페이션"
    },
    "la": {
     "w": "occupātus / occupāta / occupātum",
@@ -2902,7 +2902,7 @@ window.RMET_DATA = {
     "w": "Puzzled",
     "p": "[강]퍼즐드",
     "noun": "the puzzlement",
-    "np": ""
+    "np": "더 [강]퍼즐먼트"
    },
    "la": {
     "w": "perplexus / perplexa / perplexum",
@@ -2950,7 +2950,7 @@ window.RMET_DATA = {
     "w": "Reassuring",
     "p": "리어[강]슈어링",
     "noun": "the reassurance",
-    "np": ""
+    "np": "디 리어[강]슈어런스"
    },
    "la": {
     "w": "sēdāns (남·여·중) / sēdantis (속격)",
@@ -2998,7 +2998,7 @@ window.RMET_DATA = {
     "w": "Reflective",
     "p": "리[강]플렉티브",
     "noun": "the reflection",
-    "np": ""
+    "np": "더 리[강]플렉션"
    },
    "la": {
     "w": "meditābundus / meditābunda / meditābundum",
@@ -3046,7 +3046,7 @@ window.RMET_DATA = {
     "w": "Regretful",
     "p": "리[강]그렛풀",
     "noun": "the regret",
-    "np": ""
+    "np": "더 리[강]그레트"
    },
    "la": {
     "w": "paenitēns (남·여·중) / paenitentis (속격)",
@@ -3094,7 +3094,7 @@ window.RMET_DATA = {
     "w": "Relaxed",
     "p": "리[강]랙스트",
     "noun": "the relaxation",
-    "np": ""
+    "np": "더 릴[강]렉세이션"
    },
    "la": {
     "w": "remissus / remissa / remissum",
@@ -3142,7 +3142,7 @@ window.RMET_DATA = {
     "w": "Relieved",
     "p": "리[강]리브드",
     "noun": "the relief",
-    "np": ""
+    "np": "더 리[강]리프"
    },
    "la": {
     "w": "levātus / levāta / levātum",
@@ -3190,7 +3190,7 @@ window.RMET_DATA = {
     "w": "Sarcastic",
     "p": "사[강]캐스틱",
     "noun": "the sarcasm",
-    "np": ""
+    "np": "더 [강]사캐즘"
    },
    "la": {
     "w": "mordāx (남·여·중) / mordācis (속격)",
@@ -3238,7 +3238,7 @@ window.RMET_DATA = {
     "w": "Sceptical",
     "p": "[강]스켑티컬",
     "noun": "the scepticism",
-    "np": ""
+    "np": "더 [강]스켑티시즘"
    },
    "la": {
     "w": "scepticus / sceptica / scepticum",
@@ -3286,7 +3286,7 @@ window.RMET_DATA = {
     "w": "Serious",
     "p": "[강]시어리어스",
     "noun": "the seriousness",
-    "np": ""
+    "np": "더 [강]시리어스니스"
    },
    "la": {
     "w": "sērius / sēria / sērium",
@@ -3334,7 +3334,7 @@ window.RMET_DATA = {
     "w": "Shy",
     "p": "[강]샤이",
     "noun": "the shyness",
-    "np": ""
+    "np": "더 [강]샤이니스"
    },
    "la": {
     "w": "verēcundus / verēcunda / verēcundum",
@@ -3382,7 +3382,7 @@ window.RMET_DATA = {
     "w": "Suspicious",
     "p": "서스[강]피셔스",
     "noun": "the suspicion",
-    "np": ""
+    "np": "더 서[강]스피션"
    },
    "la": {
     "w": "suspicāx (남·여·중) / suspicācis (속격)",
@@ -3430,7 +3430,7 @@ window.RMET_DATA = {
     "w": "Sympathetic",
     "p": "심퍼[강]쎄틱",
     "noun": "the sympathy",
-    "np": ""
+    "np": "더 [강]심퍼시"
    },
    "la": {
     "w": "misericors (남·여·중) / misericordis (속격)",
@@ -3478,7 +3478,7 @@ window.RMET_DATA = {
     "w": "Tentative",
     "p": "[강]텐터티브",
     "noun": "the attempt",
-    "np": ""
+    "np": "디 어[강]템프트"
    },
    "la": {
     "w": "cūnctāns (남·여·중) / cūnctantis (속격)",
@@ -3526,7 +3526,7 @@ window.RMET_DATA = {
     "w": "Terrified",
     "p": "[강]테리파이드",
     "noun": "the terror",
-    "np": ""
+    "np": "더 [강]테러"
    },
    "la": {
     "w": "perterritus / perterrita / perterritum",
@@ -3574,7 +3574,7 @@ window.RMET_DATA = {
     "w": "Thoughtful",
     "p": "[강]쏘트풀",
     "noun": "the thoughtfulness",
-    "np": ""
+    "np": "더 [강]소트풀니스"
    },
    "la": {
     "w": "cōgitābundus / cōgitābunda / cōgitābundum",
@@ -3622,7 +3622,7 @@ window.RMET_DATA = {
     "w": "Threatening",
     "p": "[강]쓰레트닝",
     "noun": "the threat",
-    "np": ""
+    "np": "더 [강]스레트"
    },
    "la": {
     "w": "mināx (남·여·중) / minācis (속격)",
@@ -3670,7 +3670,7 @@ window.RMET_DATA = {
     "w": "Uneasy",
     "p": "언[강]이지",
     "noun": "the unease",
-    "np": ""
+    "np": "디 언[강]이즈"
    },
    "la": {
     "w": "anxius / anxia / anxium",
@@ -3718,7 +3718,7 @@ window.RMET_DATA = {
     "w": "Upset",
     "p": "업[강]셋",
     "noun": "the upset",
-    "np": ""
+    "np": "디 [강]업셋"
    },
    "la": {
     "w": "commōtus / commōta / commōtum",
@@ -3766,7 +3766,7 @@ window.RMET_DATA = {
     "w": "Worried",
     "p": "[강]워리드",
     "noun": "the worry",
-    "np": ""
+    "np": "더 [강]워리"
    },
    "la": {
     "w": "sollicitus / sollicita / sollicitum",
