@@ -1,13 +1,126 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "edition": {
-  "no": 7,
-  "date": "2026-12-05",
-  "label": "7회차"
+  "no": 8,
+  "date": "2026-12-06",
+  "label": "8회차"
  },
  "items": [
+  {
+   "id": "ca-20261204-c224-natural-health",
+   "date": "2026-12-04",
+   "dateLabel": "2026년 12월 4일 (금)",
+   "country": "캐나다",
+   "flag": "🇨🇦",
+   "lang": "en-CA",
+   "langLabel": "영어 (캐나다식)",
+   "chamber": "캐나다 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제45대 의회 제1회기 · 제179차 본회의 (의원발의법안 보고 단계 심의)",
+   "time": "오후 1시 10분(현지)",
+   "president": "알렉산드라 멘데스 부의장 (Alexandra Mendès)",
+   "topic": "‘비타민 한 알이 암 치료제와 같은 규제라고?’ — 자연건강제품 정의 복원 법안 C-224",
+   "topicOriginal": "Bill C-224, An Act to amend the Food and Drugs Act (natural health products) — Report Stage",
+   "speaker": "헬레나 코난즈",
+   "speakerOriginal": "Helena Konanz",
+   "role": "보수당(CPC) 의원 · 브리티시컬럼비아 사이밀캐미언—사우스오카나간—웨스트쿠트니 선출",
+   "result": "보고 단계 토론 — 의원발의법안 심의 시간 만료로 표결 없이 순서 하단으로 내려감(오후 1시 22분 산회). 같은 날 도량형법 개정안 S-3는 2차 낭독 가결(산업기술위 회부)",
+   "lead": "2023년 예산 이행법에 섞여 들어간 조항이 비타민·철분제·인삼까지 처방약과 같은 규제 아래에 놓았다는 것이 보수당의 문제 제기입니다. 발의자를 지지하는 의원은 ‘마트에서 생강을 병에 담아 팔 때와 가루를 캡슐에 넣을 때 규칙이 달라야 할 이유가 무엇이냐’고 되묻습니다. 심의 시간이 끝나자 법안은 표결도 없이 순서 맨 아래로 내려갔습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-179/hansard",
+   "sourceLabel": "캐나다 하원 공식 회의록(Debates, No. 179) — 2026-12-04",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I strongly support the legislation because it is good for Canadian health, strikes the right balance of choice for consumers and is pro business for the many natural health product producers making world-class products right here at home.",
+     "pron": "아이 스트롱리 서포트 더 레지슬레이션 비코즈 잇 이즈 굿 포 커네이디언 헬스, 스트라이크스 더 라이트 밸런스 어브 초이스 포 컨슈머즈 앤드 이즈 프로 비즈니스 포 더 메니 내추럴 헬스 프로덕트 프로듀서즈 메이킹 월드클래스 프로덕츠 라이트 히어 앳 홈.",
+     "ko": "이 법안을 강력히 지지합니다. 캐나다 국민의 건강에 좋고, 소비자의 선택에서 알맞은 균형을 잡으며, 이 나라에서 세계적 수준의 제품을 만드는 수많은 자연건강제품 생산자에게도 유리하기 때문입니다."
+    },
+    {
+     "no": 2,
+     "text": "Why do we have this outcry of support?",
+     "pron": "와이 두 위 해브 디스 아웃크라이 어브 서포트?",
+     "ko": "왜 이렇게 지지의 목소리가 터져 나올까요?"
+    },
+    {
+     "no": 3,
+     "text": "It is because people want the Liberals to reverse the burdensome natural health product regulations that are hurting Canadian small businesses and consumers while doing nothing to uphold higher safety standards than we had before.",
+     "pron": "잇 이즈 비코즈 피플 원트 더 리버럴즈 투 리버스 더 버든섬 내추럴 헬스 프로덕트 레귤레이션즈 댓 아 허팅 커네이디언 스몰 비즈니시즈 앤드 컨슈머즈 와일 두잉 나씽 투 업홀드 하이어 세이프티 스탠더즈 덴 위 해드 비포어.",
+     "ko": "국민이 원하는 것은 자유당이 무거운 자연건강제품 규정을 되돌리는 것입니다. 그 규정은 캐나다 중소기업과 소비자를 짓누르면서, 예전보다 더 높은 안전 기준을 지키는 데는 아무것도 하지 않습니다."
+    },
+    {
+     "no": 4,
+     "text": "Roughly 29 million to 30 million people, 73% of Canadians, use natural health products, such as vitamins, minerals, probiotics and herbal remedies, as part of their at-home health plan.",
+     "pron": "러플리 트웬티 나인 밀리언 투 써티 밀리언 피플, 세븐티 쓰리 퍼 센트 어브 커네이디언즈, 유즈 내추럴 헬스 프로덕츠, 서치 애즈 바이타민즈, 미네럴즈, 프로바이오틱스 앤드 허벌 레머디즈, 애즈 파트 어브 데어 앳홈 헬스 플랜.",
+     "ko": "약 2,900만~3,000만 명, 즉 캐나다 국민의 73퍼센트가 비타민, 미네랄, 유산균, 허브 제제 같은 자연건강제품을 집에서 하는 건강 관리의 일부로 씁니다."
+    },
+    {
+     "no": 5,
+     "text": "This is proactive health care that operates in line with physician or specialist-recommended care.",
+     "pron": "디스 이즈 프로액티브 헬스 케어 댓 오퍼레이츠 인 라인 위드 피지션 오어 스페셜리스트 레커멘디드 케어.",
+     "ko": "이것은 의사나 전문의가 권한 치료와 나란히 가는, 미리 챙기는 건강 관리입니다."
+    },
+    {
+     "no": 6,
+     "text": "These are complementary options that Canadians can choose to manage themselves.",
+     "pron": "디즈 아 컴플리멘터리 업션즈 댓 커네이디언즈 캔 추즈 투 매니지 덤셀브즈.",
+     "ko": "캐나다 국민이 스스로 선택해 관리할 수 있는 보완적 선택지입니다."
+    },
+    {
+     "no": 7,
+     "text": "For decades, Canada maintained a regulatory framework that recognized a basic truth, which is that a bottle of vitamin C or chamomile tea is not the same as a synthetic prescription pharmaceutical.",
+     "pron": "포 데케이즈, 커네이더 메인테인드 어 레귤레이터리 프레임워크 댓 레커그나이즈드 어 베이식 트루스, 위치 이즈 댓 어 보틀 어브 바이타민 씨 오어 캐모마일 티 이즈 낫 더 세임 애즈 어 신쎄틱 프리스크립션 파마슈티컬.",
+     "ko": "수십 년 동안 캐나다는 기본적인 진실을 인정하는 규제 체계를 지켜 왔습니다. 비타민 C 한 병이나 캐모마일 차는 합성 처방약과 같지 않다는 것입니다."
+    },
+    {
+     "no": 8,
+     "text": "By doing so, they subjected a vitamin C capsule, an iron supplement and Chinese ginseng to the same regulatory compliance and penalty regime designed for laboratory-made pharmaceutical drugs.",
+     "pron": "바이 두잉 소, 데이 섭젝티드 어 바이타민 씨 캡슐, 언 아이언 서플리먼트 앤드 차이니즈 진생 투 더 세임 레귤레이터리 컴플라이언스 앤드 페널티 레짐 디자인드 포 레버러터리 메이드 파마슈티컬 드러그즈.",
+     "ko": "그렇게 해서 비타민 C 캡슐, 철분제, 중국 인삼까지 실험실에서 만든 제약 원료의약품에 맞춰 설계된 규정 준수와 처벌 체계 아래에 놓았습니다."
+    },
+    {
+     "no": 9,
+     "text": "This is not to say we want these products unregulated.",
+     "pron": "디스 이즈 낫 투 세이 위 원트 디즈 프로덕츠 언레귤레이터드.",
+     "ko": "이 제품들을 규제 없이 두자는 말이 아닙니다."
+    },
+    {
+     "no": 10,
+     "text": "No one I have heard from about the bill has asked for that.",
+     "pron": "노 원 아이 해브 허드 프롬 어바웃 더 빌 해즈 애스크트 포 댓.",
+     "ko": "이 법안에 대해 제게 연락한 사람 가운데 그렇게 해 달라고 한 사람은 없습니다."
+    },
+    {
+     "no": 11,
+     "text": "They are simply asking to return to regulations that existed before 2023.",
+     "pron": "데이 아 심플리 애스킹 투 리턴 투 레귤레이션즈 댓 이그지스티드 비포어 트웬티 트웬티 쓰리.",
+     "ko": "그저 2023년 이전에 있던 규정으로 돌아가 달라고 할 뿐입니다."
+    },
+    {
+     "no": 12,
+     "text": "What we are against are Liberal-made rules where ground ginger root, put into a tiny capsule, needs entirely different rules than chopped ginger root put into a bottle on our grocery shelves.",
+     "pron": "왓 위 아 어게인스트 아 리버럴 메이드 룰즈 웨어 그라운드 진저 루트, 풋 인투 어 타이니 캡슐, 니즈 인타이어리 디퍼런트 룰즈 덴 촙트 진저 루트 풋 인투 어 보틀 온 아우어 그로서리 셸브즈.",
+     "ko": "우리가 반대하는 것은 자유당이 만든 규칙입니다. 가루 생강을 작은 캡슐에 넣으면, 마트 진열대의 병에 담긴 다진 생강과 전혀 다른 규칙을 따라야 하는 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "We do not regulate products by proximity; we regulate them by what they are.",
+     "pron": "위 두 낫 레귤레이트 프로덕츠 바이 프록시미티; 위 레귤레이트 덤 바이 왓 데이 아.",
+     "ko": "우리는 물건이 매장 어디에 놓였는지로 규제하지 않습니다. 그 물건이 무엇인지로 규제합니다."
+    },
+    {
+     "no": 14,
+     "text": "These are not pharmaceuticals; they are closer to health food products.",
+     "pron": "디즈 아 낫 파마슈티컬즈; 데이 아 클로저 투 헬스 푸드 프로덕츠.",
+     "ko": "이것들은 의약품이 아니라 건강식품에 가깝습니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
+  },
   {
    "id": "fr-20261203-coupes-rases-forets",
    "track": "daily",
@@ -1312,6 +1425,125 @@
      "ko": "여성폭력 근절 기념일이 뜻하는 것이 바로 이것입니다. 우리가 잃은 여성들을 기억하고, 얼마나 왔는지 되짚고, 앞으로 얼마나 더 가야 하는지 깨닫는 일입니다."
     }
    ]
+  },
+  {
+   "id": "wales-20261202-gender-pay-gap",
+   "date": "2026-12-02",
+   "dateLabel": "2026년 12월 2일 (수)",
+   "country": "웨일스",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국식)",
+   "chamber": "웨일스 의회(센네드)",
+   "chamberOriginal": "Senedd Cymru / Welsh Parliament",
+   "session": "제7대 센네드 · 2026년 12월 2일 본회의 (제11안건 단기 토론)",
+   "time": "오후 6시 16분(현지)",
+   "president": "후 이란카-데이비스 (Huw Irranca-Davies) · 의사 주재(Llywydd)",
+   "topic": "‘얼마나 더 기다려야 합니까’ — 성별 임금 격차 8.2%, 숫자 너머의 구조",
+   "topicOriginal": "Short Debate: Closing the gender pay gap: Equal access to Wales's growth sectors",
+   "speaker": "섀브 타지",
+   "speakerOriginal": "Shav Taj",
+   "role": "웨일스 노동당 대변인(Welsh Labour spokesperson) · 센네드 의원",
+   "result": "30분 단기 토론 — 표결 없음",
+   "lead": "2027년 세계 여성의 날 주제는 ‘얼마나 더 기다려야 합니까’입니다. 30분 단기 토론에서 노동당 대변인은 웨일스의 성별 임금 격차 8.2퍼센트라는 숫자에서 출발해, 그 격차가 돌봄 부담과 승진 구조라는 장벽의 증상이라고 짚습니다. 10년 된 임금 격차 공시 의무만으로는 부족하고 이제는 행동이라는 것입니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://cofnod.senedd.cymru/Plenary/16473",
+   "sourceLabel": "센네드 공식 회의록(Record of Proceedings) — 2026-12-02, 제11안건",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Llywydd, with International Women's Day 2027 carrying the theme of 'How Much Longer?', there could hardly be a more appropriate time for this debate.",
+     "pron": "러위드, 위드 인터내셔널 위민즈 데이 트웬티 트웬티 세븐 캐링 더 씨어리 어브 하우 머치 롱거, 데어 쿠드 하들리 비 어 모어 어프로프리엇 타임 포 디스 디베이트.",
+     "ko": "러위드(의장님), 2027년 세계 여성의 날 주제가 ‘얼마나 더 기다려야 합니까’인 만큼, 이 토론에 이보다 알맞은 때는 없을 것입니다."
+    },
+    {
+     "no": 2,
+     "text": "How much longer should women wait for equal opportunities?",
+     "pron": "하우 머치 롱거 슈드 위민 웨이트 포 이퀄 오퍼튜니티즈?",
+     "ko": "여성은 평등한 기회를 위해 얼마나 더 기다려야 합니까?"
+    },
+    {
+     "no": 3,
+     "text": "How much longer should women find their ambition limited by barriers that have existed for generations?",
+     "pron": "하우 머치 롱거 슈드 위민 파인드 데어 앰비션 리미티드 바이 배리어즈 댓 해브 이그지스티드 포 제너레이션즈?",
+     "ko": "여성의 야망이 대대로 이어져 온 장벽에 가로막히는 일은 얼마나 더 계속되어야 합니까?"
+    },
+    {
+     "no": 4,
+     "text": "And how much longer should Wales tolerate a labour market where talent is not matched by opportunity?",
+     "pron": "앤드 하우 머치 롱거 슈드 웨일즈 톨러레이트 어 레이버 마킷 웨어 탤런트 이즈 낫 매치트 바이 오퍼튜니티?",
+     "ko": "그리고 웨일스는 재능에 기회가 따라가지 못하는 노동시장을 얼마나 더 견뎌야 합니까?"
+    },
+    {
+     "no": 5,
+     "text": "Because whilst today's debate focuses on the gender pay gap, the reality is that the gap itself is often a symptom of deeper inequalities.",
+     "pron": "비코즈 와일스트 투데이즈 디베이트 포커시즈 온 더 젠더 페이 갭, 더 리앨리티 이즈 댓 더 갭 잇셀프 이즈 오프튼 어 심텀 어브 디퍼 인이퀄리티즈.",
+     "ko": "오늘 토론이 성별 임금 격차에 초점을 맞추고 있지만, 실제로 그 격차 자체는 더 깊은 불평등의 증상인 경우가 많습니다."
+    },
+    {
+     "no": 6,
+     "text": "If we are serious about closing the gender pay gap, we must therefore look beyond pay alone and address the barriers that continue to prevent women from accessing Wales's growth sectors.",
+     "pron": "이프 위 아 시리어스 어바웃 클로징 더 젠더 페이 갭, 위 머스트 데어포어 룩 비욘드 페이 어론 앤드 어드레스 더 배리어즈 댓 컨티뉴 투 프리벤트 위민 프롬 액세싱 웨일즈즈 그로스 섹터즈.",
+     "ko": "성별 임금 격차를 정말로 좁히려면, 임금만 보지 말고 여성이 웨일스의 성장 산업에 들어가지 못하게 막는 장벽을 다뤄야 합니다."
+    },
+    {
+     "no": 7,
+     "text": "According to the annual survey of hours and earnings, the gender pay gap for workers in Wales is 8.2 per cent.",
+     "pron": "어코딩 투 디 애뉴얼 서베이 어브 아워즈 앤드 어닝즈, 더 젠더 페이 갭 포 워커즈 인 웨일즈 이즈 에이트 포인트 투 퍼 센트.",
+     "ko": "연례 근로시간·소득 조사에 따르면 웨일스 근로자의 성별 임금 격차는 8.2퍼센트입니다."
+    },
+    {
+     "no": 8,
+     "text": "Whilst that remains below the UK gap of 12.3 per cent, progress in closing that gap genuinely does remain far too slow.",
+     "pron": "와일스트 댓 리메인즈 빌로 더 유케이 갭 어브 트웰브 포인트 쓰리 퍼 센트, 프로그레스 인 클로징 댓 갭 제뉴얼리 더즈 리메인 파 투 슬로우.",
+     "ko": "영국 전체의 12.3퍼센트보다는 낮지만, 그 격차를 좁히는 속도는 정말로 너무 느립니다."
+    },
+    {
+     "no": 9,
+     "text": "Almost 10 years after mandatory gender pay gap reporting was introduced, there is a growing consensus that reporting alone is no longer enough.",
+     "pron": "올모스트 텐 이어즈 애프터 맨더터리 젠더 페이 갭 리포팅 워즈 인트러듀스트, 데어 이즈 어 그로잉 컨센서스 댓 리포팅 어론 이즈 노 롱거 이너프.",
+     "ko": "성별 임금 격차 공시 의무가 도입된 지 거의 10년이 지난 지금, 공시만으로는 더 이상 충분하지 않다는 공감대가 커지고 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "The challenge now is action.",
+     "pron": "더 챌린지 나우 이즈 액션.",
+     "ko": "이제 남은 과제는 행동입니다."
+    },
+    {
+     "no": 11,
+     "text": "The industries that will shape future growth, productivity and prosperity are increasingly sectors such as clean energy, advanced manufacturing, engineering, digital technology, cyber security and artificial intelligence.",
+     "pron": "디 인더스트리즈 댓 윌 셰이프 퓨처 그로스, 프로덕티비티 앤드 프로스페러티 아 인크리싱리 섹터즈 서치 애즈 클린 에너지, 어드밴스트 매뉴팩처링, 엔지니어링, 디지털 테크놀로지, 사이버 시큐리티 앤드 아티피셜 인텔리전스.",
+     "ko": "앞으로의 성장과 생산성, 번영을 만들어 갈 산업은 청정 에너지, 첨단 제조, 엔지니어링, 디지털 기술, 사이버 보안, 인공지능 쪽으로 옮겨 가고 있습니다."
+    },
+    {
+     "no": 12,
+     "text": "Women should be at the forefront of these opportunities, yet we know that they remain under-represented across many of these sectors.",
+     "pron": "위민 슈드 비 앳 더 포어프론트 어브 디즈 오퍼튜니티즈, 옛 위 노우 댓 데이 리메인 언더레프리젠티드 어크로스 메니 어브 디즈 섹터즈.",
+     "ko": "여성이 이런 기회의 맨 앞에 서야 하는데, 이 가운데 많은 분야에서 여성은 여전히 충분히 대표되지 못하고 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "At the same time as employers are telling us that they cannot recruit enough people into digital AI and green technologies, much of Wales's female talent remains excluded from those opportunities.",
+     "pron": "앳 더 세임 타임 애즈 엠플로이어즈 아 텔링 어스 댓 데이 캐낫 리크루트 이너프 피플 인투 디지털 에이아이 앤드 그린 테크놀로지즈, 머치 어브 웨일즈즈 피메일 탤런트 리메인즈 익스클루디드 프롬 도우즈 오퍼튜니티즈.",
+     "ko": "고용주들이 디지털·인공지능과 녹색 기술 분야에 사람을 충분히 뽑을 수 없다고 말하는 바로 그때, 웨일스의 여성 인재 상당수는 그 기회에서 배제되어 있습니다."
+    },
+    {
+     "no": 14,
+     "text": "Women remain most likely to step back from employment because of caring responsibilities.",
+     "pron": "위민 리메인 모스트 라이클리 투 스텝 백 프롬 엠플로이먼트 비코즈 어브 케어링 리스폰서빌리티즈.",
+     "ko": "여성은 돌봄 책임 때문에 일자리에서 물러서는 경우가 여전히 가장 많습니다."
+    },
+    {
+     "no": 15,
+     "text": "So, the issue here isn't about the lack of ambition, it is the persistence of structural barriers, and structural barriers require structural solutions.",
+     "pron": "소, 디 이슈 히어 이즌트 어바웃 더 랙 어브 앰비션, 잇 이즈 더 퍼시스턴스 어브 스트럭처럴 배리어즈, 앤드 스트럭처럴 배리어즈 리콰이어 스트럭처럴 솔루션즈.",
+     "ko": "그래서 문제는 야망이 부족하다는 것이 아니라 구조적 장벽이 계속 남아 있다는 것이고, 구조적 장벽에는 구조적 해법이 필요합니다."
+    }
+   ],
+   "track": "daily",
+   "month": "2026-12"
   },
   {
    "id": "scot-20261202-cop31-cost",
