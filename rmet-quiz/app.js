@@ -315,7 +315,7 @@
     if (!L) return;
     stopPlaying(false);
     var ok = speakOne(item.w, L.tts, mult || 1);
-    if (!ok) toast(L.name + ' 음성이 이 기기에 없습니다 (설정 > 손쉬운 사용 > 말하기 콘텐츠 > 음성).');
+    if (!ok) toast(L.name + ' 음성이 이 기기에 없습니다. 설정 > 언어 및 입력 > TTS(텍스트 음성 변환)에서 음성을 설치해 주세요.');
   }
 
   function refreshVoiceSummary() {

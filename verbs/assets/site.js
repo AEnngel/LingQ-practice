@@ -264,6 +264,8 @@ const TTS = (() => {
       else if (!c.plain) u.lang = lang;
       u.rate = clampi(Number(store.get('rate', 1)) || 1, 0.5, 2);
       u.pitch = 1;
+      /* 앞 버튼의 재생 표시는 지운다(끊긴 채로 남지 않게) */
+      if (curEl && curEl !== btn) { curEl.classList.remove('playing'); }
       cur = u; curUtt = u; curEl = btn || null;
       if (btn) btn.classList.add('playing');
       started = false;
