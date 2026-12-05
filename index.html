@@ -62,6 +62,12 @@
   .storybar .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .storybar label.key { font-size: 0.78rem; font-weight: 700; color: var(--muted); }
   #story-meta { font-size: 0.74rem; color: var(--muted); margin-top: 3px; display: block; line-height: 1.45; max-height: 2.9em; overflow: hidden; }
+  #story-title { display: none; margin-top: 7px; padding: 7px 10px; border-left: 3px solid var(--primary); background: #f8fafc; border-radius: 8px; }
+  #story-title .st-native { font-size: 1.0rem; font-weight: 800; line-height: 1.35; color: #0f172a; }
+  #story-title .st-line { font-size: 0.82rem; line-height: 1.45; margin-top: 2px; }
+  #story-title .st-pron { color: #1d4ed8; }
+  #story-title .st-ko { color: #475569; }
+  #story-title .st-tag { font-size: 0.68rem; font-weight: 800; color: var(--muted); margin-right: 5px; letter-spacing: 0.02em; }
   .controls {
     background: var(--card);
     border: 1px solid var(--border);
@@ -283,6 +289,7 @@
       <select id="story-select" onchange="selectStory(this.value, true)"></select>
       <span class="chip" id="story-chip">불러오는 중…</span>
     </div>
+    <div id="story-title"></div>
     <span id="story-meta"></span>
   </div>
 
@@ -480,6 +487,49 @@ function bindTabs() {
 }
 
 /* ---------- 회차/언어 ---------- */
+/* 언어별 제목 표 (manifest.ltitles → { 언어코드: { 회차키: [원어 제목, 한국어 발음, 한국어 뜻] } }) */
+var LT = {};
+function titleKey(id) { return (id === '1a' || id === '1b' || id === '1c') ? id : String(id).replace(/[abc]$/, ''); }
+function storyEntry(id) {
+  for (var i = 0; i < MANIFEST.length; i++) if (MANIFEST[i].id === id) return MANIFEST[i];
+  return null;
+}
+/* 이 회차에 그 언어 본문이 있는가 — 30개 언어 회차는 모두, 라틴어 전용 회차는 ko·la만 */
+function langInStory(meta, code) {
+  if (!meta) return false;
+  if ((meta.langs || 30) >= 30) return true;
+  return code === 'ko' || code === 'la';
+}
+function titleRow(id, code) {
+  var meta = storyEntry(id);
+  var c = (meta && langInStory(meta, code)) ? code : 'ko';
+  var row = LT[c] && LT[c][titleKey(id)];
+  if ((!row || !row[0]) && c !== 'ko') row = LT['ko'] && LT['ko'][titleKey(id)];
+  return row || null;
+}
+function dropdownTitle(s) {
+  var code = curLangCode || 'ko';
+  if (code === 'ko') return s.title;          /* 한국어는 기존 회차 제목(종류 표시 포함) 그대로 */
+  var row = titleRow(s.id, code);
+  return (row && row[0]) ? row[0] : s.title;
+}
+function renderStoryTitle() {
+  var box = document.getElementById('story-title');
+  if (!box) return;
+  var meta = storyId ? storyEntry(storyId) : null;
+  var row = storyId ? titleRow(storyId, curLangCode) : null;
+  if (!row || !row[0]) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  var avail = meta ? langInStory(meta, curLangCode) : false;
+  var h = '<div class="st-native">' + esc(row[0]) + '</div>';
+  if (curLangCode !== 'ko' && avail) {
+    if (row[1]) h += '<div class="st-line st-pron"><span class="st-tag">발음</span>' + esc(row[1]) + '</div>';
+    if (row[2]) h += '<div class="st-line st-ko"><span class="st-tag">뜻</span>' + esc(row[2]) + '</div>';
+  } else if (curLangCode !== 'ko' && !avail) {
+    h += '<div class="st-line st-ko"><span class="st-tag">안내</span>이 회차는 한국어·라틴어로만 있습니다</div>';
+  }
+  box.innerHTML = h;
+  box.style.display = 'block';
+}
 function buildStorySelect() {
   var html = '';
   var group = null;
@@ -490,10 +540,11 @@ function buildStorySelect() {
       html += '<optgroup label="' + s.num + '편">';
       group = s.num;
     }
-    html += '<option value="' + s.id + '">' + s.id + ' · ' + esc(s.title) + '</option>';
+    html += '<option value="' + s.id + '">' + s.id + ' · ' + esc(dropdownTitle(s)) + '</option>';
   }
   if (group !== null) html += '</optgroup>';
   document.getElementById('story-select').innerHTML = html;
+  if (storyId) document.getElementById('story-select').value = storyId;
 }
 
 var storyCache = {};
@@ -518,6 +569,8 @@ function applyStory(data, wantLang, sentIdx) {
   var codes = data.langs.map(function (l) { return l.code; });
   curLangCode = (wantLang && codes.indexOf(wantLang) !== -1) ? wantLang : (codes.indexOf('en') !== -1 ? 'en' : codes[0]);
   initSelects();
+  buildStorySelect();
+  renderStoryTitle();
   var len = (byCode(curLangCode) || { sents: [] }).sents.length || 1;
   curSentIdx = (typeof sentIdx === 'number' && sentIdx > 0) ? Math.min(sentIdx, len - 1) : 0;
   cmpSentIdx = 0;
@@ -570,6 +623,8 @@ function selectLang(code) {
   stopAll();
   curLangCode = code;
   curSentIdx = 0;
+  buildStorySelect();
+  renderStoryTitle();
   renderCard();
 }
 
@@ -2197,6 +2252,7 @@ function boot() {
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       MANIFEST = data.stories || [];
+      LT = data.ltitles || {};
       buildStorySelect();
       var hash = (location.hash || '').replace('#', '').split('/');
       var want = hash[0] || lsGet('lq12_story', '') || '1b';
