@@ -4322,6 +4322,12 @@
  ],
  "days": [
   {
+   "date": "2026-11-26",
+   "label": "11월 26일",
+   "weekday": "목",
+   "status": "ready"
+  },
+  {
    "date": "2026-12-01",
    "label": "12월 1일",
    "weekday": "화",
@@ -4343,12 +4349,6 @@
    "date": "2026-12-04",
    "label": "12월 4일",
    "weekday": "금",
-   "status": "ready"
-  },
-  {
-   "date": "2026-11-26",
-   "label": "11월 26일",
-   "weekday": "목",
    "status": "ready"
   }
  ]
