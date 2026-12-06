@@ -1,13 +1,171 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "edition": {
-  "no": 9,
-  "date": "2026-12-06",
-  "label": "9회차"
+  "no": 10,
+  "date": "2026-12-07",
+  "label": "10회차"
  },
  "items": [
+  {
+   "id": "it-20261204-interpellanza-studenti-iraniani",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-04",
+   "dateLabel": "2026년 12월 4일 (금)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei deputati",
+   "session": "제19대 입법부 · 2026년 12월 4일 제757차 본회의 (긴급 질의 제2-00985호 — 이란 유학생 지원과 입국 비자 간소화)",
+   "time": "오전 9시 39분(현지) 질의 · 9시 44분 장관 답변 · 9시 57분 재답변",
+   "president": "파비오 람펠리 부의장 (Fabio Rampelli)",
+   "topic": "‘이건 제 문제가 아니에요’ — 이란 유학생 9,100명의 비자와 책상",
+   "topicOriginal": "Interpellanza urgente n. 2-00985 — Iniziative a favore degli studenti iraniani in Italia, anche con riferimento alla semplificazione delle procedure di rilascio dei visti d'ingresso e all'accesso alle prestazioni connesse al diritto allo studio (Francesco Silvestri ed altri, M5S)",
+   "speaker": "프란체스코 실베스트리",
+   "speakerOriginal": "Francesco Silvestri",
+   "role": "오성운동(M5S) 의원",
+   "result": "긴급 질의 — 실베스트리는 정부 답변에 ‘만족한다’고 밝힘. 베르니니 장관은 이탈리아어 요건 완화, 유학 비자 사전배정 99% 처리, 장학금 수혜 9,100명 유지를 답변으로 제시. 같은 회의에서 케냐 병원(Piano Mattei)·바실리카타 분만실 질의 2건도 처리됐고, 보안 법령 190호 전환 심의는 표결 없이 12월 9일로 넘어감",
+   "lead": "12월 4일 하원 757차 본회의는 오전 9시 30분, 보안 법령 심의보다 먼저 긴급 질의 세 건으로 문을 열었습니다. 첫 번째는 오성운동(M5S) 실베스트리 의원이 가져온 이란 유학생 문제였습니다. 전쟁 중인 이란에서는 서류를 발급받을 수 없고, 정치적 망명을 신청하면 이란에 남은 가족이 위험해지기 때문에 학생들은 유학 비자와 장학금 사이의 좁은 틈에 서 있습니다. 베르니니 대학·연구부 장관은 이탈리아어 요건을 먼저 걷어냈고 9,100명이 장학금을 받고 있다고 답하며, ‘전쟁 너머를 보려는 학생들을 받아들이는 것이 이탈리아 대학의 가장 높은 기능’이라고 말했습니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33115",
+   "videoLabel": "하원 공식 영상 — 757차 본회의(2026-12-04) ‘Interpellanze e decreto sicurezza’, 실베스트리 질의 09:39·베르니니 장관 답변 09:44",
+   "sourceUrl": "https://www.camera.it/leg19/410?idSeduta=0757&tipo=stenografico",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 757) — 2026-12-04 긴급 질의 제2-00985호",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Quando l'ho chiamata per capire che tipo di minacce stava subendo, mi ha stupito che la prima cosa che mi ha detto è stata: non è una questione per me.",
+     "pron": "콴[강]도 로 키아[강]마타 페르 카[강]피레 케 [강]티포 디 미[강]낫체 [강]스타바 수[강]벤도, 미 아 스투[강]피토 케 라 [강]프리마 [강]코사 케 미 아 [강]데토 에 [강]스타타: 논 에 우나 크웨스[강]티오네 페르 메.",
+     "ko": "그분에게 전화해 어떤 협박을 받고 있는지 알아보려 했더니, 가장 먼저 나온 말이 저를 놀라게 했습니다. ‘이건 제 문제가 아니에요.’"
+    },
+    {
+     "no": 2,
+     "text": "Io sì, sono minacciata, ma sono preoccupata per gli studenti e per le persone come me.",
+     "pron": "이오 [강]시, [강]소노 미낫[강]차타, 마 [강]소노 프레오쿠[강]파타 페르 리 스투[강]덴티 에 페르 레 페르[강]소네 [강]코메 메.",
+     "ko": "‘저는요, 맞아요. 협박받고 있어요. 하지만 저 같은 학생들, 저 같은 사람들이 걱정됩니다.’"
+    },
+    {
+     "no": 3,
+     "text": "La prima cosa che ha fatto è togliere sé stessa dal dibattito e mettere la sua comunità, e questa cosa mi ha colpito moltissimo.",
+     "pron": "라 [강]프리마 [강]코사 케 아 [강]팟토 에 [강]톨리에레 세 [강]스테사 달 디[강]바티토 에 [강]메테레 라 [강]수아 코무니[강]타, 에 [강]퀘스타 [강]코사 미 아 콜[강]피토 몰[강]티시모.",
+     "ko": "그분이 가장 먼저 한 일은 자신을 논쟁에서 빼고 자기 공동체를 앞세우는 것이었습니다. 그게 저에게는 큰 울림이었습니다."
+    },
+    {
+     "no": 4,
+     "text": "Purtroppo, la documentazione che queste persone devono richiedere è una documentazione ormai impossibile da raggiungere, perché stiamo parlando di un Paese in guerra, quindi molte volte devono avere una documentazione certificata da uffici che ormai sono chiusi.",
+     "pron": "푸르[강]트로포, 라 도쿠멘타[강]치오네 케 [강]퀘스테 페르[강]소네 [강]데보노 리키[강]에데레 에 우나 도쿠멘타[강]치오네 오르[강]마이 임포[강]시빌레 다 라[강]준제레, 페르[강]케 [강]스티아모 파르[강]란도 디 운 파[강]에제 인 [강]구에라, [강]퀸디 [강]몰테 [강]볼테 [강]데보노 아[강]베레 우나 도쿠멘타[강]치오네 체르티[강]카타 다 우[강]피치 케 오르[강]마이 [강]소노 [강]키우시.",
+     "ko": "안타깝게도 이 사람들이 내야 하는 서류는 이제 사실상 손에 넣을 수 없는 서류입니다. 전쟁 중인 나라니까요. 그래서 많은 경우 이미 문을 닫은 관청이 발급한 증명서를 요구받습니다."
+    },
+    {
+     "no": 5,
+     "text": "Quindi, parliamo di ragazzi che non è che non vogliono presentare i documenti, sono proprio impossibilitati.",
+     "pron": "[강]퀸디, 파르[강]리아모 디 라[강]갓치 케 논 에 케 논 [강]볼리오노 프레젠[강]타레 이 도쿠[강]멘티, [강]소노 [강]프로프리오 임포시빌리[강]타티.",
+     "ko": "그러니까 이 학생들은 서류를 내기 싫은 게 아니라, 낼 수가 없는 겁니다."
+    },
+    {
+     "no": 6,
+     "text": "Il messaggio finale è che tutti si muovono, ma ognuno lo fa per conto suo e serve comunque un ragionamento, una cornice nazionale per fare in modo che degli studenti, dei ragazzi possano rimanere in questo Paese, investire in questo Paese, perché sono una risorsa per tutti noi.",
+     "pron": "일 메[강]삿조 피[강]날레 에 케 [강]투티 시 [강]무오보노, 마 온[강]구노 로 파 페르 [강]콘토 [강]수오 에 [강]세르베 콴[강]쿠에 운 라조나[강]멘토, 우나 [강]코르니체 나치오[강]날레 페르 [강]파레 인 [강]모도 케 델리 스투[강]덴티, 데이 라[강]갓치 [강]포사노 리[강]마네레 인 [강]퀘스토 파[강]에제, 인베[강]스티레 인 [강]퀘스토 파[강]에제, 페르[강]케 [강]소노 우나 리[강]소르사 페르 [강]투티 노이.",
+     "ko": "결국 모두가 움직이고 있지만 각자 따로 움직이고 있어서, 국가 차원의 틀이 필요합니다. 이 학생들이, 이 젊은이들이 이 나라에 남아 이 나라에 투자할 수 있도록 말입니다. 그들은 우리 모두에게 자산이니까요."
+    },
+    {
+     "no": 7,
+     "text": "La questione è anche economica, perché ovviamente, in un Paese in guerra, in questo momento, da parte delle loro famiglie c'è un problema sostanziale a poter aiutare questi ragazzi.",
+     "pron": "라 크웨스[강]티오네 에 [강]안케 에코[강]노미카, 페르[강]케 오비아[강]멘테, 인 운 파[강]에제 인 [강]구에라, 인 [강]퀘스토 모[강]멘토, 다 [강]파르테 [강]델레 [강]로로 파[강]밀리에 체 운 프로[강]블레마 소스탄[강]치알레 아 포[강]테르 아이우[강]타레 [강]퀘스티 라[강]갓치.",
+     "ko": "경제 문제이기도 합니다. 전쟁 중인 나라에서, 지금 가족이 이 학생들을 도와주는 일 자체가 사실상 어렵습니다."
+    },
+    {
+     "no": 8,
+     "text": "Oggi, quella che è una retta, per un ragazzo iraniano sono 20 mesi di stipendio di salario minimo in Iran.",
+     "pron": "[강]오지, [강]퀠라 케 에 우나 [강]렛타, 페르 운 라[강]갓초 이라[강]니아노 [강]소노 [강]벤티 [강]메시 디 스티[강]펜디오 디 살[강]라리오 [강]미니모 인 이[강]란.",
+     "ko": "오늘 이란 학생에게 등록금 한 학기란, 이란 최저임금 20개월치에 해당합니다."
+    },
+    {
+     "no": 9,
+     "text": "E soprattutto c'è un problema: il loro non chiedere asilo politico non è solamente un loro vezzo, perché comunque vogliono venire qui ed avere un permesso diverso per poter studiare, ma è che essere rifugiati politici potrebbe voler dire la morte delle loro famiglie e questo perché sappiamo tutti la condizione in cui vivono, in questo momento, determinate famiglie in Iran.",
+     "pron": "에 소프라[강]투토 체 운 프로[강]블레마: 일 [강]로로 논 키[강]에데레 [강]아실로 포[강]리티코 논 에 솔라[강]멘테 운 [강]로로 [강]벳초, 페르[강]케 코[강]문쿠에 [강]볼리오노 베[강]니레 [강]퀴 에드 아[강]베레 운 페르[강]메소 디[강]베르소 페르 포[강]테르 스투디[강]아레, 마 에 케 [강]에세레 리푸[강]자티 포[강]리티치 포[강]트레베 [강]볼레르 [강]디레 라 [강]모르테 [강]델레 [강]로로 파[강]밀리에 에 [강]퀘스토 페르[강]케 삽[강]피아모 [강]투티 라 콘디[강]치오네 인 [강]쿠이 [강]비보노, 인 [강]퀘스토 모[강]멘토, 데테르[강]미나테 파[강]밀리에 인 이[강]란.",
+     "ko": "그리고 더 큰 문제가 있습니다. 이들이 정치적 망명을 신청하지 않는 것은 단순한 고집이 아닙니다. 공부하려고, 다른 체류 허가를 받으려고 하는 것이지, 난민 지위를 얻는 순간 이란에 남은 가족이 죽을 수도 있기 때문입니다. 지금 이란의 가정들이 어떤 상황에 놓여 있는지는 우리 모두 알고 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Quindi il punto è come tutti insieme, Parlamento e Governo, con lo stesso spirito, possiamo cercare di trovare dei modi per dare un futuro a questi ragazzi.",
+     "pron": "[강]퀸디 일 [강]푼토 에 [강]코메 [강]투티 인[강]시에메, 파르라[강]멘토 에 구[강]베르노, 콘 로 [강]스테소 [강]스피리토, 포[강]시아모 체르[강]카레 디 트로[강]바레 데이 [강]모디 페르 [강]다레 운 푸[강]투로 아 [강]퀘스티 라[강]갓치.",
+     "ko": "그래서 요점은, 의회와 정부가 같은 마음으로 함께 이 학생들에게 미래를 줄 방법을 찾아야 한다는 것입니다."
+    },
+    {
+     "no": 11,
+     "text": "Quello che io ho percepito da queste persone è la voglia e la possibilità di essere ascoltati e la disponibilità di un Governo a poter tarare le proprie azioni sulla vita reale di questi ragazzi.",
+     "pron": "[강]퀠로 케 이오 오 페르체[강]피토 다 [강]퀘스테 페르[강]소네 에 라 [강]볼리아 에 라 포시빌리[강]타 디 [강]에세레 아스콜[강]타티 에 라 디스포니빌리[강]타 디 운 구[강]베르노 아 포[강]테르 타[강]라레 레 [강]프로프리에 아[강]치오니 [강]술라 [강]비타 레[강]알레 디 [강]퀘스티 라[강]갓치.",
+     "ko": "제가 이분들에게서 느낀 것은, 듣고 싶어 하고 들을 수 있어야 한다는 바람, 그리고 정부가 이 학생들의 실제 삶에 맞춰 정책을 조정할 수 있다는 열린 태도였습니다."
+    },
+    {
+     "no": 12,
+     "text": "Quindi, quello che le chiedo è anche di ampliare l'ascolto di queste comunità.",
+     "pron": "[강]퀸디, [강]퀠로 케 레 키[강]에도 에 [강]안케 디 암플리[강]아레 라스[강]콜토 디 [강]퀘스테 코무니[강]타.",
+     "ko": "그래서 부탁드리고 싶은 것은 이 공동체의 이야기를 더 넓게 들어 달라는 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "E credo che nelle sue parole comunque ci sia questa disponibilità.",
+     "pron": "에 [강]크레도 케 [강]넬레 [강]수에 파[강]롤레 코[강]문쿠에 치 [강]시아 [강]퀘스타 디스포니빌리[강]타.",
+     "ko": "그리고 장관님 말씀 안에 그런 열린 태도가 있다고 믿습니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — 장관의 답, ‘먼저 걷어낸 것은 이탈리아어 장벽’",
+    "speaker": "안나 마리아 베르니니",
+    "speakerOriginal": "Anna Maria Bernini",
+    "role": "대학·연구부 장관 (Ministro dell'Università e della ricerca)",
+    "note": "같은 자리에서 장관이 답한 대목입니다. 질의가 ‘서류가 없다’는 데 닿자, 장관은 서류 이전에 언어 요건을 먼저 손봤다는 사실과 숫자를 꺼냅니다. 질문과 답변을 나란히 읽으면 의회 질의응답의 기본 구조가 그대로 보입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Grazie, signor Presidente. Grazie, onorevole Silvestri.",
+      "pron": "[강]그라치에, 시[강]뇨르 프레시[강]덴테. [강]그라치에, 오노[강]레볼레 실[강]베스트리.",
+      "ko": "감사합니다, 의장님. 감사합니다, 실베스트리 의원님."
+     },
+     {
+      "no": 2,
+      "text": "Lei ha citato alcune università, ma anche alla Sapienza di Roma c'è una grande comunità iraniana, anche nelle Marche, in Abruzzo.",
+      "pron": "레이 아 치[강]타토 [강]알쿠네 우니베르시[강]타, 마 [강]안케 [강]알라 사[강]피엔차 디 [강]로마 체 우나 [강]그란데 코무니[강]타 이라[강]니아나, [강]안케 [강]넬레 [강]마르케, 인 아[강]브루초.",
+      "ko": "의원님이 몇몇 대학을 언급하셨지만, 로마 사피엔차에도 큰 이란 공동체가 있고, 마르케와 아브루초에도 있습니다."
+     },
+     {
+      "no": 3,
+      "text": "Sono ottimi studenti e sono ottimi componenti della comunità universitaria ed accademica.",
+      "pron": "[강]소노 [강]오티미 스투[강]덴티 에 [강]소노 [강]오티미 콤포[강]넨티 [강]델라 코무니[강]타 우니베르시[강]타리아 에드 아카[강]데미카.",
+      "ko": "그들은 훌륭한 학생이고, 대학과 학계 공동체의 훌륭한 구성원입니다."
+     },
+     {
+      "no": 4,
+      "text": "La prima barriera che abbiamo fatto cadere è stata quella della lingua italiana.",
+      "pron": "라 [강]프리마 바[강]리에라 케 아[강]비아모 [강]팟토 카[강]데레 에 [강]스타타 [강]퀠라 [강]델라 [강]링구아 이탈리[강]아나.",
+      "ko": "우리가 가장 먼저 허문 장벽은 이탈리아어였습니다."
+     },
+     {
+      "no": 5,
+      "text": "È vero, ha ragione lei, molti non chiedono lo status di rifugiato; chiedono un permesso di soggiorno per motivi di studio, probabilmente per i motivi che lei evocava, ossia il rischio di ritorsioni alle famiglie che rimangono.",
+      "pron": "에 [강]베로, 아 라[강]조네 레이, [강]몰티 논 키[강]에도노 로 [강]스타투스 디 리푸[강]자토; 키[강]에도노 운 페르[강]메소 디 소[강]조르노 페르 [강]모티비 디 [강]스투디오, 프로바빌[강]멘테 페르 이 [강]모티비 케 레이 에보[강]카바, 오[강]시아 일 [강]리스키오 디 리토르[강]시오니 [강]알레 파[강]밀리에 케 리[강]마네오노.",
+      "ko": "맞습니다, 의원님 말이 옳습니다. 많은 이가 난민 지위를 신청하지 않고 유학 목적의 체류 허가를 신청합니다. 아마 의원님이 말씀하신 이유, 곧 남아 있는 가족이 보복당할 위험 때문일 것입니다."
+     },
+     {
+      "no": 6,
+      "text": "La comunità iraniana è in assoluto, tra le comunità straniere, la comunità che riceve più borse di studio del monte esteri.",
+      "pron": "라 코무니[강]타 이라[강]니아나 에 인 앗소[강]루토, 트라 레 코무니[강]타 스트라[강]니에레, 라 코무니[강]타 케 리[강]체베 피우 [강]보르세 디 [강]스투디오 델 [강]몬테 [강]에스테리.",
+      "ko": "이란 공동체는 외국인 공동체 가운데 단연 장학금을 가장 많이 받는 공동체입니다."
+     },
+     {
+      "no": 7,
+      "text": "Accogliere e sostenere il percorso formativo di studenti come loro, attraversati da conflitti e repressioni, significa investire nella conoscenza come strumento di emancipazione, libertà e dialogo interculturale.",
+      "pron": "아콜[강]리에레 에 소스테[강]네레 일 페르[강]코르소 포르마[강]티보 디 스투[강]덴티 [강]코메 [강]로로, 아트라베르[강]사티 다 콘[강]플리티 에 레프레[강]시오니, 시니[강]피카 인베[강]스티레 [강]넬라 콘노[강]센차 [강]코메 스트루[강]멘토 디 에만치파[강]치오네, 리베르[강]타 에 [강]디알로고 인테르쿨투[강]랄레.",
+      "ko": "전쟁과 탄압을 겪은 이런 학생들의 학업을 받아들이고 지지하는 것은, 지식을 해방과 자유, 문화 간 대화의 도구로 투자하는 일입니다."
+     }
+    ]
+   }
+  },
   {
    "id": "es-20261126-dp-retribuciones-belarra",
    "track": "daily",
