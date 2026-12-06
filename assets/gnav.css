@@ -43,6 +43,8 @@ nav.gnav a.gnav-drama{position:absolute;right:6px;top:calc(39px + env(safe-area-
 nav.gnav a.gnav-drama .gi{font-size:13px}
 nav.gnav a.gnav-drama[aria-current="page"]{background:#f0c419;color:#3a2a00;box-shadow:0 1px 3px rgba(0,0,0,.25) inset}
 @media (hover:hover){nav.gnav a.gnav-drama:hover{background:#ffd84d !important;color:#3a2a00 !important}}
+/* 바로 앞이 10개인 화면(오디세이 등)은 마지막 한 칸을 3칸 너비로 펼쳐 4번째 줄이 어색하지 않게 */
+nav.gnav > a:nth-child(10):not(.gnav-drama):not(.gnav-home):not(.gnav-note){grid-column:1 / -1}
 @media (max-width:359px){
   nav.gnav{padding-right:74px}
   nav.gnav a{font-size:10px !important;padding:0 3px !important;gap:2px}
