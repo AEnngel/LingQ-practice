@@ -172,7 +172,7 @@ function renderMission() {
       <div class="en">${esc(c.hard_en)} ${sayBtn(c.hard_en, 'en-GB')}</div>
       <div class="ko">${esc(c.hard_ko)}</div>
       ${(q && lang > 2) ? `<div class="tline">${esc(q)} ${sayBtn(q, code, audioCodeOf(lang))}</div>` : ''}
-      ${qp ? `<div class="tpron">${esc(qp)}</div>` : ''}
+      ${qp ? `<div class="tpron">${stressHtml(qp)}</div>` : ''}
       ${qpy ? `<div class="py">${esc(qpy)}</div>` : ''}
     </div>`;
 }
