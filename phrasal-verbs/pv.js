@@ -143,7 +143,7 @@ function selectItem(i) {
 }
 
 function init() {
-  fetch('data/pv.json?v=3').then(r => r.json()).then(j => {
+  fetch('data/pv.json?v=4').then(r => r.json()).then(j => {
     DATA = j;
     readHash();
     fillLangs();

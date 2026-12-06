@@ -187,7 +187,7 @@ function selectItem(i) {
 }
 
 function init() {
-  fetch('data/topic1.json?v=1').then(r => r.json()).then(j => {
+  fetch('data/topic1.json?v=2').then(r => r.json()).then(j => {
     DATA = j;
     readHash();
     fillLangs();

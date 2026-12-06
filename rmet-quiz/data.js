@@ -118,7 +118,7 @@ window.RMET_DATA = {
     "w": "Affectionate",
     "p": "어[강]펙셔닛",
     "noun": "the affection",
-    "np": "디 어[강]펙션"
+    "np": "디 어[강]f펙션"
    },
    "la": {
     "w": "amāns (남·여·중) / amantis (속격)",
@@ -128,31 +128,31 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "affettuoso / affettuosa",
-    "p": "아펙투[강]오조 / 아펙투[강]오자",
+    "p": "아f펙투[강]오조 / 아f펙투[강]오자",
     "noun": "l'affetto [남]",
     "np": "라[강]펙토"
    },
    "pt": {
     "w": "afetuoso / afetuosa",
-    "p": "아페투[강]오주 / 아페투[강]오자",
+    "p": "아f페투[강]오주 / 아f페투[강]오자",
     "noun": "o afeto [남]",
     "np": "우 아[강]페투"
    },
    "fr": {
     "w": "affectueux / affectueuse",
-    "p": "아펙튀[강]외 / 아펙튀[강]외즈",
+    "p": "아f펙튀[강]외 / 아f펙튀[강]외즈",
     "noun": "l'affection [여]",
-    "np": "라펙[강]시옹"
+    "np": "라f펙[강]시옹"
    },
    "es": {
     "w": "afectuoso / afectuosa",
-    "p": "아펙투[강]오소 / 아펙투[강]오사",
+    "p": "아f펙투[강]오소 / 아f펙투[강]오사",
     "noun": "el afecto [남]",
     "np": "엘 아[강]펙토"
    },
    "de": {
     "w": "zuneigungsvoll",
-    "p": "추[강]나이궁스폴",
+    "p": "추[강]나이궁스f폴",
     "noun": "die Zuneigung [여]",
     "np": "디 추[강]나이궁"
    },
@@ -188,7 +188,7 @@ window.RMET_DATA = {
    },
    "fr": {
     "w": "horrifié / horrifiée",
-    "p": "오리피[강]에 (남·여 동일)",
+    "p": "오리f피[강]에 (남·여 동일)",
     "noun": "l'horreur [여]",
     "np": "로[강]뢰르"
    },
@@ -220,7 +220,7 @@ window.RMET_DATA = {
     "w": "perterritus / perterrita / perterritum",
     "p": "페르테[강]리투스 / 페르테[강]리타 / 페르테[강]리툼",
     "noun": "formīdō [여]",
-    "np": "포르[강]미도[장]"
+    "np": "f포르[강]미도[장]"
    },
    "it": {
     "w": "allarmato / allarmata",
@@ -272,15 +272,15 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "divertito / divertita",
-    "p": "디베르[강]티토 / 디베르[강]티타",
+    "p": "디v베르[강]티토 / 디v베르[강]티타",
     "noun": "il divertimento [남]",
-    "np": "일 디베르티[강]멘토"
+    "np": "일 디v베르티[강]멘토"
    },
    "pt": {
     "w": "divertido / divertida",
-    "p": "지베르[강]치두 / 지베르[강]치다",
+    "p": "지v베르[강]치두 / 지v베르[강]치다",
     "noun": "o divertimento [남]",
-    "np": "우 지베르티[강]멘투"
+    "np": "우 지v베르티[강]멘투"
    },
    "fr": {
     "w": "amusé / amusée",
@@ -314,15 +314,15 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "offēnsus / offēnsa / offēnsum",
-    "p": "오[강]펜수스 / 오[강]펜사 / 오[강]펜숨",
+    "p": "오[강]f펜수스 / 오[강]f펜사 / 오[강]f펜숨",
     "noun": "molestia [여]",
     "np": "모[강]레스티아"
    },
    "it": {
     "w": "infastidito / infastidita",
-    "p": "인파스티[강]디토 / 인파스티[강]디타",
+    "p": "인f파스티[강]디토 / 인f파스티[강]디타",
     "noun": "il fastidio [남]",
-    "np": "일 파[강]스티디오"
+    "np": "일 f파[강]스티디오"
    },
    "pt": {
     "w": "irritado / irritada",
@@ -344,7 +344,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "genervt",
-    "p": "게[강]너프트",
+    "p": "게[강]너f프트",
     "noun": "der Ärger [남]",
     "np": "데어 [강]에어거"
    },
@@ -392,7 +392,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "erwartungsvoll",
-    "p": "에어[강]바르퉁스폴",
+    "p": "에어[강]v바르퉁스f폴",
     "noun": "die Erwartung [여]",
     "np": "디 에어[강]바르퉁"
    },
@@ -442,7 +442,7 @@ window.RMET_DATA = {
     "w": "die Erwartung [여]",
     "p": "디 에어[강]바르퉁",
     "noun": "동사형 erwarten",
-    "np": "에어[강]바르텐"
+    "np": "에어[강]v바르텐"
    },
    "ex": "He waited in quiet anticipation."
   },
@@ -608,15 +608,15 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "vergognoso / vergognosa",
-    "p": "베르고[강]뇨조 / 베르고[강]뇨자",
+    "p": "v베르고[강]뇨조 / v베르고[강]뇨자",
     "noun": "la vergogna [여]",
-    "np": "라 베르[강]고냐"
+    "np": "라 v베르[강]고냐"
    },
    "pt": {
     "w": "envergonhado / envergonhada",
-    "p": "엔베르고[강]냐두 / 엔베르고[강]냐다",
+    "p": "엔v베르고[강]냐두 / 엔v베르고[강]냐다",
     "noun": "a vergonha [여]",
-    "np": "아 베르[강]고냐"
+    "np": "아 v베르[강]고냐"
    },
    "fr": {
     "w": "honteux / honteuse",
@@ -644,13 +644,13 @@ window.RMET_DATA = {
    "ko": "당황한, 어리둥절한 (이해가 안 됨)",
    "en": {
     "w": "Baffled",
-    "p": "[강]배플드",
+    "p": "[강]배f플드",
     "noun": "the bewilderment",
     "np": "더 비[강]윌더먼트"
    },
    "la": {
     "w": "obstupefactus / obstupefacta / obstupefactum",
-    "p": "옵스투페[강]팍투스 / 옵스투페[강]팍타 / 옵스투페[강]팍툼",
+    "p": "옵스투페[강]f팍투스 / 옵스투페[강]f팍타 / 옵스투페[강]팍툼",
     "noun": "error [남]",
     "np": "[강]에로르"
    },
@@ -680,9 +680,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verblüfft",
-    "p": "페어[강]블뤼프트",
+    "p": "f페어[강]블뤼f프트",
     "noun": "die Verblüffung [여]",
-    "np": "디 페어[강]블뤼풍"
+    "np": "디 f페어[강]블뤼풍"
    },
    "ex": "The detective looked completely baffled."
   },
@@ -694,7 +694,7 @@ window.RMET_DATA = {
     "w": "Bewildered",
     "p": "비[강]윌더드",
     "noun": "the confusion",
-    "np": "더 컨[강]퓨전"
+    "np": "더 컨[강]f퓨전"
    },
    "la": {
     "w": "perturbātus / perturbāta / perturbātum",
@@ -728,9 +728,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verwirrt",
-    "p": "페어[강]비르트",
+    "p": "f페어[강]v비르트",
     "noun": "die Verwirrung [여]",
-    "np": "디 페어[강]비룽"
+    "np": "디 f페어[강]비룽"
    },
    "ex": "She was bewildered by the strange map."
   },
@@ -776,9 +776,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "gelangweilt",
-    "p": "게[강]랑바일트",
+    "p": "게[강]랑v바일트",
     "noun": "die Langeweile [여]",
-    "np": "디 [강]랑어바일러"
+    "np": "디 [강]랑어v바일러"
    },
    "ex": "He looked bored during the long talk."
   },
@@ -824,9 +824,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "vorsichtig",
-    "p": "포어[강]지히티히",
+    "p": "f포어[강]지히티히",
     "noun": "die Vorsicht [여]",
-    "np": "디 [강]포어지히트"
+    "np": "디 [강]f포어지히트"
    },
    "ex": "Be cautious when crossing the icy road."
   },
@@ -836,9 +836,9 @@ window.RMET_DATA = {
    "ko": "위안이 되는, 안심시키는",
    "en": {
     "w": "Comforting",
-    "p": "[강]컴퍼팅",
+    "p": "[강]컴f퍼팅",
     "noun": "the comfort",
-    "np": "더 [강]컴퍼트"
+    "np": "더 [강]컴f퍼트"
    },
    "la": {
     "w": "cōnsōlāns (남·여·중) / cōnsōlantis (속격)",
@@ -848,13 +848,13 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "confortante",
-    "p": "콘포르[강]탄테",
+    "p": "콘f포르[강]탄테",
     "noun": "la consolazione [여]",
     "np": "라 콘솔라치[강]오네"
    },
    "pt": {
     "w": "confortante",
-    "p": "콘포르[강]탄트",
+    "p": "콘f포르[강]탄트",
     "noun": "o consolo [남]",
     "np": "우 콘[강]솔루"
    },
@@ -932,45 +932,45 @@ window.RMET_DATA = {
    "ko": "자신감 있는, 확신하는",
    "en": {
     "w": "Confident",
-    "p": "[강]칸피던트",
+    "p": "[강]칸f피던트",
     "noun": "the confidence",
-    "np": "더 [강]컨피던스"
+    "np": "더 [강]컨f피던스"
    },
    "la": {
     "w": "cōnfīdēns (남·여·중) / cōnfīdentis (속격)",
-    "p": "콘[강]피[장]덴스 / 콘피[강]덴티스",
+    "p": "콘[강]피[장]덴스 / 콘f피[강]덴티스",
     "noun": "cōnfīdentia [여]",
-    "np": "콘피덴[장]티아"
+    "np": "콘f피덴[장]티아"
    },
    "it": {
     "w": "sicuro di sé / sicura di sé",
     "p": "시[강]쿠로 디 세 / 시[강]쿠라 디 세",
     "noun": "la fiducia in sé [여]",
-    "np": "라 피[강]두차 인 세"
+    "np": "라 f피[강]두차 인 세"
    },
    "pt": {
     "w": "confiante",
-    "p": "콘피[강]안트",
+    "p": "콘f피[강]안트",
     "noun": "a confiança [여]",
-    "np": "아 콘피[강]안사"
+    "np": "아 콘f피[강]안사"
    },
    "fr": {
     "w": "confiant / confiante",
-    "p": "콩피[강]앙 / 콩피[강]앙트",
+    "p": "콩f피[강]앙 / 콩f피[강]앙트",
     "noun": "la confiance [여]",
-    "np": "라 콩피[강]앙스"
+    "np": "라 콩f피[강]앙스"
    },
    "es": {
     "w": "confiado / confiada",
-    "p": "콘피[강]아도 / 콘피[강]아다",
+    "p": "콘f피[강]아도 / 콘f피[강]아다",
     "noun": "la confianza [여]",
-    "np": "라 콘피[강]안사"
+    "np": "라 콘f피[강]안사"
    },
    "de": {
     "w": "selbstbewusst",
-    "p": "젤프스트베[강]부스트",
+    "p": "젤프스트베[강]v부스트",
     "noun": "das Selbstvertrauen [중]",
-    "np": "다스 젤프스트페어[강]트라우엔"
+    "np": "다스 젤프스트f페어[강]트라우엔"
    },
    "ex": "She walked in looking confident."
   },
@@ -980,45 +980,45 @@ window.RMET_DATA = {
    "ko": "혼란스러운, 헷갈리는",
    "en": {
     "w": "Confused",
-    "p": "컨[강]퓨즈드",
+    "p": "컨[강]f퓨즈드",
     "noun": "the confusion",
-    "np": "더 컨[강]퓨전"
+    "np": "더 컨[강]f퓨전"
    },
    "la": {
     "w": "cōnfūsus / cōnfūsa / cōnfūsum",
-    "p": "콘[장]푸[강]수스 / 콘[장]푸[강]사 / 콘[장]푸[강]숨",
+    "p": "콘[장]f푸[강]수스 / 콘[장]f푸[강]사 / 콘[장]f푸[강]숨",
     "noun": "cōnfūsiō [여]",
-    "np": "콘푸[장]시오"
+    "np": "콘f푸[장]시오"
    },
    "it": {
     "w": "confuso / confusa",
-    "p": "콘[강]푸조 / 콘[강]푸자",
+    "p": "콘[강]f푸조 / 콘[강]f푸자",
     "noun": "la confusione [여]",
-    "np": "라 콘푸지[강]오네"
+    "np": "라 콘f푸지[강]오네"
    },
    "pt": {
     "w": "confuso / confusa",
-    "p": "콘[강]푸주 / 콘[강]푸자",
+    "p": "콘[강]f푸주 / 콘[강]f푸자",
     "noun": "a confusão [여]",
-    "np": "아 콘푸[강]상"
+    "np": "아 콘f푸[강]상"
    },
    "fr": {
     "w": "confus / confuse",
-    "p": "콩[강]퓌 / 콩[강]퓌즈",
+    "p": "콩[강]f퓌 / 콩[강]f퓌즈",
     "noun": "la confusion [여]",
-    "np": "라 콩퓌[강]지옹"
+    "np": "라 콩f퓌[강]지옹"
    },
    "es": {
     "w": "confundido / confundida",
-    "p": "콘푼[강]디도 / 콘푼[강]디다",
+    "p": "콘f푼[강]디도 / 콘f푼[강]디다",
     "noun": "la confusión [여]",
-    "np": "라 콘푸[강]시온"
+    "np": "라 콘f푸[강]시온"
    },
    "de": {
     "w": "verwirrt",
-    "p": "페어[강]비르트",
+    "p": "f페어[강]v비르트",
     "noun": "die Verwirrung [여]",
-    "np": "디 페어[강]비룽"
+    "np": "디 f페어[강]비룽"
    },
    "ex": "I am still confused about the rules."
   },
@@ -1028,7 +1028,7 @@ window.RMET_DATA = {
    "ko": "사색하는, 깊이 생각하는",
    "en": {
     "w": "Contemplative",
-    "p": "컨[강]템플러티브",
+    "p": "컨[강]템플러티v브",
     "noun": "the contemplation",
     "np": "더 컨템[강]플레이션"
    },
@@ -1040,19 +1040,19 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "contemplativo / contemplativa",
-    "p": "콘템플라[강]티보 / 콘템플라[강]티바",
+    "p": "콘템플라[강]티v보 / 콘템플라[강]티v바",
     "noun": "la contemplazione [여]",
     "np": "라 콘템플라치[강]오네"
    },
    "pt": {
     "w": "contemplativo / contemplativa",
-    "p": "콘템플라[강]티부 / 콘템플라[강]티바",
+    "p": "콘템플라[강]티v부 / 콘템플라[강]티v바",
     "noun": "a contemplação [여]",
     "np": "아 콘템플라[강]상"
    },
    "fr": {
     "w": "contemplatif / contemplative",
-    "p": "콩탐플라[강]티프 / 콩탐플라[강]티브",
+    "p": "콩탐플라[강]티f프 / 콩탐플라[강]티v브",
     "noun": "la contemplation [여]",
     "np": "라 콩탐플라[강]시옹"
    },
@@ -1112,9 +1112,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "zufrieden",
-    "p": "추[강]프리덴",
+    "p": "추[강]f프리덴",
     "noun": "die Zufriedenheit [여]",
-    "np": "디 추프리[강]덴하이트"
+    "np": "디 추f프리[강]덴하이트"
    },
    "ex": "The cat let out a contented sigh."
   },
@@ -1124,9 +1124,9 @@ window.RMET_DATA = {
    "ko": "확신하는, 납득한",
    "en": {
     "w": "Convinced",
-    "p": "컨[강]빈스트",
+    "p": "컨[강]v빈스트",
     "noun": "the conviction",
-    "np": "더 컨[강]빅션"
+    "np": "더 컨[강]v빅션"
    },
    "la": {
     "w": "persuāsus / persuāsa / persuāsum",
@@ -1136,21 +1136,21 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "convinto / convinta",
-    "p": "콘[강]빈토 / 콘[강]빈타",
+    "p": "콘[강]v빈토 / 콘[강]v빈타",
     "noun": "la convinzione [여]",
-    "np": "라 콘빈치[강]오네"
+    "np": "라 콘v빈치[강]오네"
    },
    "pt": {
     "w": "convencido / convencida",
-    "p": "콘벤[강]시두 / 콘벤[강]시다",
+    "p": "콘v벤[강]시두 / 콘v벤[강]시다",
     "noun": "a convicção [여]",
-    "np": "아 콘비[강]크상"
+    "np": "아 콘v비[강]크상"
    },
    "fr": {
     "w": "convaincu / convaincue",
-    "p": "콩뱅[강]퀴 (남·여 동일)",
+    "p": "콩v뱅[강]퀴 (남·여 동일)",
     "noun": "la conviction [여]",
-    "np": "라 콩빅[강]시옹"
+    "np": "라 콩v빅[강]시옹"
    },
    "es": {
     "w": "convencido / convencida",
@@ -1220,7 +1220,7 @@ window.RMET_DATA = {
    "ko": "단호한, 결단력 있는",
    "en": {
     "w": "Decisive",
-    "p": "디[강]사이시브",
+    "p": "디[강]사이시v브",
     "noun": "the decision",
     "np": "더 디[강]시전"
    },
@@ -1238,13 +1238,13 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "decisivo / decisiva",
-    "p": "데시[강]시부 / 데시[강]시바",
+    "p": "데시[강]시v부 / 데시[강]시v바",
     "noun": "a decisão [여]",
     "np": "아 데시[강]장"
    },
    "fr": {
     "w": "décisif / décisive",
-    "p": "데시[강]지프 / 데시[강]지브",
+    "p": "데시[강]지f프 / 데시[강]지v브",
     "noun": "la décision [여]",
     "np": "라 데시[강]지옹"
    },
@@ -1268,9 +1268,9 @@ window.RMET_DATA = {
    "ko": "반항적인, 도전적인",
    "en": {
     "w": "Defiant",
-    "p": "디[강]파이언트",
+    "p": "디[강]f파이언트",
     "noun": "the defiance",
-    "np": "더 디[강]파이언스"
+    "np": "더 디[강]f파이언스"
    },
    "la": {
     "w": "contumāx (남·여·중) / contumācis (속격)",
@@ -1280,25 +1280,25 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "sfidante",
-    "p": "스피[강]단테",
+    "p": "스f피[강]단테",
     "noun": "la sfida [여]",
     "np": "라 [강]스피다"
    },
    "pt": {
     "w": "desafiante",
-    "p": "데자피[강]안트",
+    "p": "데자f피[강]안트",
     "noun": "o desafio [남]",
     "np": "우 데자[강]피우"
    },
    "fr": {
     "w": "défiant / défiante",
-    "p": "데피[강]앙 / 데피[강]앙트",
+    "p": "데f피[강]앙 / 데f피[강]앙트",
     "noun": "le défi [남]",
     "np": "르 데[강]피"
    },
    "es": {
     "w": "desafiante",
-    "p": "데사피[강]안테",
+    "p": "데사f피[강]안테",
     "noun": "el desafío [남]",
     "np": "엘 데사[강]피오"
    },
@@ -1400,7 +1400,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "das Verlangen [중]",
-    "p": "다스 페어[강]랑엔",
+    "p": "다스 f페어[강]랑엔",
     "noun": "동사형 verlangen",
     "np": "페어[강]랑엔"
    },
@@ -1426,7 +1426,7 @@ window.RMET_DATA = {
     "w": "abbattuto / abbattuta",
     "p": "아바[강]투토 / 아바[강]투타",
     "noun": "lo sconforto [남]",
-    "np": "로 스콘[강]포르토"
+    "np": "로 스콘[강]f포르토"
    },
    "pt": {
     "w": "desesperado / desesperada",
@@ -1466,9 +1466,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "frūstrātus / frūstrāta / frūstrātum",
-    "p": "프루[장]스[강]트라투스 / 프루[장]스[강]트라타 / 프루[장]스[강]트라툼",
+    "p": "f프루[장]스[강]트라투스 / f프루[장]스[강]트라타 / f프루[장]스[강]트라툼",
     "noun": "frūstrātiō [여]",
-    "np": "프루스트라[장]티오"
+    "np": "f프루스트라[장]티오"
    },
    "it": {
     "w": "deluso / delusa",
@@ -1520,9 +1520,9 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "sconfortato / sconfortata",
-    "p": "스콘포르[강]타토 / 스콘포르[강]타타",
+    "p": "스콘f포르[강]타토 / 스콘f포르[강]타타",
     "noun": "lo sconforto [남]",
-    "np": "로 스콘[강]포르토"
+    "np": "로 스콘[강]f포르토"
    },
    "pt": {
     "w": "desanimado / desanimada",
@@ -1556,39 +1556,39 @@ window.RMET_DATA = {
    "ko": "불신하는, 의심하는",
    "en": {
     "w": "Distrustful",
-    "p": "디스[강]트러스트풀",
+    "p": "디스[강]트러스트f풀",
     "noun": "the distrust",
     "np": "더 디스[강]트러스트"
    },
    "la": {
     "w": "diffīdēns (남·여·중) / diffīdentis (속격)",
-    "p": "디[강]피[장]덴스 / 디피[강]덴티스",
+    "p": "디[강]피[장]덴스 / 디f피[강]덴티스",
     "noun": "diffīdentia [여]",
-    "np": "디피덴[장]티아"
+    "np": "디f피덴[장]티아"
    },
    "it": {
     "w": "diffidente",
-    "p": "디피[강]덴테",
+    "p": "디f피[강]덴테",
     "noun": "la diffidenza [여]",
-    "np": "라 디피[강]덴차"
+    "np": "라 디f피[강]덴차"
    },
    "pt": {
     "w": "desconfiado / desconfiada",
-    "p": "지스콘피[강]아두 / 지스콘피[강]아다",
+    "p": "지스콘f피[강]아두 / 지스콘f피[강]아다",
     "noun": "a desconfiança [여]",
-    "np": "아 지스콘피[강]안사"
+    "np": "아 지스콘f피[강]안사"
    },
    "fr": {
     "w": "méfiant / méfiante",
-    "p": "메피[강]앙 / 메피[강]앙트",
+    "p": "메f피[강]앙 / 메f피[강]앙트",
     "noun": "la méfiance [여]",
-    "np": "라 메피[강]앙스"
+    "np": "라 메f피[강]앙스"
    },
    "es": {
     "w": "desconfiado / desconfiada",
-    "p": "데스콘피[강]아도 / 데스콘피[강]아다",
+    "p": "데스콘f피[강]아도 / 데스콘f피[강]아다",
     "noun": "la desconfianza [여]",
-    "np": "라 데스콘피[강]안사"
+    "np": "라 데스콘f피[강]안사"
    },
    "de": {
     "w": "misstrauisch",
@@ -1652,7 +1652,7 @@ window.RMET_DATA = {
    "ko": "의심스러워하는, 반신반의하는",
    "en": {
     "w": "Doubtful",
-    "p": "[강]다우트풀",
+    "p": "[강]다우트f풀",
     "noun": "the doubt",
     "np": "더 [강]다웃"
    },
@@ -1670,7 +1670,7 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "duvidoso / duvidosa",
-    "p": "두비[강]도주 / 두비[강]도자",
+    "p": "두v비[강]도주 / 두v비[강]도자",
     "noun": "a dúvida [여]",
     "np": "아 [강]두비다"
    },
@@ -1688,7 +1688,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "zweifelnd",
-    "p": "[강]추이펠른트",
+    "p": "[강]추이f펠른트",
     "noun": "der Zweifel [남]",
     "np": "데어 [강]추이펠"
    },
@@ -1718,7 +1718,7 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "envergonhado / envergonhada",
-    "p": "엔베르고[강]냐두 / 엔베르고[강]냐다",
+    "p": "엔v베르고[강]냐두 / 엔v베르고[강]냐다",
     "noun": "o embaraço [남]",
     "np": "우 엔바[강]라수"
    },
@@ -1736,9 +1736,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verlegen",
-    "p": "페어[강]레겐",
+    "p": "f페어[강]레겐",
     "noun": "die Verlegenheit [여]",
-    "np": "디 페어[강]레겐하이트"
+    "np": "디 f페어[강]레겐하이트"
    },
    "ex": "She felt embarrassed by the compliment."
   },
@@ -1832,9 +1832,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "aufgeregt",
-    "p": "아우프게[강]레크트",
+    "p": "아우f프게[강]레크트",
     "noun": "die Aufregung [여]",
-    "np": "디 아우프[강]레궁"
+    "np": "디 아우f프[강]레궁"
    },
    "ex": "The students were excited for the trip."
   },
@@ -1844,9 +1844,9 @@ window.RMET_DATA = {
    "ko": "공상하는, 몽상하는",
    "en": {
     "w": "Fantasizing",
-    "p": "[강]팬터사이징",
+    "p": "[강]f팬터사이징",
     "noun": "the fantasy",
-    "np": "더 [강]팬터시"
+    "np": "더 [강]f팬터시"
    },
    "la": {
     "w": "somniāns (남·여·중) / somniantis (속격)",
@@ -1856,33 +1856,33 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "fantasticante",
-    "p": "판타스티[강]칸테",
+    "p": "f판타스티[강]칸테",
     "noun": "la fantasia [여]",
-    "np": "라 판타[강]지아"
+    "np": "라 f판타[강]지아"
    },
    "pt": {
     "w": "fantasiando",
-    "p": "판타지[강]안두",
+    "p": "f판타지[강]안두",
     "noun": "a fantasia [여]",
-    "np": "아 판타[강]지아"
+    "np": "아 f판타[강]지아"
    },
    "fr": {
     "w": "rêvassant / rêvassante",
-    "p": "레바[강]상 / 레바[강]상트",
+    "p": "레v바[강]상 / 레v바[강]상트",
     "noun": "la rêverie [여]",
-    "np": "라 레브[강]리"
+    "np": "라 레v브[강]리"
    },
    "es": {
     "w": "fantaseando",
-    "p": "판타세[강]안도",
+    "p": "f판타세[강]안도",
     "noun": "la fantasía [여]",
-    "np": "라 판타[강]시아"
+    "np": "라 f판타[강]시아"
    },
    "de": {
     "w": "fantasierend",
-    "p": "판타[강]지렌트",
+    "p": "f판타[강]지렌트",
     "noun": "die Fantasie [여]",
-    "np": "디 판타[강]지"
+    "np": "디 f판타[강]지"
    },
    "ex": "He was fantasizing about a long holiday."
   },
@@ -1892,9 +1892,9 @@ window.RMET_DATA = {
    "ko": "끼를 부리는, 추파를 던지는",
    "en": {
     "w": "Flirtatious",
-    "p": "플러[강]테이셔스",
+    "p": "f플러[강]테이셔스",
     "noun": "the flirtation",
-    "np": "더 플러[강]테이션"
+    "np": "더 f플러[강]테이션"
    },
    "la": {
     "w": "lascīvus / lascīva / lascīvum",
@@ -1904,9 +1904,9 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "flirtante",
-    "p": "플리르[강]탄테",
+    "p": "f플리르[강]탄테",
     "noun": "il flirt [남]",
-    "np": "일 플리르트"
+    "np": "일 f플리르트"
    },
    "pt": {
     "w": "galanteador / galanteadora",
@@ -1916,9 +1916,9 @@ window.RMET_DATA = {
    },
    "fr": {
     "w": "flirteur / flirteuse",
-    "p": "플리르[강]퇴르 / 플리르[강]퇴즈",
+    "p": "f플리르[강]퇴르 / f플리르[강]퇴즈",
     "noun": "le flirt [남]",
-    "np": "르 플리르트"
+    "np": "르 f플리르트"
    },
    "es": {
     "w": "coqueto / coqueta",
@@ -1928,7 +1928,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "flirtend",
-    "p": "플리어[강]텐트",
+    "p": "f플리어[강]텐트",
     "noun": "das Flirten [중]",
     "np": "다스 [강]플리어텐"
    },
@@ -1940,9 +1940,9 @@ window.RMET_DATA = {
    "ko": "허둥대는, 당황한",
    "en": {
     "w": "Flustered",
-    "p": "[강]플러스터드",
+    "p": "[강]f플러스터드",
     "noun": "the fluster",
-    "np": "더 [강]플러스터"
+    "np": "더 [강]f플러스터"
    },
    "la": {
     "w": "turbātus / turbāta / turbātum",
@@ -1952,15 +1952,15 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "confuso / confusa",
-    "p": "콘[강]푸조 / 콘[강]푸자",
+    "p": "콘[강]f푸조 / 콘[강]f푸자",
     "noun": "la confusione [여]",
-    "np": "라 콘푸지[강]오네"
+    "np": "라 콘f푸지[강]오네"
    },
    "pt": {
     "w": "confuso / confusa",
-    "p": "콘[강]푸주 / 콘[강]푸자",
+    "p": "콘[강]f푸주 / 콘[강]f푸자",
     "noun": "a confusão [여]",
-    "np": "아 콘푸[강]상"
+    "np": "아 콘f푸[강]상"
    },
    "fr": {
     "w": "désorienté / désorientée",
@@ -1976,9 +1976,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verwirrt",
-    "p": "페어[강]비르트",
+    "p": "f페어[강]v비르트",
     "noun": "die Verwirrung [여]",
-    "np": "디 페어[강]비룽"
+    "np": "디 f페어[강]비룽"
    },
    "ex": "He got flustered when asked suddenly."
   },
@@ -1988,9 +1988,9 @@ window.RMET_DATA = {
    "ko": "친근한, 다정한",
    "en": {
     "w": "Friendly",
-    "p": "[강]프렌들리",
+    "p": "[강]f프렌들리",
     "noun": "the friendliness",
-    "np": "더 [강]프렌들리니스"
+    "np": "더 [강]f프렌들리니스"
    },
    "la": {
     "w": "amīcus / amīca / amīcum",
@@ -2000,13 +2000,13 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "amichevole",
-    "p": "아미[강]케볼레",
+    "p": "아미[강]케v볼레",
     "noun": "l'amicizia [여]",
     "np": "라미[강]치치아"
    },
    "pt": {
     "w": "amigável",
-    "p": "아미[강]가벨",
+    "p": "아미[강]가v벨",
     "noun": "a amizade [여]",
     "np": "아 아미[강]자지"
    },
@@ -2024,9 +2024,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "freundlich",
-    "p": "[강]프로인틀리히",
+    "p": "[강]f프로인틀리히",
     "noun": "die Freundlichkeit [여]",
-    "np": "디 [강]프로인틀리히카이트"
+    "np": "디 [강]f프로인틀리히카이트"
    },
    "ex": "The staff had a very friendly manner."
   },
@@ -2036,7 +2036,7 @@ window.RMET_DATA = {
    "ko": "감사하는, 고마워하는",
    "en": {
     "w": "Grateful",
-    "p": "[강]그레이트풀",
+    "p": "[강]그레이트f풀",
     "noun": "the gratitude",
     "np": "더 [강]그래티튜드"
    },
@@ -2096,7 +2096,7 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "colpevole",
-    "p": "콜[강]페볼레",
+    "p": "콜[강]페v볼레",
     "noun": "la colpa [여]",
     "np": "라 [강]콜파"
    },
@@ -2132,7 +2132,7 @@ window.RMET_DATA = {
    "ko": "공포에 질린, 기겁한",
    "en": {
     "w": "Horrified",
-    "p": "[강]호리파이드",
+    "p": "[강]호리f파이드",
     "noun": "the horror",
     "np": "더 [강]호러"
    },
@@ -2156,7 +2156,7 @@ window.RMET_DATA = {
    },
    "fr": {
     "w": "horrifié / horrifiée",
-    "p": "오리피[강]에 (남·여 동일)",
+    "p": "오리f피[강]에 (남·여 동일)",
     "noun": "l'horreur [여]",
     "np": "로[강]뢰르"
    },
@@ -2216,9 +2216,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "feindselig",
-    "p": "[강]파인트젤리히",
+    "p": "[강]f파인트젤리히",
     "noun": "die Feindseligkeit [여]",
-    "np": "디 [강]파인트젤리히카이트"
+    "np": "디 [강]f파인트젤리히카이트"
    },
    "ex": "The crowd turned hostile quickly."
   },
@@ -2312,7 +2312,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "flehend",
-    "p": "[강]플레엔트",
+    "p": "[강]f플레엔트",
     "noun": "das Flehen [중]",
     "np": "다스 [강]플레엔"
    },
@@ -2326,7 +2326,7 @@ window.RMET_DATA = {
     "w": "Incredulous",
     "p": "인[강]크레줄러스",
     "noun": "the disbelief",
-    "np": "더 디스빌[강]리프"
+    "np": "더 디스빌[강]리f프"
    },
    "la": {
     "w": "incrēdulus / incrēdula / incrēdulum",
@@ -2372,7 +2372,7 @@ window.RMET_DATA = {
    "ko": "우유부단한, 결정을 못 내리는",
    "en": {
     "w": "Indecisive",
-    "p": "인디[강]사이시브",
+    "p": "인디[강]사이시v브",
     "noun": "the indecision",
     "np": "디 인디[강]시전"
    },
@@ -2420,39 +2420,39 @@ window.RMET_DATA = {
    "ko": "무관심한, 냉담한",
    "en": {
     "w": "Indifferent",
-    "p": "인[강]디퍼런트",
+    "p": "인[강]디f퍼런트",
     "noun": "the indifference",
-    "np": "디 인[강]디퍼런스"
+    "np": "디 인[강]디f퍼런스"
    },
    "la": {
     "w": "indifferēns (남·여·중) / indifferentis (속격)",
-    "p": "인[강]디페렌스 / 인디페[강]렌티스",
+    "p": "인[강]디페렌스 / 인디f페[강]렌티스",
     "noun": "indifferēntia [여]",
-    "np": "인디페렌[장]티아"
+    "np": "인디f페렌[장]티아"
    },
    "it": {
     "w": "indifferente",
-    "p": "인디페[강]렌테",
+    "p": "인디f페[강]렌테",
     "noun": "l'indifferenza [여]",
-    "np": "린디페[강]렌차"
+    "np": "린디f페[강]렌차"
    },
    "pt": {
     "w": "indiferente",
-    "p": "인지페[강]렌트",
+    "p": "인지f페[강]렌트",
     "noun": "a indiferença [여]",
-    "np": "아 인지페[강]렌사"
+    "np": "아 인지f페[강]렌사"
    },
    "fr": {
     "w": "indifférent / indifférente",
-    "p": "앵디페[강]랑 / 앵디페[강]랑트",
+    "p": "앵디f페[강]랑 / 앵디f페[강]랑트",
     "noun": "l'indifférence [여]",
-    "np": "랭디페[강]랑스"
+    "np": "랭디f페[강]랑스"
    },
    "es": {
     "w": "indiferente",
-    "p": "인디페[강]렌테",
+    "p": "인디f페[강]렌테",
     "noun": "la indiferencia [여]",
-    "np": "라 인디페[강]렌시아"
+    "np": "라 인디f페[강]렌시아"
    },
    "de": {
     "w": "gleichgültig",
@@ -2600,7 +2600,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verärgert",
-    "p": "페어[강]에어거트",
+    "p": "f페어[강]에어거트",
     "noun": "der Ärger [남]",
     "np": "데어 [강]에어거"
    },
@@ -2660,9 +2660,9 @@ window.RMET_DATA = {
    "ko": "긴장한, 불안한",
    "en": {
     "w": "Nervous",
-    "p": "[강]너버스",
+    "p": "[강]너v버스",
     "noun": "the nervousness",
-    "np": "더 [강]너버스니스"
+    "np": "더 [강]너v버스니스"
    },
    "la": {
     "w": "nervōsus / nervōsa / nervōsum",
@@ -2672,21 +2672,21 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "nervoso / nervosa",
-    "p": "네르[강]보조 / 네르[강]보자",
+    "p": "네르[강]v보조 / 네르[강]v보자",
     "noun": "il nervosismo [남]",
-    "np": "일 네르보[강]시스모"
+    "np": "일 네르v보[강]시스모"
    },
    "pt": {
     "w": "nervoso / nervosa",
-    "p": "네르[강]보주 / 네르[강]보자",
+    "p": "네르[강]v보주 / 네르[강]v보자",
     "noun": "o nervosismo [남]",
-    "np": "우 네르보[강]시스무"
+    "np": "우 네르v보[강]시스무"
    },
    "fr": {
     "w": "nerveux / nerveuse",
-    "p": "네르[강]뵈 / 네르[강]뵈즈",
+    "p": "네르[강]v뵈 / 네르[강]v뵈즈",
     "noun": "la nervosité [여]",
-    "np": "라 네르보지[강]테"
+    "np": "라 네르v보지[강]테"
    },
    "es": {
     "w": "nervioso / nerviosa",
@@ -2756,9 +2756,9 @@ window.RMET_DATA = {
    "ko": "수심에 잠긴, 깊은 생각에 빠진",
    "en": {
     "w": "Pensive",
-    "p": "[강]펜시브",
+    "p": "[강]펜시v브",
     "noun": "the pensiveness",
-    "np": "더 [강]펜시브니스"
+    "np": "더 [강]펜시v브니스"
    },
    "la": {
     "w": "cōgitābundus / cōgitābunda / cōgitābundum",
@@ -2774,15 +2774,15 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "pensativo / pensativa",
-    "p": "펜사[강]티부 / 펜사[강]티바",
+    "p": "펜사[강]티v부 / 펜사[강]티v바",
     "noun": "a melancolia [여]",
     "np": "아 멜랑코[강]리아"
    },
    "fr": {
     "w": "pensif / pensive",
-    "p": "팡[강]시프 / 팡[강]시브",
+    "p": "팡[강]시f프 / 팡[강]시v브",
     "noun": "la rêverie [여]",
-    "np": "라 레브[강]리"
+    "np": "라 레v브[강]리"
    },
    "es": {
     "w": "pensativo / pensativa",
@@ -2804,9 +2804,9 @@ window.RMET_DATA = {
    "ko": "장난기 있는, 유쾌한",
    "en": {
     "w": "Playful",
-    "p": "[강]플레이풀",
+    "p": "[강]플레이f풀",
     "noun": "the playfulness",
-    "np": "더 [강]플레이풀니스"
+    "np": "더 [강]플레이f풀니스"
    },
    "la": {
     "w": "iocōsus / iocōsa / iocōsum",
@@ -2888,9 +2888,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "beschäftigt",
-    "p": "베[강]셰프티히트",
+    "p": "베[강]셰f프티히트",
     "noun": "die Beschäftigung [여]",
-    "np": "디 베셰프티[강]궁"
+    "np": "디 베셰f프티[강]궁"
    },
    "ex": "He seemed preoccupied all morning."
   },
@@ -2936,9 +2936,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verwirrt",
-    "p": "페어[강]비르트",
+    "p": "f페어[강]v비르트",
     "noun": "die Verwirrung [여]",
-    "np": "디 페어[강]비룽"
+    "np": "디 f페어[강]비룽"
    },
    "ex": "She looked puzzled by the question."
   },
@@ -2996,9 +2996,9 @@ window.RMET_DATA = {
    "ko": "사색적인, 깊이 되돌아보는",
    "en": {
     "w": "Reflective",
-    "p": "리[강]플렉티브",
+    "p": "리[강]f플렉티v브",
     "noun": "the reflection",
-    "np": "더 리[강]플렉션"
+    "np": "더 리[강]f플렉션"
    },
    "la": {
     "w": "meditābundus / meditābunda / meditābundum",
@@ -3008,33 +3008,33 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "riflessivo / riflessiva",
-    "p": "리플레[강]시보 / 리플레[강]시바",
+    "p": "리f플레[강]시v보 / 리f플레[강]시v바",
     "noun": "la riflessione [여]",
-    "np": "라 리플레시[강]오네"
+    "np": "라 리f플레시[강]오네"
    },
    "pt": {
     "w": "reflexivo / reflexiva",
-    "p": "헤플레[강]시부 / 헤플레[강]시바",
+    "p": "헤f플레[강]시v부 / 헤f플레[강]시v바",
     "noun": "a reflexão [여]",
-    "np": "아 헤플레[강]상"
+    "np": "아 헤f플레[강]상"
    },
    "fr": {
     "w": "réfléchi / réfléchie",
-    "p": "레플레[강]시 (남·여 동일)",
+    "p": "레f플레[강]시 (남·여 동일)",
     "noun": "la réflexion [여]",
-    "np": "라 레플렉[강]시옹"
+    "np": "라 레f플렉[강]시옹"
    },
    "es": {
     "w": "reflexivo / reflexiva",
-    "p": "레플레[강]시보 / 레플레[강]시바",
+    "p": "레f플레[강]시보 / 레f플레[강]시바",
     "noun": "la reflexión [여]",
-    "np": "라 레플렉[강]시온"
+    "np": "라 레f플렉[강]시온"
    },
    "de": {
     "w": "reflektierend",
-    "p": "레플렉[강]티렌트",
+    "p": "레f플렉[강]티렌트",
     "noun": "die Reflexion [여]",
-    "np": "디 레플렉[강]시온"
+    "np": "디 레f플렉[강]시온"
    },
    "ex": "She felt reflective on her birthday."
   },
@@ -3044,7 +3044,7 @@ window.RMET_DATA = {
    "ko": "후회하는, 안타까워하는",
    "en": {
     "w": "Regretful",
-    "p": "리[강]그렛풀",
+    "p": "리[강]그렛f풀",
     "noun": "the regret",
     "np": "더 리[강]그레트"
    },
@@ -3140,9 +3140,9 @@ window.RMET_DATA = {
    "ko": "안도한, 한숨 돌린",
    "en": {
     "w": "Relieved",
-    "p": "리[강]리브드",
+    "p": "리[강]리v브드",
     "noun": "the relief",
-    "np": "더 리[강]리프"
+    "np": "더 리[강]리f프"
    },
    "la": {
     "w": "levātus / levāta / levātum",
@@ -3152,13 +3152,13 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "sollevato / sollevata",
-    "p": "솔레[강]바토 / 솔레[강]바타",
+    "p": "솔레[강]v바토 / 솔레[강]v바타",
     "noun": "il sollievo [남]",
     "np": "일 솔[강]리에보"
    },
    "pt": {
     "w": "aliviado / aliviada",
-    "p": "알리비[강]아두 / 알리비[강]아다",
+    "p": "알리v비[강]아두 / 알리v비[강]아다",
     "noun": "o alívio [남]",
     "np": "우 아[강]리비우"
    },
@@ -3464,7 +3464,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "mitfühlend",
-    "p": "[강]미트퓔렌트",
+    "p": "[강]미트f퓔렌트",
     "noun": "das Mitgefühl [중]",
     "np": "다스 미트게[강]퓔"
    },
@@ -3476,7 +3476,7 @@ window.RMET_DATA = {
    "ko": "조심스러운, 머뭇거리는, 잠정적인",
    "en": {
     "w": "Tentative",
-    "p": "[강]텐터티브",
+    "p": "[강]텐터티v브",
     "noun": "the attempt",
     "np": "디 어[강]템프트"
    },
@@ -3488,13 +3488,13 @@ window.RMET_DATA = {
    },
    "it": {
     "w": "tentativo / tentativa",
-    "p": "텐타[강]티보 / 텐타[강]티바",
+    "p": "텐타[강]티v보 / 텐타[강]티v바",
     "noun": "il tentativo [남]",
     "np": "일 텐타[강]티보"
    },
    "pt": {
     "w": "tentativo / tentativa",
-    "p": "텐타[강]티부 / 텐타[강]티바",
+    "p": "텐타[강]티v부 / 텐타[강]티v바",
     "noun": "a tentativa [여]",
     "np": "아 텐타[강]티바"
    },
@@ -3514,7 +3514,7 @@ window.RMET_DATA = {
     "w": "zögernd",
     "p": "초[강]거른트",
     "noun": "der Versuch [남]",
-    "np": "데어 페어[강]주흐"
+    "np": "데어 f페어[강]주흐"
    },
    "ex": "He made a tentative step forward."
   },
@@ -3524,7 +3524,7 @@ window.RMET_DATA = {
    "ko": "겁에 질린, 무서워하는",
    "en": {
     "w": "Terrified",
-    "p": "[강]테리파이드",
+    "p": "[강]테리f파이드",
     "noun": "the terror",
     "np": "더 [강]테러"
    },
@@ -3548,7 +3548,7 @@ window.RMET_DATA = {
    },
    "fr": {
     "w": "terrifié / terrifiée",
-    "p": "테리피[강]에 (남·여 동일)",
+    "p": "테리f피[강]에 (남·여 동일)",
     "noun": "la terreur [여]",
     "np": "라 테[강]뢰르"
    },
@@ -3560,9 +3560,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verängstigt",
-    "p": "페어[강]엥스티히트",
+    "p": "f페어[강]엥스티히트",
     "noun": "die Verängstigung [여]",
-    "np": "디 페어[강]엥스티궁"
+    "np": "디 f페어[강]엥스티궁"
    },
    "ex": "She looked terrified of the dark."
   },
@@ -3572,9 +3572,9 @@ window.RMET_DATA = {
    "ko": "생각에 잠긴, 사려 깊은",
    "en": {
     "w": "Thoughtful",
-    "p": "[강]쏘트풀",
+    "p": "[강]쏘트f풀",
     "noun": "the thoughtfulness",
-    "np": "더 [강]소트풀니스"
+    "np": "더 [강]소트f풀니스"
    },
    "la": {
     "w": "cōgitābundus / cōgitābunda / cōgitābundum",
@@ -3590,13 +3590,13 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "pensativo / pensativa",
-    "p": "펜사[강]티부 / 펜사[강]티바",
+    "p": "펜사[강]티v부 / 펜사[강]티v바",
     "noun": "a atenção [여]",
     "np": "아 아텐[강]상"
    },
    "fr": {
     "w": "réfléchi / réfléchie",
-    "p": "레플레[강]시 (남·여 동일)",
+    "p": "레f플레[강]시 (남·여 동일)",
     "noun": "l'attention [여]",
     "np": "라탕[강]시옹"
    },
@@ -3610,7 +3610,7 @@ window.RMET_DATA = {
     "w": "bedacht",
     "p": "베[강]다흐트",
     "noun": "die Aufmerksamkeit [여]",
-    "np": "디 아우프[강]메르크삼카이트"
+    "np": "디 아우f프[강]메르크삼카이트"
    },
    "ex": "He stood in thoughtful silence."
   },
@@ -3752,9 +3752,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "verstimmt",
-    "p": "페어[강]슈팀트",
+    "p": "f페어[강]슈팀트",
     "noun": "die Verstimmung [여]",
-    "np": "디 페어[강]슈티뭉"
+    "np": "디 f페어[강]슈티뭉"
    },
    "ex": "Don't be upset over small things."
   },
