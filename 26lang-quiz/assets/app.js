@@ -246,7 +246,7 @@ function pickWhy(no, o) {
   }).join('');
   const notes = pickNotes(o);
   return `<div class="pickmap">${chips}</div>` +
-    (o.p ? `<div class="pickpron">발음 ${esc(o.p)}</div>` : '') +
+    (o.p ? `<div class="pickpron">발음 ${stressHtml(o.p)}</div>` : '') +
     (r.length ? `<div class="pickseq">${esc(r.join(' → '))}</div>` : '') +
     (notes.length ? `<ul class="picknotes">${notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') +
     (ORDER_TIP[no] ? `<div class="picktipline">${esc(ORDER_TIP[no])}</div>` : '');
@@ -726,6 +726,17 @@ function showVoiceDiag(code) {
 function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+/* 발음 칸의 [강] — 보라색 굵은 밑줄로 바꾸고 글자로는 남기지 않는다.
+   낱말 앞에 붙은 [강](… [강]마셜)은 뒤 음절, 낱말 뒤에 붙은 [강](마셜[강])은 앞 낱말에 건다. */
+function stressHtml(s) {
+  return esc(s)
+    .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
+    .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
+    .replace(/(^|[\s>])\[강\]([^\s<>\[\]&])/g, '$1<span class="pron-stress">$2</span>')
+    .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+    .replace(/\[강\]/g, '');
+}
+function stripStress(s) { return String(s == null ? '' : s).replace(/\[강\]/g, ''); }
 /* 데이터에 들어 있는 <b>·<i>·<u>·<br>만 살린다. */
 function rich(s) {
   if (s == null) return '';
@@ -815,7 +826,7 @@ function pronHtml(pron, cls) {
   if (!SET.pron || !pron) return '';
   const { base, tone } = splitPron(pron);
   const t = (SET.tone && tone) ? ` <span class="tone">${esc(tone)}</span>` : '';
-  return `<span class="${cls || 'pron'}">${esc(base)}${t}</span>`;
+  return `<span class="${cls || 'pron'}">${stressHtml(base)}${t}</span>`;
 }
 function pronText(pron) {
   if (!SET.pron || !pron) return '';
@@ -1601,7 +1612,7 @@ function renderOrder() {
       ${o.done ? `
         <div class="answerbox">
           <div class="lbl">${o.ok ? '정답이에요 ✓' : '정답'}${it.say && it.say.t ? spkBtn('a') : ''}</div>
-          <div class="body"><b>${esc(it.answer)}</b>${it.pron ? `<span class="pron">${esc(it.pron)}</span>` : ''}</div>
+          <div class="body"><b>${esc(it.answer)}</b>${it.pron ? `<span class="pron">${stressHtml(it.pron)}</span>` : ''}</div>
           ${it.why ? `<div class="why">${it.why}</div>` : ''}
         </div>
         ${o.ok && o.auto && SET.autoNext !== false ? `<div class="autonext">정답! 곧 다음 문제로 넘어가요 · <button type="button" class="lnk" data-pause="1">⏸ 여기서 멈추기</button></div>` : ''}
@@ -2260,7 +2271,7 @@ async function renderGrammarSetup() {
         prompt: `<div class="qtext"><span class="big">${esc(showEn ? en : ko)}</span></div>`,
         sub: `<b>${esc(verbEn)}</b> ${esc(verbKo)} · ${esc(tense)} · ${esc(person)} — ${esc(lname)}로?`,
         sayPrompt: showEn ? { t: en, c: 'en-GB', n: '영어' } : null,
-        opts: optsRaw.map(j => ({ html: `<b>${esc(lang[j][0])}</b>`, note: esc(pronText(lang[j][1])), say: { t: lang[j][0], c: vcode, n: lname } })),
+        opts: optsRaw.map(j => ({ html: `<b>${esc(lang[j][0])}</b>`, note: esc(stripStress(pronText(lang[j][1]))), say: { t: lang[j][0], c: vcode, n: lname } })),
         correct: optsRaw.indexOf(i),
         sayAnswer: { t: correct, c: vcode, n: lname },
         why: '',
@@ -2316,7 +2327,7 @@ async function renderGrammarSetup() {
               return `<div class="vline">
                 <span class="vperson">${esc(r.person)}</span>
                 <b class="vnative">${esc(r.native)}</b>
-                ${r.pron ? `<span class="vpron">${esc(pronText(r.pron))}</span>` : ''}
+                ${r.pron ? `<span class="vpron">${stressHtml(pronText(r.pron))}</span>` : ''}
                 ${spkBtn('s' + n)}
                 <span class="vsent">${esc(r.en)} · ${esc(r.ko)}</span>
               </div>`;
@@ -2527,7 +2538,7 @@ async function renderWordsSetup() {
             title: `${lname} · 뜻 → 원어`,
             prompt: `<div class="qtext"><span class="big">${esc(ko)}</span></div>`,
             sub: `<b>${esc(lname)}</b>로 무엇이라고 할까요?${showEn && en && en.toLowerCase() !== nat.toLowerCase() ? ` <span style="color:var(--ink3)">(${esc(en)})</span>` : ''}`,
-            opts: optsRaw.map(o => ({ html: `<b>${esc(lang[o.j][0])}</b>`, note: pronText(lang[o.j][1]) ? esc(pronText(lang[o.j][1])) : '', say: sayOf(lang[o.j][0]) })),
+            opts: optsRaw.map(o => ({ html: `<b>${esc(lang[o.j][0])}</b>`, note: pronText(lang[o.j][1]) ? esc(stripStress(pronText(lang[o.j][1]))) : '', say: sayOf(lang[o.j][0]) })),
             correct: correctIdx,
             sayAnswer: sayOf(nat),
             why: '',

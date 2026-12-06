@@ -18,6 +18,13 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  /* 발음 칸의 [강] — 강세는 뒤에 오는 음절이므로 그 한 글자를 보라색 굵은 밑줄로 바꾸고,
+     [강] 글자는 화면에 남기지 않는다. */
+  function stressHtml(s) {
+    return esc(s)
+      .replace(/\[강\]([^\s<>\[\]&])/g, '<span class="pron-stress">$1</span>')
+      .replace(/\[강\]/g, '');
+  }
   function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
   function shuffle(a) {
     var r = a.slice();
@@ -577,7 +584,7 @@
     $('ansResult').textContent = isRight ? '⭕ 정답!' : '❌ 오답 — 초록색이 정답';
 
     $('ansWord').textContent = w[q.lang].w;
-    $('ansPron').textContent = w[q.lang].p ? '발음 ' + w[q.lang].p : '';
+    $('ansPron').innerHTML = w[q.lang].p ? '발음 ' + stressHtml(w[q.lang].p) : '';
     $('ansNoun').innerHTML = nounHTML(w[q.lang]) ? esc(L.name) + ' · ' + nounHTML(w[q.lang]) : '';
     $('ansKtx').textContent = '뜻: ' + w.ko;
 
@@ -664,7 +671,7 @@
         var L = LANG[x.lang];
         return '<div class="langrow"><div class="lhead"><span class="lname">' + L.flag + ' ' + esc(L.name) + '</span></div>' +
           '<div class="lword">' + esc(x.w[x.lang].w) + '</div>' +
-          '<div class="lpron">' + esc(x.w[x.lang].p) + '</div>' +
+          '<div class="lpron">' + stressHtml(x.w[x.lang].p) + '</div>' +
           '<div class="lnoun">' + esc(x.w.ko) + '</div></div>';
       }).join('');
     }
@@ -729,7 +736,7 @@
 
     var html = '<div class="card wcard">';
     html += '<div class="head"><div><div class="wtitle">' + esc(w.en.w) + '</div>' +
-      '<div class="wpron">' + esc(w.en.p) + '</div></div>' +
+      '<div class="wpron">' + stressHtml(w.en.p) + '</div></div>' +
       '<button class="starbtn ' + (starOn(w.n) ? 'on' : '') + '" id="cardStar">' + (starOn(w.n) ? '★' : '☆') + '</button></div>';
     html += '<div class="wko">' + esc(w.ko) + '</div>';
     html += '<div class="wmetaline">#' + w.n + ' · RMET 문항 ' + esc(w.q) + '</div>';
@@ -742,7 +749,7 @@
         '<div class="lhead"><span class="lname">' + L.flag + ' ' + esc(L.name) + (L.note ? ' · ' + esc(L.note) : '') + '</span>' +
         '<button class="lspk" data-speak="' + L.code + '">🔊</button></div>' +
         '<div class="lword">' + esc(o.w) + '</div>' +
-        '<div class="lpron">' + esc(o.p) + '</div>' +
+        '<div class="lpron">' + stressHtml(o.p) + '</div>' +
         (o.noun ? '<div class="lnoun">' + nounHTML(o) + '</div>' : '') +
         '</div>';
     });

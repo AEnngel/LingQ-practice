@@ -649,3 +649,7 @@ html.memo-open, html.memo-open body { overflow: hidden; }
 /* 정답 자동 넘김 (문장 순서) */
 .autonext{margin:8px 0 2px;padding:8px 10px;border-radius:10px;background:#ecfdf5;color:#166534;font-size:.84rem;font-weight:700;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .autonext .lnk{border:0;background:none;color:#1d4ed8;font:inherit;font-weight:800;text-decoration:underline;padding:0;cursor:pointer}
+
+/* 발음 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
+.pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media (prefers-color-scheme: dark) { .pron-stress{color:#a78bfa} }

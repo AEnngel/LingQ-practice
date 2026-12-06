@@ -179,6 +179,7 @@
     font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
   .pron,.ko{margin:0;font-size:.85rem;line-height:1.62;display:flex;gap:7px}
   .pron{color:var(--teal)}
+  .pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}
   .ko{color:#334155;margin-top:5px}
   .pron .lbl,.ko .lbl{flex:none;font-size:.64rem;font-weight:800;letter-spacing:.04em;padding:2px 5px;border-radius:5px;height:1.5em;line-height:1.25}
   .pron .lbl{background:#e6f4f1;color:#0f766e}
@@ -275,6 +276,15 @@
     return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){
       return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];
     });
+  }
+  /* 발음 칸의 [강] — 보라색 굵은 밑줄로 바꾸고 글자로는 남기지 않는다 */
+  function stressHtml(s){
+    return esc(s)
+      .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
+      .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
+      .replace(/(^|[\s>])\[강\]([^\s<>\[\]&])/g, '$1<span class="pron-stress">$2</span>')
+      .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+      .replace(/\[강\]/g, '');
   }
   /* 프랑스어만: 콜론·세미콜론 앞 공백이 줄 끝에 떨어지지 않도록 묶는다 */
   function tx(s, lang){
@@ -607,7 +617,7 @@
       '<div class="sen-head"><span class="num">' + (s.no || "") + '</span>'
       + '<button class="say" type="button" aria-label="이 문장 듣기" title="듣기">🔊</button></div>'
       + '<p class="orig" lang="' + esc(lang) + '">' + tx(text, lang) + '</p>'
-      + '<p class="pron"><span class="lbl">발음</span><span class="t">' + esc(s.pron) + '</span></p>'
+      + '<p class="pron"><span class="lbl">발음</span><span class="t">' + stressHtml(s.pron) + '</span></p>'
       + '<p class="ko"><span class="lbl">해석</span><span class="t">' + esc(s.ko) + '</span></p>';
     c.querySelector(".say").addEventListener("click", function(ev){
       ev.stopPropagation();

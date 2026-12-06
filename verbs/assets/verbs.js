@@ -119,7 +119,7 @@ function sayBtn(text, code) {
   return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}" aria-label="듣기" title="듣기">🔊</button>`;
 }
 function cell(nat, pron, cls) {
-  return `<div class="nat${cls ? ' ' + cls : ''}">${esc(nat)}</div>` + (pron ? `<div class="pron">${esc(pron)}</div>` : '');
+  return `<div class="nat${cls ? ' ' + cls : ''}">${esc(nat)}</div>` + (pron ? `<div class="pron">${stressHtml(pron)}</div>` : '');
 }
 function renderCard(d) {
   const v = d.v;
@@ -176,7 +176,7 @@ function renderCard(d) {
             const r = d.rows.find(x => x[0] === t && x[1] === p);
             const c = r[2][l.no - 1];
             const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? r[3] : r[4])}</div>` : '';
-            return `<td><div class="nrow"><span class="n">${esc(c[0])}</span>${sayBtn(c[0], codeOf(l.no))}</div>${c[1] ? `<div class="p">${esc(c[1])}</div>` : ''}${tone}</td>`;
+            return `<td><div class="nrow"><span class="n">${esc(c[0])}</span>${sayBtn(c[0], codeOf(l.no))}</div>${c[1] ? `<div class="p">${stressHtml(c[1])}</div>` : ''}${tone}</td>`;
           }).join('');
           return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>${cells}</tr>`;
         }).join('')}</tbody>

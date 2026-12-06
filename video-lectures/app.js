@@ -23,6 +23,13 @@
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  /* 발음 칸의 [강] — 강세는 [강] 뒤 음절이므로 그 한 글자를 보라색 굵은 밑줄로 바꾸고,
+     [강] 글자는 화면에 남기지 않는다. */
+  function stressHtml(s) {
+    return esc(s)
+      .replace(/\[강\]([^\s<>\[\]&])/g, '<span class="pron-stress">$1</span>')
+      .replace(/\[강\]/g, '');
+  }
   function mdInline(s) {
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   }
@@ -181,7 +188,7 @@
       }).join('') + '</div>';
       h += '<div class="card"><h2>명대사</h2>' + d.quotes.map(function (q, i) {
         return '<div class="quote"><div class="en">' + esc(q[0]) + '</div>' +
-          '<div class="pron">' + esc(q[1]) + '</div>' +
+          '<div class="pron">' + stressHtml(q[1]) + '</div>' +
           '<div class="ko">' + esc(q[2]) + '</div>' +
           '<div class="acts"><button class="btn sm" data-say="' + i + '">🔊 듣기</button></div></div>';
       }).join('') + rateBar() + '</div>';
@@ -193,7 +200,7 @@
       h += '<div class="card"><h2>핵심 문장 3</h2>' + d.quotes.map(function (q, i) {
         var pron = q.length > 2 ? q[1] : '', ko = q[q.length - 1];
         return '<div class="quote"><div class="en">' + esc(q[0]) + '</div>' +
-          (pron ? '<div class="pron">' + esc(pron) + '</div>' : '') +
+          (pron ? '<div class="pron">' + stressHtml(pron) + '</div>' : '') +
           '<div class="ko">' + esc(ko) + '</div>' +
           '<div class="acts"><button class="btn sm" data-say="' + i + '">🔊 듣기</button></div></div>';
       }).join('') + rateBar() + '</div>';
@@ -224,7 +231,7 @@
         var noteMode = (d.id === 'x-femrights');   /* 4번째 칸이 한국어 쓰임 설명 */
         return '<div class="word"><div class="row" style="justify-content:space-between"><div class="en">' + esc(en) + '</div>' +
           '<button class="btn sm" data-say="' + i + '">🔊</button></div>' +
-          '<div class="pron">' + esc(pron) + '</div><div class="mean">' + mdInline(mean) + '</div>' +
+          '<div class="pron">' + stressHtml(pron) + '</div><div class="mean">' + mdInline(mean) + '</div>' +
           (noteMode && ex ? '<div class="ex">쓰임 · ' + esc(ex) + '</div>' : '') +
           (!noteMode && ex ? '<div class="ex">' + esc(ex) + (exKo ? '<em>' + esc(exKo) + '</em>' : '') +
             '<div class="acts"><button class="btn sm" data-sayex="' + i + '">🔊 예문</button></div></div>' : '') + '</div>';
@@ -339,7 +346,7 @@
     h += '<div class="card sents" id="sents">' + part.sents.map(function (s, i) {
       var head = drama ? '<div class="no">' + (i + 1) + ' · <b>' + esc(s[0]) + '</b></div>' : '<div class="no">' + s[0] + '</div>';
       return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0">' + head +
-        '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + scriptText(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
+        '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + stressHtml(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
         '<div class="acts"><button class="btn sm" data-playsent="' + i + '">🔊 듣기</button></div></div>';
     }).join('') + '</div>';
     return h;

@@ -302,3 +302,6 @@ main { padding: 16px 16px 24px; max-width: 720px; margin: 0 auto; }
   .qprompt { font-size: 23px; }
   .wcard .wtitle { font-size: 23px; }
 }
+
+/* 발음 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
+.pron-stress { color: #7c3aed; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }

@@ -157,3 +157,6 @@ footer{text-align:center;font-size:11px;color:#9aa5b8;padding:20px 10px 30px;lin
   transition:opacity .2s ease,transform .2s ease;pointer-events:none;line-height:1.4;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 발음 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
+.pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}

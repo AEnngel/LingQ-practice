@@ -108,6 +108,8 @@
   .redzone{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:6px 10px;
     display:flex;gap:8px;justify-content:center;z-index:70}
   .hide{display:none!important}
+  /* 발음 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
+  .pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}
   .note{font-size:.74rem;color:var(--ink3);margin-top:6px}
   .badge{display:inline-block;font-size:.68rem;font-weight:800;color:#fff;background:var(--accent);border-radius:6px;padding:1px 6px}
   .s20lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:2px 0 8px}
@@ -148,7 +150,7 @@
 </script>
 <header class="top">
   <div class="top-in">
-    <h1>🎬 영상·강의 <span class="ver">v4</span></h1>
+    <h1>🎬 영상·강의 <span class="ver">v5</span></h1>
     <span class="sub" id="courseSub">셰익스피어 1화 · CS229 · X</span>
   </div>
 </header>
@@ -157,6 +159,6 @@
 </main>
 <script src="../assets/fixnotes.js?v=3"></script>
 <script src="scripts20.js?v=1"></script>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

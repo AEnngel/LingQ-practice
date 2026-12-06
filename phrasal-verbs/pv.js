@@ -93,7 +93,7 @@ function render() {
           <div style="flex:1">
             <div class="lname">${lang}. ${esc(lname)} · 구동사</div>
             <div class="word">${esc(wc[0])}</div>
-            ${wc[1] ? `<div class="wpron">${esc(wc[1])}</div>` : ''}
+            ${wc[1] ? `<div class="wpron">${stressHtml(wc[1])}</div>` : ''}
             ${(lang === 25 || lang === 26) ? `<div class="py">${esc(lang === 25 ? d.py : d.jy)}</div>` : ''}
           </div>
           ${sayBtn(wc[0], code, acode)}
@@ -102,7 +102,7 @@ function render() {
           <div style="flex:1">
             <div class="lead" style="font-size:11px;font-weight:800;color:#8792a6">예문</div>
             <div class="sent">${esc(ec[0])}</div>
-            ${ec[1] ? `<div class="spron">${esc(ec[1])}</div>` : ''}
+            ${ec[1] ? `<div class="spron">${stressHtml(ec[1])}</div>` : ''}
             ${(lang === 25 || lang === 26) ? `<div class="py">${esc(lang === 25 ? d.epy : d.ejy)}</div>` : ''}
           </div>
           ${sayBtn(ec[0], code, acode)}
@@ -116,8 +116,8 @@ function render() {
         const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? d.py : d.jy)} · ${esc(l.no === 25 ? d.epy : d.ejy)}</div>` : '';
         const lc = codeOf(l.no), lac = audioCodeOf(l.no);
         return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>
-          <td><div class="nrow"><span class="n">${esc(w[0])}</span>${sayBtn(w[0], lc, lac)}</div>${w[1] ? `<div class="p">${esc(w[1])}</div>` : ''}</td>
-          <td><div class="nrow"><span class="n">${esc(e[0])}</span>${sayBtn(e[0], lc, lac)}</div>${e[1] ? `<div class="p">${esc(e[1])}</div>` : ''}${tone}</td></tr>`;
+          <td><div class="nrow"><span class="n">${esc(w[0])}</span>${sayBtn(w[0], lc, lac)}</div>${w[1] ? `<div class="p">${stressHtml(w[1])}</div>` : ''}</td>
+          <td><div class="nrow"><span class="n">${esc(e[0])}</span>${sayBtn(e[0], lc, lac)}</div>${e[1] ? `<div class="p">${stressHtml(e[1])}</div>` : ''}${tone}</td></tr>`;
       }).join('')}</tbody></table></div>`;
   }
 

@@ -7,6 +7,14 @@ const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const esc = s => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+/* 발음 칸의 [강] — 보라색 굵은 밑줄로 바꾸고 글자로는 남기지 않는다.
+   낱말 뒤에 붙은 [강](마셜[강])은 그 앞 낱말에, 낱말 앞에 붙은 [강]([강]마셜)은 뒤 음절에 건다. */
+const stressHtml = s => esc(s)
+  .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
+  .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
+  .replace(/(^|[\s>])\[강\]([^\s<>\[\]&])/g, '$1<span class="pron-stress">$2</span>')
+  .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+  .replace(/\[강\]/g, '');
 
 const store = {
   get(k, d) { try { const v = localStorage.getItem('lqpv.' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },

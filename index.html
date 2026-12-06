@@ -145,6 +145,8 @@
   .hidden-blur { filter: blur(5px); cursor: pointer; user-select: none; }
   .tag-stress { color: var(--stress); font-weight: 700; font-size: 0.85em; }
   .tag-tone { color: var(--tone); font-weight: 700; font-size: 0.85em; }
+  /* 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
+  .pron-stress { color: #7c3aed; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.9rem; }
   th, td { border-bottom: 1px solid var(--border); padding: 7px 6px; text-align: left; vertical-align: top; }
   th { font-size: 0.76rem; color: var(--muted); font-weight: 700; background: var(--bg); position: sticky; top: 0; }
@@ -299,7 +301,7 @@
 <header>
   <div class="header-inner">
     <div class="title-row">
-      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v20</span> <span class="range">1a~60c · 180편</span></h1>
+      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v21</span> <span class="range">1a~60c · 180편</span></h1>
       <div class="tabs">
         <button class="tab-btn active" data-mode="card">카드 학습</button>
         <button class="tab-btn" data-mode="quiz">퀴즈</button>
@@ -466,8 +468,16 @@ function esc(s) {
 }
 function formatTags(str) {
   return esc(str)
-    .replace(/\[(강|장|강·장)\]/g, '<span class="tag-stress">[$1]</span>')
-    .replace(/\[(높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)\]/g, '<span class="tag-tone">[$1]</span>');
+    .replace(/\[(높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)\]/g, '<span class="tag-tone">[$1]</span>')
+    /* 강세 [강]은 앞 낱말을 보라색 굵은 밑줄로 바꾸고, [강] 글자는 남기지 않는다.
+       장음 [장]은 지금처럼 칩으로 남긴다. */
+    .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
+    .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
+    .replace(/([^\s<>\[\]&]+)\[강·장\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
+    .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+    .replace(/\[강·장\]/g, '<span class="tag-stress">[장]</span>')
+    .replace(/\[강\]/g, '')
+    .replace(/(^|[^>])\[장\]/g, '$1<span class="tag-stress">[장]</span>');
 }
 function makeNaturalPron(str) {
   var s = String(str);
@@ -554,7 +564,7 @@ function renderStoryTitle() {
   var avail = meta ? langInStory(meta, curLangCode) : false;
   var h = '<div class="st-native">' + esc(row[0]) + '</div>';
   if (curLangCode !== 'ko' && avail) {
-    if (row[1]) h += '<div class="st-line st-pron"><span class="st-tag">발음</span>' + esc(row[1]) + '</div>';
+    if (row[1]) h += '<div class="st-line st-pron"><span class="st-tag">발음</span>' + formatTags(row[1]) + '</div>';
     if (row[2]) h += '<div class="st-line st-ko"><span class="st-tag">뜻</span>' + esc(row[2]) + '</div>';
   } else if (curLangCode !== 'ko' && !avail) {
     h += '<div class="st-line st-ko"><span class="st-tag">안내</span>이 회차에는 이 언어 본문이 없습니다</div>';

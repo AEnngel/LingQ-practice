@@ -52,7 +52,7 @@ function wordTable(words) {
     <thead><tr><th>단어</th><th>발음</th><th>뜻</th></tr></thead>
     <tbody>${words.map(w => `<tr>
       <td class="w">${esc(w[0])}</td>
-      <td class="p">${esc(w[1])}</td>
+      <td class="p">${stressHtml(w[1])}</td>
       <td class="g">${esc(w[2])}</td></tr>`).join('')}</tbody>
   </table></div>`;
 }
@@ -94,7 +94,7 @@ function render() {
           <div style="flex:1;min-width:0">
             <div class="lname">${lang}. ${esc(lname)} · 구동사</div>
             <div class="word">${esc(term ? term[0] : '')}</div>
-            ${term && term[1] ? `<div class="wpron">${esc(term[1])}</div>` : ''}
+            ${term && term[1] ? `<div class="wpron">${stressHtml(term[1])}</div>` : ''}
             ${tpy ? `<div class="py">${esc(tpy)}</div>` : ''}
             ${(def && lang > 2) ? `<div class="sent" style="font-size:12.5px;color:#5a6478">${esc(def)}</div>` : ''}
           </div>
@@ -114,7 +114,7 @@ function render() {
           <div class="row" style="align-items:flex-start;flex-wrap:nowrap;margin-top:6px">
             <div style="flex:1;min-width:0">
               ${lang > 2 ? `<div class="tline">${esc(x.t[lang - 1])}</div>` : ''}
-              ${x.p[lang - 1] ? `<div class="tpron">${esc(x.p[lang - 1])}</div>` : ''}
+              ${x.p[lang - 1] ? `<div class="tpron">${stressHtml(x.p[lang - 1])}</div>` : ''}
               ${(x.py && x.py[lang - 1]) ? `<div class="py">${esc(x.py[lang - 1])}</div>` : ''}
               ${wordTable(x.w[lang - 1])}
             </div>
@@ -131,10 +131,10 @@ function render() {
           const s = x.t[l.no - 1] || '';
           const p = x.p[l.no - 1] || '';
           const py = (x.py && x.py[l.no - 1]) || '';
-          return `<div style="margin-top:3px"><div class="n">${esc(s)}</div>${p ? `<div class="p">${esc(p)}</div>` : ''}${py ? `<div class="py">${esc(py)}</div>` : ''}</div>`;
+          return `<div style="margin-top:3px"><div class="n">${esc(s)}</div>${p ? `<div class="p">${stressHtml(p)}</div>` : ''}${py ? `<div class="py">${esc(py)}</div>` : ''}</div>`;
         }).join('');
         return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>
-          <td><div class="nrow"><span class="n">${esc(tm[0])}</span>${sayBtn(tm[0], lc, audioCodeOf(l.no))}</div>${tm[1] ? `<div class="p">${esc(tm[1])}</div>` : ''}</td>
+          <td><div class="nrow"><span class="n">${esc(tm[0])}</span>${sayBtn(tm[0], lc, audioCodeOf(l.no))}</div>${tm[1] ? `<div class="p">${stressHtml(tm[1])}</div>` : ''}</td>
           <td>${exs}</td></tr>`;
       }).join('')}</tbody></table></div>`;
   }
