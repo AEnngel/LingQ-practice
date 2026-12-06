@@ -471,10 +471,10 @@ function formatTags(str) {
     .replace(/\[(높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)\]/g, '<span class="tag-tone">[$1]</span>')
     /* 강세 [강]은 앞 낱말을 보라색 굵은 밑줄로 바꾸고, [강] 글자는 남기지 않는다.
        장음 [장]은 지금처럼 칩으로 남긴다. */
-    .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
-    .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
-    .replace(/([^\s<>\[\]&]+)\[강·장\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
-    .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+    .replace(/([^\s<>\[\]&()（）]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
+    .replace(/([^\s<>\[\]&()（）]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
+    .replace(/([^\s<>\[\]&()（）]+)\[강·장\]/g, '<span class="pron-stress">$1</span><span class="tag-stress">[장]</span>')
+    .replace(/([^\s<>\[\]&()（）]+)\[강\]/g, '<span class="pron-stress">$1</span>')
     .replace(/\[강·장\]/g, '<span class="tag-stress">[장]</span>')
     .replace(/\[강\]/g, '')
     .replace(/(^|[^>])\[장\]/g, '$1<span class="tag-stress">[장]</span>');

@@ -730,10 +730,10 @@ function esc(s) {
    낱말 앞에 붙은 [강](… [강]마셜)은 뒤 음절, 낱말 뒤에 붙은 [강](마셜[강])은 앞 낱말에 건다. */
 function stressHtml(s) {
   return esc(s)
-    .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
-    .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
+    .replace(/([^\s<>\[\]&()（）]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
+    .replace(/([^\s<>\[\]&()（）]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
     .replace(/(^|[\s>])\[강\]([^\s<>\[\]&])/g, '$1<span class="pron-stress">$2</span>')
-    .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+    .replace(/([^\s<>\[\]&()（）]+)\[강\]/g, '<span class="pron-stress">$1</span>')
     .replace(/\[강\]/g, '');
 }
 function stripStress(s) { return String(s == null ? '' : s).replace(/\[강\]/g, ''); }

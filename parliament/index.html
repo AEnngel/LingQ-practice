@@ -280,10 +280,10 @@
   /* 발음 칸의 [강] — 보라색 굵은 밑줄로 바꾸고 글자로는 남기지 않는다 */
   function stressHtml(s){
     return esc(s)
-      .replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
-      .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
+      .replace(/([^\s<>\[\]&()（）]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
+      .replace(/([^\s<>\[\]&()（）]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
       .replace(/(^|[\s>])\[강\]([^\s<>\[\]&])/g, '$1<span class="pron-stress">$2</span>')
-      .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+      .replace(/([^\s<>\[\]&()（）]+)\[강\]/g, '<span class="pron-stress">$1</span>')
       .replace(/\[강\]/g, '');
   }
   /* 프랑스어만: 콜론·세미콜론 앞 공백이 줄 끝에 떨어지지 않도록 묶는다 */

@@ -27,7 +27,7 @@
      [강] 글자는 화면에 남기지 않는다. */
   function stressHtml(s) {
     return esc(s)
-      .replace(/\[강\]([^\s<>\[\]&])/g, '<span class="pron-stress">$1</span>')
+      .replace(/\[강\]([^\s<>\[\]&()（）])/g, '<span class="pron-stress">$1</span>')
       .replace(/\[강\]/g, '');
   }
   function mdInline(s) {
