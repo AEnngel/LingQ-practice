@@ -85,6 +85,7 @@
   .ko-main{font-size:1rem;line-height:1.55;font-weight:600}
   .tr{font-size:.98rem;line-height:1.55}
   .pron{font-size:.85rem;color:#0f766e;margin-top:3px;word-break:keep-all}
+  .pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}
   .ph{font-size:.8rem;color:#9a3412;margin-top:2px;font-style:italic;word-break:break-word}
   .trans{font-size:.86rem;color:#57534e;margin-top:3px}
   .trans.en2{font-size:.9rem}
@@ -255,6 +256,16 @@
 
   function save(){ st={cur:cur,done:[...doneSet],rate:rate,showKo:showKo,lang:curLang}; localStorage.setItem(LS,JSON.stringify(st)); }
   function meta(){ return LANGS.find(l=>l.n===curLang)||LANGS[1]; }
+
+  /* 발음 칸의 [강] — 보라색 굵은 밑줄로 바꾸고 글자로는 남기지 않는다 */
+  function pronHTML(str){
+    const e = String(str == null ? "" : str).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    return e.replace(/([^\s<>\[\]&]+)\[장\]\[강\]/g, '<span class="pron-stress">$1</span>[장]')
+            .replace(/([^\s<>\[\]&]+)\[강\]\[장\]/g, '<span class="pron-stress">$1</span>[장]')
+            .replace(/(^|[\s>])\[강\]([^\s<>\[\]&])/g, '$1<span class="pron-stress">$2</span>')
+            .replace(/([^\s<>\[\]&]+)\[강\]/g, '<span class="pron-stress">$1</span>')
+            .replace(/\[강\]/g, "");
+  }
 
   let tmr=null;
   function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("show");
@@ -504,15 +515,15 @@
       }
       main.textContent=mainText;
       body.appendChild(main);
-      if(m.n===2&&row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.textContent=row[1]; body.appendChild(pr); }
+      if(m.n===2&&row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.innerHTML=pronHTML(row[1]); body.appendChild(pr); }
       if(m.n>2){
-        if(row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.textContent=row[1]; body.appendChild(pr); }
+        if(row&&row[1]){ const pr=document.createElement("div"); pr.className="pron"; pr.innerHTML=pronHTML(row[1]); body.appendChild(pr); }
         if(row&&row[2]){ const ph=document.createElement("div"); ph.className="ph"; ph.textContent=row[2]; body.appendChild(ph); }
         if(!tr){ const w=document.createElement("div"); w.className="pron"; w.textContent="이 언어 자료를 불러오지 못해 영어 원문으로 보여 줍니다."; body.appendChild(w); }
       }
       const sub=document.createElement("div"); sub.className=transCls+(showKo?"":" hidden"); sub.textContent=transText;
       body.appendChild(sub);
-      if(m.n===1&&row&&row[1]){ const pr=document.createElement("div"); pr.className="pron trans-pron"+(showKo?"":" hidden"); pr.textContent=row[1]; body.appendChild(pr); }
+      if(m.n===1&&row&&row[1]){ const pr=document.createElement("div"); pr.className="pron trans-pron"+(showKo?"":" hidden"); pr.innerHTML=pronHTML(row[1]); body.appendChild(pr); }
       const pb=document.createElement("button"); pb.className="play"; pb.textContent="🔊";
       pb.setAttribute("aria-label","듣기");
       pb.onclick=(ev)=>{ ev.stopPropagation(); queueOn=false; $("allbtn").textContent="전체 이어듣기"; playAt(i); };
