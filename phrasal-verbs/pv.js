@@ -6,6 +6,8 @@ let DATA = null;
 
 function langOf(no) { return DATA.langs.find(l => l.no === no); }
 function codeOf(no) { const l = langOf(no); return l ? l.tts : 'en-GB'; }
+/* mp3 음원 폴더용 코드 — 셔틀랜드·오크니는 화면 TTS 코드(sco)와 음원 폴더(shet·ork)가 다르다 */
+function audioCodeOf(no) { const l = langOf(no); if (!l) return 'en-GB'; return (l.code === 'shet' || l.code === 'ork') ? l.code : l.tts; }
 function itemOf(i) { return DATA.items.find(x => x.i === i); }
 
 function readHash() {
@@ -42,8 +44,8 @@ function renderList() {
   ).join('');
 }
 
-function sayBtn(text, code) {
-  return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}" aria-label="듣기" title="듣기">🔊</button>`;
+function sayBtn(text, code, audioCode) {
+  return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}"${audioCode && audioCode !== code ? ` data-audio="${esc(audioCode)}"` : ''} aria-label="듣기" title="듣기">🔊</button>`;
 }
 
 function render() {
@@ -51,7 +53,7 @@ function render() {
   if (!d) return;
   const idx = DATA.items.findIndex(x => x.i === d.i);
   const prev = DATA.items[idx - 1], next = DATA.items[idx + 1];
-  const lang = state.lang, L = langOf(lang), code = codeOf(lang), lname = L.label;
+  const lang = state.lang, L = langOf(lang), code = codeOf(lang), acode = audioCodeOf(lang), lname = L.label;
   const all = state.view === 'all';
   const wc = d.w[lang - 1], ec = d.e[lang - 1];
 
@@ -80,7 +82,7 @@ function render() {
     </div>
     <div class="row" style="margin-top:10px">
       <button class="chip${all ? '' : ' on'}" data-view="one">${esc(lname)}로 보기</button>
-      <button class="chip${all ? ' on' : ''}" data-view="all">26개 언어 한눈에</button>
+      <button class="chip${all ? ' on' : ''}" data-view="all">${DATA.langs.length}개 언어 한눈에</button>
     </div>`;
 
   let body;
@@ -94,7 +96,7 @@ function render() {
             ${wc[1] ? `<div class="wpron">${esc(wc[1])}</div>` : ''}
             ${(lang === 25 || lang === 26) ? `<div class="py">${esc(lang === 25 ? d.py : d.jy)}</div>` : ''}
           </div>
-          ${sayBtn(wc[0], code)}
+          ${sayBtn(wc[0], code, acode)}
         </div>
         <div class="row" style="align-items:flex-start;flex-wrap:nowrap;margin-top:9px">
           <div style="flex:1">
@@ -103,7 +105,7 @@ function render() {
             ${ec[1] ? `<div class="spron">${esc(ec[1])}</div>` : ''}
             ${(lang === 25 || lang === 26) ? `<div class="py">${esc(lang === 25 ? d.epy : d.ejy)}</div>` : ''}
           </div>
-          ${sayBtn(ec[0], code)}
+          ${sayBtn(ec[0], code, acode)}
         </div>
       </div>`;
   } else {
@@ -112,10 +114,10 @@ function render() {
       <tbody>${DATA.langs.map(l => {
         const w = d.w[l.no - 1], e = d.e[l.no - 1];
         const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? d.py : d.jy)} · ${esc(l.no === 25 ? d.epy : d.ejy)}</div>` : '';
-        const lc = codeOf(l.no);
+        const lc = codeOf(l.no), lac = audioCodeOf(l.no);
         return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>
-          <td><div class="nrow"><span class="n">${esc(w[0])}</span>${sayBtn(w[0], lc)}</div>${w[1] ? `<div class="p">${esc(w[1])}</div>` : ''}</td>
-          <td><div class="nrow"><span class="n">${esc(e[0])}</span>${sayBtn(e[0], lc)}</div>${e[1] ? `<div class="p">${esc(e[1])}</div>` : ''}${tone}</td></tr>`;
+          <td><div class="nrow"><span class="n">${esc(w[0])}</span>${sayBtn(w[0], lc, lac)}</div>${w[1] ? `<div class="p">${esc(w[1])}</div>` : ''}</td>
+          <td><div class="nrow"><span class="n">${esc(e[0])}</span>${sayBtn(e[0], lc, lac)}</div>${e[1] ? `<div class="p">${esc(e[1])}</div>` : ''}${tone}</td></tr>`;
       }).join('')}</tbody></table></div>`;
   }
 
@@ -141,11 +143,11 @@ function selectItem(i) {
 }
 
 function init() {
-  fetch('data/pv.json?v=2').then(r => r.json()).then(j => {
+  fetch('data/pv.json?v=3').then(r => r.json()).then(j => {
     DATA = j;
     readHash();
     fillLangs();
-    $('#hcnt').textContent = `구동사 ${j.n}개 · 26개 언어 · 구동사·예문 각 ${(j.n * 26).toLocaleString()}칸`;
+    $('#hcnt').textContent = `구동사 ${j.n}개 · ${j.langs.length}개 언어 · 구동사·예문 각 ${(j.n * j.langs.length).toLocaleString()}칸`;
     renderList();
     render();
     $('#plist').addEventListener('click', e => {
