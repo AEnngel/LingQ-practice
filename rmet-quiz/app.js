@@ -380,7 +380,7 @@
     } else {
       html = '명사 <b>' + esc(base) + '</b>' + (g ? '<span class="g ' + g + '">' + g + '</span>' : '');
     }
-    if (item.np) html += ' · ' + esc(item.np);
+    if (item.np) html += ' · ' + stressHtml(item.np);
     return html;
   }
 
