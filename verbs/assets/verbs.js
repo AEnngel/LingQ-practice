@@ -145,7 +145,7 @@ function renderCard(d) {
    </div>
    <div class="row" style="margin-top:10px">
      <button class="chip${all ? '' : ' on'}" data-view="one">${esc(lname)} ${all ? '' : '7인칭'}</button>
-     <button class="chip${all ? ' on' : ''}" data-view="all">26개 언어 한눈에</button>
+     <button class="chip${all ? ' on' : ''}" data-view="all">${META.langs.length}개 언어 한눈에</button>
    </div>`;
 
   let body;
@@ -210,7 +210,7 @@ function init() {
     fillLangs();
     fillVols();
     renderList();
-    $('#hcnt').textContent = `동사 ${m.verbs.length}개 · 26개 언어 · 7인칭 × 현재·과거·미래 = ${(m.verbs.length * 21 * 26).toLocaleString()}개 활용형`;
+    $('#hcnt').textContent = `동사 ${m.verbs.length}개 · ${m.langs.length}개 언어 · 7인칭 × 현재·과거·미래 = ${(m.verbs.length * 21 * m.langs.length).toLocaleString()}개 활용형`;
     selectVerb(state.verb);
     $('#q').addEventListener('input', e => {
       state.q = e.target.value;
