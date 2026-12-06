@@ -54,3 +54,61 @@ nav.gnav.gnav-10 a.gnav-drama{position:static;grid-column:3;grid-row:4;width:aut
   nav.gnav .gnav-note,nav.gnav a.gnav-drama{width:64px}
   nav.gnav a.gnav-drama .gt{font-size:10px}
 }
+
+/* ── 4행 · 📤 파일 올리기 ──────────────────────────────────────────────
+   .txt 원문·대본을 비공개 저장소(AEnngel/- 의 inbox)에 올려 두는 자리.
+   왼쪽 3칸짜리 격자와 오른쪽 📝 메모 · 🏠 · 🎭 단추는 그대로 두고,
+   그 아래 4번째 줄을 가로로 꽉 채워 쓴다(오른쪽 여백 74px 만큼 늘려 붙인다). */
+nav.gnav .gnav-upload{
+  grid-column:1 / -1;
+  margin:0 -74px 0 0;
+  height:30px;min-width:0;
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  padding:0 8px;
+  border:1px dashed rgba(255,255,255,.42);border-radius:8px;
+  background:rgba(255,255,255,.1);color:#eef3fb;
+  font-family:inherit;font-size:11px;font-weight:800;line-height:1;
+  letter-spacing:-.02em;white-space:nowrap;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .15s ease,border-color .15s ease;
+}
+nav.gnav .gnav-upload .gi{flex:none;font-size:13px;line-height:1}
+nav.gnav .gnav-upload .gt{min-width:0;overflow:hidden;text-overflow:ellipsis}
+nav.gnav .gnav-upload .gu-tag{flex:none;margin-left:1px;padding:2px 6px;border-radius:999px;
+  background:rgba(255,255,255,.18);color:#dbe6f6;font-size:9.5px;font-weight:800;letter-spacing:0}
+nav.gnav .gnav-upload:active{background:rgba(255,255,255,.24);border-color:rgba(255,255,255,.75)}
+@media (hover:hover){nav.gnav .gnav-upload:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.7)}}
+
+/* 📤 안내 팝업 (모바일에서는 아래에서 올라오는 시트) */
+html.up-open,html.up-open body{overflow:hidden}
+.up-wrap{position:fixed;inset:0;z-index:9700;display:flex;align-items:center;justify-content:center;padding:16px;
+  background:rgba(10,18,35,.55);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;color:#16233c}
+.up-wrap[hidden]{display:none}
+.up-panel{position:relative;width:min(430px,100%);max-height:min(86vh,700px);overflow:auto;
+  background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(8,14,28,.38);
+  padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+@media (max-width:639px){.up-wrap{align-items:flex-end;padding:0}
+  .up-panel{width:100%;max-height:89vh;border-radius:16px 16px 0 0}}
+.up-head{display:flex;align-items:center;gap:8px}
+.up-head h2{margin:0;font-size:1.02rem;font-weight:800;letter-spacing:-.02em}
+.up-x{margin-left:auto;flex:none;width:30px;height:30px;border:0;border-radius:9px;background:#f0f3f8;color:#44506b;
+  font-family:inherit;font-size:14px;font-weight:700;line-height:1;cursor:pointer}
+.up-x:active{background:#e2e8f2}
+.up-lead{margin:10px 0 0;font-size:.88rem;line-height:1.6;color:#2b3a55}
+.up-lead b{color:#16233c;font-weight:800}
+.up-lock{display:inline-block;margin-top:8px;padding:3px 9px;border-radius:999px;background:#eef7ee;
+  color:#2f6b3f;font-size:.74rem;font-weight:800}
+.up-steps{margin:13px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.up-steps li{display:flex;gap:8px;font-size:.84rem;line-height:1.45;color:#3d4a63}
+.up-steps .n{flex:none;width:18px;height:18px;margin-top:1px;border-radius:50%;background:#1b2a4a;color:#fff;
+  font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.up-go{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;height:46px;
+  border-radius:12px;background:#1b2a4a;color:#fff;font-size:.95rem;font-weight:800;text-decoration:none;
+  box-shadow:0 6px 16px rgba(10,18,35,.22)}
+.up-go:active{background:#16233c}
+.up-foot{margin:10px 0 0;font-size:.74rem;line-height:1.5;color:#8a95aa}
+@media (max-width:359px){
+  nav.gnav .gnav-upload{margin-right:-68px;font-size:10.5px}
+  nav.gnav .gnav-upload .gu-tag{display:none}
+}
