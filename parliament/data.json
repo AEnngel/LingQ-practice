@@ -1,13 +1,138 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "edition": {
-  "no": 10,
-  "date": "2026-12-07",
-  "label": "10회차"
+  "no": 11,
+  "date": "2026-12-08",
+  "label": "11회차"
  },
  "items": [
+  {
+   "id": "pt-20261119-habitacao-dois-paises",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-11-19",
+   "dateLabel": "2026년 11월 19일 (목)",
+   "country": "포르투갈",
+   "flag": "🇵🇹",
+   "lang": "pt-PT",
+   "langLabel": "포르투갈어",
+   "chamber": "포르투갈 공화국 의회",
+   "chamberOriginal": "Assembleia da República",
+   "session": "제17대 입법부 · 제2차 회기 제18차 본회의 — 2027년 예산안 세부 심의 2일차(표결에 앞선 주택 관련 수정안 토론)",
+   "time": "오전 10시 6분 개회(현지) · 오후 12시 32분 표결 · 오후 3시 9분 폐회",
+   "president": "호드리구 사라이바 제4부의장 (Rodrigo Miguel Dias Saraiva)",
+   "topic": "‘주택에는 두 개의 나라가 있다’ — 공공임대 10%와 국가주택서비스",
+   "topicOriginal": "Avocação da proposta de alteração n.º 34-C (L) — adita o artigo 4.º-A: Cria o Serviço Nacional de Habitação, no âmbito da discussão na especialidade da Proposta de Lei n.º 110/XVII/2.ª (GOV) — Orçamento do Estado para 2027",
+   "speaker": "조르즈 핀투",
+   "speakerOriginal": "Jorge Pinto",
+   "role": "리브르(Livre) 의원",
+   "result": "리브르의 34-C(국가주택서비스 신설)는 PSD·슈가·자유구상당(IL)·CDS-PP 반대, 리브르·좌파블록(BE)·PAN·JPP 찬성, 사회당(PS)·공산당(PCP) 기권으로 부결. 사회당의 1847-C(공공부동산 매각 금지)도 같은 네 정당 반대로 부결. 같은 날 예산 8조(예산 변경) 8·9·11·15항도 잇달아 부결됐고, 예산 23조-A(PRR 인력 채용 절차)만 통과했다.",
+   "lead": "11월 19일 본회의는 2027년 예산안 세부 심의 둘째 날이었습니다. 표결에 앞서 주택 관련 수정안들이 다뤄졌고, 첫 발언자로 리브르의 조르즈 핀투가 나섰습니다. 주택을 두고 ‘두 개의 나라’가 있다는 것이 그의 진단입니다. 하나는 임대료 동결 해제와 퇴거로 밀어붙이는 우파 트로이카의 나라, 다른 하나는 공공임대주택 10퍼센트와 국가주택서비스로 투기를 몰아내는 리브르의 나라입니다. 표결에서 리브르의 34-C는 우파 네 정당의 반대와 사회당·공산당의 기권으로 부결됐습니다. 이어 사회당의 루이스 테스타가 ‘포르투갈의 공공임대주택은 2퍼센트뿐’이라며 공공부동산 매각 금지안(1847-C)을 내놓았지만, 같은 네 정당의 반대로 이것도 부결됐습니다.",
+   "videoUrl": "https://www.youtube.com/watch?v=ZKhcRt4yXlo",
+   "videoLabel": "ARTV·Canal Parlamento 공식 생중계 ‘Plenário | DIRETO’(2026-11-19 제18차 본회의) — 핀투 발언은 개회 직후 첫 순서",
+   "sourceUrl": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=84d774e6-0103-4e55-a8e0-abde81dd8cd4&fich=DAR-I-018.pdf&Inline=true",
+   "sourceLabel": "포르투갈 의회 공식 관보(Diário da Assembleia da República, I Série n.º 18, 2026-11-20) — 2026-11-19 회의 속기록 3~4면",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Sr. Presidente, Sr.as e Srs. Deputados, Caros Membros do Governo, Caras e Caros Concidadãos nas galerias, há dois países possíveis quando falamos de habitação.",
+     "pron": "스뇨르 프레지덴트, 스냐스 이 스뇨르스 데푸타두스, 카루스 멤브루스 두 고베르누, 카라스 이 카루스 콘시다당스 나스 가레리아스, 아 도이스 파이제스 포시베이스 콴두 팔라무스 드 아비타상.",
+     "ko": "의장님, 의원 여러분, 정부 각료 여러분, 방청석의 시민 여러분, 주택을 이야기할 때 우리 앞에는 두 개의 나라가 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Um é o país da troica das direitas, da troica dos despejos, da especulação, e, como ontem se viu, não traz nada de novo a este debate.",
+     "pron": "웅 에 우 파이스 다 트로이카 다스 디레이타스, 다 트로이카 두스 데스페주스, 다 이스페쿨라상, 이, 코무 온텡 시 비우, 낭 트라스 나다 드 노부 아 에스테 데바테.",
+     "ko": "하나는 우파 트로이카의 나라, 쫓아내기의 트로이카, 투기의 나라입니다. 어제 보셨듯 이 나라는 이 논쟁에 새로 내놓을 것이 없습니다."
+    },
+    {
+     "no": 3,
+     "text": "A AD (Aliança Democrática) acha que praticamente tudo o que podia ser feito já foi feito.",
+     "pron": "아 아데 (알리안사 데모크라티카) 아샤 케 프라티카멘트 투두 우 케 포디아 세르 페이투 자 포이 페이투.",
+     "ko": "민주연합(AD)은 할 수 있는 일은 거의 다 했다고 생각합니다."
+    },
+    {
+     "no": 4,
+     "text": "A Iniciativa, como ontem se viu, tem como grande proposta para a habitação o descongelamento das rendas — os mais velhos que se desenrasquem!",
+     "pron": "아 이니시아티바, 코무 온텡 시 비우, 텡 코무 그란드 프로포스타 파라 아 아비타상 우 데스콘젤라멘투 다스 헨다스 — 우스 마이스 벨류스 케 시 데젠하스켕!",
+     "ko": "자유구상당은 어제 드러났듯 주택에 대한 대안으로 임대료 동결 해제를 내놓았습니다. ‘늙은이들은 알아서 살아남으라’는 것입니다."
+    },
+    {
+     "no": 5,
+     "text": "E ao Chega — oh! Ao Chega! — não bastam todos os fisioterapeutas que temos no nosso País para levar a coluna vertebral ao sítio, tantas são as trocas e baldrocas na sua posição.",
+     "pron": "이 아우 셰가 — 오! 아우 셰가! — 낭 바스탕 토두스 우스 피지오테라푸타스 케 테무스 누 노수 파이스 파라 레바르 아 콜루나 베르테브랄 아우 시티우, 탕타스 상 아스 트로카스 이 발드로카스 나 수아 포지상.",
+     "ko": "그리고 슈가는 — 아, 슈가! — 이 나라의 물리치료사를 다 동원해도 척추를 제자리에 맞출 수 없을 만큼 입장이 자꾸 뒤집히고 흔들립니다."
+    },
+    {
+     "no": 6,
+     "text": "É uma troica das direitas que se opõe a tudo o que são propostas que podem melhorar o nosso País.",
+     "pron": "에 우마 트로이카 다스 디레이타스 케 시 오풍이 아 투두 우 케 상 프로포스타스 케 포뎅 멜류라르 우 노수 파이스.",
+     "ko": "우리나라를 나아지게 할 제안이라면 무엇이든 반대하는 우파 트로이카입니다."
+    },
+    {
+     "no": 7,
+     "text": "É uma troica das direitas que, quando o Livre propõe a proibição da venda dos imóveis públicos que podem servir para casas, vota como? Vota contra.",
+     "pron": "에 우마 트로이카 다스 디레이타스 케, 콴두 우 리브르 프로풍이 아 프로이비상 다 벤다 두스 이모베이스 푸블리쿠스 케 포뎅 세르비르 파라 카자스, 보타 코무? 보타 콘트라.",
+     "ko": "리브르가 집으로 쓸 수 있는 공공 부동산의 매각을 금지하자고 할 때, 이 우파 트로이카는 어떻게 투표합니까? 반대합니다."
+    },
+    {
+     "no": 8,
+     "text": "É uma troica das direitas que, quando o Livre propõe um serviço nacional de habitação, e aqui com a incompreensível abstenção do PS, que tantas culpas no cartório também tem, vota como? Vota contra.",
+     "pron": "에 우마 트로이카 다스 디레이타스 케, 콴두 우 리브르 프로풍이 웅 세르비수 나시오날 드 아비타상, 이 아키 콩 아 인콤프리엔시벨 아브스텐상 두 페에시, 케 탕타스 쿨파스 누 카르토리우 탐벵 텡, 보타 코무? 보타 콘트라.",
+     "ko": "리브르가 국가주택서비스를 만들자고 할 때 — 사회당의 이해할 수 없는 기권까지 더해졌습니다. 사회당 역시 책임에서 자유롭지 않습니다 — 이 우파 트로이카는 어떻게 투표합니까? 반대합니다."
+    },
+    {
+     "no": 9,
+     "text": "Há, felizmente, um outro país, que é o país do Livre.",
+     "pron": "아, 펠리즈멘트, 웅 오트루 파이스, 케 에 우 파이스 두 리브르.",
+     "ko": "다행히 또 다른 나라가 있습니다. 리브르의 나라입니다."
+    },
+    {
+     "no": 10,
+     "text": "É um país que coloca a habitação no centro do debate.",
+     "pron": "에 웅 파이스 케 콜로카 아 아비타상 누 센트루 두 데바테.",
+     "ko": "주택을 논쟁의 중심에 놓는 나라입니다."
+    },
+    {
+     "no": 11,
+     "text": "É um país que exige do Estado o exemplo e que pede que o Estado tenha todos, todos, todos os seus imóveis que podem servir de habitação a preço acessível a servir de habitação a preço acessível.",
+     "pron": "에 웅 파이스 케 이지즈 두 이스타두 우 이젬플루 이 케 페드 케 우 이스타두 텡야 토두스, 토두스, 토두스 우스 세우스 이모베이스 케 포뎅 세르비르 드 아비타상 아 프레수 아세시벨 아 세르비르 드 아비타상 아 프레수 아세시벨.",
+     "ko": "국가가 먼저 본보이기를 요구하는 나라, 국가가 가진 부동산 가운데 저렴한 주택으로 쓸 수 있는 것은 하나도 빠뜨리지 않고 모두, 모두 저렴한 주택으로 내놓으라고 요구하는 나라입니다."
+    },
+    {
+     "no": 12,
+     "text": "É um país que cria um serviço nacional de habitação que faz com que a especulação seja efetivamente combatida, um serviço nacional de habitação que garante 10 % de habitação pública tão rapidamente quanto possível e um serviço nacional de habitação que fiscaliza e controla os contratos ilegais, e tantos são esses contratos no nosso País.",
+     "pron": "에 웅 파이스 케 크리아 웅 세르비수 나시오날 드 아비타상 케 파즈 콩 케 아 이스페쿨라상 세자 에페티바멘트 콤바티다, 웅 세르비수 나시오날 드 아비타상 케 가란트 데스 퍼센투 드 아비타상 푸블리카 타웅 하피다멘트 콴투 포시벨 이 웅 세르비수 나시오날 드 아비타상 케 피스칼리자 이 콘트롤라 우스 콘트라투스 이레가이스, 이 탕투스 상 에세스 콘트라투스 누 노수 파이스.",
+     "ko": "투기를 실질적으로 몰아내는 국가주택서비스를 만들고, 공공임대주택 10퍼센트를 가능한 한 빠르게 확보하며, 불법 임대 계약을 감시하고 단속하는 나라입니다. 이 나라에 그런 계약이 얼마나 많은지 모릅니다."
+    },
+    {
+     "no": 13,
+     "text": "Em resumo, um serviço nacional de habitação que está em todo o País, ao lado dos portugueses.",
+     "pron": "엥 헤주무, 웅 세르비수 나시오날 드 아비타상 케 이스타 엥 토두 우 파이스, 아우 라두 두스 포르투게제스.",
+     "ko": "요약하면, 전국 어디서나 포르투갈 국민 곁에 있는 국가주택서비스입니다."
+    },
+    {
+     "no": 14,
+     "text": "São estes dois países que estão hoje aqui a debate.",
+     "pron": "상 에스테스 도이스 파이제스 케 이스탕 오즈 아키 아 데바테.",
+     "ko": "오늘 이 자리에서 맞붙는 것은 이 두 개의 나라입니다."
+    },
+    {
+     "no": 15,
+     "text": "O país da troica das direitas e os seus resultados estão à vista.",
+     "pron": "우 파이스 다 트로이카 다스 디레이타스 이 우스 세우스 헤줄타두스 이스탕 아 비스타.",
+     "ko": "우파 트로이카의 나라, 그 결과는 눈앞에 드러나 있습니다."
+    },
+    {
+     "no": 16,
+     "text": "Chegou a hora de testarmos o país do Livre e as suas soluções para a habitação.",
+     "pron": "셰고 아 오라 드 테스타르무스 우 파이스 두 리브르 이 아스 수아스 솔루소잉스 파라 아 아비타상.",
+     "ko": "이제 리브르의 나라, 리브르의 주택 해법을 시험해 볼 차례입니다."
+    }
+   ]
+  },
   {
    "id": "it-20261204-interpellanza-studenti-iraniani",
    "track": "daily",
@@ -4312,7 +4437,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 4일 · 11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 4일 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -4321,6 +4446,12 @@
   }
  ],
  "days": [
+  {
+   "date": "2026-11-19",
+   "label": "11월 19일",
+   "weekday": "목",
+   "status": "ready"
+  },
   {
    "date": "2026-11-26",
    "label": "11월 26일",
