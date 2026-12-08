@@ -3,7 +3,7 @@
  "num": 43,
  "kind": "c",
  "title": "주영이의 일정 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Ben and His Schedule」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Ben and His Schedule」",
  "langs": [
   {
    "no": 1,
@@ -533,6 +533,183 @@
     {
      "lb": "",
      "o": "Ja, Benjamin hatte ein bisschen Zeit, um seine Freunde zu treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Bruno está a olhar para o seu horário escolar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno está a olhar para quê?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno está a olhar para o seu horário escolar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todas as suas aulas são de 90 minutos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto duram todas as suas aulas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todas as suas aulas são de 90 minutos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno não tem muito tempo livre ao final da tarde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto tempo livre tem o Bruno ao final da tarde?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno não tem muito tempo livre ao final da tarde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno não tem aulas aos fins-de-semana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno tem aulas aos fins-de-semana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, o Bruno não tem aulas aos fins-de-semana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O horário dele era muito ocupado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quão ocupado estava o horário dele?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O horário dele era muito ocupado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todos os dias da semana do Bruno estavam completos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quantos dias da semana do Bruno estavam ocupados?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todos os dias da semana do Bruno estavam completos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno não tinha nenhum tempo livre às segundas-feiras.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto tempo livre tem o Bruno às segundas-feiras?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno não tinha nenhum tempo livre às segundas-feiras.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno podia ter algum tempo para ver os seus amigos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Bruno tinha algum tempo para ver os seus amigos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sim, o Bruno podia ter algum tempo para ver os seus amigos.",
      "p": "—",
      "k": "—",
      "w": []
@@ -1723,6 +1900,183 @@
    "title": "Benedictus et tabula dierum",
    "pron": "베네딕투스 에트 타불라 디에룸",
    "ko": "베네딕투스와 일정표"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "家成喺度睇緊佢嘅學校上課時間表。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成睇乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成喺度睇緊佢嘅學校上課時間表。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢所有嘅堂都係九十分鐘。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢所有嘅堂都係幾長？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢所有嘅堂都係九十分鐘。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成夜晚有多餘嘅空閒時間。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成夜晚有多餘嘅空閒時間？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成夜晚有多餘嘅空閒時間。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成周末冇堂上。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成周末冇冇堂上？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成周末冇堂上。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢嗰時間表好繁忙。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢個時間表忙唔忙？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢嗰時間表好繁忙。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成所有周末都滿晒喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成幾多個周末都滿晒呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成所有周末都滿晒喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成星期一冇任何空閒時間。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成星期一有幾多空閒時間？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成星期一冇任何空閒時間。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成有一啲時間留俾自己去見佢啲朋友。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家成冇冇時間去見佢啲朋友？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "有，家成有一啲時間留俾自己去見佢啲朋友。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

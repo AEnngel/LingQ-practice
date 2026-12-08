@@ -3,7 +3,7 @@
  "num": 40,
  "kind": "b",
  "title": "지수는 가족이 많아요 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
  "langs": [
   {
    "no": 1,
@@ -232,6 +232,78 @@
     {
      "lb": "",
      "o": "Sie leben weiter weg als mein Bruder und meine Schwester.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eu tenho muitas pessoas na minha família.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu tenho um irmão, uma irmã e muitos primos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O meu irmão é mais velho que eu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele é mais barulhento e engraçado do que eu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A minha irmã é mais nova que eu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A minha irmã também é mais baixa e mais extrovertida.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A minha irmã gosta mais de falar com pessoas do que eu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Apesar de ter muitos primos mais velhos, eu não os conheço muito bem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles vivem mais longe do que o meu irmão e da minha irmã.",
      "p": "—",
      "k": "—",
      "w": []
@@ -853,6 +925,78 @@
    "title": "Familia magna Sharon",
    "pron": "파밀리아 마그나 샤론",
    "ko": "샤론의 대가족"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我屋企有好多人。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我有一個哥哥，一個妹妹，同好多表兄弟姊妹。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我嘅哥哥比我大。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢比我嘅聲音更大都更有趣。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我嘅妹妹比我細。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我嘅妹妹比我更矮，更外向一啲。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我嘅妹妹比我更鍾意同人傾偈。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雖然我有好多表哥表姐，我唔係咁了解佢哋。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋比我嘅哥哥同妹妹住得遠。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

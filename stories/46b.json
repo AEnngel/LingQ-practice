@@ -3,7 +3,7 @@
  "num": 46,
  "kind": "b",
  "title": "성민이는 프레젠테이션이 떨려요 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
  "langs": [
   {
    "no": 1,
@@ -225,6 +225,78 @@
     {
      "lb": "",
      "o": "Wenn ich alles gut mache, werde ich vielleicht stattdessen befördert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eu vou apanhar um voo para L.A esta noite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu tenho uma apresentação de vendas importante para apresentar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu estou muito nervosa com ela, pois esta vai ser a minha primeira vez a falar em frente a uma grande audiência.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O meu chefe disse-me que é muito importante que eu me saia bem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele disse que o sucesso do novo produto depende de mim.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu não gosto deste tipo de pressão.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu estou preocupada que seja despedida se cometer algum erro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mesmo assim, eu estou a tentar pensar positivamente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Talvez se eu me sair bem, eu seja promovida.",
      "p": "—",
      "k": "—",
      "w": []
@@ -713,6 +785,78 @@
    "title": "Lina de oratione sua timet",
    "pron": "리나 데 오라티오네 수아 티메트",
    "ko": "리나는 자기 발표를 두려워한다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我今晚要坐飛機去洛杉磯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我喺嗰度要做一個重要嘅銷售演講。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我好緊張，因為呢次係我第一次喺好多觀眾面前講嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我個老闆叫我一定要好好咁完成。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我話新產品成唔成功就靠我喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我唔鍾意啲咁樣嘅壓力。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我擔心，如果我犯錯，就會被炒魷魚。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "點都好，我試下積極咁去諗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "可能如果我做得好，我反而會有得升職。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

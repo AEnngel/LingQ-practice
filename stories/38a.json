@@ -3,7 +3,7 @@
  "num": 38,
  "kind": "a",
  "title": "지현이와 유민이가 가장 좋아하는 배우 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "subtitle": "3인칭 본문 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Sie hatten sich gewünscht, eines Tages eine berühmte Person zu treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Sasha e a Joana tinham sido amigas no secundário.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas normalmente viam filmes e ouviam música juntas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O ator favorito da Sasha naquela altura era alto e bonito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha participado em vários filmes e tinha sido muito popular.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O ator favorito da Joana também tinha sido muito famoso naquela altura.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E a Joana pensava que ele era o ator mais bonito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sasha não concordava com a Joana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela achava que o seu ator favorito era mais bonito do que o da Joana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sasha e a Joana conversavam sobre isto todo o dia na escola.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas queriam conhecer uma pessoa famosa um dia.",
      "p": "—",
      "k": "—",
      "w": []
@@ -882,6 +961,85 @@
    "title": "Actores dilecti Sasae et Jenniae",
    "pron": "악토레스 딜렉티 사사이 에트 옌니아이",
    "ko": "사사와 제니아가 가장 좋아하는 배우들"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿珍同家玲喺高中就係朋友嘞。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋成日一齊睇戲同聽音樂。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍嗰陣時最鍾意嘅演員又高又型。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢做過好多部電影，都好受歡迎。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家玲最鍾意嘅演員嗰陣時都好受歡迎。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "而且家玲覺得佢係最型嘅演員。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍唔同意家玲嘅睇法。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢覺得佢最鍾意嘅演員比家玲嘅型。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍同家玲喺學校每日都討論呢樣嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋想有一日可以見到一個名人。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

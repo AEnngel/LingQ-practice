@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "a",
  "title": "새 강아지 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "3인칭 본문 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -253,6 +253,92 @@
     {
      "lb": "",
      "o": "Sie hofft, dass ihre anderen Haustiere den neuen Hund mögen werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Érica quer comprar um cão novo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela está a ver cães na loja de animais.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela faz algumas perguntas ao funcionário da loja.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela pergunta, “Que tipo de cão é o mais amigável?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O funcionário da loja diz, “Aquele”.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E apontou para o cão mais pequeno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Érica pergunta, “Que cão é o mais inteligente?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O funcionário aponta de novo para o mesmo cão.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Érica acha que aquele é o melhor cão.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela decide comprá-lo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela espera que os seus outros animais de estimação gostem do novo cão.",
      "p": "—",
      "k": "—",
      "w": []
@@ -810,6 +896,78 @@
    "title": "Familia canem novum accipit",
    "pron": "파밀리아 카넴 노붐 악키피트",
    "ko": "가족이 새 강아지를 맞이한다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿心想買一隻新嘅狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢喺寵物店睇下啲狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢問咗店員一啲問題。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢問：「點樣嘅狗最友善？」店員話：「嗰隻啦！」",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然後佢指住最細嗰隻狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿心問：「邊隻狗最聰明？」店員指住同一隻狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿心覺得嗰隻狗係最好嘅。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢決定買嗰隻狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢希望佢其他嘅寵物會鍾意呢隻狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

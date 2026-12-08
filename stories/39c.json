@@ -3,7 +3,7 @@
  "num": 39,
  "kind": "c",
  "title": "희준이가 가장 좋아하는 가수 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
  "langs": [
   {
    "no": 1,
@@ -568,6 +568,190 @@
     {
      "lb": "",
      "o": "Er denkt, die Eintrittskarte wird gut genug sein.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O cantor favorito do Adriano teve um concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quem teve um concerto?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O cantor favorito do Adriano teve um concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano queria ir ao concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde é que o Adriano queria ir?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano queria ir ao concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano tinha que ter comprado o bilhete para que pudesse ir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que o Adriano tinha que fazer?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano tinha que ter comprado o bilhete para que pudesse ir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha começado a procurar bilhetes online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde é que ele tinha começado a procurar bilhetes?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha começado a procurar bilhetes online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Restarão apenas alguns bilhetes porque muitos bilhetes já foram vendidos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quantos bilhetes restarão?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Restarão apenas alguns bilhetes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Muitos bilhetes já foram vendidos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano vai escolher o bilhete para o melhor lugar restante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que bilhete é que o Adriano vai escolher?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano vai escolher o bilhete para o melhor lugar restante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O lugar vai provavelmente ficar um pouco longe demais do palco.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde é que o lugar vai ficar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O lugar vai provavelmente ficar um pouco longe demais do palco.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano acha que o bilhete é bom o suficiente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como é que o Adriano se sente com o bilhete?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano acha que o bilhete é bom o suficiente.",
      "p": "—",
      "k": "—",
      "w": []
@@ -1811,6 +1995,183 @@
    "title": "Cantor dilectus Adriani",
    "pron": "칸토르 딜렉투스 아드리아니",
    "ko": "아드리안이 가장 좋아하는 가수"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿美最鍾意嘅歌手開咗演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "邊個開咗演唱會呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美最鍾意嘅歌手開咗演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美想去聽演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美想去邊度呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美想去聽演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美應該已經買咗飛咁樣佢先可以去。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美應該已經做咗乜嘢呢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美應該已經買咗飛咁樣佢先可以去。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢開始喺網上睇飛。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢開始喺邊度睇飛呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢開始喺網上睇飛。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "只係淨番幾張飛咋，因為好多飛都賣晒喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "仲淨番幾多張飛呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "只係淨番幾張飛咋，因為好多飛都賣晒喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美會喺淨低嘅飛裡面揀最好嘅座位。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美會揀乜嘢座位呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢會喺淨低嘅飛裡面揀最好嘅座位。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個座位可能離舞台有啲遠。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個座位喺邊度？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個座位可能離舞台有啲遠。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美覺得呢張飛夠好喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿美覺得呢張飛點樣呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢覺得呢張飛夠好喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

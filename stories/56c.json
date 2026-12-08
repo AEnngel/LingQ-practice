@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "c",
  "title": "영업부장 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -533,6 +533,183 @@
     {
      "lb": "",
      "o": "Nein, es würde eine Weile dauern, bis ich die notwendigen Recherchen durchgeführt hatte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Margarida é gerente de marketing numa empresa de produção.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qual é o emprego da Margarida?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Margarida é gerente de marketing numa empresa de produção.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela está convencida que este é o melhor momento para a sua empresa se expandir para o estrangeiro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Do que é que a Margarida está convencida?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela está convencida que este é o melhor momento para a sua empresa se expandir para o estrangeiro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Há excelentes fornecedores em certos países estrangeiros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde é que há excelentes fornecedores?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Há excelentes fornecedores em certos países estrangeiros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Expandir para o estrangeiro podia aumentar a partilha do mercado e reduzir os custos ao mesmo tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que expandir para o estrangeiro faria?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Expandir para o estrangeiro podia aumentar a partilha do mercado e reduzir os custos ao mesmo tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu sabia que ia precisar de encontrar pessoas com experiência local para me ajudar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quem é que eu sabia que precisava de encontrar para me ajudar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu sabia que ia precisar de encontrar pessoas com experiência local para me ajudar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu visitei muitos dos mercados mais importantes no estrangeiro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu visitei todos os mercados mais importantes no estrangeiro?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, eu visitei muitos dos mercados mais importantes no estrangeiro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu decidi pedir orientação aos meus clientes estrangeiros existentes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que eu pedi aos meus clientes estrangeiros existentes?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu pedi-lhes orientação.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ia demorar algum tempo para eu fazer a pesquisa necessária.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ia demorar pouco tempo para eu fazer a pesquisa necessária?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, ia demorar algum tempo para eu fazer a pesquisa necessária.",
      "p": "—",
      "k": "—",
      "w": []

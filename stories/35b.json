@@ -3,7 +3,7 @@
  "num": 35,
  "kind": "b",
  "title": "코코라는 이름을 가진 강아지 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「A Dog Called Max」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어·헝가리어 — 영국 영어 공식 제목 「A Dog Called Max」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Er wird wahrscheinlich um die 15 Jahre alt sein, wenn er verstirbt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eu vou ter um cão no próximo ano.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O nome do meu cão vai ser Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu vou adorar muito o Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele vai ser um cão pequeno e fofo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Max vai correr e brincar muito quando for um cachorro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu e o Max vamos brincar sempre juntos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Max vai provavelmente se sujar muito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Então eu vou limpá-lo frequentemente e cortar o seu longo e sujo pêlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Max vai viver muito tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele provavelmente vai ter 15 anos de idade quando falecer.",
      "p": "—",
      "k": "—",
      "w": []
@@ -788,6 +867,85 @@
    "title": "Canis cui nomen Max",
    "pron": "카니스 쿠이 노멘 막스",
    "ko": "막스라는 이름의 개"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我出年會得到一隻狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我隻狗個名會係旺財。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我會非常鍾意旺財。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旺財會係一隻可愛嘅狗仔。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢仲細嘅時候會鍾意跑同玩。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我會成日同旺財一齊玩。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旺財會可能成日整污糟自己。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以我會成日同佢沖涼，同剪佢又長又污糟嘅毛。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旺財會好長命。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢過身嘅時候會係十五歲左右。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

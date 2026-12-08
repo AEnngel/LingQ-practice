@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "c",
  "title": "교통 체증에 갇힌 철수 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -533,6 +533,183 @@
     {
      "lb": "",
      "o": "Sie ist gestiegen, weil der Verkehr einfach immer schlimmer geworden ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Bruno detesta ficar preso no trânsito, especialmente quando viaja do e para o trabalho.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando é que o Bruno detesta ficar preso no trânsito?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele detesta ficar preso no trânsito, especialmente quando viaja do e para o trabalho.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele acha que uma maneira de reduzir o trânsito é partilhar um carro com alguém.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De acordo com o Bruno, qual é a maneira de reduzir o trânsito?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele acha que uma maneira de reduzir o trânsito é partilhar um carro com alguém.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Partilhar um carro com alguém significa menos carros na estrada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Partilhar um carro com alguém significa mais ou menos carros na estrada?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Partilhar um carro com alguém significa menos carros na estrada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A partilha solidária começou a algumas décadas atrás.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A partilha solidária começou o ano passado?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, a partilha solidária começou a algumas décadas atrás.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu também estava um pouco preocupado de quão seguro seria se viajasse em carros conduzidos por estranhos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como é que eu me senti sobre viajar em carros conduzidos por estranhos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu estava preocupado de quão seguro seria se viajasse em carros conduzidos por estranhos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Em algumas cidades, já haviam faixas especiais na autoestrada para a partilha solidária.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que algumas cidades já tinham?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Em algumas cidades, já haviam faixas especiais na autoestrada para a partilha solidária.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Apenas carros com duas, três ou mais pessoas podiam conduzir nessas faixas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quantas pessoas é que os carros que conduzem nessas faixas têm que ter?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os carros que conduzem nessas faixas têm que ter duas, três ou mais pessoas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ao longo destes anos, a partilha solidária tem crescido porque o trânsito tinha continuado a piorar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Porque é que a partilha solidária tem crescido?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ao longo destes anos, a partilha solidária tem crescido porque o trânsito tinha continuado a piorar.",
      "p": "—",
      "k": "—",
      "w": []

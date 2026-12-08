@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "b",
  "title": "비가 올지도 모르겠다 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -267,6 +267,99 @@
     {
      "lb": "",
      "o": "Das Leben ist voll von schwierigen Entscheidungen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Ana achava que ia chover na segunda-feira passada, porque haviam nuvens negras no céu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mesmo que não começasse a chover, ela achou que devia levar o seu guarda-chuva consigo, pois ela ficou encharcada o dia anterior.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era verdadequela muitas vezes decidiu não levar um guarda-chuva ou simplesmente se esqueceu de levar um.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Além do mais, ela muitas vezes hesitava em levar um guarda-chuva consigo, quando devia levar um.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Isto acontecia porque ela sabia que muitas vezes deixava o seu guarda-chuva em qualquer lugar quando levava um consigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De qualquer modo, parecia que sempre que a Ana não levava o seu guarda-chuva, chovia e ela acabava por se molhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No outro dia, por exemplo, ela pensava que não ia chover, embora a previsão meteorológica tenha dito que a probabilidade de chuva era de 20 por cento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela saiu de casa sem um guarda-chuva, esperando o melhor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas não é que acontece, choveu e ela ficou encharcada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela pensou para si mesma que tinha que ter mais cuidado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela tinha que ter mais cuidado e levar um guarda-chuva e também tinha que ter mais cuidado e se lembrar de o levar para casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A vida é cheia de decisões difíceis.",
      "p": "—",
      "k": "—",
      "w": []

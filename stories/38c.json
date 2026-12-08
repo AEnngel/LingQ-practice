@@ -3,7 +3,7 @@
  "num": 38,
  "kind": "c",
  "title": "지현이와 유민이가 가장 좋아하는 배우 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
  "langs": [
   {
    "no": 1,
@@ -582,6 +582,190 @@
     {
      "lb": "",
      "o": "Sie werden sich immer wünschen, eines Tages eine berühmte Person zu treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Joana e a Sasha tinham sido amigas durante o secundário.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando é que a Joana e a Sasha tinham sido amigas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas tinham sido amigas durante o secundário.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas normalmente viam filmes e ouviam música juntas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que elas normalmente faziam juntas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas normalmente viam filmes e ouviam música juntas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O ator favorito da Sasha tinha sido alto e bonito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como é que o ator favorito da Sasha era?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O ator favorito da Sasha tinha sido alto e bonito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O ator favorito da Sasha tinha sido muito popular porque tinha participado em muitos filmes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quão popular tinha sido o ator favorito da Sasha?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha sido muito popular.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha participado em muitos filmes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Joana acha que o seu ator favorito é o mais bonito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que ator é o mais bonito para a Joana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Joana acha que o seu ator favorito é o mais bonito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sasha vai continuar a achar que o seu ator favorito é mais bonito do que o favorito da Joana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que ator é que a Sasha vai continuar a achar mais bonito do que o favorito da Joana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sasha vai continuar a achar que o seu ator favorito é mais bonito do que o favorito da Joana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sasha e a Joana vão continuar a falar sobre os seus atores favoritos todo o dia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por quanto tempo é que a Sasha e a Joana falar sobre os seus atores favoritos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sasha e a Joana vão continuar a falar sobre os seus atores favoritos todo o dia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas vão sempre querer conhecer uma pessoa famosa um dia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que elas vão sempre esperar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas vão sempre querer conhecer uma pessoa famosa um dia.",
      "p": "—",
      "k": "—",
      "w": []
@@ -2036,6 +2220,190 @@
    "title": "Actores dilecti Sasae et Jenniae",
    "pron": "악토레스 딜렉티 사사이 에트 옌니아이",
    "ko": "사사와 제니아가 가장 좋아하는 배우들"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "家玲同阿珍喺高中就係朋友嘞。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家玲同阿珍幾時開始係朋友呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋高中嗰時就係朋友嘞。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋之前成日一齊睇戲同聽音樂。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋之前成日做乜嘢呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋之前成日一齊睇戲同聽音樂。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍最鍾意嘅演員又高又型。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍最鍾意嘅演員係點嘅樣嘅？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢最鍾意嘅演員又高又型。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍最鍾意嘅演員好受歡迎因為佢做過好多部電影。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍最鍾意嘅演員有幾受歡迎呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢非常受歡迎。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢做過好多部電影。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家玲覺得佢最鍾意嘅演員係最型嘅。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家玲覺得邊個演員係最型嘅？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家玲覺得佢最鍾意嘅演員係最型嘅。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍會一直覺得佢最鍾意嘅演員比家玲最鍾意嘅演員型。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍會一直覺得邊個演員比家玲最鍾意嘅演員型呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍會覺得佢最鍾意嘅演員比家玲最鍾意嘅演員型。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍同家玲會一直每日討論佢哋最鍾意嘅演員。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿珍同家玲幾耐一次討論佢哋最鍾意嘅演員呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋每日討論佢哋最鍾意嘅演員。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋一直想有一日見到一個名人。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋一直想有一日做乜嘢呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋一直想有一日見到一個名人。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

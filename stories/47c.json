@@ -3,7 +3,7 @@
  "num": 47,
  "kind": "c",
  "title": "다미는 직장에서 문제를 겪어요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Jesica problema in officina habet」 (제시카[강] 프로블레마[강] 인 오피키나[강] 하베트[강]) · 다미는 직장에서 문제를 겪어요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Jessica Has a Problem at Work」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Jesica problema in officina habet」 (제시카[강] 프로블레마[강] 인 오피키나[강] 하베트[강]) · 다미는 직장에서 문제를 겪어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Jessica Has a Problem at Work」",
  "langs": [
   {
    "no": 1,
@@ -533,6 +533,183 @@
     {
      "lb": "",
      "o": "Weil sie insgesamt dachte, es wäre besser, wenn sie bei diesem bleiben würde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Jéssica começou um novo emprego recentemente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que a Jéssica fez recentemente?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Jéssica começou um novo emprego recentemente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela tem gostado muito do seu emprego.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela tem gostado muito do seu emprego?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sim, ela tem gostado muito do seu emprego.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela tem tido alguns problemas com o seu chefe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Com quem é que ela tem tido alguns problemas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela tem tido alguns problemas com o seu chefe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Durante as reuniões, se ela tenta dizer alguma coisa, o chefe não a deixa falar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que acontece durante as reuniões?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Durante as reuniões, se ela tenta dizer alguma coisa, o chefe não a deixa falar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu queria que ele me desse mais oportunidades para falar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que tu querias?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu queria que ele me desse mais oportunidades para falar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu gostava que ele se importasse mais com as minhas opiniões.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que tu gostavas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu gostava que ele se importasse mais com as minhas opiniões.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu esperava poder resolver este problema.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que tu esperavas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu esperava poder resolver este problema.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu podia ter procurado um novo emprego novamente, mas no geral eu achei melhor ter ficado com este emprego.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Porque é que não procuraste um novo emprego?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu podia ter procurado um novo emprego novamente, mas no geral eu achei melhor ter ficado com este emprego.",
      "p": "—",
      "k": "—",
      "w": []
@@ -1703,6 +1880,183 @@
    "title": "Jesica problema in officina habet",
    "pron": "예시카 프로블레마 인 오피키나 하베트",
    "ko": "제시카는 사무실에서 문제를 겪는다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "思思最近開始咗份新工。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "思思最近做乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "思思最近開始咗份新工。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢好鍾意呢份工。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢鍾唔鍾意呢份工呀？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢好鍾意呢份工。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢同佢個老闆有一啲問題。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢同邊個有問題？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢同佢個老闆有一啲問題。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "開會嘅時候，如果佢試下講啲嘢，老闆唔俾佢講嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "開會嘅時候發生乜嘢事？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "開會嘅時候，如果佢試下講啲嘢，老闆唔俾佢講嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我希望佢可以俾我有更多講嘢嘅機會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我希望乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我希望佢可以俾我有更多講嘢嘅機會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我更加鍾意如果佢可以更在乎我嘅諗法。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我更加鍾意乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我更加鍾意如果佢可以更在乎我嘅諗法。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我希望我可以解決呢個問題。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我希望乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我希望我可以解決呢個問題。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我可以再搵一份新工，但係總括嚟講，我覺得可能做呢份工更好。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "你點解唔搵另一份新工？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "因為總括嚟講，我覺得可能做呢份工更好。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

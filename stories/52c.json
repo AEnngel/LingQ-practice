@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "c",
  "title": "손녀의 아이 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -526,6 +526,183 @@
     {
      "lb": "",
      "o": "Sie vermissen es überhaupt nicht, die Windeln ihrer Tochter zu wechseln.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A neta dela acabou de ter um bebé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quem é que acabou de ter um bebé?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A neta dela acabou de ter um bebé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela trouxe o seu filhinho para a casa deles hoje.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Para onde é que ela levou o seu filhinho?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela trouxe o seu filhinho para a casa deles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela trouxe o seu filhinho para a casa deles hoje para que pudessem conhecê-lo pela primeira vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Porque é que ela trouxe o seu filhinho?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Para que pudessem conhecê-lo pela primeira vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela já se tinha esquecido de quão pequenos os bebés podem ser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Do que é que ela se tinha esquecido?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela já se tinha esquecido de quão pequenos os bebés podem ser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele não chorou muito enquanto visitava.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele chorou muito enquanto visitava?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, ele não chorou muito enquanto visitava.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles seguraram e pegaram nele à vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Apenas uma pessoa pegou nele?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, nós segurávamos e pegávamos nele à vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles até ajudaram a trocar-lhe a fralda uma vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles ajudaram com o quê?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles até ajudaram a trocar-lhe a fralda uma vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles não sentem falta de mudar a fralda da sua filha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Do que é que eles não sentem falta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles não sentem falta de mudar a fralda da sua filha.",
      "p": "—",
      "k": "—",
      "w": []

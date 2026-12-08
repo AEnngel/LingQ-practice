@@ -3,7 +3,7 @@
  "num": 48,
  "kind": "a",
  "title": "대학 아니면 온라인 학위 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Wenn du beides ausprobierst, solltest du dich dann entscheiden können.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Os meus pais disseram-me que tenho que ir para a universidade.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles disseram que se eu tiver uma licenciatura, vou conseguir ter um bom emprego.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Contudo, a minha amiga falou-me recentemente sobre cursos online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela disse que eu devo estudar os meus tópicos favoritos online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se eu fizer isso, eu posso poupar muito dinheiro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agora, não sei bem o que devo fazer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se for para a universidade, posso ter uma licenciatura.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por outro lado, se eu estudar online, posso aprender a mesma matéria a um preço mais barato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu posso ter que experimentar os dois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se eu experimentar os dois, eu devo conseguir decidir.",
      "p": "—",
      "k": "—",
      "w": []
@@ -783,6 +862,85 @@
    "title": "Universitas an cursus interretis",
    "pron": "우니베르시타스 안 쿠르수스 인테레티스",
    "ko": "대학 아니면 인터넷 과정"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我個父母叫我去大學讀書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋話如果我有一個學位，我會搵到一份好嘅工。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係，我個朋友最近話我知有關網上課程嘅嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢話我應該喺網上學我最鍾意嘅科。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "如果咁樣做，我可以慳番好多錢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "而家，我唔確定我應該點做。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "如果我去大學，我會有個學位。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "另一方面，如果我喺網上學習，我可以好平咁學一樣嘅內容。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我可能應該兩個都試一試。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "如果我兩個都試，咁我應該可以做出一個決定。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

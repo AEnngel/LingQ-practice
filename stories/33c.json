@@ -3,7 +3,7 @@
  "num": 33,
  "kind": "c",
  "title": "영호가 대학교에서 수업을 들어요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Ericus in schola universitatis erat」 (에리쿠스[강] 인 스콜라[강] 우니베르시타티스[강] 에라트[강]) · 영호가 대학교에서 수업을 들어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·북경어·그리스어·헝가리어 — 영국 영어 공식 제목 「Eric Was in Class at University」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Ericus in schola universitatis erat」 (에리쿠스[강] 인 스콜라[강] 우니베르시타티스[강] 에라트[강]) · 영호가 대학교에서 수업을 들어요 × 한국어·영어(RP)·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·북경어·광둥어·그리스어·헝가리어 — 영국 영어 공식 제목 「Eric Was in Class at University」",
  "langs": [
   {
    "no": 1,
@@ -377,6 +377,183 @@
     {
      "lb": "",
      "o": "Eric realized that he'd forgotten a pen, too.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Tiago estava em aula na universidade.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde estava o Tiago?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago estava em aula na universidade.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago tinha estado a ouvir o professor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A quem é que o Tiago tinha estado a ouvir?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago tinha estado a ouvir o professor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago tinha-se esquecido do seu livro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Do que é o Tiago se tinha esquecido?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago tinha-se esquecido do seu livro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago estava confuso com a aula.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago estava confuso com o quê?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago estava confuso com a aula.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele pediu ajuda a um colega e pediu para ver pelo livro do colega.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que o Tiago fez?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele pediu ajuda a um colega e pediu para ver pelo livro do colega.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O colega tem deixado o Tiago ver pelo seu livro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O colega tem deixado o Tiago ver pelo seu livro?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sim, o colega tem deixado o Tiago ver pelo seu livro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago tem tentado tirar notas sobre a aula.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que Tiago tem tentado fazer?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tem tentado tirar notas sobre a aula.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago apercebeu-se que também se tinha esquecido da caneta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Do que é que o Tiago se apercebeu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tiago apercebeu-se que também se tinha esquecido da caneta.",
      "p": "—",
      "k": "—",
      "w": []
@@ -1758,6 +1935,183 @@
     {
      "lb": "",
      "o": "埃里克 意识到 他 还 忘 带 了 笔 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "小明上星期仲喺大學教室入面上堂。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明喺邊？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明喺大學教室入面上堂。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明聽緊一個教授講書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明聽緊邊個講嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明聽緊一個教授講書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明唔記得帶佢本書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明唔記得帶乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明唔記得帶佢本書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明有啲跟唔上課程。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明有乜嘢唔明？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明唔明上堂內容。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明叫另一個同學幫佢，仲問呢個同學借書睇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明做咗乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢叫另一個同學幫佢，仲問呢個同學借書睇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個同學俾小明睇佢本書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個同學有冇俾小明睇佢本書？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "有，呢個同學俾小明睇佢本書。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明嘗試做啲課堂筆記。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明嘗試做乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明嘗試做啲課堂筆記。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明意識到佢仲唔記得咗帶筆。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明意識到乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "小明意識到佢仲唔記得咗帶筆。",
      "p": "—",
      "k": "—",
      "w": []

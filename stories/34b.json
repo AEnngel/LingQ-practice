@@ -3,7 +3,7 @@
  "num": 34,
  "kind": "b",
  "title": "지석이가 친구들과 저녁을 먹어요 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Thomas cum amicis cenat」 (토마스[강] 쿰 아미키스[강] 케나트[강]) · 지석이가 친구들과 저녁을 먹어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·북경어·그리스어·헝가리어 — 영국 영어 공식 제목 「Tom Has Dinner With His Friends」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Thomas cum amicis cenat」 (토마스[강] 쿰 아미키스[강] 케나트[강]) · 지석이가 친구들과 저녁을 먹어요 × 한국어·영어(RP)·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·북경어·광둥어·그리스어·헝가리어 — 영국 영어 공식 제목 「Tom Has Dinner With His Friends」",
  "langs": [
   {
    "no": 1,
@@ -160,6 +160,85 @@
     {
      "lb": "",
      "o": "It was less spicy than my friends' food.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Recentemente, eu tenho ido jantar com os meus amigos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nós temos decidido os restaurantes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu sempre gostei mais de comida italiana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas os meus amigos sempre gostaram mais de comida tailandesa do que de comida italiana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu decidi experimentar comida tailandesa pela primeira vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu e os meus amigos chegámos ao restaurante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os meus amigos gostam mais de comida picante do que eu gosto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles pedem comida tailandesa picante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu pedi uma salada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "É menos picante do que a comida dos meus amigos.",
      "p": "—",
      "k": "—",
      "w": []
@@ -798,6 +877,85 @@
     {
      "lb": "",
      "o": "和 我 朋友 们 的 菜 比 它 不 辣 些 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "最近我成日同班朋友一齊去食晚飯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我哋決定緊去邊間餐廳食飯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我一直最鍾意意大利菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但我班朋友鍾意泰國菜多過意大利菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我決定嘗試一下泰國嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我同班朋友去咗餐廳。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我班朋友比我更鍾意食辣。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以佢哋叫左一啲辣嘅泰國菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我叫咗份沙律。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "同我班朋友嘅餸相比唔係好辣。",
      "p": "—",
      "k": "—",
      "w": []

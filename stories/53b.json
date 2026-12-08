@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "b",
  "title": "레슬링 대회 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Dennoch werden Carola und ihre Freundin eine Möglichkeit finden, anzutreten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Cátia e a sua amiga estão numa equipa de wrestling há 15 anos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoje, o treinador delas disse-lhes que têm uma competição em breve.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele quer que elas compitam numa classe de peso menor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como resultado, a Cátia e a sua amiga vão ter que mudar as suas dietas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas também vão ter que ir mais vezes ao ginásio.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "As duas mulheres sempre gostaram de wrestling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Contudo, tornou-se mais difícil à medida que elas envelheceram.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elas não têm tanto tempo como tinham antes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E elas não perdem peso tão facilmente como perdiam antes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mesmo assim, a Cátia e a sua amiga vão encontrar uma maneira de competir.",
      "p": "—",
      "k": "—",
      "w": []

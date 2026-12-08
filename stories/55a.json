@@ -3,7 +3,7 @@
  "num": 55,
  "kind": "a",
  "title": "새로운 집 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Home」",
+ "subtitle": "3인칭 본문 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Home」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Sie finden, sie können dort ein einfacheres Leben leben und ein schöneres Familienleben genießen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Lara e o Jorge gostavam de comprar uma casa nova porque os seus dois filhos estão a crescer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Infelizmente, tornou-se difícil comprar uma casa nova porque o custo de uma residência tem aumentado mais rápido do que o salário das pessoas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Para comprarem uma casa nova, eles têm poupado durante vários anos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se eles querem uma casa para uma família, eles tinham que morar longe da cidade.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Isto significaria grande trânsito para o trabalho de ambos eles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles viram apartamentos, mas ou eles eram muito pequenos ou nos bairros que eles não gostavam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles percebem que embora ambos trabalhem arduamente e não gastem o seu dinheiro imprudentemente, eles continuam a não conseguir comprar a casa que eles querem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Num momento, eles pensaram em alugar uma casa, mas sentiram que queriam mesmo ter a sua própria casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finalmente, eles decidiram mudar-se para uma cidade mais pequena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles sentiram que eles podiam viver uma vida mais simples lá e desfrutar de uma vida em família melhor.",
      "p": "—",
      "k": "—",
      "w": []

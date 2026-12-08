@@ -3,7 +3,7 @@
  "num": 39,
  "kind": "b",
  "title": "희준이가 가장 좋아하는 가수 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Ich werde einfach froh sein, eine Eintrittskarte bekommen zu haben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O meu cantor favorito vai ter um concerto no próximo mês.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O meu amigo vai querer ir ao concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu vou comprar bilhetes amanhã para que eu também possa ir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu vou começar a procurar bilhetes online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas acredito que só vão restar alguns bilhetes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Muitos bilhetes já estarão vendidos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Amanhã, eu vou escolher o bilhete para o melhor lugar restante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O lugar vai provavelmente ficar um pouco longe demais do palco.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas eu acho que vai ser bom o suficiente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu apenas fico feliz em conseguir um bilhete.",
      "p": "—",
      "k": "—",
      "w": []
@@ -778,6 +857,85 @@
    "title": "Cantor dilectus Adriani",
    "pron": "칸토르 딜렉투스 아드리아니",
    "ko": "아드리안이 가장 좋아하는 가수"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我最鍾意嘅歌手上個月開咗演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我個朋友想去睇演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我聽日買飛，所以我都可以去睇演唱會。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我開始喺網上睇飛。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係我肯定只淨番幾張飛咋。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "好多飛都賣晒喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "聽日我會喺剩低嘅飛裡面揀最好嘅座位。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個座位可能離舞台有啲遠。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係都夠好喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "買到飛我就好開心喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

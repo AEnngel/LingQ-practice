@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "c",
  "title": "새 휴대폰 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -356,6 +356,190 @@
     {
      "lb": "",
      "o": "He hopes it won't break easily.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Filipe tem estado à procura de um mp3 novo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Filipe anda à procura do quê?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Filipe tem estado à procura de um mp3 novo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele procurou em várias lojas na área onde ele mora.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde é que ele procurou?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele procurou em várias lojas na área onde ele mora.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Entretanto, não conseguiu encontrar algo a um preço acessível.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele conseguiu encontrar algo a um preço acessível?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, ele ainda não conseguiu encontrar algo a um preço acessível.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Filipe decidiu procurar online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onde é que o Filipe decidiu procurar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Filipe decidiu procurar online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Embora eles não confiem muito nas compras online, eles esperam que os produtos online sejam mais acessíveis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles confiam nas compras online?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não, eles não confiam nas compras online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois de procurarem e pesquisarem por algumas horas, eles encontraram um mp3 que gostaram.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por quanto tempo é que eles procuraram e pesquisaram online?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Algumas horas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles encontraram um mp3 depois de procurarem e pesquisarem por algumas horas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "É quase metade do preço dos outros mp3, então eles compram-no.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Porque é que eles o compraram?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Porque é quase metade do preço dos outros mp3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles esperam que não se parta facilmente e que dure muito tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que eles esperam que não aconteça?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles esperam que não se parta facilmente e que dure muito tempo.",
      "p": "—",
      "k": "—",
      "w": []

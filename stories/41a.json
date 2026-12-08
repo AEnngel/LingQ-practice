@@ -3,7 +3,7 @@
  "num": 41,
  "kind": "a",
  "title": "식당에 간 상현 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
+ "subtitle": "3인칭 본문 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
  "langs": [
   {
    "no": 1,
@@ -183,6 +183,57 @@
     {
      "lb": "",
      "o": "Also entscheidet Allen, auch nur ein paar kleine Gerichte zu nehmen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Adriano está num restaurante com o seu amigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "É a sua primeira vez neste restaurante e eles estão a decidir o que comer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Adriano quer pedir três pratos diferentes porque ele quer experimentar os itens novos no menu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas se ele pedir muita comida, ele vai ter que pagar mais do que o seu amigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O amigo do Adriano não tem muita fome, então amigo do Adriano pediu apenas alguns pratos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Então o Adriano decide pedir apenas alguns pratos também.",
      "p": "—",
      "k": "—",
      "w": []
@@ -675,6 +726,71 @@
    "title": "Allenus in popina cenat",
    "pron": "알레누스 인 포피나 케나트",
    "ko": "알레누스는 식당에서 저녁을 먹는다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "光仔同佢個朋友喺餐廳。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢次係佢哋第一次喺餐廳。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋喺度決定食乜嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "光仔想叫三個唔同嘅菜式。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "因為佢想試下菜單上嘅新菜式。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係如果佢叫得太多，佢就要比佢朋友俾多啲錢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "光仔個朋友唔係好肚餓，所以光仔個朋友叫咗幾個小菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以光仔都決定只係叫幾個小菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

@@ -3,7 +3,7 @@
  "num": 54,
  "kind": "a",
  "title": "공원에 있는 지원이 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mariah At The Park」",
+ "subtitle": "3인칭 본문 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mariah At The Park」",
  "langs": [
   {
    "no": 1,
@@ -211,6 +211,71 @@
     {
      "lb": "",
      "o": "Nächstes Mal wird sie nach Hause gehen, bevor die Busse nicht mehr fahren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Maria está presa no parque.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela tinha ido a um festival de música de verão lá, mas tinha acabado mais cedo do que ela tinha esperado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agora, os autocarros pararam de passar, e há centenas de pessoas a tentar ir embora ao mesmo tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Maria chamou um condutor de Uber com o seu telemóvel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela nunca usou Uber antes e espera que seja seguro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela vê o carro a aproximar-se no ecrã do seu telemóvel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parece estar a andar muito devagar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Para a próxima vez, ela vai embora antes dos autocarros pararem de passar.",
      "p": "—",
      "k": "—",
      "w": []

@@ -3,7 +3,7 @@
  "num": 35,
  "kind": "a",
  "title": "코코라는 이름을 가진 강아지 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「A Dog Called Max」",
+ "subtitle": "3인칭 본문 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어·헝가리어 — 영국 영어 공식 제목 「A Dog Called Max」",
  "langs": [
   {
    "no": 1,
@@ -239,6 +239,85 @@
     {
      "lb": "",
      "o": "Er war 15 Jahre alt, als er starb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O meu filho nunca tinha tido um cão antes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois, ele teve um cão chamado Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O meu filho adorava muito o Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Max era um cão pequeno e fofo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele gostava de correr e de brincar quando era um cachorro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O meu filho e o Max brincavam sempre juntos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Max gostava de se sujar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O meu filho limpava-o frequentemente e cortava o seu longo e sujo pêlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Max viveu muito tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha 15 anos de idade quando faleceu.",
      "p": "—",
      "k": "—",
      "w": []
@@ -793,6 +872,85 @@
    "title": "Canis cui nomen Max",
    "pron": "카니스 쿠이 노멘 막스",
    "ko": "막스라는 이름의 개"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我個仔從來冇擁有過一隻狗。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然後佢得到一隻狗，叫佢做旺財。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我個仔非常鍾意旺財。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旺財係一隻可愛嘅狗仔。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢仲細嘅時候鍾意跑同玩。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我個仔成日同旺財一齊玩。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旺財成日整污糟自己。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以我個仔成日同佢沖涼，同剪佢又長又污糟嘅毛。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旺財好長命。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢過身嘅時候有十五歲喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

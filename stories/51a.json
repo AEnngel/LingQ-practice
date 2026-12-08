@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "a",
  "title": "새 휴대폰 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -139,6 +139,64 @@
     {
      "lb": "",
      "o": "He hopes it will last a long time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Filipe tem estado à procura de um mp3 novo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele procurou em várias lojas na área onde ele mora, mas ainda não conseguiu encontrar algo a um preço acessível.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Então o Filipe decidiu procurar online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Embora ele não confie muito nas compras online, ele esperava que os produtos online fossem mais acessíveis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois de procurar e pesquisar por algumas horas, Filipe encontrou um mp3 que gostou.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era quase metade do preço dos outros mp3, então ele comprou-o.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele espera que ele dure muito tempo.",
      "p": "—",
      "k": "—",
      "w": []

@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "b",
  "title": "종이책 아니면 전자책 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -337,6 +337,120 @@
     {
      "lb": "",
      "o": "Viel besser!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Durante muitos anos, eu só lia livros em papel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Durante grande parte da minha vida, a ideia de um livro eletrónico nem sequer existia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todos os materiais para leitura eram imprimidos em papel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No entanto, há alguns anos atrás, eu descobri novas formas de ler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu reparei que cada vez mais pessoas começaram a gostar de ler em dispositivos móveis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu vi pessoas a ler nos seus telemóveis, nas suas tablets eletrónicas ou em plataformas dedicadas para leitores de e-books como o Kindle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu devo dizer que agora prefiro a conveniência de ler num serviço móvel porque tenho sempre os meus materiais comigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu descobri que os e-books são especialmente convenientes quando viajo, pois carregar livros na minha bagagem pode ser inconveniente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E ainda posso encomendar qualquer livro que queira, a qualquer momento via internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Omeu marido Jorge prefere livros tradicionais.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele simplesmente acha uma experiência de leitura mais confortável e agradável.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele é só antiquado no meu ponto de vista.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Jorge passa demasiado tempo em lojas de livros e livrarias, só para ver que livros estão disponíveis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele talvez compreum livro na loja depois de pesquisar, mas eu prefiro tirar uma nota dos nomes dos livros interessantes para que possa encomendar o e-book online e lê-lo no meu dispositivo móvel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Muito melhor!",
      "p": "—",
      "k": "—",
      "w": []

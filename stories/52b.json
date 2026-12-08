@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "b",
  "title": "손녀의 아이 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -197,6 +197,64 @@
     {
      "lb": "",
      "o": "Wir vermissen es überhaupt nicht, die Windeln unserer Tochter zu wechseln.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A esposa do meu neto acabou de ter um bebé!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles trouxeram o seu filhinho para a nossa casa hoje para que o pudéssemos conhecer pela primeira vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nós já nos tínhamos esquecido de quão pequenos os bebés podem ser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha dedos e pés pequenos, e ele não chorou muito enquanto visitava.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nós segurávamos e pegávamos nele à vez, e nós até ajudámos a trocar-lhe a fralda uma vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nesse momento, nós sentimo-nos felizes em sermos pais com filhos adultos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nós não sentimos falta de mudar a fralda da minha filha.",
      "p": "—",
      "k": "—",
      "w": []

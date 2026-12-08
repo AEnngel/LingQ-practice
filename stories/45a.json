@@ -3,7 +3,7 @@
  "num": 45,
  "kind": "a",
  "title": "준상이가 등산해요 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
+ "subtitle": "3인칭 본문 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
  "langs": [
   {
    "no": 1,
@@ -211,6 +211,71 @@
     {
      "lb": "",
      "o": "Wenn er etwas Schlaf bekommt, wird er es vielleicht morgen herausfinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O António tem estado a caminhar pelas montanhas durante três dias.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele teve que parar para olhar para o seu mapa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele devia estar a ir para Oeste, mas ele não reconhece nada no mapa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se ele tivesse a ir para Oeste, ele já deveria ter chegado a um lago por esta altura.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele acha que estava a ir para Norte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele gostava de usar o mapa no seu telemóvel para verificar, mas o folheto da caminhada disse que não haveria rede nas montanhas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O António decide acampar por essa noite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Talvez se ele dormir um pouco, ele poderá descobrir o caminho amanhã.",
      "p": "—",
      "k": "—",
      "w": []
@@ -693,6 +758,78 @@
    "title": "Antonius in montibus ambulavit",
    "pron": "안토니우스 인 몬티부스 암불라비트",
    "ko": "안토니우스는 산길을 걸었다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿志行山已經行咗三日喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢停低落嚟睇下佢嘅地圖。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢應該要向西行。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係佢唔識地圖上嘅任何標記。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "如果佢一直向西行，佢而家應該行到去一個湖喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢諗佢反而應該係向北行喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢想用佢電話裡面嘅地圖查一下，但係登山手冊上面寫咗山裡面冇訊號。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿志決定今晚搭個帳篷。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "可能如果佢瞓好覺，佢聽日可能會諗到辦法。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

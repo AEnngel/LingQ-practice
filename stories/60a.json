@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "a",
  "title": "비가 올지도 모르겠다 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "3인칭 본문 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -274,6 +274,106 @@
     {
      "lb": "",
      "o": "Das Leben ist voll von schwierigen Entscheidungen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eu acho que pode chover hoje, porque há nuvens negras no céu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mesmo que não comece a chover, eu devo levar o meu guarda-chuva comigo, pois eu fiquei encharcada ontem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por vezes eu decido não levar um guarda-chuva.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por vezes eu esqueço-me de levar um.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Muitas vezes hesito em levar um guarda-chuva comigo, quando devia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Isto acontece porque eu sei que muitas vezes deixo o meu guarda-chuva em qualquer lugar quando levo um comigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De qualquer modo, parece-me que sempre que não levo o meu guarda-chuva, chove e eu acabo por me molhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ontem, por exemplo, eu pensei que não ia chover, embora a previsão meteorológica tenha dito que a probabilidade de chuva era de 20 por cento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu saí de casa sem um guarda-chuva, esperando o melhor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas não é que acontece, choveu e eu fiquei encharcada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu vou ter que ter mais cuidado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenho que ter mais cuidado e levar um guarda-chuva e também ter mais cuidado e me lembrar de o levar para casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A vida é cheia de decisões difíceis.",
      "p": "—",
      "k": "—",
      "w": []

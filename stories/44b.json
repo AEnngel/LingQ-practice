@@ -3,7 +3,7 @@
  "num": 44,
  "kind": "b",
  "title": "상준이는 혼자 삽니다 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Martin Lives Alone」",
  "langs": [
   {
    "no": 1,
@@ -225,6 +225,78 @@
     {
      "lb": "",
      "o": "Vielmehr entschied ich, zu versuchen, meine Wäsche heute nach der Arbeit zu waschen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eu vivi sozinho num apartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu tinha que fazer todas as tarefas domésticas sozinho.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas eu trabalhava muito, então não tinha muito tempo para limpar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A minha roupa e a minha louça estavam sempre sujas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoje, eu estava a tentar vestir-me para ir trabalhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mas não tinha meias limpas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu tinha pouco tempo antes de ir trabalhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu apercebi-me que se eu fosse a uma loja antes de ir trabalhar, eu podia comprar meias novas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pelo contrário, eu decidi tentar lavar todas as minhas roupas depois do trabalho.",
      "p": "—",
      "k": "—",
      "w": []
@@ -745,6 +817,85 @@
    "title": "Martinus solus habitat",
    "pron": "마르티누스 솔루스 하비타트",
    "ko": "마르티누스는 혼자 산다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "我自己住喺一個細嘅公寓裡面。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我要自己做所有嘅家務。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係我返工好忙，從來冇時間打掃。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我啲衫同碗碟成日都好污糟。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "今日，我想搵件返工嘅衫。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係我冇任何乾淨嘅襪。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我返工嘅時間就到喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我可以試下洗啲襪。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我諗到如果返工前去店鋪，我可以買一啲新嘅襪。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我於是決定今日放工後，試下洗晒我所有嘅襪。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

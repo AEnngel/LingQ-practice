@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "a",
  "title": "영업부장 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -225,6 +225,78 @@
     {
      "lb": "",
      "o": "Es wird eine Weile dauern, bis sie die notwendigen Recherchen angestellt hat, um sicherzustellen, dass der neue Expansionsplan erfolgreich abgeschlossen werden kann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Margarida é gerente de marketing numa empresa de produção.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela está convencida que este é o melhor momento para a sua empresa se expandir para o estrangeiro pois a exigência para os produtos da sua empresanos mercados estrangeiros está a crescer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Não só as exportações estão a crescer, mas há excelentes fornecedores em certos países estrangeiros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Assim, expandir para o estrangeiro pode aumentar a partilha do mercado e reduzir os custos ao mesmo tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qualquer passo no estrangeiro vai requerer planeamento rigoroso.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como as condições em cada país são diferentes, ela certamente vai precisar de encontrar pessoas com experiência local para a ajudar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Margarida visitou muitos dos mercados mais importantes no estrangeiro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela não quer fazer uma escolha errada e assim decide pedir orientação aos seus clientes estrangeiros existentes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vai demorar algum tempo para ela fazer a pesquisa necessária para ter a certeza que o seu plano de expansão é completo com sucesso.",
      "p": "—",
      "k": "—",
      "w": []

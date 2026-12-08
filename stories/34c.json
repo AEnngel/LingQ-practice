@@ -3,7 +3,7 @@
  "num": 34,
  "kind": "c",
  "title": "지석이가 친구들과 저녁을 먹어요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Thomas cum amicis cenat」 (토마스[강] 쿰 아미키스[강] 케나트[강]) · 지석이가 친구들과 저녁을 먹어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·북경어·그리스어·헝가리어 — 영국 영어 공식 제목 「Tom Has Dinner With His Friends」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Thomas cum amicis cenat」 (토마스[강] 쿰 아미키스[강] 케나트[강]) · 지석이가 친구들과 저녁을 먹어요 × 한국어·영어(RP)·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·북경어·광둥어·그리스어·헝가리어 — 영국 영어 공식 제목 「Tom Has Dinner With His Friends」",
  "langs": [
   {
    "no": 1,
@@ -398,6 +398,204 @@
     {
      "lb": "",
      "o": "Tom's salad is less spicy than his friends' food.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O Tomás ia jantar com os seus amigos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que o Tomás ia fazer com os seus amigos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele ia jantar com os seus amigos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles tinham que decidir o restaurante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que eles tinham que decidir?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles tinham que decidir o restaurante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tomás sempre gostou mais de comida italiana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que tipo de comida é que o Tomás gosta mais?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tomás sempre gostou mais de comida italiana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os seus amigos sempre gostaram mais de comida tailandesa do que de comida italiana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que tipo de comida é que os seus amigos sempre gostaram?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os seus amigos sempre gostaram mais de comida tailandesa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tomás decidiu experimentar comida tailandesa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que o Tomás decidiu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tomás decidiu experimentar comida tailandesa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os amigos do Tomás gostam mais de comida picante do que o Tomás.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quem é que gosta mais de comida picante, o Tomás ou os seus amigos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os amigos do Tomás gostam mais de comida picante do que o Tomás.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Os amigos do Tomás pedem comida tailandesa picante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que os amigos do Tomás pedem?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eles pedem comida tailandesa picante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O Tomás pediu uma salada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é que o Tomás pediu no restaurante?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele pediu uma salada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A salada do Tomás é menos picante do que a comida dos seus amigos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O que é menos picante, a salada ou a comida dos seus amigos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A salada do Tomás é menos picante do que a comida dos seus amigos.",
      "p": "—",
      "k": "—",
      "w": []
@@ -1940,6 +2138,204 @@
     {
      "lb": "",
      "o": "汤姆 的 沙拉 比较 不 辣 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿俊正喺度同班朋友一齊去食晚飯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊正喺度同班朋友做乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢正喺度同班朋友一齊去食晚飯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋要決定去邊間餐廳食飯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋要決定乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋要決定去邊間餐廳食飯。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊一直最鍾意意大利菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊一直最鍾意乜嘢菜？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊一直最鍾意意大利菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢班朋友鍾意泰國菜多過意大利菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢班朋友一直鍾意乜嘢菜？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢班朋友鍾意泰國菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊決定嘗試一下泰國菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊決定做乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊決定食泰國菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊班朋友比阿俊更鍾意食辣。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊同佢班朋友邊個更鍾意食辣？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊班朋友比阿俊更鍾意食辣。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊班朋友叫咗一啲辣嘅泰國菜。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊班朋友叫咗乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢哋叫咗啲辣嘅泰國嘢。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊叫咗份沙律。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊喺餐廳叫咗乜嘢？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢叫咗份沙律。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊嘅沙律比佢班朋友嘅嘢有冇咁辣。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊嘅沙律定係佢班朋友嘅嘢有咁辣？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿俊嘅沙律冇咁辣。",
      "p": "—",
      "k": "—",
      "w": []

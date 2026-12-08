@@ -3,7 +3,7 @@
  "num": 32,
  "kind": "a",
  "title": "수지가 아침을 만들어요 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Sara ientaculum familiae parat」 (사라[강] 옌타쿨룸[강] 파밀리에[강] 파라트[강]) · 수지가 아침을 만들어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「Sara Makes Breakfast for her Family」",
+ "subtitle": "3인칭 본문 — 「Sara ientaculum familiae parat」 (사라[강] 옌타쿨룸[강] 파밀리에[강] 파라트[강]) · 수지가 아침을 만들어요 × 한국어·영어(RP)·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어·헝가리어 — 영국 영어 공식 제목 「Sara Makes Breakfast for her Family」",
  "langs": [
   {
    "no": 1,
@@ -146,6 +146,85 @@
     {
      "lb": "",
      "o": "Her son had orange juice instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Sara esteve a tentar fazer o pequeno-almoço toda a manhã.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O seu filho e o seu marido também estavam à espera do pequeno-almoço.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sara procura no frigorífico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma não havia muita comida.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Sara tinha visto ovos, pão e leite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Então ela decidiu cozinhar alguns ovos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela ferveu uma panela de água.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E colocou três ovos na água.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ela também fez chá para si e para o seu marido.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "O seu filho bebeu sumo de laranja.",
      "p": "—",
      "k": "—",
      "w": []
@@ -661,6 +740,64 @@
    "title": "Sara ientaculum familiae parat",
    "pron": "사라 이엔타쿨룸 파밀리에 파라트",
    "ko": "사라는 가족을 위해 아침을 준비한다"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿遙嘗試每日朝早整早餐。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢個仔同老公都等緊佢整早餐。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿遙睇一睇雪櫃有乜嘢食。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但裏面冇嘢食。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "阿遙見到雞蛋、麪包同牛奶，所以佢決定煮雞蛋。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢煲滾咗一煲水，然後佢放咗三隻雞蛋入煲。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢仲為佢自己同老公準備咗茶，而佢個仔就有一杯橙汁。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,

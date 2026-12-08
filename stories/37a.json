@@ -3,7 +3,7 @@
  "num": 37,
  "kind": "a",
  "title": "지원이의 스케줄 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·라틴어·광둥어·그리스어 — 영국 영어 공식 제목 「Adam's Schedule」",
  "langs": [
   {
    "no": 1,
@@ -197,6 +197,64 @@
     {
      "lb": "",
      "o": "Er hat seit langer Zeit keinen entspannten Terminplan gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "sents": [
+    {
+     "lb": "",
+     "o": "O André estava a sentir-se muito stressado antes de ir trabalhar hoje.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele tinha tido uma agenda ocupada esta semana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Na segunda-feira, ele teve que ligar a muitos clientes antes de ir para uma reunião.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois, ele teve que ir para outro escritório antes de ir almoçar com o seu chefe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Na sexta-feira, ele teve que fazer uma apresentação antes de trabalhar até mais tarde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Contudo, esta manhã a agenda do André é mais leve.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ele não tinha uma agenda leve há muito tempo.",
      "p": "—",
      "k": "—",
      "w": []
@@ -707,6 +765,64 @@
    "title": "Tabula dierum Adae",
    "pron": "타불라 디에룸 아다이",
    "ko": "아다의 일정표"
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "阿輝今日返工前覺得好焦慮。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "呢個星期佢有一個好繁忙嘅時間表。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "星期一，開會之前，佢要打電話俾好多客。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "之後，同佢嘅經理食晏之前，佢要去另一個辦公室。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "星期五，做嘢做到好夜之前，佢要做一個演講。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係今日朝早，阿輝嘅時間表鬆一啲。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢好耐冇咁輕鬆喇。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 24,
