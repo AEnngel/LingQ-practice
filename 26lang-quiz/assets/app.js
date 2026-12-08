@@ -45,13 +45,13 @@ const CODE_KO = {
    ga-IE·cy·gd·la·sco 처럼 안드로이드 기본 TTS 에 음성이 없는 언어가 무음으로 끝나지 않도록
    가까운 음성으로 대신 읽는다(처음 한 번만 안내). */
 const CODE_FALLBACK = {
-  'la': ['it-IT', 'es-ES'], 'sco': ['en-GB'], 'zh-HK': ['yue', 'zh-CN'], 'pt-PT': ['pt-BR', 'es-ES'],
-  'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': ['en-IE', 'en-GB'], 'cy': ['en-GB'], 'gd': ['en-GB'],
+  'la': ['it-IT', 'es-ES'], 'sco': ['en-GB', 'en-US'], 'zh-HK': ['yue', 'zh-CN', 'zh-TW'], 'pt-PT': ['pt-BR', 'es-ES'],
+  'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': ['en-IE', 'en-GB', 'en-US'], 'cy': ['en-GB', 'en-US'], 'gd': ['en-GB', 'en-IE', 'en-US'],
   'is-IS': ['nb-NO', 'da-DK', 'en-GB'], 'af-ZA': ['nl-NL', 'en-GB']
 };
 /* 앱에 미리 만들어 둔 음성 파일(MP3)이 있는 언어 — 폴더 이름.
    기기에 그 언어 음성(TTS)이 없어도 audio/<폴더>/<텍스트해시>.mp3 로 소리가 난다. */
-const AUDIO_DIR = { 'ga-IE': 'ga', 'cy': 'cy' };
+const AUDIO_DIR = { 'ga-IE': 'ga', 'cy': 'cy', 'gd': 'gd', 'sco': 'sco' };
 
 /* 앱에 실어 둔 음성 파일 — audio/<폴더>/index.json 목록에 있는 텍스트는 MP3 로 먼저 재생한다.
    파일 이름이 텍스트의 해시라서 같은 문장은 어느 화면에서든 같은 파일을 쓴다.
@@ -69,8 +69,24 @@ function hashText(s) {
 }
 const AUDIO = (() => {
   const man = {};                       /* code → { state: idle|load|ok|none, set } */
+  /* iOS Safari는 문서 밖 new Audio()의 재생을 막거나, 만든 직후 재생이 조용히 실패하는 경우가 있다.
+     body에 붙여 둔 요소 하나를 계속 쓰고, 배속은 메타데이터가 온 뒤에 건다. */
   const el = (typeof Audio === 'function') ? new Audio() : null;
+  if (el) {
+    try {
+      el.preload = 'auto';
+      el.setAttribute('playsinline', '');
+      el.setAttribute('webkit-playsinline', '');
+      el.style.cssText = 'position:fixed;left:-10px;top:-10px;width:1px;height:1px;opacity:0;pointer-events:none;';
+      if (document.body) document.body.appendChild(el);
+      else document.addEventListener('DOMContentLoaded', () => document.body.appendChild(el));
+    } catch (e) { }
+  }
   let tok = 0, curEl = null, playing = false;
+  function applyRate(rate) {
+    if (!el) return;
+    try { if (el.readyState >= 1) el.playbackRate = rate; } catch (e) { }
+  }
   function prefetch(code) {
     const d = AUDIO_DIR[code];
     if (!d || !el) return;
@@ -116,14 +132,25 @@ const AUDIO = (() => {
     if (btn) btn.classList.add('playing');
     playing = true;
     const v = (typeof APP_V === 'string' && APP_V) ? '?v=' + APP_V : '';
+    const rate = Math.min(2, Math.max(0.5, Number(SET.rate) || 1));
     try {
       el.pause();
       el.src = 'audio/' + d + '/' + key + '.mp3' + v;
-      el.playbackRate = Math.min(2, Math.max(0.5, Number(SET.rate) || 1));
       el.onended = () => finish(t);
       el.onerror = () => { finish(t); if (onFail) onFail(); };
+      el.onloadedmetadata = () => { if (t === tok) applyRate(rate); };
+      el.oncanplay = () => { if (t === tok) applyRate(rate); };
       const pr = el.play();
-      if (pr && typeof pr.catch === 'function') pr.catch(() => { if (t !== tok) return; finish(t); if (onFail) onFail(); });
+      if (pr && typeof pr.then === 'function') {
+        pr.then(() => { if (t === tok) applyRate(rate); })
+          .catch(() => {
+            /* 배속을 풀고 한 번 더 — 그래도 막히면 기기 음성으로 */
+            try { el.playbackRate = 1; } catch (e) { }
+            const pr2 = el.play();
+            if (pr2 && typeof pr2.catch === 'function') pr2.catch(() => { if (t !== tok) return; finish(t); if (onFail) onFail(); });
+            else if (t === tok) { finish(t); if (onFail) onFail(); }
+          });
+      } else setTimeout(() => applyRate(rate), 150);
     } catch (e) { finish(t); if (onFail) onFail(); return false; }
     return true;
   }
