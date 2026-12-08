@@ -1,1 +1,955 @@
-{"id":"60b","num":60,"kind":"b","title":"비가 올지도 모르겠다 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 라틴어·한국어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Mane nuntios caeli audio.","p":"마네[강] 눈티오스[강] 켈리[강] 아우디오[강]","k":"저는 아침에 날씨 소식을 듣습니다.","w":[["Mane","마네[강]","아침"],["nuntios","눈티오스[강]","공고들, 소식들 (nuntius의 복수 대격)"],["caeli","켈리[강]","하늘의 (caelum의 속격)"],["audio","아우디오[강]","듣는다 (audire)"]]},{"lb":"","o":"Nuntii pluviam praedicunt.","p":"눈티이[강] 플루비암[강] 프레디쿤트[강]","k":"소식은 비를 예보합니다.","w":[["Nuntii","눈티이[강]","소식들 (nuntius의 복수)"],["pluviam","플루비암[강]","비 (pluvia의 대격)"],["praedicunt","프레디쿤트[강]","예보한다 (praedicere)"]]},{"lb":"","o":"Umbellam ferre debeo.","p":"움벨람[강] 페레[강] 데베오[강]","k":"저는 우산을 가져가야 합니다.","w":[["Umbellam","움벨람[강]","우산 (umbella의 대격)"],["ferre","페레[강]","가져가다, 나르다 (ferre)"],["debeo","데베오[강]","~해야 합니다 (debere)"]]},{"lb":"","o":"Sed domum relinquo sine umbella.","p":"세드[강] 도뭄[강] 렐린크보[강] 시네[강] 움벨라[강]","k":"그러나 우산 없이 집을 나섭니다.","w":[["Sed","세드[강]","그러나"],["domum","도뭄[강]","집으로 (domus의 대격)"],["relinquo","렐린크보[강]","두고 옵니다 (relinquere)"],["sine","시네[강]","~없이"],["umbella","움벨라[강]","우산 (여성)"]]},{"lb":"","o":"Meridie caelum nubilum est.","p":"메리디에[강] 켈룸[강] 누빌룸[강] 에스트","k":"정오에 하늘이 흐립니다.","w":[["Meridie","메리디에[강]","정오에"],["caelum","켈룸[강]","하늘 (중성)"],["nubilum","누빌룸[강]","흐린 (중성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Mox pluit.","p":"목스[강] 플루이트[강]","k":"곧 비가 옵니다.","w":[["Mox","목스[강]","곧"],["pluit","플루이트[강]","비가 온다 (pluere)"]]},{"lb":"","o":"Sub arbore sto.","p":"수브 아르보레[강] 스토[강]","k":"나무 아래에 섭니다.","w":[["Sub","수브","아래에"],["arbore","아르보레[강]","나무 (arbor의 탈격)"],["sto","스토[강]","서 있다 (stare)"]]},{"lb":"","o":"Vestes meae madidae sunt.","p":"베스테스[강] 메에[강] 마디데[강] 순트[강]","k":"제 옷이 젖습니다.","w":[["Vestes","베스테스[강]","옷들 (vestis의 복수)"],["meae","메에[강]","나의 (mea의 속격/여격)"],["madidae","마디데[강]","젖은 (madidus의 여성 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Domum curro et umbellam capio.","p":"도뭄[강] 쿠로[강] 에트 움벨람[강] 카피오[강]","k":"집으로 달려가 우산을 챕니다.","w":[["Domum","도뭄[강]","집으로 (domus의 대격)"],["curro","쿠로[강]","달린다 (currere)"],["et","에트","그리고"],["umbellam","움벨람[강]","우산 (umbella의 대격)"],["capio","카피오[강]","잡는다 (capere)"]]},{"lb":"","o":"Postea dico me umbellam semper ferre debere.","p":"포스테아[강] 디코[강] 메 움벨람[강] 셈페르[강] 페레[강] 데베레[강]","k":"그 뒤에는 항상 우산을 가져가야 한다고 말합니다.","w":[["Postea","포스테아[강]","그 후에"],["dico","디코[강]","말합니다 (dicere)"],["me","메","나를 (대격)"],["umbellam","움벨람[강]","우산 (umbella의 대격)"],["semper","셈페르[강]","항상"],["ferre","페레[강]","가져가다, 나르다 (ferre)"],["debere","데베레[강]","~해야 한다 (debere)"]]}],"title":"Anna umbellam ferre debet","pron":"안나 움벨람 페레레 데베트","ko":"안나는 우산을 챙겨야 한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 아침에 날씨 소식을 듣습니다.","p":"","k":"저는 아침에 날씨 소식을 듣습니다.","w":[]},{"lb":"","o":"소식은 비를 예보합니다.","p":"","k":"소식은 비를 예보합니다.","w":[]},{"lb":"","o":"저는 우산을 가져가야 합니다.","p":"","k":"저는 우산을 가져가야 합니다.","w":[]},{"lb":"","o":"그러나 우산 없이 집을 나섭니다.","p":"","k":"그러나 우산 없이 집을 나섭니다.","w":[]},{"lb":"","o":"정오에 하늘이 흐립니다.","p":"","k":"정오에 하늘이 흐립니다.","w":[]},{"lb":"","o":"곧 비가 옵니다.","p":"","k":"곧 비가 옵니다.","w":[]},{"lb":"","o":"나무 아래에 섭니다.","p":"","k":"나무 아래에 섭니다.","w":[]},{"lb":"","o":"제 옷이 젖습니다.","p":"","k":"제 옷이 젖습니다.","w":[]},{"lb":"","o":"집으로 달려가 우산을 챕니다.","p":"","k":"집으로 달려가 우산을 챕니다.","w":[]},{"lb":"","o":"그 뒤에는 항상 우산을 가져가야 한다고 말합니다.","p":"","k":"그 뒤에는 항상 우산을 가져가야 한다고 말합니다.","w":[]}],"title":"비가 올지도 모르겠다","pron":"비가 올지도 모르겠다","ko":"비가 올지도 모르겠다"}]}
+{
+ "id": "60b",
+ "num": 60,
+ "kind": "b",
+ "title": "비가 올지도 모르겠다 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 아침에 날씨 소식을 듣습니다.",
+     "p": "",
+     "k": "저는 아침에 날씨 소식을 듣습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "소식은 비를 예보합니다.",
+     "p": "",
+     "k": "소식은 비를 예보합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 우산을 가져가야 합니다.",
+     "p": "",
+     "k": "저는 우산을 가져가야 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그러나 우산 없이 집을 나섭니다.",
+     "p": "",
+     "k": "그러나 우산 없이 집을 나섭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "정오에 하늘이 흐립니다.",
+     "p": "",
+     "k": "정오에 하늘이 흐립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "곧 비가 옵니다.",
+     "p": "",
+     "k": "곧 비가 옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "나무 아래에 섭니다.",
+     "p": "",
+     "k": "나무 아래에 섭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제 옷이 젖습니다.",
+     "p": "",
+     "k": "제 옷이 젖습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집으로 달려가 우산을 챕니다.",
+     "p": "",
+     "k": "집으로 달려가 우산을 챕니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그 뒤에는 항상 우산을 가져가야 한다고 말합니다.",
+     "p": "",
+     "k": "그 뒤에는 항상 우산을 가져가야 한다고 말합니다.",
+     "w": []
+    }
+   ],
+   "title": "비가 올지도 모르겠다",
+   "pron": "비가 올지도 모르겠다",
+   "ko": "비가 올지도 모르겠다"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Anne thought it would rain last Monday because there were dark clouds in the sky.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Even if it didn't start raining, she thought she'd better take her umbrella with her, since she had gotten soaked the previous day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She often decided not to take an umbrella, or simply just forgot to take one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She often hesitated to take an umbrella with her, when she should have taken one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "This was because she knew that she would often leave her umbrella behind somewhere when she did take one with her.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In any case, it seemed to Anne that whenever she didn't take her umbrella, it rained and she would end up getting wet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The other day, for example, she thought it wouldn't rain, even though the forecast had said there was a twenty percent chance of rain.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She had left the house without an umbrella, hoping for the best.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But what do you know, it had rained and she got drenched.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She thought to herself that she was just going to have to be more careful.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She was going to have to be more careful about taking an umbrella, and more careful about remembering to bring it back home.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Life is full of difficult decisions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ich denke, es könnte heute regnen, denn es gibt dunkle Wolken am Himmel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Auch wenn es nicht anfängt zu regnen, nehme ich besser meinen Regenschirm mit, da ich gestern nass geworden bin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Manchmal beschließe ich, keinen Regenschirm mitzunehmen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Manchmal vergesse ich ihn einfach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich zögere oft, einen Regenschirm mitzunehmen, wenn ich es tun sollte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Denn ich weiß, dass ich meinen Regenschirm oft irgendwo liegen lasse, wenn ich ihn dabeihabe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Auf jeden Fall kommt es mir so vor, als würde es immer dann regnen, wenn ich meinen Regenschirm nicht mitnehme, und ich werde am Ende nass.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gestern dachte ich zum Beispiel, es würde nicht regnen, obwohl die Vorhersage war, dass es zu zwanzig Prozent Regen geben würde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich verließ das Haus ohne Regenschirm und hoffte auf das Beste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aber wie es nun mal so ist, regnete es und ich wurde völlig durchnässt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich muss mehr darauf achten, einen Regenschirm mitzunehmen und auch darauf, dass ich ihn wieder mit nach Hause nehme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Das Leben ist voll von schwierigen Entscheidungen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Je pense qu'il pourrait pleuvoir aujourd'hui, car il y a des nuages sombres dans le ciel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Même s'il ne pleut pas, je ferais mieux de prendre mon parapluie avec moi, car j'étais trempé hier.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parfois, je décide de ne pas prendre de parapluie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parfois, j'oublie juste d'en prendre un.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'hésite souvent à prendre un parapluie avec moi, quand en fait je devrais.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'est parce que je sais que j'oublie souvent mon parapluie quelque part quand j'en prends un avec moi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En tout cas, il me semble que chaque fois que je ne prends pas mon parapluie, il pleut et je finis par être tout mouillé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hier, par exemple, je pensais qu'il ne pleuvrait pas, même si les prévisions indiquaient qu'il y avait vingt pour cent de risque de pluie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai quitté la maison sans parapluie, en espérant le meilleur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais le pire arriva, il plut et je rentrai trempé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je vais juste devoir être plus prudent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je dois penser à prendre un parapluie et être plus attentif pour penser à le ramener à la maison.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La vie est pleine de décisions difficiles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik denk dat het vandaag kan gaan regenen, omdat er donkere wolken in de lucht hangen,zelfs als het niet gaat regenen, is het beter dat ik mijn paraplu meeneem, omdat ik gisteren zeiknat ben geregend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Soms neem ik mijn paraplu niet mee.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Soms vergeet ik hem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik aarzel vaak of ik hem mee moet nemen, terwijl ik dat wel had moeten doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik laat namelijk vaak mijn paraplu ergens liggen als ik hem wel mee heb genomen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het lijkt er hoe dan ook op dat telkens als ik mijn paraplu niet meeneem, het begint te regenen en ik zeiknat word.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gisteren dacht ik bijvoorbeeld dat het niet zou gaan regenen, ondanks dat het weerbericht had voorspeld dat er twintig procent kans op regen zou zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik ging de deur uit zonder paraplu en ik hoopte op het beste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar natuurlijk ging het regenen en was ik doorweekt geworden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik zal gewoon voorzichtiger moeten zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik moet er gewoon op letten om een paraplu mee te nemen en niet vergeten om hem weer mee naar huis te nemen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het leven barst van de moeilijke beslissingen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jeg tror, at det måske vil regne i dag, fordi der er mørke skyer på himlen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Selvom det ikke begynder at regne, må jeg hellere tage min paraply med, da jeg i går blev drivvåd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nogle gange beslutter jeg ikke at tage en paraply med.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Andre gange glemmer jeg bare at tage én med.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ofte er jeg tilbageholdende med at tage en paraply med, når jeg egentlig skulle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det er fordi, jeg véd, at når jeg tager én med, efterlader jeg ofte min paraply et sted.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I al fald virker det som om, at når jeg ikke tager en paraply med, regner det og jeg bliver våd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "For eksempel troede jeg i går, at det ikke ville regne, selvom vejrudsigten sagde, at der var tyve procent chance for regn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg forlod huset uden en paraply, mens jeg håbede på det bedste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men, véd du hvad: Det regnede og jeg blev drivvåd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg skal bare være mere opmærksom.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det er nødvendigt at være mere opmærksom på at tage en paraply med og mere opmærksom på at huske at tage den med hjem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Livet er fuldt af vanskelige beslutninger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mane nuntios caeli audio.",
+     "p": "마네[강] 눈티오스[강] 켈리[강] 아우디오[강]",
+     "k": "저는 아침에 날씨 소식을 듣습니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "nuntios",
+       "눈티오스[강]",
+       "공고들, 소식들 (nuntius의 복수 대격)"
+      ],
+      [
+       "caeli",
+       "켈리[강]",
+       "하늘의 (caelum의 속격)"
+      ],
+      [
+       "audio",
+       "아우디오[강]",
+       "듣는다 (audire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nuntii pluviam praedicunt.",
+     "p": "눈티이[강] 플루비암[강] 프레디쿤트[강]",
+     "k": "소식은 비를 예보합니다.",
+     "w": [
+      [
+       "Nuntii",
+       "눈티이[강]",
+       "소식들 (nuntius의 복수)"
+      ],
+      [
+       "pluviam",
+       "플루비암[강]",
+       "비 (pluvia의 대격)"
+      ],
+      [
+       "praedicunt",
+       "프레디쿤트[강]",
+       "예보한다 (praedicere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Umbellam ferre debeo.",
+     "p": "움벨람[강] 페레[강] 데베오[강]",
+     "k": "저는 우산을 가져가야 합니다.",
+     "w": [
+      [
+       "Umbellam",
+       "움벨람[강]",
+       "우산 (umbella의 대격)"
+      ],
+      [
+       "ferre",
+       "페레[강]",
+       "가져가다, 나르다 (ferre)"
+      ],
+      [
+       "debeo",
+       "데베오[강]",
+       "~해야 합니다 (debere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed domum relinquo sine umbella.",
+     "p": "세드[강] 도뭄[강] 렐린크보[강] 시네[강] 움벨라[강]",
+     "k": "그러나 우산 없이 집을 나섭니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "relinquo",
+       "렐린크보[강]",
+       "두고 옵니다 (relinquere)"
+      ],
+      [
+       "sine",
+       "시네[강]",
+       "~없이"
+      ],
+      [
+       "umbella",
+       "움벨라[강]",
+       "우산 (여성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Meridie caelum nubilum est.",
+     "p": "메리디에[강] 켈룸[강] 누빌룸[강] 에스트",
+     "k": "정오에 하늘이 흐립니다.",
+     "w": [
+      [
+       "Meridie",
+       "메리디에[강]",
+       "정오에"
+      ],
+      [
+       "caelum",
+       "켈룸[강]",
+       "하늘 (중성)"
+      ],
+      [
+       "nubilum",
+       "누빌룸[강]",
+       "흐린 (중성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mox pluit.",
+     "p": "목스[강] 플루이트[강]",
+     "k": "곧 비가 옵니다.",
+     "w": [
+      [
+       "Mox",
+       "목스[강]",
+       "곧"
+      ],
+      [
+       "pluit",
+       "플루이트[강]",
+       "비가 온다 (pluere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sub arbore sto.",
+     "p": "수브 아르보레[강] 스토[강]",
+     "k": "나무 아래에 섭니다.",
+     "w": [
+      [
+       "Sub",
+       "수브",
+       "아래에"
+      ],
+      [
+       "arbore",
+       "아르보레[강]",
+       "나무 (arbor의 탈격)"
+      ],
+      [
+       "sto",
+       "스토[강]",
+       "서 있다 (stare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vestes meae madidae sunt.",
+     "p": "베스테스[강] 메에[강] 마디데[강] 순트[강]",
+     "k": "제 옷이 젖습니다.",
+     "w": [
+      [
+       "Vestes",
+       "베스테스[강]",
+       "옷들 (vestis의 복수)"
+      ],
+      [
+       "meae",
+       "메에[강]",
+       "나의 (mea의 속격/여격)"
+      ],
+      [
+       "madidae",
+       "마디데[강]",
+       "젖은 (madidus의 여성 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domum curro et umbellam capio.",
+     "p": "도뭄[강] 쿠로[강] 에트 움벨람[강] 카피오[강]",
+     "k": "집으로 달려가 우산을 챕니다.",
+     "w": [
+      [
+       "Domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "curro",
+       "쿠로[강]",
+       "달린다 (currere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "umbellam",
+       "움벨람[강]",
+       "우산 (umbella의 대격)"
+      ],
+      [
+       "capio",
+       "카피오[강]",
+       "잡는다 (capere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Postea dico me umbellam semper ferre debere.",
+     "p": "포스테아[강] 디코[강] 메 움벨람[강] 셈페르[강] 페레[강] 데베레[강]",
+     "k": "그 뒤에는 항상 우산을 가져가야 한다고 말합니다.",
+     "w": [
+      [
+       "Postea",
+       "포스테아[강]",
+       "그 후에"
+      ],
+      [
+       "dico",
+       "디코[강]",
+       "말합니다 (dicere)"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "umbellam",
+       "움벨람[강]",
+       "우산 (umbella의 대격)"
+      ],
+      [
+       "semper",
+       "셈페르[강]",
+       "항상"
+      ],
+      [
+       "ferre",
+       "페레[강]",
+       "가져가다, 나르다 (ferre)"
+      ],
+      [
+       "debere",
+       "데베레[강]",
+       "~해야 한다 (debere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Anna umbellam ferre debet",
+   "pron": "안나 움벨람 페레레 데베트",
+   "ko": "안나는 우산을 챙겨야 한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Σκέφτομαι ότι μπορεί να βρέξει σήμερα, επειδή υπάρχουν σκοτεινά σύννεφα στον ουρανό. Ακόμη και αν δεν αρχίσει να βρέχει, καλύτερα να πάρω την ομπρέλα μου μαζί, καθώς βράχηκα χτες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μερικές φορές αποφασίζω να μην πάρω ομπρέλα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μερικές φορές απλά ξεχνάω να την πάρω.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Συχνά ξεχνάω να πάρω ομπρέλα μαζί μου, όταν θα έπρεπε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αυτό γιατί ξέρω ότι συχνά ξεχνάω την ομπρέλα μου κάπου, όταν την παίρνω μαζί μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σε κάθε περίπτωση, μου φαίνεται ότι όποτε δεν παίρνω μαζί μου την ομπρέλα, βρέχει και καταλήγω βρεγμένος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Χτες, για παράδειγμα, νόμιζα ότι δεν θα έβρεχε, παρόλο που η πρόβλεψη έλεγε ότι υπήρχε είκοσι τοις εκατό πιθανότητα για βροχή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έφυγα από το σπίτι χωρίς ομπρέλα, ελπίζοντας για το καλύτερο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά ξέρεις, έβρεξε και βράχηκα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Απλά θα πρέπει να είμαι πιο προσεκτικός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Χρειάζεται να είμαι πιο προσεκτικός για να παίρνω ομπρέλα και πιο προσεκτικός για να τη φέρνω πίσω στο σπίτι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η ζωή είναι γεμάτη δύσκολες αποφάσεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

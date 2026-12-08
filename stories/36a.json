@@ -3,7 +3,7 @@
  "num": 36,
  "kind": "a",
  "title": "영진 씨의 대가족 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Volt egy felesége és három gyereke」 (볼트 에지 펠레셰게 에시 하롬 제레케) · 영진 씨의 대가족 × 헝가리어·한국어·영어(RP)·프랑스어·스페인어·포르투갈어·이탈리아어·북경어·광둥어·민남어·라틴어·아일랜드어",
+ "subtitle": "3인칭 본문 — 「Volt egy felesége és három gyereke」 (볼트 에지 펠레셰게 에시 하롬 제레케) · 영진 씨의 대가족 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·아일랜드어·라틴어·북경어·광둥어·그리스어·헝가리어·민남어",
  "langs": [
   {
    "no": 1,
@@ -601,6 +601,85 @@
        "여자 형제 (자매)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Unser Nachbar Philipp hatte eine große Familie gehabt, als er jung war.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte eine Ehefrau und drei Kinder gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte zwei Söhne und eine Tochter gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte auch einen Bruder und eine Schwester gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aber Philipp hatte seit langer Zeit nicht mit seinem Bruder gesprochen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hatten zu weit voneinander entfernt gelebt, nachdem Philipp umzog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipps Bruder war vorher ein Arzt gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipps Schwester war eine Zahnärztin gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp war ein Schauspieler im Kino und im Fernsehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er unterschied sich sehr von seinem Bruder und seiner Schwester.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
@@ -2733,6 +2812,164 @@
    ]
   },
   {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Onze buurman Phil had een groot familie toen hij jong was.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had een vrouw en drie kinderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had twee zoons en een dochter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had ook een broer en een zus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar Phil had zijn broer al lang niet gesproken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze woonden te ver uit elkaar toen Phil was verhuisd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phils broer was dokter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En Phils zus was tandarts.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil acteerde in films en op tv.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij was erg anders dan zijn broer en zus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Vores nabo Filip havde haft en stor familie, da han var ung.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde haft en kone og tre børn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde fået to sønner og en datter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde også haft en bror og en søster.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men Filip havde ikke talt med sin bror i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De boede for langt væk fra hinanden, efter Filip flyttede.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filips bror havde tidligere været læge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Og Filips søster havde været tandlæge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip var skuespiller i film og på TV.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han var meget anderledes end sin bror og søster.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 15,
    "code": "ga",
    "name": "아일랜드어",
@@ -4687,6 +4924,85 @@
       ]
      ],
      "py": "Keoi5 tung4 keoi5 ge3 aa3go1 tung4 gaa1ze1 hou2 m4tung4"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είχε μια μεγάλη οικογένεια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε μια σύζυγο και τρία παιδιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε δύο γιους και μια κόρη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε επίσης έναν αδερφό και μια αδερφή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά ο Φίλιππος δεν είχε μιλήσει με τον αδερφό του για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ζούσαν πολύ μακρυά ο ένας από τον άλλον.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αδερφός του Φίλιππου ήταν γιατρός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Και η αδερφή του Φίλιππου ήταν οδοντίατρος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είναι ηθοποιός σε ταινίες και στη τηλεόραση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν πολύ διαφορετικός από τον αδερφό και την αδερφή του.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

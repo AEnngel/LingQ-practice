@@ -1,1 +1,689 @@
-{"id":"50b","num":50,"kind":"b","title":"대학 시간표 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 라틴어·한국어 — 영국 영어 공식 제목 「University Schedule」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Tabulam universitatis meae monstrabo.","p":"타불람[강] 우니베르시타티스[강] 메에[강] 몬스트라보[강]","k":"제 대학 시간표를 보여 드릴게요.","w":[["Tabulam","타불람[강]","표, 장부 (tabula의 대격)"],["universitatis","우니베르시타티스[강]","대학의 (universitas의 속격)"],["meae","메에[강]","나의 (mea의 속격/여격)"],["monstrabo","몬스트라보[강]","보여 줄 것이다 (monstrare)"]]},{"lb":"","o":"Die Lunae tres lectiones habeo.","p":"디에[강] 루네[강] 트레스[강] 레크티오네스[강] 하베오[강]","k":"월요일에 세 수업이 있습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Lunae","루네[강]","월요일 (Lunae)"],["tres","트레스[강]","셋 (tres)"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["habeo","하베오[강]","가지고 있습니다 (habere)"]]},{"lb":"","o":"Lectiones mane incipiunt.","p":"레크티오네스[강] 마네[강] 인키피운트[강]","k":"수업은 아침에 시작합니다.","w":[["Lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["mane","마네[강]","아침"],["incipiunt","인키피운트[강]","시작한다 (incipere)"]]},{"lb":"","o":"Die Martis nullas lectiones habeo.","p":"디에[강] 마르티스[강] 눌라스[강] 레크티오네스[강] 하베오[강]","k":"화요일에는 수업이 없습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Martis","마르티스[강]","화요일 (Martis)"],["nullas","눌라스[강]","아무 ~도 없는 (nullus의 여성 복수 대격)"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["habeo","하베오[강]","가지고 있습니다 (habere)"]]},{"lb":"","o":"In bibliotheca studeo.","p":"인 비블리오테카[강] 스투데오[강]","k":"도서관에서 공부합니다.","w":[["In","인","~안에, ~로"],["bibliotheca","비블리오테카[강]","도서관 (여성)"],["studeo","스투데오[강]","공부한다 (studere)"]]},{"lb":"","o":"Die Mercurii laboratorium habeo.","p":"디에[강] 메르쿠리이[강] 라보라토리움[강] 하베오[강]","k":"수요일에는 실험 수업이 있습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Mercurii","메르쿠리이[강]","수요일 (Mercurii)"],["laboratorium","라보라토리움[강]","실험실 (중성)"],["habeo","하베오[강]","가지고 있습니다 (habere)"]]},{"lb":"","o":"Die Iovis examen magnum est.","p":"디에[강] 이오비스[강] 엑사멘[강] 마그눔[강] 에스트","k":"목요일에는 큰 시험이 있습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Iovis","이오비스[강]","목요일 (Iovis)"],["examen","엑사멘[강]","시험 (중성)"],["magnum","마그눔[강]","큰 (magnus의 중성/남성 대격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Tota hebdomada me paro.","p":"토타[강] 헤브도마다[강] 메 파로[강]","k":"일주일 내내 준비합니다.","w":[["Tota","토타[강]","전체의 (totus의 여성)"],["hebdomada","헤브도마다[강]","주 (여성)"],["me","메","나를 (대격)"],["paro","파로[강]","준비합니다 (parare)"]]},{"lb":"","o":"Nocte bene dormio.","p":"노크테[강] 베네[강] 도르미오[강]","k":"밤에 잘 잡니다.","w":[["Nocte","노크테[강]","밤에 (nox의 탈격)"],["bene","베네[강]","잘"],["dormio","도르미오[강]","잔다 (dormire)"]]},{"lb":"","o":"Examina bene supero.","p":"엑사미나[강] 베네[강] 수페로[강]","k":"시험을 잘 통과합니다.","w":[["Examina","엑사미나[강]","시험들 (examen의 복수)"],["bene","베네[강]","잘"],["supero","수페로[강]","통과한다 (superare)"]]}],"title":"Tabula universitatis","pron":"타불라 우니베르시타티스","ko":"대학 시간표"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"제 대학 시간표를 보여 드릴게요.","p":"","k":"제 대학 시간표를 보여 드릴게요.","w":[]},{"lb":"","o":"월요일에 세 수업이 있습니다.","p":"","k":"월요일에 세 수업이 있습니다.","w":[]},{"lb":"","o":"수업은 아침에 시작합니다.","p":"","k":"수업은 아침에 시작합니다.","w":[]},{"lb":"","o":"화요일에는 수업이 없습니다.","p":"","k":"화요일에는 수업이 없습니다.","w":[]},{"lb":"","o":"도서관에서 공부합니다.","p":"","k":"도서관에서 공부합니다.","w":[]},{"lb":"","o":"수요일에는 실험 수업이 있습니다.","p":"","k":"수요일에는 실험 수업이 있습니다.","w":[]},{"lb":"","o":"목요일에는 큰 시험이 있습니다.","p":"","k":"목요일에는 큰 시험이 있습니다.","w":[]},{"lb":"","o":"일주일 내내 준비합니다.","p":"","k":"일주일 내내 준비합니다.","w":[]},{"lb":"","o":"밤에 잘 잡니다.","p":"","k":"밤에 잘 잡니다.","w":[]},{"lb":"","o":"시험을 잘 통과합니다.","p":"","k":"시험을 잘 통과합니다.","w":[]}],"title":"대학 시간표","pron":"대학 시간표","ko":"대학 시간표"}]}
+{
+ "id": "50b",
+ "num": 50,
+ "kind": "b",
+ "title": "대학 시간표 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "제 대학 시간표를 보여 드릴게요.",
+     "p": "",
+     "k": "제 대학 시간표를 보여 드릴게요.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "월요일에 세 수업이 있습니다.",
+     "p": "",
+     "k": "월요일에 세 수업이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "수업은 아침에 시작합니다.",
+     "p": "",
+     "k": "수업은 아침에 시작합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "화요일에는 수업이 없습니다.",
+     "p": "",
+     "k": "화요일에는 수업이 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "도서관에서 공부합니다.",
+     "p": "",
+     "k": "도서관에서 공부합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "수요일에는 실험 수업이 있습니다.",
+     "p": "",
+     "k": "수요일에는 실험 수업이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "목요일에는 큰 시험이 있습니다.",
+     "p": "",
+     "k": "목요일에는 큰 시험이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "일주일 내내 준비합니다.",
+     "p": "",
+     "k": "일주일 내내 준비합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "밤에 잘 잡니다.",
+     "p": "",
+     "k": "밤에 잘 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "시험을 잘 통과합니다.",
+     "p": "",
+     "k": "시험을 잘 통과합니다.",
+     "w": []
+    }
+   ],
+   "title": "대학 시간표",
+   "pron": "대학 시간표",
+   "ko": "대학 시간표"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "The students have been organizing their university schedules.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They intend to graduate at the end of this year.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Therefore, they have to select the appropriate number of classes in order to meet the requirements for their degrees.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "One class some of them have selected is Sociology.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "All the students are majoring in Humanities.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "However, even though Sociology is a science class, the students must take it to meet the degree requirements.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Les étudiants ont organisé leur emploi du temps universitaires.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont l'intention de terminer leurs études à la fin de cette année.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Par conséquent, ils doivent sélectionner un nombre approprié de cours afin de répondre aux exigences de leurs diplômes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Un des cours qu'ils ont choisi est la sociologie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les étudiants se spécialisent en sciences humaines.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cependant, même si la sociologie est un cours de sciences, les étudiants doivent le prendre pour répondre aux exigences du diplôme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ne savent pas trop pourquoi cela est nécessaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils espèrent que le cours de sociologie ne sera pas trop ennuyeux.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "De studenten hebben hun rooster van de universiteit ingedeeld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze willen aan het eind van het jaar afstuderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze moeten een geschikt aantal vakken kiezen om aan de afstudeereisen te voldoen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sociologie is een van de vakken die ze hebben gekozen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze studeren af in geesteswetenschappen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoewel sociologie een wetenschapsvak is, moeten de studenten het vak volgen om aan de afstudeereisen te voldoen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze snappen niet waarom dit nodig is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hopen dat sociologie niet te saai zal zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Studenterne har tilrettelagt deres læseplaner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De planlægger at tage afslutningseksaminer i slutningen af året.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derfor skal de vælge den rigtige kombination af kurser for at møde kravene til deres afslutningseksaminer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et kursus, som de har valgt, er sociologi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Studenterne tager kandidatuddannelsen inden for humaniora.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men, selvom sociologi er et kursus i det naturvidenskabelige område, må de tage dette kursus for at møde kravene til afslutningseksaminerne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De er ikke sikre på, hvorfor det er nødvendigt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De håber, at sociologi ikke er for kedeligt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tabulam universitatis meae monstrabo.",
+     "p": "타불람[강] 우니베르시타티스[강] 메에[강] 몬스트라보[강]",
+     "k": "제 대학 시간표를 보여 드릴게요.",
+     "w": [
+      [
+       "Tabulam",
+       "타불람[강]",
+       "표, 장부 (tabula의 대격)"
+      ],
+      [
+       "universitatis",
+       "우니베르시타티스[강]",
+       "대학의 (universitas의 속격)"
+      ],
+      [
+       "meae",
+       "메에[강]",
+       "나의 (mea의 속격/여격)"
+      ],
+      [
+       "monstrabo",
+       "몬스트라보[강]",
+       "보여 줄 것이다 (monstrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Lunae tres lectiones habeo.",
+     "p": "디에[강] 루네[강] 트레스[강] 레크티오네스[강] 하베오[강]",
+     "k": "월요일에 세 수업이 있습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Lunae",
+       "루네[강]",
+       "월요일 (Lunae)"
+      ],
+      [
+       "tres",
+       "트레스[강]",
+       "셋 (tres)"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "habeo",
+       "하베오[강]",
+       "가지고 있습니다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Lectiones mane incipiunt.",
+     "p": "레크티오네스[강] 마네[강] 인키피운트[강]",
+     "k": "수업은 아침에 시작합니다.",
+     "w": [
+      [
+       "Lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "incipiunt",
+       "인키피운트[강]",
+       "시작한다 (incipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Martis nullas lectiones habeo.",
+     "p": "디에[강] 마르티스[강] 눌라스[강] 레크티오네스[강] 하베오[강]",
+     "k": "화요일에는 수업이 없습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Martis",
+       "마르티스[강]",
+       "화요일 (Martis)"
+      ],
+      [
+       "nullas",
+       "눌라스[강]",
+       "아무 ~도 없는 (nullus의 여성 복수 대격)"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "habeo",
+       "하베오[강]",
+       "가지고 있습니다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In bibliotheca studeo.",
+     "p": "인 비블리오테카[강] 스투데오[강]",
+     "k": "도서관에서 공부합니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "bibliotheca",
+       "비블리오테카[강]",
+       "도서관 (여성)"
+      ],
+      [
+       "studeo",
+       "스투데오[강]",
+       "공부한다 (studere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Mercurii laboratorium habeo.",
+     "p": "디에[강] 메르쿠리이[강] 라보라토리움[강] 하베오[강]",
+     "k": "수요일에는 실험 수업이 있습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Mercurii",
+       "메르쿠리이[강]",
+       "수요일 (Mercurii)"
+      ],
+      [
+       "laboratorium",
+       "라보라토리움[강]",
+       "실험실 (중성)"
+      ],
+      [
+       "habeo",
+       "하베오[강]",
+       "가지고 있습니다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Iovis examen magnum est.",
+     "p": "디에[강] 이오비스[강] 엑사멘[강] 마그눔[강] 에스트",
+     "k": "목요일에는 큰 시험이 있습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Iovis",
+       "이오비스[강]",
+       "목요일 (Iovis)"
+      ],
+      [
+       "examen",
+       "엑사멘[강]",
+       "시험 (중성)"
+      ],
+      [
+       "magnum",
+       "마그눔[강]",
+       "큰 (magnus의 중성/남성 대격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tota hebdomada me paro.",
+     "p": "토타[강] 헤브도마다[강] 메 파로[강]",
+     "k": "일주일 내내 준비합니다.",
+     "w": [
+      [
+       "Tota",
+       "토타[강]",
+       "전체의 (totus의 여성)"
+      ],
+      [
+       "hebdomada",
+       "헤브도마다[강]",
+       "주 (여성)"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "paro",
+       "파로[강]",
+       "준비합니다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nocte bene dormio.",
+     "p": "노크테[강] 베네[강] 도르미오[강]",
+     "k": "밤에 잘 잡니다.",
+     "w": [
+      [
+       "Nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "dormio",
+       "도르미오[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Examina bene supero.",
+     "p": "엑사미나[강] 베네[강] 수페로[강]",
+     "k": "시험을 잘 통과합니다.",
+     "w": [
+      [
+       "Examina",
+       "엑사미나[강]",
+       "시험들 (examen의 복수)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "supero",
+       "수페로[강]",
+       "통과한다 (superare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Tabula universitatis",
+   "pron": "타불라 우니베르시타티스",
+   "ko": "대학 시간표"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Μαρτίνος οργάνωνε το πρόγραμμά του για το πανεπιστήμιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκοπεύει να αποφοιτήσει στο τέλος αυτού του χρόνου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πρέπει να επιλέξει τα μαθήματα που χρειάζεται να πάρει, ώστε να πληροί τις απαιτήσεις για το πτυχίο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ένα μάθημα που χρειάζεται να πάρει είναι η κοινωνιολογία, η οποία δεν του αρέσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Μαρτίνος ειδικεύεται στις κλασικές σπουδές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτεται ότι η κοινωνιολογία είναι ένα επιστημονικό θέμα, αλλά πρέπει να το πάρει για να πληροί τις απαιτήσεις για το πτυχίο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν είναι σίγουρος γιατί είναι απαραίτητο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ελπίζει ότι το μάθημα της κοινωνιολογίας δεν θα είναι πολύ βαρετό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,800 @@
-{"id":"46a","num":46,"kind":"a","title":"성민이는 프레젠테이션이 떨려요 · 3인칭 본문","subtitle":"3인칭 본문 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 라틴어·한국어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Lina de oratione sua timet.","p":"리나[강] 데 오라티오네[강] 수아[강] 티메트[강]","k":"리나는 자기 발표가 두렵습니다.","w":[["Lina","리나[강]","리나 (여자 이름)"],["de","데","~에 관하여"],["oratione","오라티오네[강]","발표 (oratio의 탈격)"],["sua","수아[강]","자신의 (여성)"],["timet","티메트[강]","두려워한다 (timere)"]]},{"lb":"","o":"Cras coram multis hominibus loquetur.","p":"크라스[강] 코람[강] 물티스[강] 호미니부스[강] 로크베투르[강]","k":"내일 많은 사람 앞에서 말할 것입니다.","w":[["Cras","크라스[강]","내일"],["coram","코람[강]","~앞에서"],["multis","물티스[강]","많은 (복수 탈격)"],["hominibus","호미니부스[강]","사람들 (homo의 복수 탈격)"],["loquetur","로크베투르[강]","말할 것이다 (loqui 3인칭)"]]},{"lb":"","o":"Hodie totam diem se parat.","p":"호디에[강] 토탐[강] 디엠[강] 세 파라트[강]","k":"오늘 하루 종일 준비합니다.","w":[["Hodie","호디에[강]","오늘"],["totam","토탐[강]","온 (totus의 여성 대격)"],["diem","디엠[강]","날 (dies의 대격)"],["se","세","자신을 (재귀 대격)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Chartas et imagines ordinat.","p":"카르타스[강] 에트 이마기네스[강] 오르디나트[강]","k":"서류와 그림을 정리합니다.","w":[["Chartas","카르타스[강]","서류들 (charta의 복수 대격)"],["et","에트","그리고"],["imagines","이마기네스[강]","사진들 (imago의 복수)"],["ordinat","오르디나트[강]","정리한다, 주문한다 (ordinare)"]]},{"lb":"","o":"Nocte parum dormit.","p":"노크테[강] 파룸[강] 도르미트[강]","k":"밤에 거의 자지 못합니다.","w":[["Nocte","노크테[강]","밤에 (nox의 탈격)"],["parum","파룸[강]","조금, 거의 ~않다"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"Mane in officio adest.","p":"마네[강] 인 오피키오[강] 아데스트[강]","k":"아침에 사무실에 도착합니다.","w":[["Mane","마네[강]","아침"],["in","인","~안에, ~로"],["officio","오피키오[강]","사무실 (officium의 탈격)"],["adest","아데스트[강]","있다, 도착해 있다 (adesse)"]]},{"lb":"","o":"Collegae eam salutant.","p":"콜레게[강] 에암 살루탄트[강]","k":"동료들이 그녀에게 인사합니다.","w":[["Collegae","콜레게[강]","동료들, 동료에게 (collega)"],["eam","에암","그녀를 (대격)"],["salutant","살루탄트[강]","인사한다 (salutare)"]]},{"lb":"","o":"Orationem bene habet.","p":"오라티오넴[강] 베네[강] 하베트[강]","k":"발표를 잘 해냅니다.","w":[["Orationem","오라티오넴[강]","발표 (oratio의 대격)"],["bene","베네[강]","잘"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Omnes plaudunt.","p":"옴네스[강] 플라우둔트[강]","k":"모두 박수칩니다.","w":[["Omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["plaudunt","플라우둔트[강]","박수친다 (plaudere)"]]},{"lb":"","o":"Lina tandem gaudet.","p":"리나[강] 탄뎀[강] 가우데트[강]","k":"리나는 마침내 기뻐합니다.","w":[["Lina","리나[강]","리나 (여자 이름)"],["tandem","탄뎀[강]","마침내, 결국"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]}],"title":"Lina de oratione sua timet","pron":"리나 데 오라티오네 수아 티메트","ko":"리나는 자기 발표를 두려워한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"리나는 자기 발표가 두렵습니다.","p":"","k":"리나는 자기 발표가 두렵습니다.","w":[]},{"lb":"","o":"내일 많은 사람 앞에서 말할 것입니다.","p":"","k":"내일 많은 사람 앞에서 말할 것입니다.","w":[]},{"lb":"","o":"오늘 하루 종일 준비합니다.","p":"","k":"오늘 하루 종일 준비합니다.","w":[]},{"lb":"","o":"서류와 그림을 정리합니다.","p":"","k":"서류와 그림을 정리합니다.","w":[]},{"lb":"","o":"밤에 거의 자지 못합니다.","p":"","k":"밤에 거의 자지 못합니다.","w":[]},{"lb":"","o":"아침에 사무실에 도착합니다.","p":"","k":"아침에 사무실에 도착합니다.","w":[]},{"lb":"","o":"동료들이 그녀에게 인사합니다.","p":"","k":"동료들이 그녀에게 인사합니다.","w":[]},{"lb":"","o":"발표를 잘 해냅니다.","p":"","k":"발표를 잘 해냅니다.","w":[]},{"lb":"","o":"모두 박수칩니다.","p":"","k":"모두 박수칩니다.","w":[]},{"lb":"","o":"리나는 마침내 기뻐합니다.","p":"","k":"리나는 마침내 기뻐합니다.","w":[]}],"title":"성민이는 프레젠테이션이 떨려요","pron":"성민이는 프레젠테이션이 떨려요","ko":"성민이는 프레젠테이션이 떨려요"}]}
+{
+ "id": "46a",
+ "num": 46,
+ "kind": "a",
+ "title": "성민이는 프레젠테이션이 떨려요 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "리나는 자기 발표가 두렵습니다.",
+     "p": "",
+     "k": "리나는 자기 발표가 두렵습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "내일 많은 사람 앞에서 말할 것입니다.",
+     "p": "",
+     "k": "내일 많은 사람 앞에서 말할 것입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오늘 하루 종일 준비합니다.",
+     "p": "",
+     "k": "오늘 하루 종일 준비합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "서류와 그림을 정리합니다.",
+     "p": "",
+     "k": "서류와 그림을 정리합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "밤에 거의 자지 못합니다.",
+     "p": "",
+     "k": "밤에 거의 자지 못합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 사무실에 도착합니다.",
+     "p": "",
+     "k": "아침에 사무실에 도착합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "동료들이 그녀에게 인사합니다.",
+     "p": "",
+     "k": "동료들이 그녀에게 인사합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "발표를 잘 해냅니다.",
+     "p": "",
+     "k": "발표를 잘 해냅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "모두 박수칩니다.",
+     "p": "",
+     "k": "모두 박수칩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "리나는 마침내 기뻐합니다.",
+     "p": "",
+     "k": "리나는 마침내 기뻐합니다.",
+     "w": []
+    }
+   ],
+   "title": "성민이는 프레젠테이션이 떨려요",
+   "pron": "성민이는 프레젠테이션이 떨려요",
+   "ko": "성민이는 프레젠테이션이 떨려요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Lin will be catching a flight to Los Angeles tonight.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She has an important sales presentation to give there.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She is very nervous about it since this will be her first time speaking in front of a large audience.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Her boss told her it was very important that she does a good job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He said that the success of the new product depended on her.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lin doesn't like this kind of pressure.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She's worried that she will get fired if she makes a mistake.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nevertheless, she's trying to think positively.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maybe if she does well, she will get promoted instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Lena fliegt heute Abend nach Los Angeles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hält dort eine wichtige Verkaufspräsentation.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie ist deswegen sehr nervös, denn es ist ihr erster Vortrag vor einem großen Publikum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ihr Chef sagte ihr, es sei sehr wichtig, dass sie einen guten Job macht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er sagte, dass der Erfolg des neuen Produkts von ihr abhänge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lena mag diese Art von Druck nicht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hat Angst, dass sie gefeuert wird, wenn sie einen Fehler macht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dennoch versucht sie, eine positive Einstellung zu haben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn sie alles gut macht, wird sie vielleicht stattdessen befördert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Louise prendra un vol pour L.A. cette nuit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle a une importante présentation commerciale à donner là-bas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cela la rend très nerveuse car ce sera la première fois qu'elle prendra la parole devant une large audience.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Son patron lui a dit qu'il était très important pour elle de faire du bon travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a dit que le succès du nouveau produit dépendra d'elle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Louise n'aime pas ce genre de pression.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle a peur d'être virée si jamais elle fait une erreur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néanmoins, elle essaye de penser positivement.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si elle réussit, elle sera peut-être promue.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Linda zal vanavond naar Los Angeles vliegen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze moet daar een belangrijke verkooppresentatie geven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze is erg zenuwachtig omdat ze voor het eerst voor een grote menigte moet spreken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Haar baas heeft gezegd dat het erg belangrijk is dat ze het goed doet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij heeft gezegd dat het succes van het nieuwe product van haar afhangt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Linda houdt niet van druk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze is bang dat ze ontslagen wordt als ze een fout maakt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze probeert niettemin om positief te blijven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Misschien maakt ze wel promotie als ze het goed doet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Freja vil tage et fly til Los Angeles i aften.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun skal give en vigtig salgspræsentation der.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun er meget nervøs, da det er første gang, at hun skal tale til et stort publikum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hendes chef sagde til hende, at det var meget vigtigt, at hun gør det godt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han sagde, at successen for det nye produkt afhænger af hende.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Freja kan ikke lide den slags pres.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun er bekymret for at blive fyret, hvis hun gør en fejltagelse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men uanset, forsøger hun at tænke positivt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Måske, bliver hun i stedet forfremmet, hvis det går godt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Lina de oratione sua timet.",
+     "p": "리나[강] 데 오라티오네[강] 수아[강] 티메트[강]",
+     "k": "리나는 자기 발표가 두렵습니다.",
+     "w": [
+      [
+       "Lina",
+       "리나[강]",
+       "리나 (여자 이름)"
+      ],
+      [
+       "de",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "oratione",
+       "오라티오네[강]",
+       "발표 (oratio의 탈격)"
+      ],
+      [
+       "sua",
+       "수아[강]",
+       "자신의 (여성)"
+      ],
+      [
+       "timet",
+       "티메트[강]",
+       "두려워한다 (timere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cras coram multis hominibus loquetur.",
+     "p": "크라스[강] 코람[강] 물티스[강] 호미니부스[강] 로크베투르[강]",
+     "k": "내일 많은 사람 앞에서 말할 것입니다.",
+     "w": [
+      [
+       "Cras",
+       "크라스[강]",
+       "내일"
+      ],
+      [
+       "coram",
+       "코람[강]",
+       "~앞에서"
+      ],
+      [
+       "multis",
+       "물티스[강]",
+       "많은 (복수 탈격)"
+      ],
+      [
+       "hominibus",
+       "호미니부스[강]",
+       "사람들 (homo의 복수 탈격)"
+      ],
+      [
+       "loquetur",
+       "로크베투르[강]",
+       "말할 것이다 (loqui 3인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Hodie totam diem se parat.",
+     "p": "호디에[강] 토탐[강] 디엠[강] 세 파라트[강]",
+     "k": "오늘 하루 종일 준비합니다.",
+     "w": [
+      [
+       "Hodie",
+       "호디에[강]",
+       "오늘"
+      ],
+      [
+       "totam",
+       "토탐[강]",
+       "온 (totus의 여성 대격)"
+      ],
+      [
+       "diem",
+       "디엠[강]",
+       "날 (dies의 대격)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Chartas et imagines ordinat.",
+     "p": "카르타스[강] 에트 이마기네스[강] 오르디나트[강]",
+     "k": "서류와 그림을 정리합니다.",
+     "w": [
+      [
+       "Chartas",
+       "카르타스[강]",
+       "서류들 (charta의 복수 대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "imagines",
+       "이마기네스[강]",
+       "사진들 (imago의 복수)"
+      ],
+      [
+       "ordinat",
+       "오르디나트[강]",
+       "정리한다, 주문한다 (ordinare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nocte parum dormit.",
+     "p": "노크테[강] 파룸[강] 도르미트[강]",
+     "k": "밤에 거의 자지 못합니다.",
+     "w": [
+      [
+       "Nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "parum",
+       "파룸[강]",
+       "조금, 거의 ~않다"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane in officio adest.",
+     "p": "마네[강] 인 오피키오[강] 아데스트[강]",
+     "k": "아침에 사무실에 도착합니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "officio",
+       "오피키오[강]",
+       "사무실 (officium의 탈격)"
+      ],
+      [
+       "adest",
+       "아데스트[강]",
+       "있다, 도착해 있다 (adesse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Collegae eam salutant.",
+     "p": "콜레게[강] 에암 살루탄트[강]",
+     "k": "동료들이 그녀에게 인사합니다.",
+     "w": [
+      [
+       "Collegae",
+       "콜레게[강]",
+       "동료들, 동료에게 (collega)"
+      ],
+      [
+       "eam",
+       "에암",
+       "그녀를 (대격)"
+      ],
+      [
+       "salutant",
+       "살루탄트[강]",
+       "인사한다 (salutare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Orationem bene habet.",
+     "p": "오라티오넴[강] 베네[강] 하베트[강]",
+     "k": "발표를 잘 해냅니다.",
+     "w": [
+      [
+       "Orationem",
+       "오라티오넴[강]",
+       "발표 (oratio의 대격)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Omnes plaudunt.",
+     "p": "옴네스[강] 플라우둔트[강]",
+     "k": "모두 박수칩니다.",
+     "w": [
+      [
+       "Omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "plaudunt",
+       "플라우둔트[강]",
+       "박수친다 (plaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Lina tandem gaudet.",
+     "p": "리나[강] 탄뎀[강] 가우데트[강]",
+     "k": "리나는 마침내 기뻐합니다.",
+     "w": [
+      [
+       "Lina",
+       "리나[강]",
+       "리나 (여자 이름)"
+      ],
+      [
+       "tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Lina de oratione sua timet",
+   "pron": "리나 데 오라티오네 수아 티메트",
+   "ko": "리나는 자기 발표를 두려워한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Λίνα θα πάρει την πτήση για το Λος Άντζελες απόψε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έχει μια σημαντική παρουσίαση πωλήσεων να κάνει εκεί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είναι πολύ αγχωμένη για αυτό, επειδή αυτή θα είναι η πρώτη φορά που θα μιλήσει μπροστά σε μεγάλο ακροατήριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το αφεντικό της τής είπε ότι είναι πολύ σημαντικό να κάνει καλή δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είπε ότι η επιτυχία του νέου προϊόντος εξαρτάται από αυτήν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Στη Λίνα δεν αρέσει αυτού του είδους η πίεση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ανησυχεί ότι θα απολυθεί αν κάνει κάποιο λάθος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρόλα αυτά, προσπαθεί να σκεφτεί θετικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ίσως αν τα πάει καλά, να προαχθεί αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,1902 @@
-{"id":"41c","num":41,"kind":"c","title":"식당에 간 상현 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 라틴어·한국어 — 영국 영어 공식 제목 「Allen at a Restaurant」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Allenus hodie in popina cum amicis cenat.","p":"알레누스[강] 호디에[강] 인 포피나[강] 쿰 아미키스[강] 케나트[강]","k":"앨런은 오늘 친구들과 식당에서 저녁을 먹습니다.","w":[["Allenus","알레누스[강]","앨런 (남자 이름)"],["hodie","호디에[강]","오늘"],["in","인","~안에, ~로"],["popina","포피나[강]","식당 (여성)"],["cum","쿰","~와 함께"],["amicis","아미키스[강]","친구들과 (복수 여격·탈격)"],["cenat","케나트[강]","저녁을 먹는다 (cenare)"]]},{"lb":"","o":"Ubi Allenus hodie cenat?","p":"우비[강] 알레누스[강] 호디에[강] 케나트[강]","k":"앨런은 오늘 어디에서 저녁을 먹습니까?","w":[["Ubi","우비[강]","어디에서"],["Allenus","알레누스[강]","앨런 (남자 이름)"],["hodie","호디에[강]","오늘"],["cenat","케나트[강]","저녁을 먹는다 (cenare)"]]},{"lb":"","o":"In popina cum amicis.","p":"인 포피나[강] 쿰 아미키스[강]","k":"친구들과 식당에서 먹습니다.","w":[["In","인","~안에, ~로"],["popina","포피나[강]","식당 (여성)"],["cum","쿰","~와 함께"],["amicis","아미키스[강]","친구들과 (복수 여격·탈격)"]]},{"lb":"","o":"Popina parva est sed valde bona.","p":"포피나[강] 파르바[강] 에스트 세드[강] 발데[강] 보나[강]","k":"식당은 작지만 아주 좋습니다.","w":[["Popina","포피나[강]","식당 (여성)"],["parva","파르바[강]","작은 (parvus의 여성·중성 복수)"],["est","에스트","~이다 (esse)"],["sed","세드[강]","그러나"],["valde","발데[강]","매우"],["bona","보나[강]","좋은 (bonus의 여성/중성)"]]},{"lb":"","o":"Qualis popina est?","p":"크발리스[강] 포피나[강] 에스트","k":"식당은 어떤 곳입니까?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["popina","포피나[강]","식당 (여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Parva sed valde bona.","p":"파르바[강] 세드[강] 발데[강] 보나[강]","k":"작지만 아주 좋습니다.","w":[["Parva","파르바[강]","작은 (parvus의 여성·중성 복수)"],["sed","세드[강]","그러나"],["valde","발데[강]","매우"],["bona","보나[강]","좋은 (bonus의 여성/중성)"]]},{"lb":"","o":"Allenus carnem cum holeribus ordinat.","p":"알레누스[강] 카르넴[강] 쿰 홀레리부스[강] 오르디나트[강]","k":"앨런은 고기와 채소 요리를 주문합니다.","w":[["Allenus","알레누스[강]","앨런 (남자 이름)"],["carnem","카르넴[강]","고기 (caro의 대격)"],["cum","쿰","~와 함께"],["holeribus","홀레리부스[강]","채소 (holus의 복수 탈격)"],["ordinat","오르디나트[강]","정리한다, 주문한다 (ordinare)"]]},{"lb":"","o":"Quid Allenus ordinat?","p":"크위드[강] 알레누스[강] 오르디나트[강]","k":"앨런은 무엇을 주문합니까?","w":[["Quid","크위드[강]","무엇"],["Allenus","알레누스[강]","앨런 (남자 이름)"],["ordinat","오르디나트[강]","정리한다, 주문한다 (ordinare)"]]},{"lb":"","o":"Carnem cum holeribus.","p":"카르넴[강] 쿰 홀레리부스[강]","k":"고기와 채소 요리입니다.","w":[["Carnem","카르넴[강]","고기 (caro의 대격)"],["cum","쿰","~와 함께"],["holeribus","홀레리부스[강]","채소 (holus의 복수 탈격)"]]},{"lb":"","o":"Minister cibum celeriter portat.","p":"미니스테르[강] 키붐[강] 켈레리테르[강] 포르타트[강]","k":"종업원이 음식을 빨리 가져옵니다.","w":[["Minister","미니스테르[강]","종업원 (남성)"],["cibum","키붐[강]","음식 (cibus의 대격)"],["celeriter","켈레리테르[강]","빨리"],["portat","포르타트[강]","가져간다 (portare)"]]},{"lb":"","o":"Quis cibum portat?","p":"크위스[강] 키붐[강] 포르타트[강]","k":"누가 음식을 가져옵니까?","w":[["Quis","크위스[강]","누구"],["cibum","키붐[강]","음식 (cibus의 대격)"],["portat","포르타트[강]","가져간다 (portare)"]]},{"lb":"","o":"Minister cibum portat.","p":"미니스테르[강] 키붐[강] 포르타트[강]","k":"종업원이 가져옵니다.","w":[["Minister","미니스테르[강]","종업원 (남성)"],["cibum","키붐[강]","음식 (cibus의 대격)"],["portat","포르타트[강]","가져간다 (portare)"]]},{"lb":"","o":"Cibus calidus et salsus est.","p":"키부스[강] 칼리두스[강] 에트 살수스[강] 에스트","k":"음식은 뜨겁고 짭짤합니다.","w":[["Cibus","키부스[강]","음식 (주격)"],["calidus","칼리두스[강]","따뜻한 (남성)"],["et","에트","그리고"],["salsus","살수스[강]","짭짤한 (남성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Qualis cibus est?","p":"크발리스[강] 키부스[강] 에스트","k":"음식은 어떤 맛입니까?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["cibus","키부스[강]","음식 (주격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Calidus et salsus.","p":"칼리두스[강] 에트 살수스[강]","k":"뜨겁고 짭짤합니다.","w":[["Calidus","칼리두스[강]","따뜻한 (남성)"],["et","에트","그리고"],["salsus","살수스[강]","짭짤한 (남성)"]]},{"lb":"","o":"Allenus aquam quoque bibit.","p":"알레누스[강] 아크밤[강] 크보크베[강] 비비트[강]","k":"앨런은 물도 마십니다.","w":[["Allenus","알레누스[강]","앨런 (남자 이름)"],["aquam","아크밤[강]","물을 (대격)"],["quoque","크보크베[강]","또한"],["bibit","비비트[강]","마신다 (bibere)"]]},{"lb":"","o":"Quid Allenus bibit?","p":"크위드[강] 알레누스[강] 비비트[강]","k":"앨런은 무엇을 마십니까?","w":[["Quid","크위드[강]","무엇"],["Allenus","알레누스[강]","앨런 (남자 이름)"],["bibit","비비트[강]","마신다 (bibere)"]]},{"lb":"","o":"Aquam bibit.","p":"아크밤[강] 비비트[강]","k":"물을 마십니다.","w":[["Aquam","아크밤[강]","물을 (대격)"],["bibit","비비트[강]","마신다 (bibere)"]]},{"lb":"","o":"Allenus triginta nummos solvit.","p":"알레누스[강] 트리긴타[강] 누모스[강] 솔비트[강]","k":"앨런은 서른 냥을 냅니다.","w":[["Allenus","알레누스[강]","앨런 (남자 이름)"],["triginta","트리긴타[강]","서른"],["nummos","누모스[강]","냥, 동전 (nummus의 대격)"],["solvit","솔비트[강]","지불한다 (solvere)"]]},{"lb":"","o":"Quot nummos Allenus solvit?","p":"크보트[강] 누모스[강] 알레누스[강] 솔비트[강]","k":"앨런은 몇 냥을 냅니까?","w":[["Quot","크보트[강]","몇"],["nummos","누모스[강]","냥, 동전 (nummus의 대격)"],["Allenus","알레누스[강]","앨런 (남자 이름)"],["solvit","솔비트[강]","지불한다 (solvere)"]]},{"lb":"","o":"Triginta nummos.","p":"트리긴타[강] 누모스[강]","k":"서른 냥입니다.","w":[["Triginta","트리긴타[강]","서른"],["nummos","누모스[강]","냥, 동전 (nummus의 대격)"]]},{"lb":"","o":"Laetus domum redit.","p":"레투스[강] 도뭄[강] 레디트[강]","k":"기분 좋게 집으로 돌아갑니다.","w":[["Laetus","레투스[강]","기쁜 (남성)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Quomodo domum redit?","p":"크보모도[강] 도뭄[강] 레디트[강]","k":"그는 어떻게 집으로 돌아갑니까?","w":[["Quomodo","크보모도[강]","어떻게"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Laetus domum redit.","p":"레투스[강] 도뭄[강] 레디트[강]","k":"기분 좋게 돌아갑니다.","w":[["Laetus","레투스[강]","기쁜 (남성)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]}],"title":"Allenus in popina cenat","pron":"알레누스 인 포피나 케나트","ko":"알레누스는 식당에서 저녁을 먹는다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"앨런은 오늘 친구들과 식당에서 저녁을 먹습니다.","p":"","k":"앨런은 오늘 친구들과 식당에서 저녁을 먹습니다.","w":[]},{"lb":"","o":"앨런은 오늘 어디에서 저녁을 먹습니까?","p":"","k":"앨런은 오늘 어디에서 저녁을 먹습니까?","w":[]},{"lb":"","o":"친구들과 식당에서 먹습니다.","p":"","k":"친구들과 식당에서 먹습니다.","w":[]},{"lb":"","o":"식당은 작지만 아주 좋습니다.","p":"","k":"식당은 작지만 아주 좋습니다.","w":[]},{"lb":"","o":"식당은 어떤 곳입니까?","p":"","k":"식당은 어떤 곳입니까?","w":[]},{"lb":"","o":"작지만 아주 좋습니다.","p":"","k":"작지만 아주 좋습니다.","w":[]},{"lb":"","o":"앨런은 고기와 채소 요리를 주문합니다.","p":"","k":"앨런은 고기와 채소 요리를 주문합니다.","w":[]},{"lb":"","o":"앨런은 무엇을 주문합니까?","p":"","k":"앨런은 무엇을 주문합니까?","w":[]},{"lb":"","o":"고기와 채소 요리입니다.","p":"","k":"고기와 채소 요리입니다.","w":[]},{"lb":"","o":"종업원이 음식을 빨리 가져옵니다.","p":"","k":"종업원이 음식을 빨리 가져옵니다.","w":[]},{"lb":"","o":"누가 음식을 가져옵니까?","p":"","k":"누가 음식을 가져옵니까?","w":[]},{"lb":"","o":"종업원이 가져옵니다.","p":"","k":"종업원이 가져옵니다.","w":[]},{"lb":"","o":"음식은 뜨겁고 짭짤합니다.","p":"","k":"음식은 뜨겁고 짭짤합니다.","w":[]},{"lb":"","o":"음식은 어떤 맛입니까?","p":"","k":"음식은 어떤 맛입니까?","w":[]},{"lb":"","o":"뜨겁고 짭짤합니다.","p":"","k":"뜨겁고 짭짤합니다.","w":[]},{"lb":"","o":"앨런은 물도 마십니다.","p":"","k":"앨런은 물도 마십니다.","w":[]},{"lb":"","o":"앨런은 무엇을 마십니까?","p":"","k":"앨런은 무엇을 마십니까?","w":[]},{"lb":"","o":"물을 마십니다.","p":"","k":"물을 마십니다.","w":[]},{"lb":"","o":"앨런은 서른 냥을 냅니다.","p":"","k":"앨런은 서른 냥을 냅니다.","w":[]},{"lb":"","o":"앨런은 몇 냥을 냅니까?","p":"","k":"앨런은 몇 냥을 냅니까?","w":[]},{"lb":"","o":"서른 냥입니다.","p":"","k":"서른 냥입니다.","w":[]},{"lb":"","o":"기분 좋게 집으로 돌아갑니다.","p":"","k":"기분 좋게 집으로 돌아갑니다.","w":[]},{"lb":"","o":"그는 어떻게 집으로 돌아갑니까?","p":"","k":"그는 어떻게 집으로 돌아갑니까?","w":[]},{"lb":"","o":"기분 좋게 돌아갑니다.","p":"","k":"기분 좋게 돌아갑니다.","w":[]}],"title":"식당에 간 상현","pron":"식당에 간 상현","ko":"식당에 간 상현"}]}
+{
+ "id": "41c",
+ "num": 41,
+ "kind": "c",
+ "title": "식당에 간 상현 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "앨런은 오늘 친구들과 식당에서 저녁을 먹습니다.",
+     "p": "",
+     "k": "앨런은 오늘 친구들과 식당에서 저녁을 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 오늘 어디에서 저녁을 먹습니까?",
+     "p": "",
+     "k": "앨런은 오늘 어디에서 저녁을 먹습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구들과 식당에서 먹습니다.",
+     "p": "",
+     "k": "친구들과 식당에서 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "식당은 작지만 아주 좋습니다.",
+     "p": "",
+     "k": "식당은 작지만 아주 좋습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "식당은 어떤 곳입니까?",
+     "p": "",
+     "k": "식당은 어떤 곳입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "작지만 아주 좋습니다.",
+     "p": "",
+     "k": "작지만 아주 좋습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 고기와 채소 요리를 주문합니다.",
+     "p": "",
+     "k": "앨런은 고기와 채소 요리를 주문합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 무엇을 주문합니까?",
+     "p": "",
+     "k": "앨런은 무엇을 주문합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "고기와 채소 요리입니다.",
+     "p": "",
+     "k": "고기와 채소 요리입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종업원이 음식을 빨리 가져옵니다.",
+     "p": "",
+     "k": "종업원이 음식을 빨리 가져옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 음식을 가져옵니까?",
+     "p": "",
+     "k": "누가 음식을 가져옵니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종업원이 가져옵니다.",
+     "p": "",
+     "k": "종업원이 가져옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "음식은 뜨겁고 짭짤합니다.",
+     "p": "",
+     "k": "음식은 뜨겁고 짭짤합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "음식은 어떤 맛입니까?",
+     "p": "",
+     "k": "음식은 어떤 맛입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "뜨겁고 짭짤합니다.",
+     "p": "",
+     "k": "뜨겁고 짭짤합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 물도 마십니다.",
+     "p": "",
+     "k": "앨런은 물도 마십니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 무엇을 마십니까?",
+     "p": "",
+     "k": "앨런은 무엇을 마십니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "물을 마십니다.",
+     "p": "",
+     "k": "물을 마십니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 서른 냥을 냅니다.",
+     "p": "",
+     "k": "앨런은 서른 냥을 냅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앨런은 몇 냥을 냅니까?",
+     "p": "",
+     "k": "앨런은 몇 냥을 냅니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "서른 냥입니다.",
+     "p": "",
+     "k": "서른 냥입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기분 좋게 집으로 돌아갑니다.",
+     "p": "",
+     "k": "기분 좋게 집으로 돌아갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그는 어떻게 집으로 돌아갑니까?",
+     "p": "",
+     "k": "그는 어떻게 집으로 돌아갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기분 좋게 돌아갑니다.",
+     "p": "",
+     "k": "기분 좋게 돌아갑니다.",
+     "w": []
+    }
+   ],
+   "title": "식당에 간 상현",
+   "pron": "식당에 간 상현",
+   "ko": "식당에 간 상현"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Allen is at the restaurant with his friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Who is Allen at the restaurant with?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen is at the restaurant with his friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen and his friend are deciding what to eat at the restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What are Allen and his friend doing?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They are deciding what to eat at the restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen's friend was not very hungry. Was Allen's friend very hungry?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, he wasn't.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen's friend was not very hungry.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen's friend only orders a few small dishes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How much food does Allen's friend order?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen's friend only orders a few small dishes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It was the first time Allen and his friend went to the restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Had Allen and his friend been to the restaurant before?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, it was their first time there.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen wanted to order three different dishes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How much food did Allen want to order?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen wanted to order three different dishes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If Allen had ordered lots of food, he would have had to pay more than his friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What would have happened if Allen had ordered lots of food?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He would have had to pay more than his friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen decided to only get a few small dishes as well.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did Allen decide to get as well?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen decided to only get a few small dishes, as well.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Allen ist mit seinem Freund im Restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit wem ist Allen im Restaurant?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen ist mit seinem Freund im Restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen und sein Freund sind dabei zu entscheiden, was sie im Restaurant essen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was tun Allen und sein Freund?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie sind dabei zu entscheiden, was sie im Restaurant essen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allens Freund war nicht sehr hungrig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "War Allens Freund sehr hungrig?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nein, war er nicht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allens Freund war nicht sehr hungrig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allens Freund bestellt nur ein paar kleine Gerichte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wieviel Essen bestellt Allens Freund?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allens Freund bestellt nur ein paar kleine Gerichte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es war das erste Mal, dass Allen und sein Freund zum Restaurant gingen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waren Allen und sein Freund vorher schon einmal im Restaurant gewesen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nein, es war ihr erstes Mal dort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen wollte drei verschiedene Gerichte bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie viel Essen wollte Allen bestellen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen wollte drei verschiedene Gerichte bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn Allen viel Essen bestellte, würde er mehr bezahlen müssen als sein Freund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was wäre passiert, wenn Allen viel Essen bestellt hätte?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hätte mehr bezahlen müssen als sein Freund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen entschied sich, auch nur ein paar kleine Gerichte zu nehmen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was entschied Allen sich, auch zu nehmen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen entschied sich, auch nur ein paar kleine Gerichte zu nehmen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Antoine est au restaurant avec son ami.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avec qui Antoine est-il au restaurant ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine est au restaurant avec son ami.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine et son ami sont en train de décider ce qu'ils vont manger au restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que font Antoine et son ami ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils sont en train de décider ce qu'ils vont manger au restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'ami d'Antoine n'a pas très faim.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que l'ami d'Antoine a très faim ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, l'ami d'Antoine n'a pas très faim.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'ami d'Antoine n'a commandé que quelques petits plats.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Combien de nourriture l'ami d'Antoine a-t-il commandé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'ami d'Antoine n'a commandé que quelques petits plats.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'était la première fois qu'Antoine et son ami allait dans ce restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine et son ami avaient-ils été dans ce restaurant auparavant ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, c'était la première fois qu'ils allaient là-bas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine voulait commander trois plats de nourriture différents.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Combien de nourriture Antoine voulait-il commander ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine voulait commander trois plats de nourriture différents.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si Antoine avait commandé beaucoup de nourriture, il aurait dû payer plus que son ami.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que se serait-il passé si Antoine avait commandé beaucoup de nourriture ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il aurait dû payer plus que son ami.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine a décidé de ne commander que quelques petits plats aussi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce qu'Antoine a décidé aussi ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Antoine a décidé de ne commander que quelques petits plats aussi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Alex zit samen met een vriend in het restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Met wie zit Alex in het restaurant?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex zit samen met een vriend in het restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex en zijn vriend proberen een keuze te maken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat doen Alex en zijn vriend?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex en zijn vriend proberen een keuze te maken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriend van Alex had niet zoveel honger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Had de vriend van Alex honger?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, hij had niet zoveel honger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriend van Alex bestelt alleen een paar kleine gerechten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoeveel eten bestelt de vriend van Alex?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriend van Alex bestelt alleen een paar kleine gerechten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex en zijn vriend waren voor het eerst in het restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waren Alex en zijn vriend al eerder in het restaurant geweest?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, ze waren er voor het eerst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex wilde drie verschillende gerechten bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoeveel eten wilde Alex bestellen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex wilde drie verschillende gerechten bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als Alex veel eten bestelde, zou hij meer moeten betalen dan zijn vriend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat zou er gebeuren als Alex veel eten bestelde?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij zou dan meer moeten betalen dan zijn vriend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex besloot om ook alleen een paar kleine gerechten te bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat besloot Alex?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alex besloot om ook alleen een paar kleine gerechten te bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ole er på restaurant sammen med sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Med hvem, er Ole på restaurant?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ole er på restaurant sammen med sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ole beslutter sammen med sin ven, hvad de skal spise på restauranten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad gør Ole og vennen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De beslutter, hvad de skal spise på restauranten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oles ven var ikke særlig sulten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Var Oles ven meget sulten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, det han var ikke. Oles ven var ikke særligt sulten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oles ven bestiller kun nogle få små retter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor meget mad bestiller Oles ven?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oles ven bestiller kun nogle få små retter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det var første gang Ole og Oles ven gik på restauranten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde Ole og Oles ven tidligere været på restauranten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, det var første gang, at de var der.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ole ville gerne bestille tre forskellige retter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor meget mad ville Ole gerne bestille?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ole ville gerne bestille tre forskellige retter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis Ole bestilte meget mad, skulle han betale mere end sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad ville være sket, hvis Ole havde bestilt meget mad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han ville skulle betale mere end sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ole besluttede også kun at få nogle få små retter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad besluttede Ole også?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ole besluttede også kun at få nogle få små retter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Allenus hodie in popina cum amicis cenat.",
+     "p": "알레누스[강] 호디에[강] 인 포피나[강] 쿰 아미키스[강] 케나트[강]",
+     "k": "앨런은 오늘 친구들과 식당에서 저녁을 먹습니다.",
+     "w": [
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "hodie",
+       "호디에[강]",
+       "오늘"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "popina",
+       "포피나[강]",
+       "식당 (여성)"
+      ],
+      [
+       "cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "amicis",
+       "아미키스[강]",
+       "친구들과 (복수 여격·탈격)"
+      ],
+      [
+       "cenat",
+       "케나트[강]",
+       "저녁을 먹는다 (cenare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi Allenus hodie cenat?",
+     "p": "우비[강] 알레누스[강] 호디에[강] 케나트[강]",
+     "k": "앨런은 오늘 어디에서 저녁을 먹습니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "hodie",
+       "호디에[강]",
+       "오늘"
+      ],
+      [
+       "cenat",
+       "케나트[강]",
+       "저녁을 먹는다 (cenare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In popina cum amicis.",
+     "p": "인 포피나[강] 쿰 아미키스[강]",
+     "k": "친구들과 식당에서 먹습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "popina",
+       "포피나[강]",
+       "식당 (여성)"
+      ],
+      [
+       "cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "amicis",
+       "아미키스[강]",
+       "친구들과 (복수 여격·탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Popina parva est sed valde bona.",
+     "p": "포피나[강] 파르바[강] 에스트 세드[강] 발데[강] 보나[강]",
+     "k": "식당은 작지만 아주 좋습니다.",
+     "w": [
+      [
+       "Popina",
+       "포피나[강]",
+       "식당 (여성)"
+      ],
+      [
+       "parva",
+       "파르바[강]",
+       "작은 (parvus의 여성·중성 복수)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ],
+      [
+       "sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "bona",
+       "보나[강]",
+       "좋은 (bonus의 여성/중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis popina est?",
+     "p": "크발리스[강] 포피나[강] 에스트",
+     "k": "식당은 어떤 곳입니까?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "popina",
+       "포피나[강]",
+       "식당 (여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Parva sed valde bona.",
+     "p": "파르바[강] 세드[강] 발데[강] 보나[강]",
+     "k": "작지만 아주 좋습니다.",
+     "w": [
+      [
+       "Parva",
+       "파르바[강]",
+       "작은 (parvus의 여성·중성 복수)"
+      ],
+      [
+       "sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "bona",
+       "보나[강]",
+       "좋은 (bonus의 여성/중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Allenus carnem cum holeribus ordinat.",
+     "p": "알레누스[강] 카르넴[강] 쿰 홀레리부스[강] 오르디나트[강]",
+     "k": "앨런은 고기와 채소 요리를 주문합니다.",
+     "w": [
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "carnem",
+       "카르넴[강]",
+       "고기 (caro의 대격)"
+      ],
+      [
+       "cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "holeribus",
+       "홀레리부스[강]",
+       "채소 (holus의 복수 탈격)"
+      ],
+      [
+       "ordinat",
+       "오르디나트[강]",
+       "정리한다, 주문한다 (ordinare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Allenus ordinat?",
+     "p": "크위드[강] 알레누스[강] 오르디나트[강]",
+     "k": "앨런은 무엇을 주문합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "ordinat",
+       "오르디나트[강]",
+       "정리한다, 주문한다 (ordinare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Carnem cum holeribus.",
+     "p": "카르넴[강] 쿰 홀레리부스[강]",
+     "k": "고기와 채소 요리입니다.",
+     "w": [
+      [
+       "Carnem",
+       "카르넴[강]",
+       "고기 (caro의 대격)"
+      ],
+      [
+       "cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "holeribus",
+       "홀레리부스[강]",
+       "채소 (holus의 복수 탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Minister cibum celeriter portat.",
+     "p": "미니스테르[강] 키붐[강] 켈레리테르[강] 포르타트[강]",
+     "k": "종업원이 음식을 빨리 가져옵니다.",
+     "w": [
+      [
+       "Minister",
+       "미니스테르[강]",
+       "종업원 (남성)"
+      ],
+      [
+       "cibum",
+       "키붐[강]",
+       "음식 (cibus의 대격)"
+      ],
+      [
+       "celeriter",
+       "켈레리테르[강]",
+       "빨리"
+      ],
+      [
+       "portat",
+       "포르타트[강]",
+       "가져간다 (portare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis cibum portat?",
+     "p": "크위스[강] 키붐[강] 포르타트[강]",
+     "k": "누가 음식을 가져옵니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "cibum",
+       "키붐[강]",
+       "음식 (cibus의 대격)"
+      ],
+      [
+       "portat",
+       "포르타트[강]",
+       "가져간다 (portare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Minister cibum portat.",
+     "p": "미니스테르[강] 키붐[강] 포르타트[강]",
+     "k": "종업원이 가져옵니다.",
+     "w": [
+      [
+       "Minister",
+       "미니스테르[강]",
+       "종업원 (남성)"
+      ],
+      [
+       "cibum",
+       "키붐[강]",
+       "음식 (cibus의 대격)"
+      ],
+      [
+       "portat",
+       "포르타트[강]",
+       "가져간다 (portare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cibus calidus et salsus est.",
+     "p": "키부스[강] 칼리두스[강] 에트 살수스[강] 에스트",
+     "k": "음식은 뜨겁고 짭짤합니다.",
+     "w": [
+      [
+       "Cibus",
+       "키부스[강]",
+       "음식 (주격)"
+      ],
+      [
+       "calidus",
+       "칼리두스[강]",
+       "따뜻한 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "salsus",
+       "살수스[강]",
+       "짭짤한 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis cibus est?",
+     "p": "크발리스[강] 키부스[강] 에스트",
+     "k": "음식은 어떤 맛입니까?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "cibus",
+       "키부스[강]",
+       "음식 (주격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Calidus et salsus.",
+     "p": "칼리두스[강] 에트 살수스[강]",
+     "k": "뜨겁고 짭짤합니다.",
+     "w": [
+      [
+       "Calidus",
+       "칼리두스[강]",
+       "따뜻한 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "salsus",
+       "살수스[강]",
+       "짭짤한 (남성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Allenus aquam quoque bibit.",
+     "p": "알레누스[강] 아크밤[강] 크보크베[강] 비비트[강]",
+     "k": "앨런은 물도 마십니다.",
+     "w": [
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "aquam",
+       "아크밤[강]",
+       "물을 (대격)"
+      ],
+      [
+       "quoque",
+       "크보크베[강]",
+       "또한"
+      ],
+      [
+       "bibit",
+       "비비트[강]",
+       "마신다 (bibere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Allenus bibit?",
+     "p": "크위드[강] 알레누스[강] 비비트[강]",
+     "k": "앨런은 무엇을 마십니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "bibit",
+       "비비트[강]",
+       "마신다 (bibere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Aquam bibit.",
+     "p": "아크밤[강] 비비트[강]",
+     "k": "물을 마십니다.",
+     "w": [
+      [
+       "Aquam",
+       "아크밤[강]",
+       "물을 (대격)"
+      ],
+      [
+       "bibit",
+       "비비트[강]",
+       "마신다 (bibere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Allenus triginta nummos solvit.",
+     "p": "알레누스[강] 트리긴타[강] 누모스[강] 솔비트[강]",
+     "k": "앨런은 서른 냥을 냅니다.",
+     "w": [
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "triginta",
+       "트리긴타[강]",
+       "서른"
+      ],
+      [
+       "nummos",
+       "누모스[강]",
+       "냥, 동전 (nummus의 대격)"
+      ],
+      [
+       "solvit",
+       "솔비트[강]",
+       "지불한다 (solvere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot nummos Allenus solvit?",
+     "p": "크보트[강] 누모스[강] 알레누스[강] 솔비트[강]",
+     "k": "앨런은 몇 냥을 냅니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "nummos",
+       "누모스[강]",
+       "냥, 동전 (nummus의 대격)"
+      ],
+      [
+       "Allenus",
+       "알레누스[강]",
+       "앨런 (남자 이름)"
+      ],
+      [
+       "solvit",
+       "솔비트[강]",
+       "지불한다 (solvere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Triginta nummos.",
+     "p": "트리긴타[강] 누모스[강]",
+     "k": "서른 냥입니다.",
+     "w": [
+      [
+       "Triginta",
+       "트리긴타[강]",
+       "서른"
+      ],
+      [
+       "nummos",
+       "누모스[강]",
+       "냥, 동전 (nummus의 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Laetus domum redit.",
+     "p": "레투스[강] 도뭄[강] 레디트[강]",
+     "k": "기분 좋게 집으로 돌아갑니다.",
+     "w": [
+      [
+       "Laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quomodo domum redit?",
+     "p": "크보모도[강] 도뭄[강] 레디트[강]",
+     "k": "그는 어떻게 집으로 돌아갑니까?",
+     "w": [
+      [
+       "Quomodo",
+       "크보모도[강]",
+       "어떻게"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Laetus domum redit.",
+     "p": "레투스[강] 도뭄[강] 레디트[강]",
+     "k": "기분 좋게 돌아갑니다.",
+     "w": [
+      [
+       "Laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    }
+   ],
+   "title": "Allenus in popina cenat",
+   "pron": "알레누스 인 포피나 케나트",
+   "ko": "알레누스는 식당에서 저녁을 먹는다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Άγης είναι στο εστιατόριο με τον φίλο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Με ποιον είναι ο Άγης στο εστιατόριο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Άγης είναι στο εστιατόριο με τον φίλο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Άγης και ο φίλος του αποφασίζουν τι να φάνε στο εστιατόριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι κάνουν ο Άγης και ο φίλος του?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφασίζουν τι να φάνε στο εστιατόριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο φίλος του Άγη δεν ήταν πολύ πεινασμένος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν ο φίλος του Άγη πολύ πεινασμένος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, δεν ήταν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο φίλος του Άγη δεν ήταν πολύ πεινασμένος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο φίλος του Άγη παραγγέλνει μόνο λίγα μικρά πιάτα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσο φαγητό παραγγέλνει ο φίλος του Άγη?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο φίλος του Άγη παραγγέλνει μόνο λίγα μικρά πιάτα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν η πρώτη φορά που ο Άγης και ο φίλος του πήγαν στο εστιατόριο. Είχαν ο Άγης και ο φίλος του πάει στο εστιατόριο πριν?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, ήταν η πρώτη τους φορά εκεί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Άγης ήθελε να παραγγείλει τρία διαφορετικά πιάτα φαγητό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσο φαγητό ήθελε να παραγγείλει ο Άγης?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Άγης ήθελε να παραγγείλει τρία διαφορετικά πιάτα φαγητό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν ο Άγης είχε παραγγείλει πολύ φαγητό, θα έπρεπε να πληρώσει περισσότερο από τον φίλο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα συνέβαινε, αν ο Άγης είχε παραγγείλει πολύ φαγητό?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα έπρεπε να πληρώσει περισσότερο από τον φίλο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Άγης αποφάσισε να πάρει μόνο λίγα μικρά πιάτα, επίσης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι αποφάσισε ο Άγης να πάρει επίσης?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Άγης αποφάσισε να πάρει μόνο λίγα μικρά πιάτα, επίσης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,2218 @@
-{"id":"38c","num":38,"kind":"c","title":"지현이와 유민이가 가장 좋아하는 배우 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 라틴어·한국어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Petrus et Paulus olim in eadem schola erant.","p":"페트루스[강] 에트 파울루스[강] 올림[강] 인 에아뎀[강] 스콜라[강] 에란트[강]","k":"페트루스와 파울루스는 오래전 같은 학교에 다녔습니다.","w":[["Petrus","페트루스[강]","페트루스 (남자 이름)"],["et","에트","그리고"],["Paulus","파울루스[강]","파울루스 (남자 이름)"],["olim","올림[강]","오래전에"],["in","인","~안에, ~로"],["eadem","에아뎀[강]","같은 (idem의 여성)"],["schola","스콜라[강]","학교 (여성)"],["erant","에란트[강]","~이었다 (esse의 미완료 복수)"]]},{"lb":"","o":"Ubi olim erant?","p":"우비[강] 올림[강] 에란트[강]","k":"그들은 오래전 어디에 있었습니까?","w":[["Ubi","우비[강]","어디에서"],["olim","올림[강]","오래전에"],["erant","에란트[강]","~이었다 (esse의 미완료 복수)"]]},{"lb":"","o":"In eadem schola erant.","p":"인 에아뎀[강] 스콜라[강] 에란트[강]","k":"같은 학교에 있었습니다.","w":[["In","인","~안에, ~로"],["eadem","에아뎀[강]","같은 (idem의 여성)"],["schola","스콜라[강]","학교 (여성)"],["erant","에란트[강]","~이었다 (esse의 미완료 복수)"]]},{"lb":"","o":"Post multos annos se in foro conveniunt.","p":"포스트[강] 물토스[강] 아노스[강] 세 인 포로[강] 콘베니운트[강]","k":"여러 해 후에 그들은 시장에서 만납니다.","w":[["Post","포스트[강]","~후에"],["multos","물토스[강]","많은 (복수 대격)"],["annos","아노스[강]","해들 (annus의 복수 대격)"],["se","세","자신을 (재귀 대격)"],["in","인","~안에, ~로"],["foro","포로[강]","시장 (forum의 탈격)"],["conveniunt","콘베니운트[강]","만난다 (convenire)"]]},{"lb":"","o":"Ubi se conveniunt?","p":"우비[강] 세 콘베니운트[강]","k":"그들은 어디에서 만납니까?","w":[["Ubi","우비[강]","어디에서"],["se","세","자신을 (재귀 대격)"],["conveniunt","콘베니운트[강]","만난다 (convenire)"]]},{"lb":"","o":"In foro se conveniunt.","p":"인 포로[강] 세 콘베니운트[강]","k":"시장에서 만납니다.","w":[["In","인","~안에, ~로"],["foro","포로[강]","시장 (forum의 탈격)"],["se","세","자신을 (재귀 대격)"],["conveniunt","콘베니운트[강]","만난다 (convenire)"]]},{"lb":"","o":"Petrus primus eum videt.","p":"페트루스[강] 프리무스[강] 에움[강] 비데트[강]","k":"페트루스가 먼저 그를 봅니다.","w":[["Petrus","페트루스[강]","페트루스 (남자 이름)"],["primus","프리무스[강]","먼저인, 첫 번째의"],["eum","에움[강]","그를 (대격)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Quis primus eum videt?","p":"크위스[강] 프리무스[강] 에움[강] 비데트[강]","k":"누가 먼저 그를 봅니까?","w":[["Quis","크위스[강]","누구"],["primus","프리무스[강]","먼저인, 첫 번째의"],["eum","에움[강]","그를 (대격)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Petrus primus eum videt.","p":"페트루스[강] 프리무스[강] 에움[강] 비데트[강]","k":"페트루스가 먼저 봅니다.","w":[["Petrus","페트루스[강]","페트루스 (남자 이름)"],["primus","프리무스[강]","먼저인, 첫 번째의"],["eum","에움[강]","그를 (대격)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Valde gaudet et eum salutat.","p":"발데[강] 가우데트[강] 에트 에움[강] 살루타트[강]","k":"그는 매우 기뻐하며 그에게 인사합니다.","w":[["Valde","발데[강]","매우"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"],["et","에트","그리고"],["eum","에움[강]","그를 (대격)"],["salutat","살루타트[강]","인사한다 (salutare)"]]},{"lb":"","o":"Quid Petrus facit?","p":"크위드[강] 페트루스[강] 파키트[강]","k":"페트루스는 무엇을 합니까?","w":[["Quid","크위드[강]","무엇"],["Petrus","페트루스[강]","페트루스 (남자 이름)"],["facit","파키트[강]","한다 (facere)"]]},{"lb":"","o":"Gaudet et eum salutat.","p":"가우데트[강] 에트 에움[강] 살루타트[강]","k":"기뻐하며 인사합니다.","w":[["Gaudet","가우데트[강]","기뻐한다 (gaudere)"],["et","에트","그리고"],["eum","에움[강]","그를 (대격)"],["salutat","살루타트[강]","인사한다 (salutare)"]]},{"lb":"","o":"Paulus se paene eum non cognovisse dicit.","p":"파울루스[강] 세 페네[강] 에움[강] 논 코그노비세[강] 디키트[강]","k":"파울루스는 거의 그를 알아보지 못했다고 말합니다.","w":[["Paulus","파울루스[강]","파울루스 (남자 이름)"],["se","세","자신을 (재귀 대격)"],["paene","페네[강]","거의"],["eum","에움[강]","그를 (대격)"],["non","논","아니다, ~않다"],["cognovisse","코그노비세[강]","알아보았다 (cognoscere의 완료 부정사)"],["dicit","디키트[강]","말한다 (dicere)"]]},{"lb":"","o":"Num Paulus eum statim cognovit?","p":"눔 파울루스[강] 에움[강] 스타팀[강] 코그노비트[강]","k":"파울루스는 그를 바로 알아보았습니까?","w":[["Num","눔","~입니까? (의문사)"],["Paulus","파울루스[강]","파울루스 (남자 이름)"],["eum","에움[강]","그를 (대격)"],["statim","스타팀[강]","곧바로"],["cognovit","코그노비트[강]","알아보았다 (cognoscere의 완료)"]]},{"lb":"","o":"Paene non cognovit.","p":"페네[강] 논 코그노비트[강]","k":"거의 알아보지 못했습니다.","w":[["Paene","페네[강]","거의"],["non","논","아니다, ~않다"],["cognovit","코그노비트[강]","알아보았다 (cognoscere의 완료)"]]},{"lb":"","o":"Una ad tabernam caffeariam eunt.","p":"우나[강] 아드 타베르남[강] 카페아리암[강] 에운트[강]","k":"그들은 함께 커피숍에 갑니다.","w":[["Una","우나[강]","함께"],["ad","아드","~에게로, ~로"],["tabernam","타베르남[강]","가게 (taberna의 대격)"],["caffeariam","카페아리암[강]","커피의 (caffearius의 여성 대격)"],["eunt","에운트[강]","간다 (ire의 복수)"]]},{"lb":"","o":"Quo una eunt?","p":"크보[강] 우나[강] 에운트[강]","k":"그들은 함께 어디에 갑니까?","w":[["Quo","크보[강]","어디로"],["una","우나[강]","함께"],["eunt","에운트[강]","간다 (ire의 복수)"]]},{"lb":"","o":"Ad tabernam caffeariam eunt.","p":"아드 타베르남[강] 카페아리암[강] 에운트[강]","k":"커피숍에 갑니다.","w":[["Ad","아드","~에게로, ~로"],["tabernam","타베르남[강]","가게 (taberna의 대격)"],["caffeariam","카페아리암[강]","커피의 (caffearius의 여성 대격)"],["eunt","에운트[강]","간다 (ire의 복수)"]]},{"lb":"","o":"De schola et vita narrant.","p":"데 스콜라[강] 에트 비타[강] 나란트[강]","k":"그들은 학교와 삶에 대해 이야기합니다.","w":[["De","데","~에 관하여"],["schola","스콜라[강]","학교 (여성)"],["et","에트","그리고"],["vita","비타[강]","삶 (여성)"],["narrant","나란트[강]","이야기한다 (narrare)"]]},{"lb":"","o":"Quid narrant?","p":"크위드[강] 나란트[강]","k":"그들은 무엇을 이야기합니까?","w":[["Quid","크위드[강]","무엇"],["narrant","나란트[강]","이야기한다 (narrare)"]]},{"lb":"","o":"De schola et vita narrant.","p":"데 스콜라[강] 에트 비타[강] 나란트[강]","k":"학교와 삶에 대해 이야기합니다.","w":[["De","데","~에 관하여"],["schola","스콜라[강]","학교 (여성)"],["et","에트","그리고"],["vita","비타[강]","삶 (여성)"],["narrant","나란트[강]","이야기한다 (narrare)"]]},{"lb":"","o":"Paulus in alia urbe habitat.","p":"파울루스[강] 인 알리아[강] 우르베[강] 하비타트[강]","k":"파울루스는 다른 도시에 삽니다.","w":[["Paulus","파울루스[강]","파울루스 (남자 이름)"],["in","인","~안에, ~로"],["alia","알리아[강]","다른 (alius의 여성)"],["urbe","우르베[강]","도시 (urbs의 탈격)"],["habitat","하비타트[강]","산다 (habitare)"]]},{"lb":"","o":"Ubi Paulus habitat?","p":"우비[강] 파울루스[강] 하비타트[강]","k":"파울루스는 어디에 삽니까?","w":[["Ubi","우비[강]","어디에서"],["Paulus","파울루스[강]","파울루스 (남자 이름)"],["habitat","하비타트[강]","산다 (habitare)"]]},{"lb":"","o":"In alia urbe habitat.","p":"인 알리아[강] 우르베[강] 하비타트[강]","k":"다른 도시에 삽니다.","w":[["In","인","~안에, ~로"],["alia","알리아[강]","다른 (alius의 여성)"],["urbe","우르베[강]","도시 (urbs의 탈격)"],["habitat","하비타트[강]","산다 (habitare)"]]},{"lb":"","o":"Petrus ei suum numerum dat.","p":"페트루스[강] 에이[강] 수움[강] 누메룸[강] 다트[강]","k":"페트루스가 그에게 자기 번호를 줍니다.","w":[["Petrus","페트루스[강]","페트루스 (남자 이름)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["suum","수움[강]","자신의 (중성)"],["numerum","누메룸[강]","번호 (numerus의 대격)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Quid Petrus ei dat?","p":"크위드[강] 페트루스[강] 에이[강] 다트[강]","k":"페트루스는 그에게 무엇을 줍니까?","w":[["Quid","크위드[강]","무엇"],["Petrus","페트루스[강]","페트루스 (남자 이름)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Numerum suum ei dat.","p":"누메룸[강] 수움[강] 에이[강] 다트[강]","k":"자기 번호를 줍니다.","w":[["Numerum","누메룸[강]","번호 (numerus의 대격)"],["suum","수움[강]","자신의 (중성)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Se saepe scripturos esse promittunt.","p":"세 세페[강] 스크리프투로스[강] 에세[강] 프로미툰트[강]","k":"그들은 자주 편지를 주고받겠다고 약속합니다.","w":[["Se","세","자신을 (재귀 대격)"],["saepe","세페[강]","자주"],["scripturos","스크리프투로스[강]","쓸 (scribere의 미래 분사)"],["esse","에세[강]","~이다 (esse의 부정사)"],["promittunt","프로미툰트[강]","약속한다 (promittere)"]]},{"lb":"","o":"Quid promittunt?","p":"크위드[강] 프로미툰트[강]","k":"그들은 무엇을 약속합니까?","w":[["Quid","크위드[강]","무엇"],["promittunt","프로미툰트[강]","약속한다 (promittere)"]]},{"lb":"","o":"Se saepe scripturos esse promittunt.","p":"세 세페[강] 스크리프투로스[강] 에세[강] 프로미툰트[강]","k":"자주 편지를 주고받겠다고 약속합니다.","w":[["Se","세","자신을 (재귀 대격)"],["saepe","세페[강]","자주"],["scripturos","스크리프투로스[강]","쓸 (scribere의 미래 분사)"],["esse","에세[강]","~이다 (esse의 부정사)"],["promittunt","프로미툰트[강]","약속한다 (promittere)"]]}],"title":"Actores dilecti Sasae et Jenniae","pron":"악토레스 딜렉티 사사이 에트 옌니아이","ko":"사사와 제니아가 가장 좋아하는 배우들"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"페트루스와 파울루스는 오래전 같은 학교에 다녔습니다.","p":"","k":"페트루스와 파울루스는 오래전 같은 학교에 다녔습니다.","w":[]},{"lb":"","o":"그들은 오래전 어디에 있었습니까?","p":"","k":"그들은 오래전 어디에 있었습니까?","w":[]},{"lb":"","o":"같은 학교에 있었습니다.","p":"","k":"같은 학교에 있었습니다.","w":[]},{"lb":"","o":"여러 해 후에 그들은 시장에서 만납니다.","p":"","k":"여러 해 후에 그들은 시장에서 만납니다.","w":[]},{"lb":"","o":"그들은 어디에서 만납니까?","p":"","k":"그들은 어디에서 만납니까?","w":[]},{"lb":"","o":"시장에서 만납니다.","p":"","k":"시장에서 만납니다.","w":[]},{"lb":"","o":"페트루스가 먼저 그를 봅니다.","p":"","k":"페트루스가 먼저 그를 봅니다.","w":[]},{"lb":"","o":"누가 먼저 그를 봅니까?","p":"","k":"누가 먼저 그를 봅니까?","w":[]},{"lb":"","o":"페트루스가 먼저 봅니다.","p":"","k":"페트루스가 먼저 봅니다.","w":[]},{"lb":"","o":"그는 매우 기뻐하며 그에게 인사합니다.","p":"","k":"그는 매우 기뻐하며 그에게 인사합니다.","w":[]},{"lb":"","o":"페트루스는 무엇을 합니까?","p":"","k":"페트루스는 무엇을 합니까?","w":[]},{"lb":"","o":"기뻐하며 인사합니다.","p":"","k":"기뻐하며 인사합니다.","w":[]},{"lb":"","o":"파울루스는 거의 그를 알아보지 못했다고 말합니다.","p":"","k":"파울루스는 거의 그를 알아보지 못했다고 말합니다.","w":[]},{"lb":"","o":"파울루스는 그를 바로 알아보았습니까?","p":"","k":"파울루스는 그를 바로 알아보았습니까?","w":[]},{"lb":"","o":"거의 알아보지 못했습니다.","p":"","k":"거의 알아보지 못했습니다.","w":[]},{"lb":"","o":"그들은 함께 커피숍에 갑니다.","p":"","k":"그들은 함께 커피숍에 갑니다.","w":[]},{"lb":"","o":"그들은 함께 어디에 갑니까?","p":"","k":"그들은 함께 어디에 갑니까?","w":[]},{"lb":"","o":"커피숍에 갑니다.","p":"","k":"커피숍에 갑니다.","w":[]},{"lb":"","o":"그들은 학교와 삶에 대해 이야기합니다.","p":"","k":"그들은 학교와 삶에 대해 이야기합니다.","w":[]},{"lb":"","o":"그들은 무엇을 이야기합니까?","p":"","k":"그들은 무엇을 이야기합니까?","w":[]},{"lb":"","o":"학교와 삶에 대해 이야기합니다.","p":"","k":"학교와 삶에 대해 이야기합니다.","w":[]},{"lb":"","o":"파울루스는 다른 도시에 삽니다.","p":"","k":"파울루스는 다른 도시에 삽니다.","w":[]},{"lb":"","o":"파울루스는 어디에 삽니까?","p":"","k":"파울루스는 어디에 삽니까?","w":[]},{"lb":"","o":"다른 도시에 삽니다.","p":"","k":"다른 도시에 삽니다.","w":[]},{"lb":"","o":"페트루스가 그에게 자기 번호를 줍니다.","p":"","k":"페트루스가 그에게 자기 번호를 줍니다.","w":[]},{"lb":"","o":"페트루스는 그에게 무엇을 줍니까?","p":"","k":"페트루스는 그에게 무엇을 줍니까?","w":[]},{"lb":"","o":"자기 번호를 줍니다.","p":"","k":"자기 번호를 줍니다.","w":[]},{"lb":"","o":"그들은 자주 편지를 주고받겠다고 약속합니다.","p":"","k":"그들은 자주 편지를 주고받겠다고 약속합니다.","w":[]},{"lb":"","o":"그들은 무엇을 약속합니까?","p":"","k":"그들은 무엇을 약속합니까?","w":[]},{"lb":"","o":"자주 편지를 주고받겠다고 약속합니다.","p":"","k":"자주 편지를 주고받겠다고 약속합니다.","w":[]}],"title":"지현이와 유민이가 가장 좋아하는 배우","pron":"지현이와 유민이가 가장 좋아하는 배우","ko":"지현이와 유민이가 가장 좋아하는 배우"}]}
+{
+ "id": "38c",
+ "num": 38,
+ "kind": "c",
+ "title": "지현이와 유민이가 가장 좋아하는 배우 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "페트루스와 파울루스는 오래전 같은 학교에 다녔습니다.",
+     "p": "",
+     "k": "페트루스와 파울루스는 오래전 같은 학교에 다녔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 오래전 어디에 있었습니까?",
+     "p": "",
+     "k": "그들은 오래전 어디에 있었습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "같은 학교에 있었습니다.",
+     "p": "",
+     "k": "같은 학교에 있었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "여러 해 후에 그들은 시장에서 만납니다.",
+     "p": "",
+     "k": "여러 해 후에 그들은 시장에서 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 어디에서 만납니까?",
+     "p": "",
+     "k": "그들은 어디에서 만납니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "시장에서 만납니다.",
+     "p": "",
+     "k": "시장에서 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "페트루스가 먼저 그를 봅니다.",
+     "p": "",
+     "k": "페트루스가 먼저 그를 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 먼저 그를 봅니까?",
+     "p": "",
+     "k": "누가 먼저 그를 봅니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "페트루스가 먼저 봅니다.",
+     "p": "",
+     "k": "페트루스가 먼저 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그는 매우 기뻐하며 그에게 인사합니다.",
+     "p": "",
+     "k": "그는 매우 기뻐하며 그에게 인사합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "페트루스는 무엇을 합니까?",
+     "p": "",
+     "k": "페트루스는 무엇을 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기뻐하며 인사합니다.",
+     "p": "",
+     "k": "기뻐하며 인사합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "파울루스는 거의 그를 알아보지 못했다고 말합니다.",
+     "p": "",
+     "k": "파울루스는 거의 그를 알아보지 못했다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "파울루스는 그를 바로 알아보았습니까?",
+     "p": "",
+     "k": "파울루스는 그를 바로 알아보았습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "거의 알아보지 못했습니다.",
+     "p": "",
+     "k": "거의 알아보지 못했습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 함께 커피숍에 갑니다.",
+     "p": "",
+     "k": "그들은 함께 커피숍에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 함께 어디에 갑니까?",
+     "p": "",
+     "k": "그들은 함께 어디에 갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "커피숍에 갑니다.",
+     "p": "",
+     "k": "커피숍에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 학교와 삶에 대해 이야기합니다.",
+     "p": "",
+     "k": "그들은 학교와 삶에 대해 이야기합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 무엇을 이야기합니까?",
+     "p": "",
+     "k": "그들은 무엇을 이야기합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "학교와 삶에 대해 이야기합니다.",
+     "p": "",
+     "k": "학교와 삶에 대해 이야기합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "파울루스는 다른 도시에 삽니다.",
+     "p": "",
+     "k": "파울루스는 다른 도시에 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "파울루스는 어디에 삽니까?",
+     "p": "",
+     "k": "파울루스는 어디에 삽니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "다른 도시에 삽니다.",
+     "p": "",
+     "k": "다른 도시에 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "페트루스가 그에게 자기 번호를 줍니다.",
+     "p": "",
+     "k": "페트루스가 그에게 자기 번호를 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "페트루스는 그에게 무엇을 줍니까?",
+     "p": "",
+     "k": "페트루스는 그에게 무엇을 줍니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "자기 번호를 줍니다.",
+     "p": "",
+     "k": "자기 번호를 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 자주 편지를 주고받겠다고 약속합니다.",
+     "p": "",
+     "k": "그들은 자주 편지를 주고받겠다고 약속합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 무엇을 약속합니까?",
+     "p": "",
+     "k": "그들은 무엇을 약속합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "자주 편지를 주고받겠다고 약속합니다.",
+     "p": "",
+     "k": "자주 편지를 주고받겠다고 약속합니다.",
+     "w": []
+    }
+   ],
+   "title": "지현이와 유민이가 가장 좋아하는 배우",
+   "pron": "지현이와 유민이가 가장 좋아하는 배우",
+   "ko": "지현이와 유민이가 가장 좋아하는 배우"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jen and Sasha had been friends before graduating.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When had Jen and Sasha been friends?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They had been friends before graduating.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They'd liked watching movies and listening to music",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had they liked doing?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They had liked watching movies and listening to music.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha's favourite actor had been tall and handsome.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had Sasha's favourite actor looked like?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Her favourite actor had been tall and handsome.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha's favourite actor had been very popular because he had been in many movies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How popular had Sasha's favourite actor been?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He was very popular. He'd been in many movies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jen thinks her favourite actor is the most handsome.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which actor does Jen think is the most handsome?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jen thinks her favourite actor is the most handsome.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha will keep thinking her favourite actor is more handsome than Jen's favourite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which actor will Sasha keep thinking is more handsome than Jen's favourite?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha will keep thinking her favourite actor is more handsome than Jen's favourite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha and Jen talk about their favourite actors every day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How often do Sasha and Jen talk about their favourite actors?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They talk about their favourite actors every day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They've always wanted to meet a famous person one day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What have they always wanted to do one day?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They've always wanted to meet a famous person one day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jennifer und Sascha waren auf dem Gymnasium Freunde gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann waren Jennifer und Sascha Freunde gewesen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie waren auf dem Gymnasium Freunde gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalerweise hatten sie Filme geschaut und Musik zusammen gehört.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hatten sie normalerweise zusammen getan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalerweise hatten sie Filme geschaut und Musik zusammen gehört.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Saschas Lieblingsschauspieler war sehr groß und attraktiv gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie hatte Saschas Lieblingsschauspieler ausgesehen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ihr Lieblingsschauspieler war sehr groß und attraktiv gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Saschas Lieblingsschauspieler war sehr berühmt gewesen, weil er in vielen Filmen vorkam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie berühmt war Saschas Lieblingsschauspieler gewesen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er war sehr berühmt gewesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er kam in vielen Filmen vor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jennifer denkt, ihr Lieblingsschauspieler wäre der attraktivste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welchen Schauspieler hält Jennifer für den attraktivsten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jennifer denkt, ihr Lieblingsschauspieler wäre der attraktivste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha wird weiterhin denken, dass ihr Lieblingsschauspieler attraktiver ist als der von Jennifer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welchen Schauspieler wird Sascha weiterhin für attraktiver halten als den von Jennifer favorisierten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha wird weiterhin denken, dass ihr Lieblingsschauspieler attraktiver ist als der von Jennifer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha und Jennifer werden sich weiterhin jeden Tag über ihre Lieblingsschauspieler unterhalten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie oft werden sich Sascha und Jennifer weiterhin über ihre Lieblingsschauspieler unterhalten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie werden sich weiterhin jeden Tag über ihre Lieblingsschauspieler unterhalten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie werden sich immer wünschen, eines Tages eine berühmte Person zu treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was werden sie sich immer wünschen, eines Tages zu tun?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie werden sich immer wünschen, eines Tages eine berühmte Person zu treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Marie et Louise sont amies depuis le lycée.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depuis quand Marie et Louise sont-elles amies ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marie et Louise sont amies depuis le lycée.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles avaient l'habitude de regarder des films et d'écouter de la musique ensemble.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'avaient-elles l'habitude de faire ensemble ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles avaient l'habitude de regarder des films et d'écouter de la musique ensemble.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'acteur préféré de Marie était grand et beau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Comment était l'acteur préféré de Marie ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'acteur préféré de Marie était grand et beau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'acteur préféré de Marie était très populaire car il avait joué dans de nombreux films.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'acteur préféré de Marie était-il populaire ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'acteur préféré de Marie était très populaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il avait joué dans de nombreux films.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marie pense que son acteur préféré est le plus beau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quel acteur est le plus beau selon Marie ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marie pense que son acteur préféré est le plus beau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marie pensera toujours que son acteur préféré est plus beau que celui de Louise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quel acteur Marie continuera-t-elle de trouver plus beau que l'acteur préféré de Louise ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marie pensera toujours que son acteur préféré est plus beau que celui de Louise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marie et Louise vont continuer à parler de leurs acteurs préférés tous les jours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "À quelle fréquence Marie et Louise continueront-elles de parler de leurs acteurs préférés ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles continueront de parler de leurs acteurs préférés tous les jours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles voudront toujours rencontrer quelqu'un de célèbre un jour.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que voudront-elles toujours faire un jour ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles voudront toujours rencontrer quelqu'un de célèbre un jour.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sascha en Jenna zijn al vriendinnen sinds de middelbare school.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe lang zijn Sascha en Jenna al vriendinnen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha en Jenna zijn al vriendinnen sinds de middelbare school.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze keken meestal samen naar films en luisterden samen naar muziek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat deden ze vaak samen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze keken meestal samen naar films en luisterden samen naar muziek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De favoriete acteur van Sascha was lang en knap.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe zag de favoriete acteur van Sascha eruit?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De favoriete acteur van Sascha was lang en knap.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De favoriete acteur van Sascha was erg populair omdat hij in veel films had gespeeld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe populair was de favoriete acteur van Sascha?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij was erg populair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had in veel films gespeeld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jenna vindt haar favoriete acteur het knapst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke acteur vindt Jenna het knapst?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jenna vindt haar favoriete acteur het knapst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha zal van mening blijven dat haar favoriete acteur knapper is dan die van Jenna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke acteur zal Sascha knapper blijven vinden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha zal van mening blijven dat haar favoriete acteur knapper is dan die van Jenna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sascha en Jenna zullen hier op school elke dag over blijven praten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe vaak zullen Sascha en Jenna over hun favoriete acteurs blijven praten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze zullen hier op school elke dag over blijven praten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze willen nog altijd een beroemdheid ontmoeten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat willen ze nog altijd?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze willen nog altijd een beroemdheid ontmoeten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En dat was het verhaal over de vriendinnen Sascha en Jenna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jenni og Sasha havde været venner i løbet af gymnasiet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår havde Jenni og Sasha været venner?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De havde været venner i løbet af gymnasiet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De plejede at se film og lytte til musik sammen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde de plejet at lave sammen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De havde plejet at se film og lytte til musik sammen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sashas yndlingsskuespiller havde været høj og flot.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvordan havde Sashas yndlingsskuespiller set ud?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hendes yndlingsskuespiller havde været høj og flot.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sashas yndllingsskuespiller havde været meget populær, fordi han havde været i med i mange film.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor populær havde Sashas yndlingsskuespiller været?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde været meget populær. Han havde været med i mange film.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jenni synes, hendes yndlingsskuespiller er den flotteste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilken skuespiller synes Jenni er den flotteste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jenni synes, hendes yndlingsskuespiller er den flotteste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha vil forsætte med at synes, at hendes yndlingsskuespiller er flottere end Jennis favorit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilken skuespiller vil Sasha forsætte med at synes er flottere end Jennis yndlingsskuespiller?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha vil forsætte med at synes, at hendes yndlingsskuespiller er flottere end Jennis favorit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha og Jenni vil forsætte med at tale om deres yndlingsskuepillere hver dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor ofte vil Sasha og Jenni forsætte med at tale om deres yndlingsskuespillere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vil forsætte med at tale om deres yndlingsskuepillere hver dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vil altid have lyst til at møde en kendt person en dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad vil de altid have lyst til en dag?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vil altid have lyst til at møde en kendt person en dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Petrus et Paulus olim in eadem schola erant.",
+     "p": "페트루스[강] 에트 파울루스[강] 올림[강] 인 에아뎀[강] 스콜라[강] 에란트[강]",
+     "k": "페트루스와 파울루스는 오래전 같은 학교에 다녔습니다.",
+     "w": [
+      [
+       "Petrus",
+       "페트루스[강]",
+       "페트루스 (남자 이름)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "Paulus",
+       "파울루스[강]",
+       "파울루스 (남자 이름)"
+      ],
+      [
+       "olim",
+       "올림[강]",
+       "오래전에"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "eadem",
+       "에아뎀[강]",
+       "같은 (idem의 여성)"
+      ],
+      [
+       "schola",
+       "스콜라[강]",
+       "학교 (여성)"
+      ],
+      [
+       "erant",
+       "에란트[강]",
+       "~이었다 (esse의 미완료 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi olim erant?",
+     "p": "우비[강] 올림[강] 에란트[강]",
+     "k": "그들은 오래전 어디에 있었습니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "olim",
+       "올림[강]",
+       "오래전에"
+      ],
+      [
+       "erant",
+       "에란트[강]",
+       "~이었다 (esse의 미완료 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In eadem schola erant.",
+     "p": "인 에아뎀[강] 스콜라[강] 에란트[강]",
+     "k": "같은 학교에 있었습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "eadem",
+       "에아뎀[강]",
+       "같은 (idem의 여성)"
+      ],
+      [
+       "schola",
+       "스콜라[강]",
+       "학교 (여성)"
+      ],
+      [
+       "erant",
+       "에란트[강]",
+       "~이었다 (esse의 미완료 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post multos annos se in foro conveniunt.",
+     "p": "포스트[강] 물토스[강] 아노스[강] 세 인 포로[강] 콘베니운트[강]",
+     "k": "여러 해 후에 그들은 시장에서 만납니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "multos",
+       "물토스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "annos",
+       "아노스[강]",
+       "해들 (annus의 복수 대격)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "foro",
+       "포로[강]",
+       "시장 (forum의 탈격)"
+      ],
+      [
+       "conveniunt",
+       "콘베니운트[강]",
+       "만난다 (convenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi se conveniunt?",
+     "p": "우비[강] 세 콘베니운트[강]",
+     "k": "그들은 어디에서 만납니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "conveniunt",
+       "콘베니운트[강]",
+       "만난다 (convenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In foro se conveniunt.",
+     "p": "인 포로[강] 세 콘베니운트[강]",
+     "k": "시장에서 만납니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "foro",
+       "포로[강]",
+       "시장 (forum의 탈격)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "conveniunt",
+       "콘베니운트[강]",
+       "만난다 (convenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Petrus primus eum videt.",
+     "p": "페트루스[강] 프리무스[강] 에움[강] 비데트[강]",
+     "k": "페트루스가 먼저 그를 봅니다.",
+     "w": [
+      [
+       "Petrus",
+       "페트루스[강]",
+       "페트루스 (남자 이름)"
+      ],
+      [
+       "primus",
+       "프리무스[강]",
+       "먼저인, 첫 번째의"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis primus eum videt?",
+     "p": "크위스[강] 프리무스[강] 에움[강] 비데트[강]",
+     "k": "누가 먼저 그를 봅니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "primus",
+       "프리무스[강]",
+       "먼저인, 첫 번째의"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Petrus primus eum videt.",
+     "p": "페트루스[강] 프리무스[강] 에움[강] 비데트[강]",
+     "k": "페트루스가 먼저 봅니다.",
+     "w": [
+      [
+       "Petrus",
+       "페트루스[강]",
+       "페트루스 (남자 이름)"
+      ],
+      [
+       "primus",
+       "프리무스[강]",
+       "먼저인, 첫 번째의"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Valde gaudet et eum salutat.",
+     "p": "발데[강] 가우데트[강] 에트 에움[강] 살루타트[강]",
+     "k": "그는 매우 기뻐하며 그에게 인사합니다.",
+     "w": [
+      [
+       "Valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "salutat",
+       "살루타트[강]",
+       "인사한다 (salutare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Petrus facit?",
+     "p": "크위드[강] 페트루스[강] 파키트[강]",
+     "k": "페트루스는 무엇을 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Petrus",
+       "페트루스[강]",
+       "페트루스 (남자 이름)"
+      ],
+      [
+       "facit",
+       "파키트[강]",
+       "한다 (facere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Gaudet et eum salutat.",
+     "p": "가우데트[강] 에트 에움[강] 살루타트[강]",
+     "k": "기뻐하며 인사합니다.",
+     "w": [
+      [
+       "Gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "salutat",
+       "살루타트[강]",
+       "인사한다 (salutare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Paulus se paene eum non cognovisse dicit.",
+     "p": "파울루스[강] 세 페네[강] 에움[강] 논 코그노비세[강] 디키트[강]",
+     "k": "파울루스는 거의 그를 알아보지 못했다고 말합니다.",
+     "w": [
+      [
+       "Paulus",
+       "파울루스[강]",
+       "파울루스 (남자 이름)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "paene",
+       "페네[강]",
+       "거의"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "cognovisse",
+       "코그노비세[강]",
+       "알아보았다 (cognoscere의 완료 부정사)"
+      ],
+      [
+       "dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Num Paulus eum statim cognovit?",
+     "p": "눔 파울루스[강] 에움[강] 스타팀[강] 코그노비트[강]",
+     "k": "파울루스는 그를 바로 알아보았습니까?",
+     "w": [
+      [
+       "Num",
+       "눔",
+       "~입니까? (의문사)"
+      ],
+      [
+       "Paulus",
+       "파울루스[강]",
+       "파울루스 (남자 이름)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "statim",
+       "스타팀[강]",
+       "곧바로"
+      ],
+      [
+       "cognovit",
+       "코그노비트[강]",
+       "알아보았다 (cognoscere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Paene non cognovit.",
+     "p": "페네[강] 논 코그노비트[강]",
+     "k": "거의 알아보지 못했습니다.",
+     "w": [
+      [
+       "Paene",
+       "페네[강]",
+       "거의"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "cognovit",
+       "코그노비트[강]",
+       "알아보았다 (cognoscere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Una ad tabernam caffeariam eunt.",
+     "p": "우나[강] 아드 타베르남[강] 카페아리암[강] 에운트[강]",
+     "k": "그들은 함께 커피숍에 갑니다.",
+     "w": [
+      [
+       "Una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "tabernam",
+       "타베르남[강]",
+       "가게 (taberna의 대격)"
+      ],
+      [
+       "caffeariam",
+       "카페아리암[강]",
+       "커피의 (caffearius의 여성 대격)"
+      ],
+      [
+       "eunt",
+       "에운트[강]",
+       "간다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quo una eunt?",
+     "p": "크보[강] 우나[강] 에운트[강]",
+     "k": "그들은 함께 어디에 갑니까?",
+     "w": [
+      [
+       "Quo",
+       "크보[강]",
+       "어디로"
+      ],
+      [
+       "una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "eunt",
+       "에운트[강]",
+       "간다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ad tabernam caffeariam eunt.",
+     "p": "아드 타베르남[강] 카페아리암[강] 에운트[강]",
+     "k": "커피숍에 갑니다.",
+     "w": [
+      [
+       "Ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "tabernam",
+       "타베르남[강]",
+       "가게 (taberna의 대격)"
+      ],
+      [
+       "caffeariam",
+       "카페아리암[강]",
+       "커피의 (caffearius의 여성 대격)"
+      ],
+      [
+       "eunt",
+       "에운트[강]",
+       "간다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "De schola et vita narrant.",
+     "p": "데 스콜라[강] 에트 비타[강] 나란트[강]",
+     "k": "그들은 학교와 삶에 대해 이야기합니다.",
+     "w": [
+      [
+       "De",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "schola",
+       "스콜라[강]",
+       "학교 (여성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "vita",
+       "비타[강]",
+       "삶 (여성)"
+      ],
+      [
+       "narrant",
+       "나란트[강]",
+       "이야기한다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid narrant?",
+     "p": "크위드[강] 나란트[강]",
+     "k": "그들은 무엇을 이야기합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "narrant",
+       "나란트[강]",
+       "이야기한다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "De schola et vita narrant.",
+     "p": "데 스콜라[강] 에트 비타[강] 나란트[강]",
+     "k": "학교와 삶에 대해 이야기합니다.",
+     "w": [
+      [
+       "De",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "schola",
+       "스콜라[강]",
+       "학교 (여성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "vita",
+       "비타[강]",
+       "삶 (여성)"
+      ],
+      [
+       "narrant",
+       "나란트[강]",
+       "이야기한다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Paulus in alia urbe habitat.",
+     "p": "파울루스[강] 인 알리아[강] 우르베[강] 하비타트[강]",
+     "k": "파울루스는 다른 도시에 삽니다.",
+     "w": [
+      [
+       "Paulus",
+       "파울루스[강]",
+       "파울루스 (남자 이름)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "alia",
+       "알리아[강]",
+       "다른 (alius의 여성)"
+      ],
+      [
+       "urbe",
+       "우르베[강]",
+       "도시 (urbs의 탈격)"
+      ],
+      [
+       "habitat",
+       "하비타트[강]",
+       "산다 (habitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi Paulus habitat?",
+     "p": "우비[강] 파울루스[강] 하비타트[강]",
+     "k": "파울루스는 어디에 삽니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "Paulus",
+       "파울루스[강]",
+       "파울루스 (남자 이름)"
+      ],
+      [
+       "habitat",
+       "하비타트[강]",
+       "산다 (habitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In alia urbe habitat.",
+     "p": "인 알리아[강] 우르베[강] 하비타트[강]",
+     "k": "다른 도시에 삽니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "alia",
+       "알리아[강]",
+       "다른 (alius의 여성)"
+      ],
+      [
+       "urbe",
+       "우르베[강]",
+       "도시 (urbs의 탈격)"
+      ],
+      [
+       "habitat",
+       "하비타트[강]",
+       "산다 (habitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Petrus ei suum numerum dat.",
+     "p": "페트루스[강] 에이[강] 수움[강] 누메룸[강] 다트[강]",
+     "k": "페트루스가 그에게 자기 번호를 줍니다.",
+     "w": [
+      [
+       "Petrus",
+       "페트루스[강]",
+       "페트루스 (남자 이름)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "suum",
+       "수움[강]",
+       "자신의 (중성)"
+      ],
+      [
+       "numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Petrus ei dat?",
+     "p": "크위드[강] 페트루스[강] 에이[강] 다트[강]",
+     "k": "페트루스는 그에게 무엇을 줍니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Petrus",
+       "페트루스[강]",
+       "페트루스 (남자 이름)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Numerum suum ei dat.",
+     "p": "누메룸[강] 수움[강] 에이[강] 다트[강]",
+     "k": "자기 번호를 줍니다.",
+     "w": [
+      [
+       "Numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "suum",
+       "수움[강]",
+       "자신의 (중성)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Se saepe scripturos esse promittunt.",
+     "p": "세 세페[강] 스크리프투로스[강] 에세[강] 프로미툰트[강]",
+     "k": "그들은 자주 편지를 주고받겠다고 약속합니다.",
+     "w": [
+      [
+       "Se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "scripturos",
+       "스크리프투로스[강]",
+       "쓸 (scribere의 미래 분사)"
+      ],
+      [
+       "esse",
+       "에세[강]",
+       "~이다 (esse의 부정사)"
+      ],
+      [
+       "promittunt",
+       "프로미툰트[강]",
+       "약속한다 (promittere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid promittunt?",
+     "p": "크위드[강] 프로미툰트[강]",
+     "k": "그들은 무엇을 약속합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "promittunt",
+       "프로미툰트[강]",
+       "약속한다 (promittere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Se saepe scripturos esse promittunt.",
+     "p": "세 세페[강] 스크리프투로스[강] 에세[강] 프로미툰트[강]",
+     "k": "자주 편지를 주고받겠다고 약속합니다.",
+     "w": [
+      [
+       "Se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "scripturos",
+       "스크리프투로스[강]",
+       "쓸 (scribere의 미래 분사)"
+      ],
+      [
+       "esse",
+       "에세[강]",
+       "~이다 (esse의 부정사)"
+      ],
+      [
+       "promittunt",
+       "프로미툰트[강]",
+       "약속한다 (promittere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Actores dilecti Sasae et Jenniae",
+   "pron": "악토레스 딜렉티 사사이 에트 옌니아이",
+   "ko": "사사와 제니아가 가장 좋아하는 배우들"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Τζένη και η Σάσα ήταν φίλες πριν την αποφοίτηση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Από πότε ήταν φίλες η Τζένη και η Σάσα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν φίλες πριν την αποφοίτηση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τους άρεσε να παρακολουθούν ταινίες και να ακούν μουσική.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι τους άρεσε να κάνουν?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τους άρεσε να παρακολουθούν ταινίες και να ακούν μουσική.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αγαπημένος ηθοποιός της Σάσας ήταν ψηλός και όμορφος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πώς έμοιαζε ο αγαπημένος ηθοποιός της Σάσας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αγαπημένος της ηθοποιός ήταν ψηλός και όμορφος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αγαπημένος ηθοποιός της Σάσας ήταν πολύ δημοφιλής επειδή ήταν σε πολλές ταινίες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσο δημοφιλής ήταν ο αγαπημένος ηθοποιός της Σάσας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν πολύ δημοφιλής.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν σε πολλές ταινίες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Τζένη πιστεύει ότι ο αγαπημένος της ηθοποιός είναι ο πιο όμορφος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποιος ηθοποιός πιστεύει η Τζένη ότι είναι ο πιο όμορφος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Τζένη πιστεύει ότι ο αγαπημένος της ηθοποιός είναι ο πιο όμορφος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάσα θα συνεχίσει να πιστεύει ότι ο αγαπημένος της ηθοποιός είναι πιο όμορφος από τον αγαπημένο της Τζένης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποιος ηθοποιός θα συνεχίσει να πιστεύει η Σάσα ότι είναι πιο όμορφος από τον αγαπημένο της Τζένης?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάσα θα συνεχίσει να πιστεύει ότι ο αγαπημένος της ηθοποιός είναι πιο όμορφος από τον αγαπημένο της Τζένης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάσα και η Τζένη θα συνεχίσουν να μιλούν για τους αγαπημένους τους ηθοποιούς κάθε μέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσο συχνά θα μιλούν η Σάσα και η Τζένη για τους αγαπημένους τους ηθοποιούς?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα συνεχίσουν να μιλούν για τους αγαπημένους τους ηθοποιούς κάθε μέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα θέλουν πάντα να συναντήσουν ένα διάσημο πρόσωπο μια μέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα θέλουν πάντα να κάνουν μια μέρα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

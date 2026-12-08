@@ -1,1 +1,971 @@
-{"id":"58b","num":58,"kind":"b","title":"외식을 즐기는 용식이와 은주 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 라틴어·한국어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Die Veneris exire gaudemus.","p":"디에[강] 베네리스[강] 엑시레[강] 가우데무스[강]","k":"우리는 금요일에 외출하기를 좋아합니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Veneris","베네리스[강]","금요일 (Veneris)"],["exire","엑시레[강]","나가다 (exire)"],["gaudemus","가우데무스[강]","기뻐한다 (gaudere)"]]},{"lb":"","o":"Saepe in popina cenamus.","p":"세페[강] 인 포피나[강] 케나무스[강]","k":"자주 식당에서 저녁을 먹습니다.","w":[["Saepe","세페[강]","자주"],["in","인","~안에, ~로"],["popina","포피나[강]","식당 (여성)"],["cenamus","케나무스[강]","저녁을 먹습니다 (cenare)"]]},{"lb":"","o":"Post cenam per forum ambulamus.","p":"포스트[강] 케남[강] 페르 포룸[강] 암불라무스[강]","k":"저녁 뒤 시장 거리를 걷습니다.","w":[["Post","포스트[강]","~후에"],["cenam","케남[강]","저녁 식사 (cena의 대격)"],["per","페르","~을 통해, ~을 따라"],["forum","포룸[강]","시장 (중성)"],["ambulamus","암불라무스[강]","걷습니다 (ambulare)"]]},{"lb":"","o":"Interdum ad theatrum cinematographicum imus.","p":"인테르둠[강] 아드 테아트룸[강] 키네마토그라피쿰[강] 이무스[강]","k":"가끔 영화관에 갑니다.","w":[["Interdum","인테르둠[강]","때때로"],["ad","아드","~에게로, ~로"],["theatrum","테아트룸[강]","극장 (중성)"],["cinematographicum","키네마토그라피쿰[강]","영화의 (중성)"],["imus","이무스[강]","갑니다 (ire의 복수)"]]},{"lb":"","o":"Hac septimana novum film videmus.","p":"하크[강] 세프티마나[강] 노붐[강] 필금[강] 비데무스[강]","k":"이번 주에는 새 영화를 봅니다.","w":[["Hac","하크[강]","이 (hac septimana 이번 주)"],["septimana","세프티마나[강]","주 (여성)"],["novum","노붐[강]","새로운 (중성)"],["film","필금[강]","영화 (남성)"],["videmus","비데무스[강]","봅니다 (videre)"]]},{"lb":"","o":"Film valde ridiculum est.","p":"필금[강] 발데[강] 리디쿨룸[강] 에스트","k":"영화가 아주 재미있습니다.","w":[["Film","필금[강]","영화 (남성)"],["valde","발데[강]","매우"],["ridiculum","리디쿨룸[강]","재미있는 (중성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Ambo ridemus.","p":"암보[강] 리데무스[강]","k":"둘 다 웃습니다.","w":[["Ambo","암보[강]","둘 다"],["ridemus","리데무스[강]","웃는다 (ridere)"]]},{"lb":"","o":"Postea gelatum edimus.","p":"포스테아[강] 겔라툼[강] 에디무스[강]","k":"그 뒤 아이스크림을 먹습니다.","w":[["Postea","포스테아[강]","그 후에"],["gelatum","겔라툼[강]","아이스크림 (중성)"],["edimus","에디무스[강]","먹습니다 (edere)"]]},{"lb":"","o":"Sera nocte domum redimus.","p":"세라[강] 노크테[강] 도뭄[강] 레디무스[강]","k":"늦은 밤에 집으로 돌아옵니다.","w":[["Sera","세라[강]","늦은 (serus의 여성)"],["nocte","노크테[강]","밤에 (nox의 탈격)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redimus","레디무스[강]","돌아갑니다 (redire의 복수)"]]},{"lb":"","o":"Semper laeti sumus.","p":"셈페르[강] 레티[강] 수무스[강]","k":"언제나 즐겁습니다.","w":[["Semper","셈페르[강]","항상"],["laeti","레티[강]","기쁜 (laetus의 복수)"],["sumus","수무스[강]","~이다 (esse 1인칭 복수)"]]}],"title":"Samuel et Betta exire gaudent","pron":"사무엘 에트 베타 엑시레 가우덴트","ko":"사무엘과 베타는 외출을 즐긴다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"우리는 금요일에 외출하기를 좋아합니다.","p":"","k":"우리는 금요일에 외출하기를 좋아합니다.","w":[]},{"lb":"","o":"자주 식당에서 저녁을 먹습니다.","p":"","k":"자주 식당에서 저녁을 먹습니다.","w":[]},{"lb":"","o":"저녁 뒤 시장 거리를 걷습니다.","p":"","k":"저녁 뒤 시장 거리를 걷습니다.","w":[]},{"lb":"","o":"가끔 영화관에 갑니다.","p":"","k":"가끔 영화관에 갑니다.","w":[]},{"lb":"","o":"이번 주에는 새 영화를 봅니다.","p":"","k":"이번 주에는 새 영화를 봅니다.","w":[]},{"lb":"","o":"영화가 아주 재미있습니다.","p":"","k":"영화가 아주 재미있습니다.","w":[]},{"lb":"","o":"둘 다 웃습니다.","p":"","k":"둘 다 웃습니다.","w":[]},{"lb":"","o":"그 뒤 아이스크림을 먹습니다.","p":"","k":"그 뒤 아이스크림을 먹습니다.","w":[]},{"lb":"","o":"늦은 밤에 집으로 돌아옵니다.","p":"","k":"늦은 밤에 집으로 돌아옵니다.","w":[]},{"lb":"","o":"언제나 즐겁습니다.","p":"","k":"언제나 즐겁습니다.","w":[]}],"title":"외식을 즐기는 용식이와 은주","pron":"외식을 즐기는 용식이와 은주","ko":"외식을 즐기는 용식이와 은주"}]}
+{
+ "id": "58b",
+ "num": 58,
+ "kind": "b",
+ "title": "외식을 즐기는 용식이와 은주 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "우리는 금요일에 외출하기를 좋아합니다.",
+     "p": "",
+     "k": "우리는 금요일에 외출하기를 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "자주 식당에서 저녁을 먹습니다.",
+     "p": "",
+     "k": "자주 식당에서 저녁을 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁 뒤 시장 거리를 걷습니다.",
+     "p": "",
+     "k": "저녁 뒤 시장 거리를 걷습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가끔 영화관에 갑니다.",
+     "p": "",
+     "k": "가끔 영화관에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "이번 주에는 새 영화를 봅니다.",
+     "p": "",
+     "k": "이번 주에는 새 영화를 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "영화가 아주 재미있습니다.",
+     "p": "",
+     "k": "영화가 아주 재미있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "둘 다 웃습니다.",
+     "p": "",
+     "k": "둘 다 웃습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그 뒤 아이스크림을 먹습니다.",
+     "p": "",
+     "k": "그 뒤 아이스크림을 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "늦은 밤에 집으로 돌아옵니다.",
+     "p": "",
+     "k": "늦은 밤에 집으로 돌아옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제나 즐겁습니다.",
+     "p": "",
+     "k": "언제나 즐겁습니다.",
+     "w": []
+    }
+   ],
+   "title": "외식을 즐기는 용식이와 은주",
+   "pron": "외식을 즐기는 용식이와 은주",
+   "ko": "외식을 즐기는 용식이와 은주"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "We used to enjoy going out for dinner with friends when we lived in the big city.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We enjoyed having a glass or two of wine with our meal when we ate out.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "For that reason, we had to think about how we were going to get home after dinner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We usually drove our car to the restaurant, or to our friend's place, because it was too expensive to take a taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We always decided ahead of time who was going to drive home, since the person who drove home couldn't have any wine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sometimes we knew that it would be difficult to refuse to drink with the other guests, for example, if friends were celebrating an event like a birthday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In those cases, we had to make other arrangements.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "One solution was to go together with other friends who lived nearby, one of whom would have to agree not to drink.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I found it useful to have friends who didn't drink at all.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Such people were always in demand as designated drivers.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The best situation of all was when the dinner party was within walking distance.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Unfortunately, that was not often the case in the big city. So we moved to a small town and we now spend more time with our neighbours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Früher genossen wir es, mit Freunden zum Abendessen auszugehen, als wir noch in der Großstadt lebten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir haben gerne ein oder zwei Gläser Wein zum Essen getrunken, wenn wir auswärts gegessen haben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aus diesem Grund mussten wir uns überlegen, wie wir nach dem Abendessen nach Hause kommen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalerweise fuhren wir mit dem Auto zum Restaurant oder zu unseren Freunden, weil es zu teuer war, ein Taxi zu nehmen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir haben uns immer im Voraus entschieden, wer auf dem Nachhauseweg fährt, da diese Person keinen Wein trinken konnte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Manchmal wussten wir, dass es schwierig sein würde, das Trinken mit den anderen Gästen abzulehnen, zum Beispiel wenn Freunde ein Ereignis wie einen Geburtstag feierten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In diesen Fällen mussten wir andere Vorkehrungen treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eine Lösung bestand darin, mit anderen Freunden zusammen zu fahren, die in der Nähe wohnen, von denen einer dazu bereit sein musste, nicht zu trinken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich fand es vorteilhaft, Freunde zu haben, die überhaupt nicht trinken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Diese Personen waren als designierte Fahrer immer gefragt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Am besten war es natürlich, wenn die abendliche Feier zu Fuß zu erreichen war.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leider war das in Großstädten nicht oft der Fall.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Also zogen wir in eine kleine Stadt und verbringen nun mehr Zeit mit unseren Nachbarn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Nous aimions sortir dîner avec des amis quand nous vivions dans une grande ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous apprécions avoir un verre ou deux de vin pour accompagner notre repas quand nous mangions dehors.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pour cette raison, nous avons dû réfléchir à la façon dont nous allions rentrer à la maison après le dîner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous nous rendions généralement en voiture au restaurant ou chez nos amis, car il était trop cher de prendre un taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous avons toujours décidé à l'avance qui allait conduire lors du trajet retour, car la personne qui conduit ne peu pas boire de vin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parfois, nous savions qu'il serait difficile de refuser de boire avec les autres invités, si des amis fêtaient un événement comme un anniversaire par exemple.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dans ces cas-là, nous avons dû prendre d'autres dispositions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Une solution était de sortir avec d'autres amis qui habitaient à proximité, dont l'un devait accepter de ne pas boire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai trouvé utile d'avoir des amis qui ne buvaient pas du tout.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ces personnes étaient toujours recherchées en tant que conducteurs désignés.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La meilleure situation était quand le dîner était accessible à pied.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Malheureusement, ce n'était pas souvent le cas dans les grandes villes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous avons donc déménagé dans une petite ville et passer plus de temps avec nos voisins.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "We gingen graag uit eten met vrienden toen we in de stad woonden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We dronken graag een paar glazen wijn bij onze maaltijd als we uit eten waren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarom vonden we het belangrijk om na te denken over hoe we thuis konden komen na het etentje.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We reden vaak naar het restaurant of naar het huis van onze vrienden, omdat het te duur was om een taxi te regelen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We besloten altijd van tevoren wie er naar huis zou rijden, aangezien diegene geen wijn mocht drinken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Soms wisten we dat het moeilijk zou zijn om een drankje af te slaan als het gezellig was, zoals wanneer vrienden bijvoorbeeld een verjaardag vierden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In dat geval moesten we iets anders regelen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Een oplossing was om mee te rijden met vrienden die in de buurt woonden en dat een iemand de Bob zou zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik vond het handig om vrienden te hebben die helemaal geen alcohol dronken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deze waren altijd erg gewild als chauffeur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het was het beste als het etentje op loopafstand was.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jammer genoeg was dat niet vaak het geval in grote steden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarom verhuisden we naar een kleinere stad en konden we meer tijd met onze buren doorbrengen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Vi satte pris på at gå ud at spise med venner, da vi boede i den store by.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi nød et, eller to, glas vin til vores måltid, når vi spiste ude.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af den årsag måtte vi tænke på, hvorledes vi kom hjem efter middagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalt tog vi vores bil til restauranten eller til vore venners adresse, da det var for dyrt at tage en taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi bestemte altid på forhånd hvem, der skulle køre hjem, da personen, som kørte, ikke kunne drikke vin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nogle gange vidste vi, at det ville være svært at afvise at drikke med de andre gæster; for eksempel når venner fejrede en begivenhed, eksempelvis en fødselsdag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I disse tilfælde måtte vi arrangere os anderledes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Én løsning var at køre sammen med andre venner, som boede tæt på og hvor én af dem måtte indvilge i ikke at drikke.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg fandt det hjælpsomt at have venner, som simpelt hen ikke drikkede overhovedet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sådanne personer var altid efterspurgte som faste chauffører.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Den allerbedste situation var, at middagsselskabet var i gåafstand.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Desværre var det ikke ofte tilfældet i store byer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Så vi flyttede til en lille by og brugte mere tid sammen med vore naboer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Die Veneris exire gaudemus.",
+     "p": "디에[강] 베네리스[강] 엑시레[강] 가우데무스[강]",
+     "k": "우리는 금요일에 외출하기를 좋아합니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Veneris",
+       "베네리스[강]",
+       "금요일 (Veneris)"
+      ],
+      [
+       "exire",
+       "엑시레[강]",
+       "나가다 (exire)"
+      ],
+      [
+       "gaudemus",
+       "가우데무스[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Saepe in popina cenamus.",
+     "p": "세페[강] 인 포피나[강] 케나무스[강]",
+     "k": "자주 식당에서 저녁을 먹습니다.",
+     "w": [
+      [
+       "Saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "popina",
+       "포피나[강]",
+       "식당 (여성)"
+      ],
+      [
+       "cenamus",
+       "케나무스[강]",
+       "저녁을 먹습니다 (cenare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post cenam per forum ambulamus.",
+     "p": "포스트[강] 케남[강] 페르 포룸[강] 암불라무스[강]",
+     "k": "저녁 뒤 시장 거리를 걷습니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "cenam",
+       "케남[강]",
+       "저녁 식사 (cena의 대격)"
+      ],
+      [
+       "per",
+       "페르",
+       "~을 통해, ~을 따라"
+      ],
+      [
+       "forum",
+       "포룸[강]",
+       "시장 (중성)"
+      ],
+      [
+       "ambulamus",
+       "암불라무스[강]",
+       "걷습니다 (ambulare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Interdum ad theatrum cinematographicum imus.",
+     "p": "인테르둠[강] 아드 테아트룸[강] 키네마토그라피쿰[강] 이무스[강]",
+     "k": "가끔 영화관에 갑니다.",
+     "w": [
+      [
+       "Interdum",
+       "인테르둠[강]",
+       "때때로"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "theatrum",
+       "테아트룸[강]",
+       "극장 (중성)"
+      ],
+      [
+       "cinematographicum",
+       "키네마토그라피쿰[강]",
+       "영화의 (중성)"
+      ],
+      [
+       "imus",
+       "이무스[강]",
+       "갑니다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Hac septimana novum film videmus.",
+     "p": "하크[강] 세프티마나[강] 노붐[강] 필금[강] 비데무스[강]",
+     "k": "이번 주에는 새 영화를 봅니다.",
+     "w": [
+      [
+       "Hac",
+       "하크[강]",
+       "이 (hac septimana 이번 주)"
+      ],
+      [
+       "septimana",
+       "세프티마나[강]",
+       "주 (여성)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "film",
+       "필금[강]",
+       "영화 (남성)"
+      ],
+      [
+       "videmus",
+       "비데무스[강]",
+       "봅니다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Film valde ridiculum est.",
+     "p": "필금[강] 발데[강] 리디쿨룸[강] 에스트",
+     "k": "영화가 아주 재미있습니다.",
+     "w": [
+      [
+       "Film",
+       "필금[강]",
+       "영화 (남성)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "ridiculum",
+       "리디쿨룸[강]",
+       "재미있는 (중성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ambo ridemus.",
+     "p": "암보[강] 리데무스[강]",
+     "k": "둘 다 웃습니다.",
+     "w": [
+      [
+       "Ambo",
+       "암보[강]",
+       "둘 다"
+      ],
+      [
+       "ridemus",
+       "리데무스[강]",
+       "웃는다 (ridere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Postea gelatum edimus.",
+     "p": "포스테아[강] 겔라툼[강] 에디무스[강]",
+     "k": "그 뒤 아이스크림을 먹습니다.",
+     "w": [
+      [
+       "Postea",
+       "포스테아[강]",
+       "그 후에"
+      ],
+      [
+       "gelatum",
+       "겔라툼[강]",
+       "아이스크림 (중성)"
+      ],
+      [
+       "edimus",
+       "에디무스[강]",
+       "먹습니다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sera nocte domum redimus.",
+     "p": "세라[강] 노크테[강] 도뭄[강] 레디무스[강]",
+     "k": "늦은 밤에 집으로 돌아옵니다.",
+     "w": [
+      [
+       "Sera",
+       "세라[강]",
+       "늦은 (serus의 여성)"
+      ],
+      [
+       "nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redimus",
+       "레디무스[강]",
+       "돌아갑니다 (redire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Semper laeti sumus.",
+     "p": "셈페르[강] 레티[강] 수무스[강]",
+     "k": "언제나 즐겁습니다.",
+     "w": [
+      [
+       "Semper",
+       "셈페르[강]",
+       "항상"
+      ],
+      [
+       "laeti",
+       "레티[강]",
+       "기쁜 (laetus의 복수)"
+      ],
+      [
+       "sumus",
+       "수무스[강]",
+       "~이다 (esse 1인칭 복수)"
+      ]
+     ]
+    }
+   ],
+   "title": "Samuel et Betta exire gaudent",
+   "pron": "사무엘 에트 베타 엑시레 가우덴트",
+   "ko": "사무엘과 베타는 외출을 즐긴다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Συνηθίζαμε να απολαμβάνουμε να βγαίνουμε έξω για δείπνο με φίλους όταν ζούσαμε στην μεγάλη πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Απολαμβάναμε ένα ή δύο ποτήρια κρασί μαζί με το φαγητό μας, όταν τρώγαμε έξω.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για το λόγο αυτό, έπρεπε να σκεφτούμε πώς θα φτάναμε στο σπίτι μετά το δείπνο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Συνήθως οδηγούσαμε το αυτοκίνητό μας μέχρι το εστιατόριο ή μέχρι το σπίτι των φίλων μας, επειδή ήταν πολύ ακριβό να πάρουμε ταξί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πάντοτε αποφασίζαμε από νωρίς ποιος επρόκειτο να οδηγήσει προς το σπίτι, ώστε το πρόσωπο που θα οδηγούσε προς το σπίτι να μην έπινε καθόλου κρασί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μερικές φορές ξέραμε ότι θα ήταν δύσκολο να αρνηθούμε να πιούμε με τους άλλους καλεσμένους, για παράδειγμα αν οι φίλοι γιόρταζαν ένα γεγονός όπως γενέθλια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σε αυτές τις περιπτώσεις, έπρεπε να κάνουμε άλλες ρυθμίσεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μια λύση ήταν να πάμε μαζί με άλλους φίλους που ζούσαν κοντά, ένας από τους οποίους θα έπρεπε να συμφωνήσει ότι δεν θα πιει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το βρήκα χρήσιμο να έχω φίλους που δεν έπιναν καθόλου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τέτοιοι άνθρωποι είχαν πάντοτε ζήτηση σαν οδηγοί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η καλύτερη κατάσταση από όλες ήταν όταν το πάρτι βρισκόταν σε κοντινή απόσταση με τα πόδια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δυστυχώς αυτό δεν ήταν σύνηθες στις μεγάλες πόλεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έτσι μετακομίσαμε σε μια μικρή πόλη και περνάμε περισσότερο χρόνο με τους γείτονές μας.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

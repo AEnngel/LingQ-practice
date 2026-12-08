@@ -1,1 +1,832 @@
-{"id":"53b","num":53,"kind":"b","title":"레슬링 대회 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 라틴어·한국어 — 영국 영어 공식 제목 「Wrestling Competition」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Ego in certamine luctae certo.","p":"에고[강] 인 케르타미네[강] 루크테[강] 케르토[강]","k":"저는 레슬링 대회에 나갑니다.","w":[["Ego","에고[강]","나는"],["in","인","~안에, ~로"],["certamine","케르타미네[강]","경기 (certamen의 탈격)"],["luctae","루크테[강]","레슬링의 (lucta의 속격/여격)"],["certo","케르토[강]","겨룬다 (certare)"]]},{"lb":"","o":"Familia tota ad spectandum venit.","p":"파밀리아[강] 토타[강] 아드 스페크탄둠[강] 베니트[강]","k":"온 가족이 구경하러 옵니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["tota","토타[강]","전체의 (totus의 여성)"],["ad","아드","~에게로, ~로"],["spectandum","스페크탄둠[강]","구경하는 것 (spectare)"],["venit","베니트[강]","온다 (venire)"]]},{"lb":"","o":"In palaestra multi athletae sunt.","p":"인 팔레스트라[강] 물티[강] 아틀레테[강] 순트[강]","k":"경기장에 많은 선수들이 있습니다.","w":[["In","인","~안에, ~로"],["palaestra","팔레스트라[강]","경기장 (여성)"],["multi","물티[강]","많은 (남성 복수)"],["athletae","아틀레테[강]","선수들 (athleta의 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Adversarium fortem habeo.","p":"아드베르사리움[강] 포르템[강] 하베오[강]","k":"저는 강한 상대를 만납니다.","w":[["Adversarium","아드베르사리움[강]","상대 (adversarius의 대격)"],["fortem","포르템[강]","강한 (fortis의 대격)"],["habeo","하베오[강]","가지고 있습니다 (habere)"]]},{"lb":"","o":"Diu pugnamus.","p":"디우[강] 푸그나무스[강]","k":"오래 싸웁니다.","w":[["Diu","디우[강]","오래"],["pugnamus","푸그나무스[강]","싸운다 (pugnare)"]]},{"lb":"","o":"Tandem eum vinco.","p":"탄뎀[강] 에움[강] 빈코[강]","k":"마침내 그를 이깁니다.","w":[["Tandem","탄뎀[강]","마침내, 결국"],["eum","에움[강]","그를 (대격)"],["vinco","빈코[강]","이긴다 (vincere)"]]},{"lb":"","o":"Familia gaudet et clamat.","p":"파밀리아[강] 가우데트[강] 에트 클라마트[강]","k":"가족은 기뻐하며 소리칩니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"],["et","에트","그리고"],["clamat","클라마트[강]","소리친다 (clamare)"]]},{"lb":"","o":"Laetus rideo.","p":"레투스[강] 리데오[강]","k":"기쁘게 웃습니다.","w":[["Laetus","레투스[강]","기쁜 (남성)"],["rideo","리데오[강]","웃는다 (ridere)"]]},{"lb":"","o":"Domum sero revenio.","p":"도뭄[강] 세로[강] 레베니오[강]","k":"집에 늦게 돌아옵니다.","w":[["Domum","도뭄[강]","집으로 (domus의 대격)"],["sero","세로[강]","늦게"],["revenio","레베니오[강]","돌아온다 (revenire)"]]},{"lb":"","o":"Omnes me celebrant.","p":"옴네스[강] 메 켈레브란트[강]","k":"모두 저를 축하합니다.","w":[["Omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["me","메","나를 (대격)"],["celebrant","켈레브란트[강]","축하한다 (celebrare)"]]}],"title":"Certamen luctae","pron":"케르타멘 룩타이","ko":"레슬링 시합"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 레슬링 대회에 나갑니다.","p":"","k":"저는 레슬링 대회에 나갑니다.","w":[]},{"lb":"","o":"온 가족이 구경하러 옵니다.","p":"","k":"온 가족이 구경하러 옵니다.","w":[]},{"lb":"","o":"경기장에 많은 선수들이 있습니다.","p":"","k":"경기장에 많은 선수들이 있습니다.","w":[]},{"lb":"","o":"저는 강한 상대를 만납니다.","p":"","k":"저는 강한 상대를 만납니다.","w":[]},{"lb":"","o":"오래 싸웁니다.","p":"","k":"오래 싸웁니다.","w":[]},{"lb":"","o":"마침내 그를 이깁니다.","p":"","k":"마침내 그를 이깁니다.","w":[]},{"lb":"","o":"가족은 기뻐하며 소리칩니다.","p":"","k":"가족은 기뻐하며 소리칩니다.","w":[]},{"lb":"","o":"기쁘게 웃습니다.","p":"","k":"기쁘게 웃습니다.","w":[]},{"lb":"","o":"집에 늦게 돌아옵니다.","p":"","k":"집에 늦게 돌아옵니다.","w":[]},{"lb":"","o":"모두 저를 축하합니다.","p":"","k":"모두 저를 축하합니다.","w":[]}],"title":"레슬링 대회","pron":"레슬링 대회","ko":"레슬링 대회"}]}
+{
+ "id": "53b",
+ "num": 53,
+ "kind": "b",
+ "title": "레슬링 대회 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 레슬링 대회에 나갑니다.",
+     "p": "",
+     "k": "저는 레슬링 대회에 나갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "온 가족이 구경하러 옵니다.",
+     "p": "",
+     "k": "온 가족이 구경하러 옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "경기장에 많은 선수들이 있습니다.",
+     "p": "",
+     "k": "경기장에 많은 선수들이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 강한 상대를 만납니다.",
+     "p": "",
+     "k": "저는 강한 상대를 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오래 싸웁니다.",
+     "p": "",
+     "k": "오래 싸웁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 그를 이깁니다.",
+     "p": "",
+     "k": "마침내 그를 이깁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가족은 기뻐하며 소리칩니다.",
+     "p": "",
+     "k": "가족은 기뻐하며 소리칩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기쁘게 웃습니다.",
+     "p": "",
+     "k": "기쁘게 웃습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에 늦게 돌아옵니다.",
+     "p": "",
+     "k": "집에 늦게 돌아옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "모두 저를 축하합니다.",
+     "p": "",
+     "k": "모두 저를 축하합니다.",
+     "w": []
+    }
+   ],
+   "title": "레슬링 대회",
+   "pron": "레슬링 대회",
+   "ko": "레슬링 대회"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kendra and her friend have been on a wrestling team for about fifteen years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Today, their coach told them there is a competition coming up.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He wants them to compete in a lower-weight class.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "As a result, Kendra and her friend will have to change their diet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They will also have to start going to the gym more.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The girls have always loved wrestling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "However, it's gotten more difficult as they've gotten older.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They don't have as much time as they used to.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "And they don't lose weight as easily as they used to.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nonetheless, Kendra and her friend will find a way to compete.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Carola und ihre Freundin sind seit etwa fünfzehn Jahren in einer Ringermannschaft.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Heute sagte ihr Trainer ihnen, dass ein Ring-Wettkampf bevorsteht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er möchte, dass sie in einer niedrigeren Gewichtsklasse antreten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Infolgedessen werden Carola und ihre Freundin ihre Ernährung umstellen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie werden auch anfangen müssen, öfter ins Fitnessstudio zu gehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die Mädchen haben Ringen schon immer geliebt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allerdings ist es mit zunehmendem Alter schwieriger geworden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie haben nicht mehr so viel Zeit wie früher.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Und sie verlieren nicht mehr so leicht an Gewicht wie früher.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dennoch werden Carola und ihre Freundin eine Möglichkeit finden, anzutreten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sandra et son amie font partie d'une équipe de catch depuis une quinzaine d'années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aujourd'hui, leur entraîneur leur a dit qu'il y aurait bientôt une compétition.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il souhaite qu'elles participent mais dans une catégorie de poids en-dessous de leur poids actuel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En conséquence, Sandra et son amie devront changer leur régime alimentaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles devront également commencer à aller au gymnase plus souvent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les filles ont toujours aimé la lutte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cependant, c'est devenu plus difficile à mesure qu'elles vieillissaient.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles n'ont plus autant de temps qu'auparavant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et elles ne perdent pas de poids aussi facilement qu'avant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néanmoins, Sandra et son amie trouveront un moyen de participer à la compétition.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kendra zit ongeveer vijftien jaar in een worstelteam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vandaag zei haar coach dat er een wedstrijd aankomt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij wil dat ze in de lagere gewichtsklasse meedoet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarom moet Kendra anders gaan eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze moet ook vaker naar de sportschool.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kendra is altijd dol geweest op worstelen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar het is moeilijker geworden nu ze ouder is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze heeft niet meer zoveel tijd als vroeger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En ze valt niet meer zo makkelijk af.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toch zal Kendra meedoen aan de wedstrijd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu gaat het verhaal over Kendra en haar vriendin:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Alberte har i omkring femten år været på et brydehold.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I dag fortalte hendes træner hende, at en turnering nærmer sig. Han vil gerne, at hun kæmper i en lavere vægtklasse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derfor skal Alberte ændre sin diæt. Hun skal også begynde at gå mere i fitnesscentret.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alberte har altid elsket brydning.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det er dog blevet vanskeligere med alderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun har ikke så meget tid, som hun var vant til og hun har ikke så nemt ved at reducere vægten, som hun var vant til.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alligevel vil Alberte finde en måde at deltage i turneringen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu: Albertes venindes historie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ego in certamine luctae certo.",
+     "p": "에고[강] 인 케르타미네[강] 루크테[강] 케르토[강]",
+     "k": "저는 레슬링 대회에 나갑니다.",
+     "w": [
+      [
+       "Ego",
+       "에고[강]",
+       "나는"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "certamine",
+       "케르타미네[강]",
+       "경기 (certamen의 탈격)"
+      ],
+      [
+       "luctae",
+       "루크테[강]",
+       "레슬링의 (lucta의 속격/여격)"
+      ],
+      [
+       "certo",
+       "케르토[강]",
+       "겨룬다 (certare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia tota ad spectandum venit.",
+     "p": "파밀리아[강] 토타[강] 아드 스페크탄둠[강] 베니트[강]",
+     "k": "온 가족이 구경하러 옵니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "tota",
+       "토타[강]",
+       "전체의 (totus의 여성)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "spectandum",
+       "스페크탄둠[강]",
+       "구경하는 것 (spectare)"
+      ],
+      [
+       "venit",
+       "베니트[강]",
+       "온다 (venire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In palaestra multi athletae sunt.",
+     "p": "인 팔레스트라[강] 물티[강] 아틀레테[강] 순트[강]",
+     "k": "경기장에 많은 선수들이 있습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "palaestra",
+       "팔레스트라[강]",
+       "경기장 (여성)"
+      ],
+      [
+       "multi",
+       "물티[강]",
+       "많은 (남성 복수)"
+      ],
+      [
+       "athletae",
+       "아틀레테[강]",
+       "선수들 (athleta의 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Adversarium fortem habeo.",
+     "p": "아드베르사리움[강] 포르템[강] 하베오[강]",
+     "k": "저는 강한 상대를 만납니다.",
+     "w": [
+      [
+       "Adversarium",
+       "아드베르사리움[강]",
+       "상대 (adversarius의 대격)"
+      ],
+      [
+       "fortem",
+       "포르템[강]",
+       "강한 (fortis의 대격)"
+      ],
+      [
+       "habeo",
+       "하베오[강]",
+       "가지고 있습니다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Diu pugnamus.",
+     "p": "디우[강] 푸그나무스[강]",
+     "k": "오래 싸웁니다.",
+     "w": [
+      [
+       "Diu",
+       "디우[강]",
+       "오래"
+      ],
+      [
+       "pugnamus",
+       "푸그나무스[강]",
+       "싸운다 (pugnare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tandem eum vinco.",
+     "p": "탄뎀[강] 에움[강] 빈코[강]",
+     "k": "마침내 그를 이깁니다.",
+     "w": [
+      [
+       "Tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "vinco",
+       "빈코[강]",
+       "이긴다 (vincere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia gaudet et clamat.",
+     "p": "파밀리아[강] 가우데트[강] 에트 클라마트[강]",
+     "k": "가족은 기뻐하며 소리칩니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "clamat",
+       "클라마트[강]",
+       "소리친다 (clamare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Laetus rideo.",
+     "p": "레투스[강] 리데오[강]",
+     "k": "기쁘게 웃습니다.",
+     "w": [
+      [
+       "Laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "rideo",
+       "리데오[강]",
+       "웃는다 (ridere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domum sero revenio.",
+     "p": "도뭄[강] 세로[강] 레베니오[강]",
+     "k": "집에 늦게 돌아옵니다.",
+     "w": [
+      [
+       "Domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "sero",
+       "세로[강]",
+       "늦게"
+      ],
+      [
+       "revenio",
+       "레베니오[강]",
+       "돌아온다 (revenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Omnes me celebrant.",
+     "p": "옴네스[강] 메 켈레브란트[강]",
+     "k": "모두 저를 축하합니다.",
+     "w": [
+      [
+       "Omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "celebrant",
+       "켈레브란트[강]",
+       "축하한다 (celebrare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Certamen luctae",
+   "pron": "케르타멘 룩타이",
+   "ko": "레슬링 시합"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Κυριακή ήταν σε μια ομάδα πάλης για περίπου δεκαπέντε χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σήμερα, ο προπονητής της τής είπε ότι σύντομα πρόκειται να γίνει ένας αγώνας.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Την θέλει να αγωνιστεί στην κατηγορία ελαφρών βαρών.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ως εκ τούτου, η Κυριακή θα πρέπει να αλλάξει τη δίαιτά της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα πρέπει επίσης να αρχίσει να πηγαίνει στο γυμναστήριο περισσότερο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Κυριακή πάντοτε αγαπούσε την πάλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όμως, γινόταν όλο και πιο δύσκολο, όσο μεγάλωνε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν έχει τόσο χρόνο όσο είχε παλιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Και δεν χάνει βάρος τόσο εύκολα όσο παλιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρόλα αυτά, η Κυριακή θα βρει έναν τρόπο να αγωνιστεί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τώρα η φίλη της Κυριακής μπαίνει στην ιστορία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

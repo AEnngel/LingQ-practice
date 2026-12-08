@@ -1,1 +1,1008 @@
-{"id":"59a","num":59,"kind":"a","title":"종이책 아니면 전자책 · 3인칭 본문","subtitle":"3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 라틴어·한국어 — 영국 영어 공식 제목 「Mary Likes to Read」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Maria libros legere valde amat.","p":"마리아[강] 리브로스[강] 레게레[강] 발데[강] 아마트[강]","k":"마리아는 책 읽기를 아주 좋아합니다.","w":[["Maria","마리아[강]","마리아 (여자 이름)"],["libros","리브로스[강]","책들 (liber의 복수 대격)"],["legere","레게레[강]","읽다 (legere)"],["valde","발데[강]","매우"],["amat","아마트[강]","사랑한다 (amare)"]]},{"lb":"","o":"Cotidie unam horam legit.","p":"코티디에[강] 우남[강] 호람[강] 레기트[강]","k":"매일 한 시간 읽습니다.","w":[["Cotidie","코티디에[강]","매일"],["unam","우남[강]","하나의 (unus의 여성 대격)"],["horam","호람[강]","시간 (hora의 대격)"],["legit","레기트[강]","읽는다 (legere)"]]},{"lb":"","o":"Die Solis ad bibliothecam it.","p":"디에[강] 솔리스[강] 아드 비블리오테캄[강] 이트[강]","k":"일요일에는 도서관에 갑니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Solis","솔리스[강]","해의, 일요일의 (sol의 속격)"],["ad","아드","~에게로, ~로"],["bibliothecam","비블리오테캄[강]","도서관 (대격)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Nunc de libris electronicis cogitat.","p":"눈크[강] 데 리브리스[강] 엘레크트로니키스[강] 코기타트[강]","k":"요즘 전자책을 생각합니다.","w":[["Nunc","눈크[강]","지금"],["de","데","~에 관하여"],["libris","리브리스[강]","책들 (liber의 복수 탈격)"],["electronicis","엘레크트로니키스[강]","전자의 (복수 탈격/여격)"],["cogitat","코기타트[강]","생각한다 (cogitare)"]]},{"lb":"","o":"Amicus ei lectorium dono dat.","p":"아미쿠스[강] 에이[강] 레크토리움[강] 도노[강] 다트[강]","k":"친구가 그녀에게 전자책 단말기를 선물합니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["lectorium","레크토리움[강]","전자책 단말기 (중성)"],["dono","도노[강]","선물로, 선물하다 (donare)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Maria in eo libros aperit.","p":"마리아[강] 인 에오[강] 리브로스[강] 아페리트[강]","k":"마리아는 그 안에서 책을 엽니다.","w":[["Maria","마리아[강]","마리아 (여자 이름)"],["in","인","~안에, ~로"],["eo","에오[강]","갑니다 (ire)"],["libros","리브로스[강]","책들 (liber의 복수 대격)"],["aperit","아페리트[강]","연다 (aperire)"]]},{"lb":"","o":"Sed chartam tangere desiderat.","p":"세드[강] 카르탐[강] 탄게레[강] 데시데라트[강]","k":"그러나 종이를 만지고 싶어 합니다.","w":[["Sed","세드[강]","그러나"],["chartam","카르탐[강]","종이 (charta의 대격)"],["tangere","탄게레[강]","만지다 (tangere)"],["desiderat","데시데라트[강]","바란다 (desiderare)"]]},{"lb":"","o":"Bibliothecam mallet quam lectorium.","p":"비블리오테캄[강] 말레트[강] 크밤[강] 레크토리움[강]","k":"단말기보다 도서관을 더 좋아합니다.","w":[["Bibliothecam","비블리오테캄[강]","도서관 (대격)"],["mallet","말레트[강]","더 좋아하겠다 (malle 3인칭)"],["quam","크밤[강]","어떤 (qui의 여성 대격)"],["lectorium","레크토리움[강]","전자책 단말기 (중성)"]]},{"lb":"","o":"Itaque libros chartaceos emit.","p":"이타크베[강] 리브로스[강] 카르타케오스[강] 에미트[강]","k":"그래서 종이책을 삽니다.","w":[["Itaque","이타크베[강]","그래서"],["libros","리브로스[강]","책들 (liber의 복수 대격)"],["chartaceos","카르타케오스[강]","종이의 (chartaceus의 남성 복수 대격)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Dicit chartam plus amare.","p":"디키트[강] 카르탐[강] 플루스[강] 아마레[강]","k":"종이를 더 사랑한다고 말합니다.","w":[["Dicit","디키트[강]","말한다 (dicere)"],["chartam","카르탐[강]","종이 (charta의 대격)"],["plus","플루스[강]","더 (plus의 대격)"],["amare","아마레[강]","사랑하다 (amare)"]]}],"title":"Maria libros legere amat","pron":"마리아 리브로스 레게레 아마트","ko":"마리아는 책 읽기를 좋아한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"마리아는 책 읽기를 아주 좋아합니다.","p":"","k":"마리아는 책 읽기를 아주 좋아합니다.","w":[]},{"lb":"","o":"매일 한 시간 읽습니다.","p":"","k":"매일 한 시간 읽습니다.","w":[]},{"lb":"","o":"일요일에는 도서관에 갑니다.","p":"","k":"일요일에는 도서관에 갑니다.","w":[]},{"lb":"","o":"요즘 전자책을 생각합니다.","p":"","k":"요즘 전자책을 생각합니다.","w":[]},{"lb":"","o":"친구가 그녀에게 전자책 단말기를 선물합니다.","p":"","k":"친구가 그녀에게 전자책 단말기를 선물합니다.","w":[]},{"lb":"","o":"마리아는 그 안에서 책을 엽니다.","p":"","k":"마리아는 그 안에서 책을 엽니다.","w":[]},{"lb":"","o":"그러나 종이를 만지고 싶어 합니다.","p":"","k":"그러나 종이를 만지고 싶어 합니다.","w":[]},{"lb":"","o":"단말기보다 도서관을 더 좋아합니다.","p":"","k":"단말기보다 도서관을 더 좋아합니다.","w":[]},{"lb":"","o":"그래서 종이책을 삽니다.","p":"","k":"그래서 종이책을 삽니다.","w":[]},{"lb":"","o":"종이를 더 사랑한다고 말합니다.","p":"","k":"종이를 더 사랑한다고 말합니다.","w":[]}],"title":"종이책 아니면 전자책","pron":"종이책 아니면 전자책","ko":"종이책 아니면 전자책"}]}
+{
+ "id": "59a",
+ "num": 59,
+ "kind": "a",
+ "title": "종이책 아니면 전자책 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "마리아는 책 읽기를 아주 좋아합니다.",
+     "p": "",
+     "k": "마리아는 책 읽기를 아주 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "매일 한 시간 읽습니다.",
+     "p": "",
+     "k": "매일 한 시간 읽습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "일요일에는 도서관에 갑니다.",
+     "p": "",
+     "k": "일요일에는 도서관에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "요즘 전자책을 생각합니다.",
+     "p": "",
+     "k": "요즘 전자책을 생각합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구가 그녀에게 전자책 단말기를 선물합니다.",
+     "p": "",
+     "k": "친구가 그녀에게 전자책 단말기를 선물합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마리아는 그 안에서 책을 엽니다.",
+     "p": "",
+     "k": "마리아는 그 안에서 책을 엽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그러나 종이를 만지고 싶어 합니다.",
+     "p": "",
+     "k": "그러나 종이를 만지고 싶어 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "단말기보다 도서관을 더 좋아합니다.",
+     "p": "",
+     "k": "단말기보다 도서관을 더 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그래서 종이책을 삽니다.",
+     "p": "",
+     "k": "그래서 종이책을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종이를 더 사랑한다고 말합니다.",
+     "p": "",
+     "k": "종이를 더 사랑한다고 말합니다.",
+     "w": []
+    }
+   ],
+   "title": "종이책 아니면 전자책",
+   "pron": "종이책 아니면 전자책",
+   "ko": "종이책 아니면 전자책"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mary used to only read paper books.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "For most of her life, the idea of an electronic book didn't even exist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "All reading materials used to be printed on paper.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "However, now there are other ways to read.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In recent years, more and more people have started to read books on mobile devices.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "People can read on their phones, their tablets, or on dedicated e-book readers like Kindle if they want to.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mary prefers the convenience of reading on a mobile device because she always has her reading material with her.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She finds e-books are especially handy when she is traveling since carrying books in her luggage can be inconvenient.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She is also able to order any book she wants, at a moment's notice, via the Internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Her husband George, however, prefers to hold a traditional paper book in his hands.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He simply finds it a more comfortable and agreeable reading experience.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "George also likes spending time in bookstores and libraries, just to see what kinds of books are available.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "George tends to buy books, but Mary just takes a note of the names of interesting books, so that she can order the ebook version online and read it on her portable device.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Margit las früher nur richtige Bücher.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die meiste Zeit ihres Lebens existierte die Vorstellung eines elektronischen Buchs nicht einmal.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alle Lesematerialien wurden früher auf Papier gedruckt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aber jetzt gibt es zum Lesen auch andere Möglichkeiten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In den letzten Jahren haben immer mehr Menschen begonnen, Bücher auf mobilen Geräten zu lesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Menschen können auf Smartphones, elektronischen Tablets oder auf speziellen E-Book-Lesegeräten wie Kindle lesen, wenn sie wollen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margit bevorzugt den Komfort des Lesens auf einem mobilen Gerät, da sie nun ihr Lesematerial immer dabei hat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E-Books sind für sie auf Reisen besonders praktisch, da das Mitführen von Büchern im Gepäck unpraktisch sein kann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Außerdem kann sie jedes gewünschte Buch jederzeit über das Internet bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ihr Mann Gerd hingegen hält lieber ein traditionelles Buch aus Papier in den Händen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er empfindet es einfach als komfortableres und angenehmeres Leseerlebnis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gerd verbringt auch gerne Zeit in Buchhandlungen und Bibliotheken, nur um zu sehen, welche Arten von Büchern verfügbar sind.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gerd neigt dazu, sich dort Bücher zu kaufen, aber Margit notiert sich dort nur die Namen interessanter Bücher, so dass sie die E-Book-Version online bestellen und auf ihrem tragbaren Gerät lesen kann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Denise ne lisait que des livres fait de papier.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pendant la majeure partie de sa vie, l'idée d'un livre numérique ne se manifesta jamais.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tous les supports de lecture étaient auparavant imprimés sur papier.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cependant, il existe maintenant d'autres façons de lire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ces dernières années, de plus en plus de personnes ont commencé à lire des livres sur des appareils électroniques.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les gens peuvent lire sur leurs téléphones, leurs tablettes électroniques ou sur des lecteurs de livres électroniques comme Kindle, s'ils le souhaitent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Denise préfère le confort de la lecture sur un appareil mobile, car elle a toujours à disposition ses livres de lecture.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle trouve que les livres numériques sont particulièrement pratiques quand elle voyage, car porter des livres dans ses bagages peut être gênant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle peut également commander à tout moment tout livre qui l'intéresse via Internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Son mari, Stéphane, préfère cependant tenir un livre papier traditionnel entre ses mains.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il trouve simplement que l'expérience de lecture est plus confortable et agréable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stéphane aime aussi passer du temps dans les librairies et les bibliothèques, juste pour voir la variété de livre disponible.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stéphane a tendance à acheter des livres, mais Denise prend juste en note les noms des livres intéressants, afin de pouvoir commander la version ebook en ligne et la lire sur son mobile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Marja las alleen paperbacks.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bijna heel haar leven wist ze niet van het bestaan van elektronische boeken af.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alle leesmaterialen werden op papier geprint.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar nu zijn er andere manieren om te lezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onlangs zijn steeds meer mensen boeken gaan lezen op mobiele apparaten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mensen kunnen op hun telefoon lezen, op hun tablets of op speciale ereaders zoals Kindle, als ze dat zouden willen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marja vindt het makkelijker om op een mobiel apparaat te lezen, omdat ze het dan altijd bij zich heeft.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vindt ebooks vooral erg handig als ze op reis is, omdat het nogal onhandig is om boeken in haar bagage mee te dragen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze kan via internet ook razendsnel alle boeken bestellen die ze wil lezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Haar man Sjors houdt echter liever een traditionele paperback in zijn handen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij vindt dat gewoon een comfortabelere en aangenamere leeservaring.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sjors is ook graag in boekwinkels en bibliotheken, alleen om te kijken welke boeken er beschikbaar zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sjors koopt vaak boeken, maar Marja schrijft gewoon de titels van interessante boeken op, zodat ze de ebook later online kan kopen en het op haar draagbare apparaat kan lezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Lily læste sædvanligvis kun papirbøger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I det meste af hendes liv eksisterede konceptet om en elektronisk bog slet ikke.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Al læsemateriale var sædvanligvist trykt på papir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men nu er der andre måder at læse på.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I de senere år er flere og flere mennesker begyndt at læse bøger på mobile enheder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Folk kan læse på deres mobiler, deres tabletter eller dedikerede e-bogslæsere, som Kindle, hvis de vil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lily foretrækker bekvemmeligheden ved at læse på en mobil enhed, fordi hun altid har læsematerialet med sig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun finder, at e-bøger er særligt bekvemme, når hun rejser, da det at bære bøger i baggagen kan være upraktisk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun er også i stand til med kort varsel at bestille enhver bog, som hun ønsker, over internettet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hendes ægtefælle, Villads, foretrækker derimod at holde en traditionel bog i sine hænder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han finder simpelt hen, at det er en mere komfortabel og rar læseoplevelse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Villads nyder også at bruge tid i boghandler og biblioteker, bare for at se hvilken type bøger, der er tilgængelige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Villads tenderer til at købe bøger; mens Lily bare noterer navnene på interessante bøger ned, så hun kan bestille e-bogsversionerne online og læse dem på sin bærbare enhed.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Maria libros legere valde amat.",
+     "p": "마리아[강] 리브로스[강] 레게레[강] 발데[강] 아마트[강]",
+     "k": "마리아는 책 읽기를 아주 좋아합니다.",
+     "w": [
+      [
+       "Maria",
+       "마리아[강]",
+       "마리아 (여자 이름)"
+      ],
+      [
+       "libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "legere",
+       "레게레[강]",
+       "읽다 (legere)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cotidie unam horam legit.",
+     "p": "코티디에[강] 우남[강] 호람[강] 레기트[강]",
+     "k": "매일 한 시간 읽습니다.",
+     "w": [
+      [
+       "Cotidie",
+       "코티디에[강]",
+       "매일"
+      ],
+      [
+       "unam",
+       "우남[강]",
+       "하나의 (unus의 여성 대격)"
+      ],
+      [
+       "horam",
+       "호람[강]",
+       "시간 (hora의 대격)"
+      ],
+      [
+       "legit",
+       "레기트[강]",
+       "읽는다 (legere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Solis ad bibliothecam it.",
+     "p": "디에[강] 솔리스[강] 아드 비블리오테캄[강] 이트[강]",
+     "k": "일요일에는 도서관에 갑니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Solis",
+       "솔리스[강]",
+       "해의, 일요일의 (sol의 속격)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "bibliothecam",
+       "비블리오테캄[강]",
+       "도서관 (대격)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nunc de libris electronicis cogitat.",
+     "p": "눈크[강] 데 리브리스[강] 엘레크트로니키스[강] 코기타트[강]",
+     "k": "요즘 전자책을 생각합니다.",
+     "w": [
+      [
+       "Nunc",
+       "눈크[강]",
+       "지금"
+      ],
+      [
+       "de",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "libris",
+       "리브리스[강]",
+       "책들 (liber의 복수 탈격)"
+      ],
+      [
+       "electronicis",
+       "엘레크트로니키스[강]",
+       "전자의 (복수 탈격/여격)"
+      ],
+      [
+       "cogitat",
+       "코기타트[강]",
+       "생각한다 (cogitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicus ei lectorium dono dat.",
+     "p": "아미쿠스[강] 에이[강] 레크토리움[강] 도노[강] 다트[강]",
+     "k": "친구가 그녀에게 전자책 단말기를 선물합니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "lectorium",
+       "레크토리움[강]",
+       "전자책 단말기 (중성)"
+      ],
+      [
+       "dono",
+       "도노[강]",
+       "선물로, 선물하다 (donare)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Maria in eo libros aperit.",
+     "p": "마리아[강] 인 에오[강] 리브로스[강] 아페리트[강]",
+     "k": "마리아는 그 안에서 책을 엽니다.",
+     "w": [
+      [
+       "Maria",
+       "마리아[강]",
+       "마리아 (여자 이름)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "eo",
+       "에오[강]",
+       "갑니다 (ire)"
+      ],
+      [
+       "libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "aperit",
+       "아페리트[강]",
+       "연다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed chartam tangere desiderat.",
+     "p": "세드[강] 카르탐[강] 탄게레[강] 데시데라트[강]",
+     "k": "그러나 종이를 만지고 싶어 합니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "chartam",
+       "카르탐[강]",
+       "종이 (charta의 대격)"
+      ],
+      [
+       "tangere",
+       "탄게레[강]",
+       "만지다 (tangere)"
+      ],
+      [
+       "desiderat",
+       "데시데라트[강]",
+       "바란다 (desiderare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Bibliothecam mallet quam lectorium.",
+     "p": "비블리오테캄[강] 말레트[강] 크밤[강] 레크토리움[강]",
+     "k": "단말기보다 도서관을 더 좋아합니다.",
+     "w": [
+      [
+       "Bibliothecam",
+       "비블리오테캄[강]",
+       "도서관 (대격)"
+      ],
+      [
+       "mallet",
+       "말레트[강]",
+       "더 좋아하겠다 (malle 3인칭)"
+      ],
+      [
+       "quam",
+       "크밤[강]",
+       "어떤 (qui의 여성 대격)"
+      ],
+      [
+       "lectorium",
+       "레크토리움[강]",
+       "전자책 단말기 (중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Itaque libros chartaceos emit.",
+     "p": "이타크베[강] 리브로스[강] 카르타케오스[강] 에미트[강]",
+     "k": "그래서 종이책을 삽니다.",
+     "w": [
+      [
+       "Itaque",
+       "이타크베[강]",
+       "그래서"
+      ],
+      [
+       "libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "chartaceos",
+       "카르타케오스[강]",
+       "종이의 (chartaceus의 남성 복수 대격)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dicit chartam plus amare.",
+     "p": "디키트[강] 카르탐[강] 플루스[강] 아마레[강]",
+     "k": "종이를 더 사랑한다고 말합니다.",
+     "w": [
+      [
+       "Dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ],
+      [
+       "chartam",
+       "카르탐[강]",
+       "종이 (charta의 대격)"
+      ],
+      [
+       "plus",
+       "플루스[강]",
+       "더 (plus의 대격)"
+      ],
+      [
+       "amare",
+       "아마레[강]",
+       "사랑하다 (amare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Maria libros legere amat",
+   "pron": "마리아 리브로스 레게레 아마트",
+   "ko": "마리아는 책 읽기를 좋아한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Μαίρη συνήθιζε να διαβάζει μόνο χάρτινα βιβλία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για την περισσότερη από τη ζωή της η ιδέα ενός ηλεκτρονικού βιβλίου δεν υπήρχε καν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όλα τα βιβλία συνήθιζαν να είναι εκτυπωμένα σε χαρτί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όμως, τώρα υπάρχουν και άλλοι τρόποι διαβάσματος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τα τελευταία χρόνια όλο και περισσότεροι άνθρωποι ξεκίνησαν να διαβάζουν βιβλία σε φορητές συσκευές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι άνθρωποι μπορούν να διαβάζουν στα τηλέφωνα τους, στα ηλεκτρονικά tablet τους ή σε συσκευές για ανάγνωση e-book, όπως το Kindle, αν θέλουν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Μαίρη προτιμά την ευκολία του διαβάσματος σε φορητή συσκευή, επειδή έχει πάντοτε τα βιβλία μαζί της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Βρίσκει τα ebook ιδιαίτερα βολικά όταν ταξιδεύει, καθώς το να μεταφέρει βιβλία στις αποσκευές της μπορεί να είναι ενοχλητικό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έχει επίσης τη δυνατότητα να παραγγείλει οποιοδήποτε βιβλίο, μέσα σε μια στιγμή, μέσω του διαδικτύου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο σύζυγός της, ο Γιώργος, όμως προτιμά να κρατά ένα παραδοσιακό χάρτινο βιβλίο στα χέρια του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Βρίσκει απλά ότι είναι μια πιο βολική και πιο ευχάριστη εμπειρία διαβάσματος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Στον Γιώργο αρέσει επίσης να περνά τον χρόνο του στα βιβλιοπωλεία και στις βιβλιοθήκες, μόνο για να δει τι είδους βιβλία είναι διαθέσιμα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Γιώργος τείνει να αγοράζει βιβλία, αλλά η Μαίρη απλά κρατά σημειώσεις με τα ονόματα των βιβλίων, ώστε να μπορέσει να παραγγείλει την έκδοση σε ebook από το διαδίκτυο και να το διαβάσει στη φορητή συσκευή της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

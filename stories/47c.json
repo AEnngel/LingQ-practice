@@ -1,1 +1,1878 @@
-{"id":"47c","num":47,"kind":"c","title":"다미는 직장에서 문제를 겪어요 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Jesica problema in officina habet」 (제시카[강] 프로블레마[강] 인 오피키나[강] 하베트[강]) · 다미는 직장에서 문제를 겪어요 × 라틴어·한국어 — 영국 영어 공식 제목 「Jessica Has a Problem at Work」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Jesica mane computatorium suum aperire non potest.","p":"제시카[강] 마네[강] 콤푸타토리움[강] 수움[강] 아페리레[강] 논 포테스트[강]","k":"제시카는 아침에 자기 컴퓨터를 열 수 없습니다.","w":[["Jesica","제시카[강]","제시카 (여자 이름)"],["mane","마네[강]","아침"],["computatorium","콤푸타토리움[강]","컴퓨터 (중성)"],["suum","수움[강]","자신의 (중성)"],["aperire","아페리레[강]","열다 (aperire)"],["non","논","아니다, ~않다"],["potest","포테스트[강]","~할 수 있다 (posse)"]]},{"lb":"","o":"Quid Jesica aperire non potest?","p":"크위드[강] 제시카[강] 아페리레[강] 논 포테스트[강]","k":"제시카는 무엇을 열 수 없습니까?","w":[["Quid","크위드[강]","무엇"],["Jesica","제시카[강]","제시카 (여자 이름)"],["aperire","아페리레[강]","열다 (aperire)"],["non","논","아니다, ~않다"],["potest","포테스트[강]","~할 수 있다 (posse)"]]},{"lb":"","o":"Computatorium suum.","p":"콤푸타토리움[강] 수움[강]","k":"자기 컴퓨터입니다.","w":[["Computatorium","콤푸타토리움[강]","컴퓨터 (중성)"],["suum","수움[강]","자신의 (중성)"]]},{"lb":"","o":"Magnus error in scrineo apparet.","p":"마그누스[강] 에로르[강] 인 스크리네오[강] 아파레트[강]","k":"화면에 큰 오류가 나타납니다.","w":[["Magnus","마그누스[강]","큰 (남성)"],["error","에로르[강]","오류 (남성)"],["in","인","~안에, ~로"],["scrineo","스크리네오[강]","화면 (scrineum의 탈격)"],["apparet","아파레트[강]","나타난다 (apparere)"]]},{"lb":"","o":"Quid in scrineo apparet?","p":"크위드[강] 인 스크리네오[강] 아파레트[강]","k":"화면에 무엇이 나타납니까?","w":[["Quid","크위드[강]","무엇"],["in","인","~안에, ~로"],["scrineo","스크리네오[강]","화면 (scrineum의 탈격)"],["apparet","아파레트[강]","나타난다 (apparere)"]]},{"lb":"","o":"Magnus error apparet.","p":"마그누스[강] 에로르[강] 아파레트[강]","k":"큰 오류가 나타납니다.","w":[["Magnus","마그누스[강]","큰 (남성)"],["error","에로르[강]","오류 (남성)"],["apparet","아파레트[강]","나타난다 (apparere)"]]},{"lb":"","o":"Magnus labor hodie finiendus est.","p":"마그누스[강] 라보르[강] 호디에[강] 피니엔두스[강] 에스트","k":"오늘 큰 일을 끝내야 합니다.","w":[["Magnus","마그누스[강]","큰 (남성)"],["labor","라보르[강]","일, 노동 (남성)"],["hodie","호디에[강]","오늘"],["finiendus","피니엔두스[강]","끝내야 할 (finire)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Quando labor finiendus est?","p":"크반도[강] 라보르[강] 피니엔두스[강] 에스트","k":"언제 일을 끝내야 합니까?","w":[["Quando","크반도[강]","언제"],["labor","라보르[강]","일, 노동 (남성)"],["finiendus","피니엔두스[강]","끝내야 할 (finire)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Hodie finiendus est.","p":"호디에[강] 피니엔두스[강] 에스트","k":"오늘입니다.","w":[["Hodie","호디에[강]","오늘"],["finiendus","피니엔두스[강]","끝내야 할 (finire)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Collega eius eam adiuvat.","p":"콜레가[강] 에이우스[강] 에암 아디우바트[강]","k":"동료가 그녀를 돕습니다.","w":[["Collega","콜레가[강]","동료 (남성)"],["eius","에이우스[강]","그의, 그녀의 (속격)"],["eam","에암","그녀를 (대격)"],["adiuvat","아디우바트[강]","돕는다 (adiuvare)"]]},{"lb":"","o":"Quis eam adiuvat?","p":"크위스[강] 에암 아디우바트[강]","k":"누가 그녀를 돕습니까?","w":[["Quis","크위스[강]","누구"],["eam","에암","그녀를 (대격)"],["adiuvat","아디우바트[강]","돕는다 (adiuvare)"]]},{"lb":"","o":"Collega eius.","p":"콜레가[강] 에이우스[강]","k":"그녀의 동료입니다.","w":[["Collega","콜레가[강]","동료 (남성)"],["eius","에이우스[강]","그의, 그녀의 (속격)"]]},{"lb":"","o":"Computatorium novum accipiunt.","p":"콤푸타토리움[강] 노붐[강] 아키피운트[강]","k":"새 컴퓨터를 받습니다.","w":[["Computatorium","콤푸타토리움[강]","컴퓨터 (중성)"],["novum","노붐[강]","새로운 (중성)"],["accipiunt","아키피운트[강]","받는다 (accipere)"]]},{"lb":"","o":"Quid accipiunt?","p":"크위드[강] 아키피운트[강]","k":"무엇을 받습니까?","w":[["Quid","크위드[강]","무엇"],["accipiunt","아키피운트[강]","받는다 (accipere)"]]},{"lb":"","o":"Computatorium novum.","p":"콤푸타토리움[강] 노붐[강]","k":"새 컴퓨터입니다.","w":[["Computatorium","콤푸타토리움[강]","컴퓨터 (중성)"],["novum","노붐[강]","새로운 (중성)"]]},{"lb":"","o":"Post duas horas labor finitur.","p":"포스트[강] 두아스[강] 호라스[강] 라보르[강] 피니투르[강]","k":"두 시간 뒤 일이 끝납니다.","w":[["Post","포스트[강]","~후에"],["duas","두아스[강]","둘 (duo의 여성 대격)"],["horas","호라스[강]","시간들 (hora의 복수 대격)"],["labor","라보르[강]","일, 노동 (남성)"],["finitur","피니투르[강]","끝난다 (finire의 수동)"]]},{"lb":"","o":"Quando labor finitur?","p":"크반도[강] 라보르[강] 피니투르[강]","k":"언제 일이 끝납니까?","w":[["Quando","크반도[강]","언제"],["labor","라보르[강]","일, 노동 (남성)"],["finitur","피니투르[강]","끝난다 (finire의 수동)"]]},{"lb":"","o":"Post duas horas.","p":"포스트[강] 두아스[강] 호라스[강]","k":"두 시간 뒤입니다.","w":[["Post","포스트[강]","~후에"],["duas","두아스[강]","둘 (duo의 여성 대격)"],["horas","호라스[강]","시간들 (hora의 복수 대격)"]]},{"lb":"","o":"Jesica valde laeta est.","p":"제시카[강] 발데[강] 레타[강] 에스트","k":"제시카는 아주 기쁩니다.","w":[["Jesica","제시카[강]","제시카 (여자 이름)"],["valde","발데[강]","매우"],["laeta","레타[강]","기쁜 (laetus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Qualis Jesica est?","p":"크발리스[강] 제시카[강] 에스트","k":"제시카는 어떤 상태입니까?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["Jesica","제시카[강]","제시카 (여자 이름)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Valde laeta est.","p":"발데[강] 레타[강] 에스트","k":"아주 기쁩니다.","w":[["Valde","발데[강]","매우"],["laeta","레타[강]","기쁜 (laetus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Serius domum redit sed contenta est.","p":"세리우스[강] 도뭄[강] 레디트[강] 세드[강] 콘텐타[강] 에스트","k":"늦게 집에 가지만 만족합니다.","w":[["Serius","세리우스[강]","늦게"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"],["sed","세드[강]","그러나"],["contenta","콘텐타[강]","만족한 (contentus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Quando domum redit?","p":"크반도[강] 도뭄[강] 레디트[강]","k":"언제 집에 갑니까?","w":[["Quando","크반도[강]","언제"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Serius redit.","p":"세리우스[강] 레디트[강]","k":"늦게 갑니다.","w":[["Serius","세리우스[강]","늦게"],["redit","레디트[강]","돌아온다 (redire)"]]}],"title":"Jesica problema in officina habet","pron":"예시카 프로블레마 인 오피키나 하베트","ko":"제시카는 사무실에서 문제를 겪는다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"제시카는 아침에 자기 컴퓨터를 열 수 없습니다.","p":"","k":"제시카는 아침에 자기 컴퓨터를 열 수 없습니다.","w":[]},{"lb":"","o":"제시카는 무엇을 열 수 없습니까?","p":"","k":"제시카는 무엇을 열 수 없습니까?","w":[]},{"lb":"","o":"자기 컴퓨터입니다.","p":"","k":"자기 컴퓨터입니다.","w":[]},{"lb":"","o":"화면에 큰 오류가 나타납니다.","p":"","k":"화면에 큰 오류가 나타납니다.","w":[]},{"lb":"","o":"화면에 무엇이 나타납니까?","p":"","k":"화면에 무엇이 나타납니까?","w":[]},{"lb":"","o":"큰 오류가 나타납니다.","p":"","k":"큰 오류가 나타납니다.","w":[]},{"lb":"","o":"오늘 큰 일을 끝내야 합니다.","p":"","k":"오늘 큰 일을 끝내야 합니다.","w":[]},{"lb":"","o":"언제 일을 끝내야 합니까?","p":"","k":"언제 일을 끝내야 합니까?","w":[]},{"lb":"","o":"오늘입니다.","p":"","k":"오늘입니다.","w":[]},{"lb":"","o":"동료가 그녀를 돕습니다.","p":"","k":"동료가 그녀를 돕습니다.","w":[]},{"lb":"","o":"누가 그녀를 돕습니까?","p":"","k":"누가 그녀를 돕습니까?","w":[]},{"lb":"","o":"그녀의 동료입니다.","p":"","k":"그녀의 동료입니다.","w":[]},{"lb":"","o":"새 컴퓨터를 받습니다.","p":"","k":"새 컴퓨터를 받습니다.","w":[]},{"lb":"","o":"무엇을 받습니까?","p":"","k":"무엇을 받습니까?","w":[]},{"lb":"","o":"새 컴퓨터입니다.","p":"","k":"새 컴퓨터입니다.","w":[]},{"lb":"","o":"두 시간 뒤 일이 끝납니다.","p":"","k":"두 시간 뒤 일이 끝납니다.","w":[]},{"lb":"","o":"언제 일이 끝납니까?","p":"","k":"언제 일이 끝납니까?","w":[]},{"lb":"","o":"두 시간 뒤입니다.","p":"","k":"두 시간 뒤입니다.","w":[]},{"lb":"","o":"제시카는 아주 기쁩니다.","p":"","k":"제시카는 아주 기쁩니다.","w":[]},{"lb":"","o":"제시카는 어떤 상태입니까?","p":"","k":"제시카는 어떤 상태입니까?","w":[]},{"lb":"","o":"아주 기쁩니다.","p":"","k":"아주 기쁩니다.","w":[]},{"lb":"","o":"늦게 집에 가지만 만족합니다.","p":"","k":"늦게 집에 가지만 만족합니다.","w":[]},{"lb":"","o":"언제 집에 갑니까?","p":"","k":"언제 집에 갑니까?","w":[]},{"lb":"","o":"늦게 갑니다.","p":"","k":"늦게 갑니다.","w":[]}],"title":"다미는 직장에서 문제를 겪어요","pron":"다미는 직장에서 문제를 겪어요","ko":"다미는 직장에서 문제를 겪어요"}]}
+{
+ "id": "47c",
+ "num": 47,
+ "kind": "c",
+ "title": "다미는 직장에서 문제를 겪어요 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Jesica problema in officina habet」 (제시카[강] 프로블레마[강] 인 오피키나[강] 하베트[강]) · 다미는 직장에서 문제를 겪어요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Jessica Has a Problem at Work」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "제시카는 아침에 자기 컴퓨터를 열 수 없습니다.",
+     "p": "",
+     "k": "제시카는 아침에 자기 컴퓨터를 열 수 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제시카는 무엇을 열 수 없습니까?",
+     "p": "",
+     "k": "제시카는 무엇을 열 수 없습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "자기 컴퓨터입니다.",
+     "p": "",
+     "k": "자기 컴퓨터입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "화면에 큰 오류가 나타납니다.",
+     "p": "",
+     "k": "화면에 큰 오류가 나타납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "화면에 무엇이 나타납니까?",
+     "p": "",
+     "k": "화면에 무엇이 나타납니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "큰 오류가 나타납니다.",
+     "p": "",
+     "k": "큰 오류가 나타납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오늘 큰 일을 끝내야 합니다.",
+     "p": "",
+     "k": "오늘 큰 일을 끝내야 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 일을 끝내야 합니까?",
+     "p": "",
+     "k": "언제 일을 끝내야 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오늘입니다.",
+     "p": "",
+     "k": "오늘입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "동료가 그녀를 돕습니다.",
+     "p": "",
+     "k": "동료가 그녀를 돕습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 그녀를 돕습니까?",
+     "p": "",
+     "k": "누가 그녀를 돕습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀의 동료입니다.",
+     "p": "",
+     "k": "그녀의 동료입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 컴퓨터를 받습니다.",
+     "p": "",
+     "k": "새 컴퓨터를 받습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "무엇을 받습니까?",
+     "p": "",
+     "k": "무엇을 받습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 컴퓨터입니다.",
+     "p": "",
+     "k": "새 컴퓨터입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "두 시간 뒤 일이 끝납니다.",
+     "p": "",
+     "k": "두 시간 뒤 일이 끝납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 일이 끝납니까?",
+     "p": "",
+     "k": "언제 일이 끝납니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "두 시간 뒤입니다.",
+     "p": "",
+     "k": "두 시간 뒤입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제시카는 아주 기쁩니다.",
+     "p": "",
+     "k": "제시카는 아주 기쁩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제시카는 어떤 상태입니까?",
+     "p": "",
+     "k": "제시카는 어떤 상태입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아주 기쁩니다.",
+     "p": "",
+     "k": "아주 기쁩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "늦게 집에 가지만 만족합니다.",
+     "p": "",
+     "k": "늦게 집에 가지만 만족합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 집에 갑니까?",
+     "p": "",
+     "k": "언제 집에 갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "늦게 갑니다.",
+     "p": "",
+     "k": "늦게 갑니다.",
+     "w": []
+    }
+   ],
+   "title": "다미는 직장에서 문제를 겪어요",
+   "pron": "다미는 직장에서 문제를 겪어요",
+   "ko": "다미는 직장에서 문제를 겪어요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jessica recently started a new job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did Jessica recently do?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jessica recently started a new job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She's been enjoying the work very much.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Has she been enjoying the work?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yes, she's been enjoying the work very much.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She's been having some problems with her boss.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Who has she been having problems with?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She's been having some problems with her boss.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "During meetings, if she tries to say something, the boss won't let her talk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What happens during meetings?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "During meetings, if she tries to say something, the boss won't let her talk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She wished he would give her more of a chance to speak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did she wish?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She wished he would give her more of a chance to speak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She would have liked it if he cared more about her opinions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What would Jessica have liked?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She would have liked it if he cared more about her opinions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jessica hoped she would be able to solve this problem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did she hope?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She hoped she would be able to solve this problem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She could have looked for a new job, but overall she thought it would be better if she stayed with this one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why didn't Jessica look for a new job?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Because overall she thought it would be better if she stayed with this one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jessica hat kürzlich eine neue Arbeit angefangen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hat Jessica kürzlich getan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jessica hat kürzlich eine neue Arbeit angefangen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hat die Arbeit sehr genossen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hat sie die Arbeit genossen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, sie hat die Arbeit sehr genossen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hatte einige Probleme mit ihrem Chef.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit wem hatte sie Probleme?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hatte einige Probleme mit ihrem Chef.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn sie versucht, während der Besprechungen etwas zu sagen, lässt ihr Chef sie nicht reden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was passiert bei Besprechungen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn sie versucht, während der Besprechungen etwas zu sagen, lässt ihr Chef sie nicht reden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie wünschte, er würde ihr mehr Gelegenheiten geben, zu reden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was wünschte sie sich?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie wünschte, er würde ihr mehr Gelegenheiten geben, zu reden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es hätte ihr gefallen, wenn ihn ihre Meinung mehr interessiert hätte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hätte Jessica gefallen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es hätte ihr gefallen, wenn ihn ihre Meinung mehr interessiert hätte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jessica hoffte, dass sie dieses Problem lösen könnte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hoffte sie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hoffte, dass sie dieses Problem lösen könnte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hätte sich wieder einen neuen Job suchen können, aber insgesamt dachte sie, es wäre besser, wenn sie bei diesem bleiben würde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Warum hat Jessica sich nicht nach einem neuen Job umgesehen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Weil sie insgesamt dachte, es wäre besser, wenn sie bei diesem bleiben würde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jeanne a récemment commencé un nouveau travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'a fait Jeanne récemment ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeanne a récemment commencé un nouveau travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle aime beaucoup son travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A-t-elle aimé son travail ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oui, elle aime beaucoup son travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle a eu quelques problèmes avec son patron.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avec qui a-t-elle eu des problèmes ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle a eu quelques problèmes avec son patron.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pendant les réunions, si elle essaye de dire quelque chose, son patron ne la laissera pas parler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que se passe-t-il pendant les réunions ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pendant les réunions, si elle essaye de dire quelque chose, son patron ne la laissera pas parler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais souhaité qu'il me laisse une chance de parler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que souhaitiez-vous ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais souhaité qu'il me laisse une chance de parler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais aimé qu'il se soucie davantage de mes opinions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que vous auriez aimé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais aimé qu'il se soucie davantage de mes opinions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'avais espéré pouvoir résoudre ce problème.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'espériez-vous ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'avais espéré pouvoir résoudre ce problème.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais pu chercher un nouvel emploi, mais au final je pensais que ce serait mieux si je gardais celui-ci.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi n'avez-vous pas cherché un nouvel emploi ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parce que, au final je pensais que ce serait mieux si je gardais celui-ci.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jessica is onlangs met een nieuwe baan begonnen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft Jessica onlangs gedaan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jessica is onlangs met een nieuwe baan begonnen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vindt het werk erg leuk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vindt ze het werk leuk?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, ze vindt het werk erg leuk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze heeft problemen met haar baas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Met wie heeft ze problemen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze heeft problemen met haar baas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Haar baas laat haar niet praten als ze tijdens vergaderingen iets wil zeggen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat gebeurt er tijdens vergaderingen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Haar baas laat haar niet praten als ze tijdens vergaderingen iets wil zeggen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik wilde zo graag dat hij me de kans gaf om wat te zeggen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat wilde je graag?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik wilde zo graag dat hij me de kans gaf om wat te zeggen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had het leuk gevonden als hij meer om mijn mening gaf.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat had je leuk gevonden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had het leuk gevonden als hij meer om mijn mening gaf.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik hoopte dat ik dit probleem op zou kunnen lossen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat hoopte je?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik hoopte dat ik dit probleem op zou kunnen lossen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had weer op zoek kunnen gaan naar een nieuwe baan, maar eigenlijk vond ik het een beter idee om dit te blijven doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom ging je niet op zoek naar een nieuwe baan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik vond het eigenlijk een beter idee om dit te blijven doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "For nylig startede Liv på et nyt job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad gjorde Liv for nylig?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "For nylig startede Liv på et nyt job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun har nydt arbejdet meget.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Har hun nydt arbejdet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, hun har nydt arbejdet meget.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun har haft problemer med sin chef.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvem har hun haft problemer med?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun har haft nogle problemer med sin chef.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis hun forsøger at sige noget på møderne, vil chefen ikke give hende ordet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad sker der på møderne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis hun forsøger at sige noget på møderne, vil chefen ikke give hende ordet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ønskede, at han ville give mig en chance til at tale.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad ønskede du?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ønskede, at han ville give mig en chance til at tale.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville have ønsket, at han satte højere pris på mine synspunkter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad ville du have ønsket?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville have ønsket, at han satte højere pris på mine synspunkter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg håbede, at jeg ville være i stand til at løse dette problem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad håbede du?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg håbede, at jeg ville være i stand til at løse dette problem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg kunne have kigget efter et nyt job; men jeg tænkte, at alt taget i betragtning ville det være bedre, hvis jeg blev, hvor jeg var.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor kiggede du ikke efter et nyt job?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fordi jeg tænkte, at alt taget i betragtning ville det være bedre, hvis jeg blev, hvor jeg var.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jesica mane computatorium suum aperire non potest.",
+     "p": "제시카[강] 마네[강] 콤푸타토리움[강] 수움[강] 아페리레[강] 논 포테스트[강]",
+     "k": "제시카는 아침에 자기 컴퓨터를 열 수 없습니다.",
+     "w": [
+      [
+       "Jesica",
+       "제시카[강]",
+       "제시카 (여자 이름)"
+      ],
+      [
+       "mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "computatorium",
+       "콤푸타토리움[강]",
+       "컴퓨터 (중성)"
+      ],
+      [
+       "suum",
+       "수움[강]",
+       "자신의 (중성)"
+      ],
+      [
+       "aperire",
+       "아페리레[강]",
+       "열다 (aperire)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "potest",
+       "포테스트[강]",
+       "~할 수 있다 (posse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Jesica aperire non potest?",
+     "p": "크위드[강] 제시카[강] 아페리레[강] 논 포테스트[강]",
+     "k": "제시카는 무엇을 열 수 없습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Jesica",
+       "제시카[강]",
+       "제시카 (여자 이름)"
+      ],
+      [
+       "aperire",
+       "아페리레[강]",
+       "열다 (aperire)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "potest",
+       "포테스트[강]",
+       "~할 수 있다 (posse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Computatorium suum.",
+     "p": "콤푸타토리움[강] 수움[강]",
+     "k": "자기 컴퓨터입니다.",
+     "w": [
+      [
+       "Computatorium",
+       "콤푸타토리움[강]",
+       "컴퓨터 (중성)"
+      ],
+      [
+       "suum",
+       "수움[강]",
+       "자신의 (중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magnus error in scrineo apparet.",
+     "p": "마그누스[강] 에로르[강] 인 스크리네오[강] 아파레트[강]",
+     "k": "화면에 큰 오류가 나타납니다.",
+     "w": [
+      [
+       "Magnus",
+       "마그누스[강]",
+       "큰 (남성)"
+      ],
+      [
+       "error",
+       "에로르[강]",
+       "오류 (남성)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "scrineo",
+       "스크리네오[강]",
+       "화면 (scrineum의 탈격)"
+      ],
+      [
+       "apparet",
+       "아파레트[강]",
+       "나타난다 (apparere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid in scrineo apparet?",
+     "p": "크위드[강] 인 스크리네오[강] 아파레트[강]",
+     "k": "화면에 무엇이 나타납니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "scrineo",
+       "스크리네오[강]",
+       "화면 (scrineum의 탈격)"
+      ],
+      [
+       "apparet",
+       "아파레트[강]",
+       "나타난다 (apparere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magnus error apparet.",
+     "p": "마그누스[강] 에로르[강] 아파레트[강]",
+     "k": "큰 오류가 나타납니다.",
+     "w": [
+      [
+       "Magnus",
+       "마그누스[강]",
+       "큰 (남성)"
+      ],
+      [
+       "error",
+       "에로르[강]",
+       "오류 (남성)"
+      ],
+      [
+       "apparet",
+       "아파레트[강]",
+       "나타난다 (apparere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magnus labor hodie finiendus est.",
+     "p": "마그누스[강] 라보르[강] 호디에[강] 피니엔두스[강] 에스트",
+     "k": "오늘 큰 일을 끝내야 합니다.",
+     "w": [
+      [
+       "Magnus",
+       "마그누스[강]",
+       "큰 (남성)"
+      ],
+      [
+       "labor",
+       "라보르[강]",
+       "일, 노동 (남성)"
+      ],
+      [
+       "hodie",
+       "호디에[강]",
+       "오늘"
+      ],
+      [
+       "finiendus",
+       "피니엔두스[강]",
+       "끝내야 할 (finire)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando labor finiendus est?",
+     "p": "크반도[강] 라보르[강] 피니엔두스[강] 에스트",
+     "k": "언제 일을 끝내야 합니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "labor",
+       "라보르[강]",
+       "일, 노동 (남성)"
+      ],
+      [
+       "finiendus",
+       "피니엔두스[강]",
+       "끝내야 할 (finire)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Hodie finiendus est.",
+     "p": "호디에[강] 피니엔두스[강] 에스트",
+     "k": "오늘입니다.",
+     "w": [
+      [
+       "Hodie",
+       "호디에[강]",
+       "오늘"
+      ],
+      [
+       "finiendus",
+       "피니엔두스[강]",
+       "끝내야 할 (finire)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Collega eius eam adiuvat.",
+     "p": "콜레가[강] 에이우스[강] 에암 아디우바트[강]",
+     "k": "동료가 그녀를 돕습니다.",
+     "w": [
+      [
+       "Collega",
+       "콜레가[강]",
+       "동료 (남성)"
+      ],
+      [
+       "eius",
+       "에이우스[강]",
+       "그의, 그녀의 (속격)"
+      ],
+      [
+       "eam",
+       "에암",
+       "그녀를 (대격)"
+      ],
+      [
+       "adiuvat",
+       "아디우바트[강]",
+       "돕는다 (adiuvare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis eam adiuvat?",
+     "p": "크위스[강] 에암 아디우바트[강]",
+     "k": "누가 그녀를 돕습니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "eam",
+       "에암",
+       "그녀를 (대격)"
+      ],
+      [
+       "adiuvat",
+       "아디우바트[강]",
+       "돕는다 (adiuvare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Collega eius.",
+     "p": "콜레가[강] 에이우스[강]",
+     "k": "그녀의 동료입니다.",
+     "w": [
+      [
+       "Collega",
+       "콜레가[강]",
+       "동료 (남성)"
+      ],
+      [
+       "eius",
+       "에이우스[강]",
+       "그의, 그녀의 (속격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Computatorium novum accipiunt.",
+     "p": "콤푸타토리움[강] 노붐[강] 아키피운트[강]",
+     "k": "새 컴퓨터를 받습니다.",
+     "w": [
+      [
+       "Computatorium",
+       "콤푸타토리움[강]",
+       "컴퓨터 (중성)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "accipiunt",
+       "아키피운트[강]",
+       "받는다 (accipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid accipiunt?",
+     "p": "크위드[강] 아키피운트[강]",
+     "k": "무엇을 받습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "accipiunt",
+       "아키피운트[강]",
+       "받는다 (accipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Computatorium novum.",
+     "p": "콤푸타토리움[강] 노붐[강]",
+     "k": "새 컴퓨터입니다.",
+     "w": [
+      [
+       "Computatorium",
+       "콤푸타토리움[강]",
+       "컴퓨터 (중성)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post duas horas labor finitur.",
+     "p": "포스트[강] 두아스[강] 호라스[강] 라보르[강] 피니투르[강]",
+     "k": "두 시간 뒤 일이 끝납니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "duas",
+       "두아스[강]",
+       "둘 (duo의 여성 대격)"
+      ],
+      [
+       "horas",
+       "호라스[강]",
+       "시간들 (hora의 복수 대격)"
+      ],
+      [
+       "labor",
+       "라보르[강]",
+       "일, 노동 (남성)"
+      ],
+      [
+       "finitur",
+       "피니투르[강]",
+       "끝난다 (finire의 수동)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando labor finitur?",
+     "p": "크반도[강] 라보르[강] 피니투르[강]",
+     "k": "언제 일이 끝납니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "labor",
+       "라보르[강]",
+       "일, 노동 (남성)"
+      ],
+      [
+       "finitur",
+       "피니투르[강]",
+       "끝난다 (finire의 수동)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post duas horas.",
+     "p": "포스트[강] 두아스[강] 호라스[강]",
+     "k": "두 시간 뒤입니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "duas",
+       "두아스[강]",
+       "둘 (duo의 여성 대격)"
+      ],
+      [
+       "horas",
+       "호라스[강]",
+       "시간들 (hora의 복수 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Jesica valde laeta est.",
+     "p": "제시카[강] 발데[강] 레타[강] 에스트",
+     "k": "제시카는 아주 기쁩니다.",
+     "w": [
+      [
+       "Jesica",
+       "제시카[강]",
+       "제시카 (여자 이름)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "laeta",
+       "레타[강]",
+       "기쁜 (laetus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis Jesica est?",
+     "p": "크발리스[강] 제시카[강] 에스트",
+     "k": "제시카는 어떤 상태입니까?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "Jesica",
+       "제시카[강]",
+       "제시카 (여자 이름)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Valde laeta est.",
+     "p": "발데[강] 레타[강] 에스트",
+     "k": "아주 기쁩니다.",
+     "w": [
+      [
+       "Valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "laeta",
+       "레타[강]",
+       "기쁜 (laetus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Serius domum redit sed contenta est.",
+     "p": "세리우스[강] 도뭄[강] 레디트[강] 세드[강] 콘텐타[강] 에스트",
+     "k": "늦게 집에 가지만 만족합니다.",
+     "w": [
+      [
+       "Serius",
+       "세리우스[강]",
+       "늦게"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ],
+      [
+       "sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "contenta",
+       "콘텐타[강]",
+       "만족한 (contentus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando domum redit?",
+     "p": "크반도[강] 도뭄[강] 레디트[강]",
+     "k": "언제 집에 갑니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Serius redit.",
+     "p": "세리우스[강] 레디트[강]",
+     "k": "늦게 갑니다.",
+     "w": [
+      [
+       "Serius",
+       "세리우스[강]",
+       "늦게"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    }
+   ],
+   "title": "Jesica problema in officina habet",
+   "pron": "예시카 프로블레마 인 오피키나 하베트",
+   "ko": "제시카는 사무실에서 문제를 겪는다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Τζέσικα ξεκίνησε μια καινούρια δουλειά πρόσφατα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι έκανε πρόσφατα η Τζέσικα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Τζέσικα πρόσφατα ξεκίνησε μια καινούρια δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Απολάμβανε τη δουλειά πάρα πολύ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Απολάμβανε τη δουλειά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, απολάμβανε τη δουλειά πάρα πολύ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε μερικά προβλήματα με το αφεντικό της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Με ποιον είχε προβλήματα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε προβλήματα με το αφεντικό της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κατά τη διάρκεια των συναντήσεων, αν προσπαθήσει να πει κάτι, το αφεντικό δεν θα την αφήσει να μιλήσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι συμβαίνει κατά τη διάρκεια των συναντήσεων?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κατά τη διάρκεια των συναντήσεων, αν προσπαθήσει να πει κάτι, το αφεντικό δεν θα την αφήσει να μιλήσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ευχόμουν να μου έδινε περισσότερες ευκαιρίες να μιλήσω.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι ευχόσουν?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ευχόμουν να μου έδινε περισσότερες ευκαιρίες να μιλήσω.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα μου άρεσε αν ενδιαφερόταν περισσότερο για τις απόψεις μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα σου άρεσε?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα μου άρεσε αν ενδιαφερόταν περισσότερο για τις απόψεις μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήλπιζα ότι θα είχα την δυνατότητα να λύσω αυτό το πρόβλημα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι ήλπιζες?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήλπιζα ότι θα είχα την δυνατότητα να λύσω αυτό το πρόβλημα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα μπορούσα να βρω μια καινούρια δουλειά ξανά, αλλά γενικά πίστευα ότι θα ήταν καλύτερα αν έμενα σε αυτήν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί δεν έβρισκες μια καινούρια δουλειά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

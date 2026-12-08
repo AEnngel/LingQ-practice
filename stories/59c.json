@@ -1,1 +1,1871 @@
-{"id":"59c","num":59,"kind":"c","title":"종이책 아니면 전자책 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 라틴어·한국어 — 영국 영어 공식 제목 「Mary Likes to Read」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Maria libros legere valde amat.","p":"마리아[강] 리브로스[강] 레게레[강] 발데[강] 아마트[강]","k":"마리아는 책 읽기를 아주 좋아합니다.","w":[["Maria","마리아[강]","마리아 (여자 이름)"],["libros","리브로스[강]","책들 (liber의 복수 대격)"],["legere","레게레[강]","읽다 (legere)"],["valde","발데[강]","매우"],["amat","아마트[강]","사랑한다 (amare)"]]},{"lb":"","o":"Quid Maria valde amat?","p":"크위드[강] 마리아[강] 발데[강] 아마트[강]","k":"마리아는 무엇을 아주 좋아합니까?","w":[["Quid","크위드[강]","무엇"],["Maria","마리아[강]","마리아 (여자 이름)"],["valde","발데[강]","매우"],["amat","아마트[강]","사랑한다 (amare)"]]},{"lb":"","o":"Libros legere amat.","p":"리브로스[강] 레게레[강] 아마트[강]","k":"책 읽기를 좋아합니다.","w":[["Libros","리브로스[강]","책들 (liber의 복수 대격)"],["legere","레게레[강]","읽다 (legere)"],["amat","아마트[강]","사랑한다 (amare)"]]},{"lb":"","o":"Cotidie unam horam legit.","p":"코티디에[강] 우남[강] 호람[강] 레기트[강]","k":"매일 한 시간 읽습니다.","w":[["Cotidie","코티디에[강]","매일"],["unam","우남[강]","하나의 (unus의 여성 대격)"],["horam","호람[강]","시간 (hora의 대격)"],["legit","레기트[강]","읽는다 (legere)"]]},{"lb":"","o":"Quamdiu cotidie legit?","p":"크밤디우[강] 코티디에[강] 레기트[강]","k":"매일 얼마나 읽습니까?","w":[["Quamdiu","크밤디우[강]","얼마 동안"],["cotidie","코티디에[강]","매일"],["legit","레기트[강]","읽는다 (legere)"]]},{"lb":"","o":"Unam horam.","p":"우남[강] 호람[강]","k":"한 시간입니다.","w":[["Unam","우남[강]","하나의 (unus의 여성 대격)"],["horam","호람[강]","시간 (hora의 대격)"]]},{"lb":"","o":"Die Solis ad bibliothecam it.","p":"디에[강] 솔리스[강] 아드 비블리오테캄[강] 이트[강]","k":"일요일에는 도서관에 갑니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Solis","솔리스[강]","해의, 일요일의 (sol의 속격)"],["ad","아드","~에게로, ~로"],["bibliothecam","비블리오테캄[강]","도서관 (대격)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Quo die Solis it?","p":"크보[강] 디에[강] 솔리스[강] 이트[강]","k":"일요일에 어디에 갑니까?","w":[["Quo","크보[강]","어디로"],["die","디에[강]","날에 (dies의 탈격)"],["Solis","솔리스[강]","해의, 일요일의 (sol의 속격)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Ad bibliothecam.","p":"아드 비블리오테캄[강]","k":"도서관입니다.","w":[["Ad","아드","~에게로, ~로"],["bibliothecam","비블리오테캄[강]","도서관 (대격)"]]},{"lb":"","o":"Nunc de libris electronicis cogitat.","p":"눈크[강] 데 리브리스[강] 엘레크트로니키스[강] 코기타트[강]","k":"요즘 전자책을 생각합니다.","w":[["Nunc","눈크[강]","지금"],["de","데","~에 관하여"],["libris","리브리스[강]","책들 (liber의 복수 탈격)"],["electronicis","엘레크트로니키스[강]","전자의 (복수 탈격/여격)"],["cogitat","코기타트[강]","생각한다 (cogitare)"]]},{"lb":"","o":"De quibus libris cogitat?","p":"데 크위부스[강] 리브리스[강] 코기타트[강]","k":"어떤 책을 생각합니까?","w":[["De","데","~에 관하여"],["quibus","크위부스[강]","누구와 (qui의 복수 여격·탈격)"],["libris","리브리스[강]","책들 (liber의 복수 탈격)"],["cogitat","코기타트[강]","생각한다 (cogitare)"]]},{"lb":"","o":"De libris electronicis.","p":"데 리브리스[강] 엘레크트로니키스[강]","k":"전자책입니다.","w":[["De","데","~에 관하여"],["libris","리브리스[강]","책들 (liber의 복수 탈격)"],["electronicis","엘레크트로니키스[강]","전자의 (복수 탈격/여격)"]]},{"lb":"","o":"Amicus ei lectorium dono dat.","p":"아미쿠스[강] 에이[강] 레크토리움[강] 도노[강] 다트[강]","k":"친구가 그녀에게 전자책 단말기를 선물합니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["lectorium","레크토리움[강]","전자책 단말기 (중성)"],["dono","도노[강]","선물로, 선물하다 (donare)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Quid amicus ei dat?","p":"크위드[강] 아미쿠스[강] 에이[강] 다트[강]","k":"친구가 그녀에게 무엇을 줍니까?","w":[["Quid","크위드[강]","무엇"],["amicus","아미쿠스[강]","친구 (주격)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Lectorium dono dat.","p":"레크토리움[강] 도노[강] 다트[강]","k":"전자책 단말기를 줍니다.","w":[["Lectorium","레크토리움[강]","전자책 단말기 (중성)"],["dono","도노[강]","선물로, 선물하다 (donare)"],["dat","다트[강]","준다 (dare)"]]},{"lb":"","o":"Sed chartam tangere desiderat.","p":"세드[강] 카르탐[강] 탄게레[강] 데시데라트[강]","k":"그러나 종이를 만지고 싶어 합니다.","w":[["Sed","세드[강]","그러나"],["chartam","카르탐[강]","종이 (charta의 대격)"],["tangere","탄게레[강]","만지다 (tangere)"],["desiderat","데시데라트[강]","바란다 (desiderare)"]]},{"lb":"","o":"Quid tangere desiderat?","p":"크위드[강] 탄게레[강] 데시데라트[강]","k":"무엇을 만지고 싶어 합니까?","w":[["Quid","크위드[강]","무엇"],["tangere","탄게레[강]","만지다 (tangere)"],["desiderat","데시데라트[강]","바란다 (desiderare)"]]},{"lb":"","o":"Chartam tangere desiderat.","p":"카르탐[강] 탄게레[강] 데시데라트[강]","k":"종이를 만지고 싶어 합니다.","w":[["Chartam","카르탐[강]","종이 (charta의 대격)"],["tangere","탄게레[강]","만지다 (tangere)"],["desiderat","데시데라트[강]","바란다 (desiderare)"]]},{"lb":"","o":"Itaque libros chartaceos emit.","p":"이타크베[강] 리브로스[강] 카르타케오스[강] 에미트[강]","k":"그래서 종이책을 삽니다.","w":[["Itaque","이타크베[강]","그래서"],["libros","리브로스[강]","책들 (liber의 복수 대격)"],["chartaceos","카르타케오스[강]","종이의 (chartaceus의 남성 복수 대격)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Quos libros emit?","p":"크보스[강] 리브로스[강] 에미트[강]","k":"어떤 책을 삽니까?","w":[["Quos","크보스[강]","누구를 (qui의 복수 대격)"],["libros","리브로스[강]","책들 (liber의 복수 대격)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Libros chartaceos.","p":"리브로스[강] 카르타케오스[강]","k":"종이책입니다.","w":[["Libros","리브로스[강]","책들 (liber의 복수 대격)"],["chartaceos","카르타케오스[강]","종이의 (chartaceus의 남성 복수 대격)"]]},{"lb":"","o":"Dicit chartam plus amare.","p":"디키트[강] 카르탐[강] 플루스[강] 아마레[강]","k":"종이를 더 사랑한다고 말합니다.","w":[["Dicit","디키트[강]","말한다 (dicere)"],["chartam","카르탐[강]","종이 (charta의 대격)"],["plus","플루스[강]","더 (plus의 대격)"],["amare","아마레[강]","사랑하다 (amare)"]]},{"lb":"","o":"Quid Maria plus amat?","p":"크위드[강] 마리아[강] 플루스[강] 아마트[강]","k":"마리아는 무엇을 더 사랑합니까?","w":[["Quid","크위드[강]","무엇"],["Maria","마리아[강]","마리아 (여자 이름)"],["plus","플루스[강]","더 (plus의 대격)"],["amat","아마트[강]","사랑한다 (amare)"]]},{"lb":"","o":"Chartam plus amat.","p":"카르탐[강] 플루스[강] 아마트[강]","k":"종이를 더 사랑합니다.","w":[["Chartam","카르탐[강]","종이 (charta의 대격)"],["plus","플루스[강]","더 (plus의 대격)"],["amat","아마트[강]","사랑한다 (amare)"]]}],"title":"Maria libros legere amat","pron":"마리아 리브로스 레게레 아마트","ko":"마리아는 책 읽기를 좋아한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"마리아는 책 읽기를 아주 좋아합니다.","p":"","k":"마리아는 책 읽기를 아주 좋아합니다.","w":[]},{"lb":"","o":"마리아는 무엇을 아주 좋아합니까?","p":"","k":"마리아는 무엇을 아주 좋아합니까?","w":[]},{"lb":"","o":"책 읽기를 좋아합니다.","p":"","k":"책 읽기를 좋아합니다.","w":[]},{"lb":"","o":"매일 한 시간 읽습니다.","p":"","k":"매일 한 시간 읽습니다.","w":[]},{"lb":"","o":"매일 얼마나 읽습니까?","p":"","k":"매일 얼마나 읽습니까?","w":[]},{"lb":"","o":"한 시간입니다.","p":"","k":"한 시간입니다.","w":[]},{"lb":"","o":"일요일에는 도서관에 갑니다.","p":"","k":"일요일에는 도서관에 갑니다.","w":[]},{"lb":"","o":"일요일에 어디에 갑니까?","p":"","k":"일요일에 어디에 갑니까?","w":[]},{"lb":"","o":"도서관입니다.","p":"","k":"도서관입니다.","w":[]},{"lb":"","o":"요즘 전자책을 생각합니다.","p":"","k":"요즘 전자책을 생각합니다.","w":[]},{"lb":"","o":"어떤 책을 생각합니까?","p":"","k":"어떤 책을 생각합니까?","w":[]},{"lb":"","o":"전자책입니다.","p":"","k":"전자책입니다.","w":[]},{"lb":"","o":"친구가 그녀에게 전자책 단말기를 선물합니다.","p":"","k":"친구가 그녀에게 전자책 단말기를 선물합니다.","w":[]},{"lb":"","o":"친구가 그녀에게 무엇을 줍니까?","p":"","k":"친구가 그녀에게 무엇을 줍니까?","w":[]},{"lb":"","o":"전자책 단말기를 줍니다.","p":"","k":"전자책 단말기를 줍니다.","w":[]},{"lb":"","o":"그러나 종이를 만지고 싶어 합니다.","p":"","k":"그러나 종이를 만지고 싶어 합니다.","w":[]},{"lb":"","o":"무엇을 만지고 싶어 합니까?","p":"","k":"무엇을 만지고 싶어 합니까?","w":[]},{"lb":"","o":"종이를 만지고 싶어 합니다.","p":"","k":"종이를 만지고 싶어 합니다.","w":[]},{"lb":"","o":"그래서 종이책을 삽니다.","p":"","k":"그래서 종이책을 삽니다.","w":[]},{"lb":"","o":"어떤 책을 삽니까?","p":"","k":"어떤 책을 삽니까?","w":[]},{"lb":"","o":"종이책입니다.","p":"","k":"종이책입니다.","w":[]},{"lb":"","o":"종이를 더 사랑한다고 말합니다.","p":"","k":"종이를 더 사랑한다고 말합니다.","w":[]},{"lb":"","o":"마리아는 무엇을 더 사랑합니까?","p":"","k":"마리아는 무엇을 더 사랑합니까?","w":[]},{"lb":"","o":"종이를 더 사랑합니다.","p":"","k":"종이를 더 사랑합니다.","w":[]}],"title":"종이책 아니면 전자책","pron":"종이책 아니면 전자책","ko":"종이책 아니면 전자책"}]}
+{
+ "id": "59c",
+ "num": 59,
+ "kind": "c",
+ "title": "종이책 아니면 전자책 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "마리아는 책 읽기를 아주 좋아합니다.",
+     "p": "",
+     "k": "마리아는 책 읽기를 아주 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마리아는 무엇을 아주 좋아합니까?",
+     "p": "",
+     "k": "마리아는 무엇을 아주 좋아합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "책 읽기를 좋아합니다.",
+     "p": "",
+     "k": "책 읽기를 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "매일 한 시간 읽습니다.",
+     "p": "",
+     "k": "매일 한 시간 읽습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "매일 얼마나 읽습니까?",
+     "p": "",
+     "k": "매일 얼마나 읽습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "한 시간입니다.",
+     "p": "",
+     "k": "한 시간입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "일요일에는 도서관에 갑니다.",
+     "p": "",
+     "k": "일요일에는 도서관에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "일요일에 어디에 갑니까?",
+     "p": "",
+     "k": "일요일에 어디에 갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "도서관입니다.",
+     "p": "",
+     "k": "도서관입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "요즘 전자책을 생각합니다.",
+     "p": "",
+     "k": "요즘 전자책을 생각합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어떤 책을 생각합니까?",
+     "p": "",
+     "k": "어떤 책을 생각합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "전자책입니다.",
+     "p": "",
+     "k": "전자책입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구가 그녀에게 전자책 단말기를 선물합니다.",
+     "p": "",
+     "k": "친구가 그녀에게 전자책 단말기를 선물합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구가 그녀에게 무엇을 줍니까?",
+     "p": "",
+     "k": "친구가 그녀에게 무엇을 줍니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "전자책 단말기를 줍니다.",
+     "p": "",
+     "k": "전자책 단말기를 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그러나 종이를 만지고 싶어 합니다.",
+     "p": "",
+     "k": "그러나 종이를 만지고 싶어 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "무엇을 만지고 싶어 합니까?",
+     "p": "",
+     "k": "무엇을 만지고 싶어 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종이를 만지고 싶어 합니다.",
+     "p": "",
+     "k": "종이를 만지고 싶어 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그래서 종이책을 삽니다.",
+     "p": "",
+     "k": "그래서 종이책을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어떤 책을 삽니까?",
+     "p": "",
+     "k": "어떤 책을 삽니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종이책입니다.",
+     "p": "",
+     "k": "종이책입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종이를 더 사랑한다고 말합니다.",
+     "p": "",
+     "k": "종이를 더 사랑한다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마리아는 무엇을 더 사랑합니까?",
+     "p": "",
+     "k": "마리아는 무엇을 더 사랑합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "종이를 더 사랑합니다.",
+     "p": "",
+     "k": "종이를 더 사랑합니다.",
+     "w": []
+    }
+   ],
+   "title": "종이책 아니면 전자책",
+   "pron": "종이책 아니면 전자책",
+   "ko": "종이책 아니면 전자책"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "For most of her life, the idea of an electronic book didn't even exist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What idea didn't even exist for most of her life?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The idea of an electronic book didn't even exist for most of her life.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In recent years, more and more people have started to read books on mobile devices.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When have people started to read books on mobile devices?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "People have started to read books on mobile devices in recent years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She finds ebooks are especially handy when she is traveling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When does Mary find ebooks especially handy?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She finds ebooks are especially handy when she is traveling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She is also able to order any book she wants, at a moment's notice, via the Internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What is she able to order at a moment's notice?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mary is able to order any book she wants at a moment's notice.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My husband George, however, prefers traditional paper books.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Does her husband George prefer ebooks or traditional paper books?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He prefers traditional paper books.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "George spends too much time in bookstores and libraries, just to see what kinds of books are available.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How much time does George spend in bookstores and libraries?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He spends too much time in bookstores and libraries.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He might buy a book in the store after browsing.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When might George buy a book?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He might buy a book in the store after browsing.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "However, I prefer to just write down the names of interesting books.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What do I prefer to do in bookstores and libraries?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "You prefer to just write down the names of interesting books.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Die meiste Zeit ihres Lebens existierte die Vorstellung eines elektronischen Buchs nicht einmal.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welche Vorstellung gab es die meiste Zeit ihres Lebens nicht einmal?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die Vorstellung eines elektronischen Buchs existierte die meiste Zeit ihres Lebens nicht einmal.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In den letzten Jahren haben immer mehr Menschen begonnen, Bücher auf mobilen Geräten zu lesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann haben die Menschen begonnen, Bücher auf mobilen Geräten zu lesen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die Menschen haben in den letzten Jahren begonnen, Bücher auf mobilen Geräten zu lesen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie findet, dass E-Books besonders praktisch sind, wenn sie auf Reisen ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann findet Margit E-Books besonders praktisch?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie findet, dass E-Books besonders praktisch sind, wenn sie auf Reisen ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Außerdem kann sie jedes gewünschte Buch jederzeit online bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was kann sie jederzeit bestellen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margit kann jedes gewünschte Buch jederzeit bestellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mein Mann Gerd hingegen bevorzugt traditionelle Bücher aus Papier.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bevorzugt ihr Mann Gerd E-Books oder traditionelle Bücher in Papierform?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er bevorzugt traditionelle Bücher aus Papier.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gerd verbringt zu viel Zeit in Buchhandlungen und Bibliotheken, nur um zu sehen, welche Sorten von Büchern es dort gibt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie viel Zeit verbringt Gerd in Buchhandlungen und Bibliotheken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er verbringt zu viel Zeit in Buchhandlungen und Bibliotheken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eventuell kauft er nach dem Stöbern im Laden ein Buch.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann kauft Gerd ein Buch?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eventuell kauft er nach dem Stöbern im Laden ein Buch.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich bevorzuge es jedoch, dort einfach die Namen interessanter Bücher aufzuschreiben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was bevorzuge ich in Buchhandlungen und Bibliotheken zu tun?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich bevorzuge es, dort einfach die Namen interessanter Bücher aufzuschreiben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Pendant la majeure partie de sa vie, l'idée d'un livre numérique ne se manifesta jamais.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quelle idée ne se manifesta pas pendant la majeure partie de sa vie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'idée d'un livre numérique ne se manifesta jamais pendant la majeure partie de sa vie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ces dernières années, de plus en plus de personnes ont commencé à lire des livres sur des appareils électroniques.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand est-ce que les gens ont-ils commencé à lire des livres sur des appareils électroniques?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les gens ont commencé à lire des livres sur des appareils électroniques ces dernières années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle trouve que les livres numériques sont particulièrement pratiques quand elle voyage.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand est-ce-que Denise trouve-t-elle les livres numérique particulièrement utiles?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle trouve que les livres numérique sont particulièrement pratiques quand elle voyage.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle peut également commander à tout moment tout livre qui l'intéresse via Internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que peut-elle commander à tout moment ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Denise peut commander à tout moment les livres qui l'intéresse via Internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mon mari Stéphane, cependant, préfère les livres de papier traditionnels.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce-que son mari Stéphane préfère les livres numériques ou bien les livres de papier traditionnels?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il préfère les livres de papier traditionnels.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stéphane passe trop de temps dans les librairies et les bibliothèques, juste pour voir la variété de livres disponibles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Combien de temps Stéphane passe-t-il dans les librairies et les bibliothèques?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il passe trop de temps dans les librairies et les bibliothèques.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il pourrait peut-être acheter un livre dans le magasin après sa visite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand Stéphane pourrait-il acheter un livre?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il pourrait peut-être acheter un livre dans le magasin après sa visite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cependant, je préfère tout simplement écrire les titres des livres intéressants.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que je préfère faire dans les librairies et les bibliothèques?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je préfère tout simplement écrire les titres des livres intéressants.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bijna heel haar leven wist ze niet van het bestaan van elektronische boeken af.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar wist ze het bestaan niet van af?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bijna heel haar leven wist ze niet van het bestaan van elektronische boeken af.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onlangs zijn steeds meer mensen boeken gaan lezen op mobiele apparaten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer zijn mensen boeken gaan lezen op mobiele apparaten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Onlangs zijn steeds meer mensen boeken gaan lezen op mobiele apparaten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vindt ebooks vooral erg handig als ze op reis is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer vindt Marja ebooks vooral handig?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vindt ebooks vooral erg handig als ze op reis is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze kan via internet ook razendsnel alle boeken bestellen die ze wil lezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat kan ze razendsnel bestellen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marja kan razendsnel alle boeken bestellen die ze wil lezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn man Sjors leest echter liever traditionele paperbacks.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leest haar man liever ebooks of traditionele paperbacks?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij leest liever traditionele paperbacks.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sjors is erg vaak in boekenwinkels en bibliotheken, alleen om te kijken welke boeken er beschikbaar zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe vaak is Sjors in boekenwinkels en bibliotheken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij is erg vaak in boekenwinkels en bibliotheken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij koopt na het zoeken misschien een boek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer koopt Sjors misschien een boek?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij koopt na het zoeken misschien een boek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik schrijf echter liever de titels van interessante boeken op.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat doe ik liever in boekenwinkels en bibliotheken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik schrijf echter liever de titels van interessante boeken op.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I det meste af hendes liv eksisterende konceptet om en elektronisk bog slet ikke.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad eksisterede slet ikke i det meste af hendes liv?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I det meste af hendes liv eksisterede konceptet om en elektronisk bog slet ikke.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I de senere år er flere og flere mennesker begyndt at læse bøger på deres mobile enheder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår er folk begyndt at læse bøger på deres mobile enheder?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Folk er i de senere år begyndt at læse bøger på deres mobile enheder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun finder, at e-bøger er særligt bekvemme, når hun rejser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår finder Lily, at e-bøger er særligt bekvemme?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun finder, at e-bøger er særligt bekvemme, når hun rejser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun er også i stand til med kort varsel at bestille enhver bog, som hun ønsker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad er hun i stand til at gøre med kort varsel?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun er i stand til med kort varsel at bestille enhver bog, som hun ønsker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min ægtefælle, Villads, foretrækker derimod traditionelle papirbøger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Foretrækker hendes ægtefælle, Villads, e-bøger eller traditionelle papirbøger?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han foretrækker traditionelle papirbøger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Villads bruger for meget tid i boghandler og biblioteker, bare for at se hvilke bøger, der er tilgængelige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor meget tid bruger Villads i boghandler og biblioteker?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han bruger for meget tid i boghandler og biblioteker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han køber måske en bog i butikken efter at have gennemset udvalget.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår køber Villads måske en bog?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han køber måske en bog i butikken efter at have gennemset udvalget.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg foretrækker dog bare at skrive titlerne på interessante bøger ned.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad foretrækker jeg at gøre i boghandler og boghandler?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg foretrækker bare at skrive titlerne på interessante bøger ned.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Maria libros legere valde amat.",
+     "p": "마리아[강] 리브로스[강] 레게레[강] 발데[강] 아마트[강]",
+     "k": "마리아는 책 읽기를 아주 좋아합니다.",
+     "w": [
+      [
+       "Maria",
+       "마리아[강]",
+       "마리아 (여자 이름)"
+      ],
+      [
+       "libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "legere",
+       "레게레[강]",
+       "읽다 (legere)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Maria valde amat?",
+     "p": "크위드[강] 마리아[강] 발데[강] 아마트[강]",
+     "k": "마리아는 무엇을 아주 좋아합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Maria",
+       "마리아[강]",
+       "마리아 (여자 이름)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Libros legere amat.",
+     "p": "리브로스[강] 레게레[강] 아마트[강]",
+     "k": "책 읽기를 좋아합니다.",
+     "w": [
+      [
+       "Libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "legere",
+       "레게레[강]",
+       "읽다 (legere)"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cotidie unam horam legit.",
+     "p": "코티디에[강] 우남[강] 호람[강] 레기트[강]",
+     "k": "매일 한 시간 읽습니다.",
+     "w": [
+      [
+       "Cotidie",
+       "코티디에[강]",
+       "매일"
+      ],
+      [
+       "unam",
+       "우남[강]",
+       "하나의 (unus의 여성 대격)"
+      ],
+      [
+       "horam",
+       "호람[강]",
+       "시간 (hora의 대격)"
+      ],
+      [
+       "legit",
+       "레기트[강]",
+       "읽는다 (legere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quamdiu cotidie legit?",
+     "p": "크밤디우[강] 코티디에[강] 레기트[강]",
+     "k": "매일 얼마나 읽습니까?",
+     "w": [
+      [
+       "Quamdiu",
+       "크밤디우[강]",
+       "얼마 동안"
+      ],
+      [
+       "cotidie",
+       "코티디에[강]",
+       "매일"
+      ],
+      [
+       "legit",
+       "레기트[강]",
+       "읽는다 (legere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Unam horam.",
+     "p": "우남[강] 호람[강]",
+     "k": "한 시간입니다.",
+     "w": [
+      [
+       "Unam",
+       "우남[강]",
+       "하나의 (unus의 여성 대격)"
+      ],
+      [
+       "horam",
+       "호람[강]",
+       "시간 (hora의 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Solis ad bibliothecam it.",
+     "p": "디에[강] 솔리스[강] 아드 비블리오테캄[강] 이트[강]",
+     "k": "일요일에는 도서관에 갑니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Solis",
+       "솔리스[강]",
+       "해의, 일요일의 (sol의 속격)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "bibliothecam",
+       "비블리오테캄[강]",
+       "도서관 (대격)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quo die Solis it?",
+     "p": "크보[강] 디에[강] 솔리스[강] 이트[강]",
+     "k": "일요일에 어디에 갑니까?",
+     "w": [
+      [
+       "Quo",
+       "크보[강]",
+       "어디로"
+      ],
+      [
+       "die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Solis",
+       "솔리스[강]",
+       "해의, 일요일의 (sol의 속격)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ad bibliothecam.",
+     "p": "아드 비블리오테캄[강]",
+     "k": "도서관입니다.",
+     "w": [
+      [
+       "Ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "bibliothecam",
+       "비블리오테캄[강]",
+       "도서관 (대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nunc de libris electronicis cogitat.",
+     "p": "눈크[강] 데 리브리스[강] 엘레크트로니키스[강] 코기타트[강]",
+     "k": "요즘 전자책을 생각합니다.",
+     "w": [
+      [
+       "Nunc",
+       "눈크[강]",
+       "지금"
+      ],
+      [
+       "de",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "libris",
+       "리브리스[강]",
+       "책들 (liber의 복수 탈격)"
+      ],
+      [
+       "electronicis",
+       "엘레크트로니키스[강]",
+       "전자의 (복수 탈격/여격)"
+      ],
+      [
+       "cogitat",
+       "코기타트[강]",
+       "생각한다 (cogitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "De quibus libris cogitat?",
+     "p": "데 크위부스[강] 리브리스[강] 코기타트[강]",
+     "k": "어떤 책을 생각합니까?",
+     "w": [
+      [
+       "De",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "quibus",
+       "크위부스[강]",
+       "누구와 (qui의 복수 여격·탈격)"
+      ],
+      [
+       "libris",
+       "리브리스[강]",
+       "책들 (liber의 복수 탈격)"
+      ],
+      [
+       "cogitat",
+       "코기타트[강]",
+       "생각한다 (cogitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "De libris electronicis.",
+     "p": "데 리브리스[강] 엘레크트로니키스[강]",
+     "k": "전자책입니다.",
+     "w": [
+      [
+       "De",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "libris",
+       "리브리스[강]",
+       "책들 (liber의 복수 탈격)"
+      ],
+      [
+       "electronicis",
+       "엘레크트로니키스[강]",
+       "전자의 (복수 탈격/여격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicus ei lectorium dono dat.",
+     "p": "아미쿠스[강] 에이[강] 레크토리움[강] 도노[강] 다트[강]",
+     "k": "친구가 그녀에게 전자책 단말기를 선물합니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "lectorium",
+       "레크토리움[강]",
+       "전자책 단말기 (중성)"
+      ],
+      [
+       "dono",
+       "도노[강]",
+       "선물로, 선물하다 (donare)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid amicus ei dat?",
+     "p": "크위드[강] 아미쿠스[강] 에이[강] 다트[강]",
+     "k": "친구가 그녀에게 무엇을 줍니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Lectorium dono dat.",
+     "p": "레크토리움[강] 도노[강] 다트[강]",
+     "k": "전자책 단말기를 줍니다.",
+     "w": [
+      [
+       "Lectorium",
+       "레크토리움[강]",
+       "전자책 단말기 (중성)"
+      ],
+      [
+       "dono",
+       "도노[강]",
+       "선물로, 선물하다 (donare)"
+      ],
+      [
+       "dat",
+       "다트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed chartam tangere desiderat.",
+     "p": "세드[강] 카르탐[강] 탄게레[강] 데시데라트[강]",
+     "k": "그러나 종이를 만지고 싶어 합니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "chartam",
+       "카르탐[강]",
+       "종이 (charta의 대격)"
+      ],
+      [
+       "tangere",
+       "탄게레[강]",
+       "만지다 (tangere)"
+      ],
+      [
+       "desiderat",
+       "데시데라트[강]",
+       "바란다 (desiderare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid tangere desiderat?",
+     "p": "크위드[강] 탄게레[강] 데시데라트[강]",
+     "k": "무엇을 만지고 싶어 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "tangere",
+       "탄게레[강]",
+       "만지다 (tangere)"
+      ],
+      [
+       "desiderat",
+       "데시데라트[강]",
+       "바란다 (desiderare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Chartam tangere desiderat.",
+     "p": "카르탐[강] 탄게레[강] 데시데라트[강]",
+     "k": "종이를 만지고 싶어 합니다.",
+     "w": [
+      [
+       "Chartam",
+       "카르탐[강]",
+       "종이 (charta의 대격)"
+      ],
+      [
+       "tangere",
+       "탄게레[강]",
+       "만지다 (tangere)"
+      ],
+      [
+       "desiderat",
+       "데시데라트[강]",
+       "바란다 (desiderare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Itaque libros chartaceos emit.",
+     "p": "이타크베[강] 리브로스[강] 카르타케오스[강] 에미트[강]",
+     "k": "그래서 종이책을 삽니다.",
+     "w": [
+      [
+       "Itaque",
+       "이타크베[강]",
+       "그래서"
+      ],
+      [
+       "libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "chartaceos",
+       "카르타케오스[강]",
+       "종이의 (chartaceus의 남성 복수 대격)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quos libros emit?",
+     "p": "크보스[강] 리브로스[강] 에미트[강]",
+     "k": "어떤 책을 삽니까?",
+     "w": [
+      [
+       "Quos",
+       "크보스[강]",
+       "누구를 (qui의 복수 대격)"
+      ],
+      [
+       "libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Libros chartaceos.",
+     "p": "리브로스[강] 카르타케오스[강]",
+     "k": "종이책입니다.",
+     "w": [
+      [
+       "Libros",
+       "리브로스[강]",
+       "책들 (liber의 복수 대격)"
+      ],
+      [
+       "chartaceos",
+       "카르타케오스[강]",
+       "종이의 (chartaceus의 남성 복수 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dicit chartam plus amare.",
+     "p": "디키트[강] 카르탐[강] 플루스[강] 아마레[강]",
+     "k": "종이를 더 사랑한다고 말합니다.",
+     "w": [
+      [
+       "Dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ],
+      [
+       "chartam",
+       "카르탐[강]",
+       "종이 (charta의 대격)"
+      ],
+      [
+       "plus",
+       "플루스[강]",
+       "더 (plus의 대격)"
+      ],
+      [
+       "amare",
+       "아마레[강]",
+       "사랑하다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Maria plus amat?",
+     "p": "크위드[강] 마리아[강] 플루스[강] 아마트[강]",
+     "k": "마리아는 무엇을 더 사랑합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Maria",
+       "마리아[강]",
+       "마리아 (여자 이름)"
+      ],
+      [
+       "plus",
+       "플루스[강]",
+       "더 (plus의 대격)"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Chartam plus amat.",
+     "p": "카르탐[강] 플루스[강] 아마트[강]",
+     "k": "종이를 더 사랑합니다.",
+     "w": [
+      [
+       "Chartam",
+       "카르탐[강]",
+       "종이 (charta의 대격)"
+      ],
+      [
+       "plus",
+       "플루스[강]",
+       "더 (plus의 대격)"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Maria libros legere amat",
+   "pron": "마리아 리브로스 레게레 아마트",
+   "ko": "마리아는 책 읽기를 좋아한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Για την περισσότερη από τη ζωή της η ιδέα ενός ηλεκτρονικού βιβλίου δεν υπήρχε καν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποια ιδέα δεν υπήρχε καν για την περισσότερη από τη ζωή της?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η ιδέα ενός ηλεκτρονικού βιβλίου δεν υπήρχε καν για την περισσότερη από τη ζωή της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κατά τα τελευταία χρόνια, όλο και περισσότεροι άνθρωποι έχουν ξεκινήσει να διαβάζουν βιβλία σε φορητές συσκευές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε έχουν οι άνθρωποι ξεκινήσει να διαβάζουν βιβλία σε φορητές συσκευές?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι άνθρωποι έχουν ξεκινήσει να διαβάζουν βιβλία σε φορητές συσκευές κατά τα τελευταία χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Βρίσκει τα ebook ιδιαίτερα βολικά όταν ταξιδεύει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε βρίσκει η Μαίρη τα ebook ιδιαίτερα βολικά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Βρίσκει τα ebook ιδιαίτερα βολικά όταν ταξιδεύει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έχει επίσης τη δυνατότητα να παραγγείλει οποιοδήποτε βιβλίο θέλει, μέσα σε μια στιγμή, μέσω του διαδικτύου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι έχει τη δυνατότητα να παραγγείλει, μέσα σε μια στιγμή, μέσω του διαδικτύου?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Μαίρη έχει τη δυνατότητα να παραγγείλει οποιοδήποτε βιβλίο θέλει μέσα σε μια στιγμή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο σύζυγός μου, ο Γιώργος, όμως, προτιμά τα παραδοσιακά χάρτινα βιβλία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο σύζυγος της, ο Γιώργος, προτιμά τα ebook ή τα παραδοσιακά χάρτινα βιβλία?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Προτιμά τα παραδοσιακά χάρτινα βιβλία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Γιώργος περνά πολύ χρόνο στα βιβλιοπωλεία και στις βιβλιοθήκες, απλά για να δει τι είδους βιβλία είναι διαθέσιμα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσο χρόνο περνά ο Γιώργος στα βιβλιοπωλεία και στις βιβλιοθήκες?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Περνά πολύ χρόνο στα βιβλιοπωλεία και στις βιβλιοθήκες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μπορεί να αγοράσει ένα βιβλίο στο κατάστημα μετά την περιήγηση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε μπορεί ο Γιώργος να αγοράσει ένα βιβλίο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μπορεί να αγοράσει ένα βιβλίο στο κατάστημα μετά την περιήγηση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όμως, εγώ προτιμώ απλά να σημειώνω τα ονόματα των ενδιαφερόντων βιβλίων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

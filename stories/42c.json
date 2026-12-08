@@ -1,1 +1,1900 @@
-{"id":"42c","num":42,"kind":"c","title":"새 강아지 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 라틴어·한국어 — 영국 영어 공식 제목 「A New Dog」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Familia Iuliae canem novum vult.","p":"파밀리아[강] 이울리에[강] 카넴[강] 노붐[강] 불트[강]","k":"율리아네 가족은 새 강아지를 원합니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["Iuliae","이울리에[강]","율리아의 (Iulia의 속격/여격)"],["canem","카넴[강]","개를 (canis의 대격)"],["novum","노붐[강]","새로운 (중성)"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Quid familia Iuliae vult?","p":"크위드[강] 파밀리아[강] 이울리에[강] 불트[강]","k":"율리아네 가족은 무엇을 원합니까?","w":[["Quid","크위드[강]","무엇"],["familia","파밀리아[강]","가족 (여성)"],["Iuliae","이울리에[강]","율리아의 (Iulia의 속격/여격)"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Canem novum vult.","p":"카넴[강] 노붐[강] 불트[강]","k":"새 강아지를 원합니다.","w":[["Canem","카넴[강]","개를 (canis의 대격)"],["novum","노붐[강]","새로운 (중성)"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Die Saturni ad asylum eunt.","p":"디에[강] 사투르니[강] 아드 아쉴룸[강] 에운트[강]","k":"토요일에 보호소에 갑니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Saturni","사투르니[강]","토요일의 (Saturnus의 속격)"],["ad","아드","~에게로, ~로"],["asylum","아쉴룸[강]","보호소 (중성)"],["eunt","에운트[강]","간다 (ire의 복수)"]]},{"lb":"","o":"Quando ad asylum eunt?","p":"크반도[강] 아드 아쉴룸[강] 에운트[강]","k":"언제 보호소에 갑니까?","w":[["Quando","크반도[강]","언제"],["ad","아드","~에게로, ~로"],["asylum","아쉴룸[강]","보호소 (중성)"],["eunt","에운트[강]","간다 (ire의 복수)"]]},{"lb":"","o":"Die Saturni.","p":"디에[강] 사투르니[강]","k":"토요일입니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Saturni","사투르니[강]","토요일의 (Saturnus의 속격)"]]},{"lb":"","o":"Ibi canis parvus et niger sedet.","p":"이비[강] 카니스[강] 파르부스[강] 에트 니게르[강] 세데트[강]","k":"거기에 작고 검은 강아지가 앉아 있습니다.","w":[["Ibi","이비[강]","거기에"],["canis","카니스[강]","개 (주격)"],["parvus","파르부스[강]","작은 (남성)"],["et","에트","그리고"],["niger","니게르[강]","검은 (남성)"],["sedet","세데트[강]","앉아 있다 (sedere)"]]},{"lb":"","o":"Qualis canis ibi sedet?","p":"크발리스[강] 카니스[강] 이비[강] 세데트[강]","k":"거기에 어떤 강아지가 앉아 있습니까?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["canis","카니스[강]","개 (주격)"],["ibi","이비[강]","거기에"],["sedet","세데트[강]","앉아 있다 (sedere)"]]},{"lb":"","o":"Parvus et niger.","p":"파르부스[강] 에트 니게르[강]","k":"작고 검은 강아지입니다.","w":[["Parvus","파르부스[강]","작은 (남성)"],["et","에트","그리고"],["niger","니게르[강]","검은 (남성)"]]},{"lb":"","o":"Puella eum videt et gaudet.","p":"푸엘라[강] 에움[강] 비데트[강] 에트 가우데트[강]","k":"여자아이는 그를 보고 기뻐합니다.","w":[["Puella","푸엘라[강]","여자아이"],["eum","에움[강]","그를 (대격)"],["videt","비데트[강]","본다 (videre)"],["et","에트","그리고"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]},{"lb":"","o":"Quis eum videt?","p":"크위스[강] 에움[강] 비데트[강]","k":"누가 그를 봅니까?","w":[["Quis","크위스[강]","누구"],["eum","에움[강]","그를 (대격)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Puella eum videt.","p":"푸엘라[강] 에움[강] 비데트[강]","k":"여자아이가 봅니다.","w":[["Puella","푸엘라[강]","여자아이"],["eum","에움[강]","그를 (대격)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Canis caudam movet.","p":"카니스[강] 카우담[강] 모베트[강]","k":"강아지가 꼬리를 흔듭니다.","w":[["Canis","카니스[강]","개 (주격)"],["caudam","카우담[강]","꼬리 (cauda의 대격)"],["movet","모베트[강]","움직인다, 흔든다 (movere)"]]},{"lb":"","o":"Quid canis movet?","p":"크위드[강] 카니스[강] 모베트[강]","k":"강아지는 무엇을 흔듭니까?","w":[["Quid","크위드[강]","무엇"],["canis","카니스[강]","개 (주격)"],["movet","모베트[강]","움직인다, 흔든다 (movere)"]]},{"lb":"","o":"Caudam movet.","p":"카우담[강] 모베트[강]","k":"꼬리를 흔듭니다.","w":[["Caudam","카우담[강]","꼬리 (cauda의 대격)"],["movet","모베트[강]","움직인다, 흔든다 (movere)"]]},{"lb":"","o":"Pueri ei nomen Coco dant.","p":"푸에리[강] 에이[강] 노멘[강] 코코[강] 단트[강]","k":"아이들은 그에게 코코라는 이름을 줍니다.","w":[["Pueri","푸에리[강]","남자아이의 (속격)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["nomen","노멘[강]","이름 (중성)"],["Coco","코코[강]","코코 (강아지 이름)"],["dant","단트[강]","준다 (dare)"]]},{"lb":"","o":"Quod nomen pueri ei dant?","p":"크보드[강] 노멘[강] 푸에리[강] 에이[강] 단트[강]","k":"아이들은 그에게 무슨 이름을 줍니까?","w":[["Quod","크보드[강]","무슨, 어떤 (중성)"],["nomen","노멘[강]","이름 (중성)"],["pueri","푸에리[강]","남자아이의 (속격)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["dant","단트[강]","준다 (dare)"]]},{"lb":"","o":"Nomen Coco.","p":"노멘[강] 코코[강]","k":"코코라는 이름입니다.","w":[["Nomen","노멘[강]","이름 (중성)"],["Coco","코코[강]","코코 (강아지 이름)"]]},{"lb":"","o":"Canis in horto currit et ludit.","p":"카니스[강] 인 호르토[강] 쿠리트[강] 에트 루디트[강]","k":"강아지는 정원에서 달리고 놉니다.","w":[["Canis","카니스[강]","개 (주격)"],["in","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"],["currit","쿠리트[강]","달린다 (currere)"],["et","에트","그리고"],["ludit","루디트[강]","논다 (ludere)"]]},{"lb":"","o":"Ubi canis currit?","p":"우비[강] 카니스[강] 쿠리트[강]","k":"강아지는 어디에서 달립니까?","w":[["Ubi","우비[강]","어디에서"],["canis","카니스[강]","개 (주격)"],["currit","쿠리트[강]","달린다 (currere)"]]},{"lb":"","o":"In horto.","p":"인 호르토[강]","k":"정원에서입니다.","w":[["In","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"]]},{"lb":"","o":"Nocte in culina dormit.","p":"노크테[강] 인 쿨리나[강] 도르미트[강]","k":"밤에는 부엌에서 잡니다.","w":[["Nocte","노크테[강]","밤에 (nox의 탈격)"],["in","인","~안에, ~로"],["culina","쿨리나[강]","부엌 (여성)"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"Ubi canis nocte dormit?","p":"우비[강] 카니스[강] 노크테[강] 도르미트[강]","k":"강아지는 밤에 어디에서 잡니까?","w":[["Ubi","우비[강]","어디에서"],["canis","카니스[강]","개 (주격)"],["nocte","노크테[강]","밤에 (nox의 탈격)"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"In culina dormit.","p":"인 쿨리나[강] 도르미트[강]","k":"부엌에서 잡니다.","w":[["In","인","~안에, ~로"],["culina","쿨리나[강]","부엌 (여성)"],["dormit","도르미트[강]","잔다 (dormire)"]]}],"title":"Familia canem novum accipit","pron":"파밀리아 카넴 노붐 악키피트","ko":"가족이 새 강아지를 맞이한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"율리아네 가족은 새 강아지를 원합니다.","p":"","k":"율리아네 가족은 새 강아지를 원합니다.","w":[]},{"lb":"","o":"율리아네 가족은 무엇을 원합니까?","p":"","k":"율리아네 가족은 무엇을 원합니까?","w":[]},{"lb":"","o":"새 강아지를 원합니다.","p":"","k":"새 강아지를 원합니다.","w":[]},{"lb":"","o":"토요일에 보호소에 갑니다.","p":"","k":"토요일에 보호소에 갑니다.","w":[]},{"lb":"","o":"언제 보호소에 갑니까?","p":"","k":"언제 보호소에 갑니까?","w":[]},{"lb":"","o":"토요일입니다.","p":"","k":"토요일입니다.","w":[]},{"lb":"","o":"거기에 작고 검은 강아지가 앉아 있습니다.","p":"","k":"거기에 작고 검은 강아지가 앉아 있습니다.","w":[]},{"lb":"","o":"거기에 어떤 강아지가 앉아 있습니까?","p":"","k":"거기에 어떤 강아지가 앉아 있습니까?","w":[]},{"lb":"","o":"작고 검은 강아지입니다.","p":"","k":"작고 검은 강아지입니다.","w":[]},{"lb":"","o":"여자아이는 그를 보고 기뻐합니다.","p":"","k":"여자아이는 그를 보고 기뻐합니다.","w":[]},{"lb":"","o":"누가 그를 봅니까?","p":"","k":"누가 그를 봅니까?","w":[]},{"lb":"","o":"여자아이가 봅니다.","p":"","k":"여자아이가 봅니다.","w":[]},{"lb":"","o":"강아지가 꼬리를 흔듭니다.","p":"","k":"강아지가 꼬리를 흔듭니다.","w":[]},{"lb":"","o":"강아지는 무엇을 흔듭니까?","p":"","k":"강아지는 무엇을 흔듭니까?","w":[]},{"lb":"","o":"꼬리를 흔듭니다.","p":"","k":"꼬리를 흔듭니다.","w":[]},{"lb":"","o":"아이들은 그에게 코코라는 이름을 줍니다.","p":"","k":"아이들은 그에게 코코라는 이름을 줍니다.","w":[]},{"lb":"","o":"아이들은 그에게 무슨 이름을 줍니까?","p":"","k":"아이들은 그에게 무슨 이름을 줍니까?","w":[]},{"lb":"","o":"코코라는 이름입니다.","p":"","k":"코코라는 이름입니다.","w":[]},{"lb":"","o":"강아지는 정원에서 달리고 놉니다.","p":"","k":"강아지는 정원에서 달리고 놉니다.","w":[]},{"lb":"","o":"강아지는 어디에서 달립니까?","p":"","k":"강아지는 어디에서 달립니까?","w":[]},{"lb":"","o":"정원에서입니다.","p":"","k":"정원에서입니다.","w":[]},{"lb":"","o":"밤에는 부엌에서 잡니다.","p":"","k":"밤에는 부엌에서 잡니다.","w":[]},{"lb":"","o":"강아지는 밤에 어디에서 잡니까?","p":"","k":"강아지는 밤에 어디에서 잡니까?","w":[]},{"lb":"","o":"부엌에서 잡니다.","p":"","k":"부엌에서 잡니다.","w":[]}],"title":"새 강아지","pron":"새 강아지","ko":"새 강아지"}]}
+{
+ "id": "42c",
+ "num": 42,
+ "kind": "c",
+ "title": "새 강아지 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Dog」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "율리아네 가족은 새 강아지를 원합니다.",
+     "p": "",
+     "k": "율리아네 가족은 새 강아지를 원합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "율리아네 가족은 무엇을 원합니까?",
+     "p": "",
+     "k": "율리아네 가족은 무엇을 원합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 강아지를 원합니다.",
+     "p": "",
+     "k": "새 강아지를 원합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "토요일에 보호소에 갑니다.",
+     "p": "",
+     "k": "토요일에 보호소에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 보호소에 갑니까?",
+     "p": "",
+     "k": "언제 보호소에 갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "토요일입니다.",
+     "p": "",
+     "k": "토요일입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "거기에 작고 검은 강아지가 앉아 있습니다.",
+     "p": "",
+     "k": "거기에 작고 검은 강아지가 앉아 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "거기에 어떤 강아지가 앉아 있습니까?",
+     "p": "",
+     "k": "거기에 어떤 강아지가 앉아 있습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "작고 검은 강아지입니다.",
+     "p": "",
+     "k": "작고 검은 강아지입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "여자아이는 그를 보고 기뻐합니다.",
+     "p": "",
+     "k": "여자아이는 그를 보고 기뻐합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 그를 봅니까?",
+     "p": "",
+     "k": "누가 그를 봅니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "여자아이가 봅니다.",
+     "p": "",
+     "k": "여자아이가 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지가 꼬리를 흔듭니다.",
+     "p": "",
+     "k": "강아지가 꼬리를 흔듭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지는 무엇을 흔듭니까?",
+     "p": "",
+     "k": "강아지는 무엇을 흔듭니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "꼬리를 흔듭니다.",
+     "p": "",
+     "k": "꼬리를 흔듭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아이들은 그에게 코코라는 이름을 줍니다.",
+     "p": "",
+     "k": "아이들은 그에게 코코라는 이름을 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아이들은 그에게 무슨 이름을 줍니까?",
+     "p": "",
+     "k": "아이들은 그에게 무슨 이름을 줍니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "코코라는 이름입니다.",
+     "p": "",
+     "k": "코코라는 이름입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지는 정원에서 달리고 놉니다.",
+     "p": "",
+     "k": "강아지는 정원에서 달리고 놉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지는 어디에서 달립니까?",
+     "p": "",
+     "k": "강아지는 어디에서 달립니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "정원에서입니다.",
+     "p": "",
+     "k": "정원에서입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "밤에는 부엌에서 잡니다.",
+     "p": "",
+     "k": "밤에는 부엌에서 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지는 밤에 어디에서 잡니까?",
+     "p": "",
+     "k": "강아지는 밤에 어디에서 잡니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "부엌에서 잡니다.",
+     "p": "",
+     "k": "부엌에서 잡니다.",
+     "w": []
+    }
+   ],
+   "title": "새 강아지",
+   "pron": "새 강아지",
+   "ko": "새 강아지"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erika wants to buy a new dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What does Erika want to buy?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika wants to buy a new dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The store clerk says the smallest dog is the friendliest one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which one is the friendliest dog?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The store clerk says the smallest dog is the friendliest one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika thinks the smallest, friendliest, smartest dog is the best one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which one does Erika think is the best?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika thinks the smallest, friendliest, smartest dog is the best one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika hopes her other pets will like the new dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What does Erika hope?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She hopes her other pets will like the new dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She was looking at dogs in a pet store.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Where was she looking at dogs?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She was looking at dogs in a pet store.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She asked the store clerk, “What kind of dog is the friendliest?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did she ask the store clerk?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She asked the store clerk, “What kind of dog is the friendliest?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The smallest dog is also the smartest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which dog is the smartest?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The smallest dog is also the smartest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The sister decided to buy the one she liked the best.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which dog did she decide to buy?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She decided to buy the one she liked the best.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erika will einen neuen Hund kaufen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was will Erika kaufen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika will einen neuen Hund kaufen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der Ladenverkäufer sagt, der kleinste Hund sei der zutraulichste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welcher Hund sei der zutraulichste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der Ladenverkäufer sagt, der kleinste Hund sei der zutraulichste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika denkt, der kleinste, zutraulichste und schlauste Hund sei der Beste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welchen Hund hält Erika für den besten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika denkt, der kleinste, zutraulichste und schlauste Hund sei der Beste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika hofft, dass ihre anderen Haustiere den neuen Hund mögen werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hofft Erika?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hofft, dass ihre anderen Haustiere den neuen Hund mögen werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie schaute sich Hunde in einer Tierhandlung an.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wo schaute sie sich Hunde an?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie schaute sich Hunde in einer Tierhandlung an.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie fragte den Ladenverkäufer: „Welche Hunderasse ist die zutraulichste?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was fragte sie den Ladenverkäufer?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie fragte den Ladenverkäufer: „Welche Hunderasse ist die zutraulichste?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der kleinste Hund ist auch der Schlauste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welcher ist der Schlauste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der kleinste Hund ist auch der Schlauste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die Schwester entschied sich, den zu kaufen, den sie am meisten mochte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welchen Hund entschied sie sich zu kaufen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie entschied sich, den zu kaufen, den sie am meisten mochte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Das war die Geschichte von Erika, wie sie einen neuen Hund kaufte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Lucie veut acheter un nouveau chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Lucie veut acheter ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lucie veut acheter un nouveau chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'employé dit que le plus petit chien est le plus gentil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quel est le chien le plus gentil ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'employé dit que le plus petit chien est le plus gentil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lucie pense que le chien le plus petit, le plus gentil et le plus intelligent est le meilleur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quel chien Lucie pense-t-elle être le meilleur ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lucie pense que le chien le plus petit, le plus gentil et le plus intelligent est le meilleur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lucie espère que ses autres animaux de compagnie aimeront le chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Lucie espère ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lucie espère que ses autres animaux de compagnie aimeront le chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle regardait les chiens à l'animalerie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Où regardait-elle les chiens ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle regardait les chiens à l'animalerie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle demanda à l'employé, « Quel type de chien est le plus gentil ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que demanda-t-elle à l'employé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle demanda à l'employé, « Quel type de chien est le plus gentil ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le plus petit chien est aussi le plus intelligent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lequel est le plus intelligent ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le plus petit chien est aussi le plus intelligent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La soeur décide d'acheter celui qu'elle aime le plus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quel chien décide-t-elle d'acheter ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle décide d'acheter celui qu'elle aime le plus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ellen wil een nieuwe hond kopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat wil Ellen kopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ellen wil een nieuwe hond kopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De medewerker zegt dat de kleinste hond het vriendelijkst is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke hond is het vriendelijkst?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De medewerker zegt dat de kleinste hond het vriendelijkst is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ellen vindt de kleinste, vriendelijkste en slimste hond het beste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke hond vindt Ellen het beste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ellen vindt de kleinste, vriendelijkste en slimste hond het leukst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ellen hoopt dat haar andere huisdieren de nieuwe hond leuk zullen vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar hoopt Ellen op?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ellen hoopt dat haar andere huisdieren de nieuwe hond leuk zullen vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze keek in de dierenwinkel naar honden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar keek ze naar honden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze keek in de dierenwinkel naar honden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vroeg aan de medewerker, “Welke hond is het vriendelijkst?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat vroeg ze aan de medewerker?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vroeg aan de medewerker, “Welke hond is het vriendelijkst?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De kleinste hond was ook het slimst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke hond was het slimst?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De kleinste hond was ook het slimst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik besloot de hond te kopen die ik het leukst vond.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke hond besloot je te kopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik besloot de hond te kopen die ik het leukst vond.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En tot zover het verhaal over Ellen die een nieuwe hond koopt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Helle vil købe en ny hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad vil Helle købe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Helle vil købe en ny hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ekspedienten siger, at den mindste hund er den venligste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilken er den venligste hund?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ekspedienten siger, at den mindste hund er den venligste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Helle tænker, at den mindste, venligste og klogeste hund er den bedste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilken hund, tænker Helle, er den bedste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Helle tænker, at den mindste, venligste og klogeste hund er den bedste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Helle håber, at hendes andre kæledyr vil synes om den nye hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad håber Helle?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun håber, at hendes andre kæledyr vil synes om den nye hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun kiggede på hunde i en dyrehandel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor kiggede hun på hunde?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun kiggede på hunde i en dyrehandel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun spurgte ekspedienten: ”Hvilken type hund er den venligste?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad spurgte hun ekspedienten om?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun spurgte ekspedienten: ”Hvilken type hund er den venligste?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Den mindste hund er også den klogeste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilken én er den klogeste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Den mindste hund er også den klogeste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Søsteren besluttede at købe den, som hun bedst kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilken hund besluttede hun at købe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun besluttede at købe den, som hun bedst kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Og, det var historien om Helles køb af en ny hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Familia Iuliae canem novum vult.",
+     "p": "파밀리아[강] 이울리에[강] 카넴[강] 노붐[강] 불트[강]",
+     "k": "율리아네 가족은 새 강아지를 원합니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "Iuliae",
+       "이울리에[강]",
+       "율리아의 (Iulia의 속격/여격)"
+      ],
+      [
+       "canem",
+       "카넴[강]",
+       "개를 (canis의 대격)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid familia Iuliae vult?",
+     "p": "크위드[강] 파밀리아[강] 이울리에[강] 불트[강]",
+     "k": "율리아네 가족은 무엇을 원합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "Iuliae",
+       "이울리에[강]",
+       "율리아의 (Iulia의 속격/여격)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Canem novum vult.",
+     "p": "카넴[강] 노붐[강] 불트[강]",
+     "k": "새 강아지를 원합니다.",
+     "w": [
+      [
+       "Canem",
+       "카넴[강]",
+       "개를 (canis의 대격)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Saturni ad asylum eunt.",
+     "p": "디에[강] 사투르니[강] 아드 아쉴룸[강] 에운트[강]",
+     "k": "토요일에 보호소에 갑니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Saturni",
+       "사투르니[강]",
+       "토요일의 (Saturnus의 속격)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "asylum",
+       "아쉴룸[강]",
+       "보호소 (중성)"
+      ],
+      [
+       "eunt",
+       "에운트[강]",
+       "간다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando ad asylum eunt?",
+     "p": "크반도[강] 아드 아쉴룸[강] 에운트[강]",
+     "k": "언제 보호소에 갑니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "asylum",
+       "아쉴룸[강]",
+       "보호소 (중성)"
+      ],
+      [
+       "eunt",
+       "에운트[강]",
+       "간다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Saturni.",
+     "p": "디에[강] 사투르니[강]",
+     "k": "토요일입니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Saturni",
+       "사투르니[강]",
+       "토요일의 (Saturnus의 속격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ibi canis parvus et niger sedet.",
+     "p": "이비[강] 카니스[강] 파르부스[강] 에트 니게르[강] 세데트[강]",
+     "k": "거기에 작고 검은 강아지가 앉아 있습니다.",
+     "w": [
+      [
+       "Ibi",
+       "이비[강]",
+       "거기에"
+      ],
+      [
+       "canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "parvus",
+       "파르부스[강]",
+       "작은 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "niger",
+       "니게르[강]",
+       "검은 (남성)"
+      ],
+      [
+       "sedet",
+       "세데트[강]",
+       "앉아 있다 (sedere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis canis ibi sedet?",
+     "p": "크발리스[강] 카니스[강] 이비[강] 세데트[강]",
+     "k": "거기에 어떤 강아지가 앉아 있습니까?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "ibi",
+       "이비[강]",
+       "거기에"
+      ],
+      [
+       "sedet",
+       "세데트[강]",
+       "앉아 있다 (sedere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Parvus et niger.",
+     "p": "파르부스[강] 에트 니게르[강]",
+     "k": "작고 검은 강아지입니다.",
+     "w": [
+      [
+       "Parvus",
+       "파르부스[강]",
+       "작은 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "niger",
+       "니게르[강]",
+       "검은 (남성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Puella eum videt et gaudet.",
+     "p": "푸엘라[강] 에움[강] 비데트[강] 에트 가우데트[강]",
+     "k": "여자아이는 그를 보고 기뻐합니다.",
+     "w": [
+      [
+       "Puella",
+       "푸엘라[강]",
+       "여자아이"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis eum videt?",
+     "p": "크위스[강] 에움[강] 비데트[강]",
+     "k": "누가 그를 봅니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Puella eum videt.",
+     "p": "푸엘라[강] 에움[강] 비데트[강]",
+     "k": "여자아이가 봅니다.",
+     "w": [
+      [
+       "Puella",
+       "푸엘라[강]",
+       "여자아이"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Canis caudam movet.",
+     "p": "카니스[강] 카우담[강] 모베트[강]",
+     "k": "강아지가 꼬리를 흔듭니다.",
+     "w": [
+      [
+       "Canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "caudam",
+       "카우담[강]",
+       "꼬리 (cauda의 대격)"
+      ],
+      [
+       "movet",
+       "모베트[강]",
+       "움직인다, 흔든다 (movere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid canis movet?",
+     "p": "크위드[강] 카니스[강] 모베트[강]",
+     "k": "강아지는 무엇을 흔듭니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "movet",
+       "모베트[강]",
+       "움직인다, 흔든다 (movere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Caudam movet.",
+     "p": "카우담[강] 모베트[강]",
+     "k": "꼬리를 흔듭니다.",
+     "w": [
+      [
+       "Caudam",
+       "카우담[강]",
+       "꼬리 (cauda의 대격)"
+      ],
+      [
+       "movet",
+       "모베트[강]",
+       "움직인다, 흔든다 (movere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pueri ei nomen Coco dant.",
+     "p": "푸에리[강] 에이[강] 노멘[강] 코코[강] 단트[강]",
+     "k": "아이들은 그에게 코코라는 이름을 줍니다.",
+     "w": [
+      [
+       "Pueri",
+       "푸에리[강]",
+       "남자아이의 (속격)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "nomen",
+       "노멘[강]",
+       "이름 (중성)"
+      ],
+      [
+       "Coco",
+       "코코[강]",
+       "코코 (강아지 이름)"
+      ],
+      [
+       "dant",
+       "단트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quod nomen pueri ei dant?",
+     "p": "크보드[강] 노멘[강] 푸에리[강] 에이[강] 단트[강]",
+     "k": "아이들은 그에게 무슨 이름을 줍니까?",
+     "w": [
+      [
+       "Quod",
+       "크보드[강]",
+       "무슨, 어떤 (중성)"
+      ],
+      [
+       "nomen",
+       "노멘[강]",
+       "이름 (중성)"
+      ],
+      [
+       "pueri",
+       "푸에리[강]",
+       "남자아이의 (속격)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "dant",
+       "단트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nomen Coco.",
+     "p": "노멘[강] 코코[강]",
+     "k": "코코라는 이름입니다.",
+     "w": [
+      [
+       "Nomen",
+       "노멘[강]",
+       "이름 (중성)"
+      ],
+      [
+       "Coco",
+       "코코[강]",
+       "코코 (강아지 이름)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Canis in horto currit et ludit.",
+     "p": "카니스[강] 인 호르토[강] 쿠리트[강] 에트 루디트[강]",
+     "k": "강아지는 정원에서 달리고 놉니다.",
+     "w": [
+      [
+       "Canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ],
+      [
+       "currit",
+       "쿠리트[강]",
+       "달린다 (currere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ludit",
+       "루디트[강]",
+       "논다 (ludere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi canis currit?",
+     "p": "우비[강] 카니스[강] 쿠리트[강]",
+     "k": "강아지는 어디에서 달립니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "currit",
+       "쿠리트[강]",
+       "달린다 (currere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In horto.",
+     "p": "인 호르토[강]",
+     "k": "정원에서입니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nocte in culina dormit.",
+     "p": "노크테[강] 인 쿨리나[강] 도르미트[강]",
+     "k": "밤에는 부엌에서 잡니다.",
+     "w": [
+      [
+       "Nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "culina",
+       "쿨리나[강]",
+       "부엌 (여성)"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi canis nocte dormit?",
+     "p": "우비[강] 카니스[강] 노크테[강] 도르미트[강]",
+     "k": "강아지는 밤에 어디에서 잡니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In culina dormit.",
+     "p": "인 쿨리나[강] 도르미트[강]",
+     "k": "부엌에서 잡니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "culina",
+       "쿨리나[강]",
+       "부엌 (여성)"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    }
+   ],
+   "title": "Familia canem novum accipit",
+   "pron": "파밀리아 카넴 노붐 악키피트",
+   "ko": "가족이 새 강아지를 맞이한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Έρικα θέλει να αγοράσει έναν καινούριο σκύλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θέλει να αγοράσει η Έρικα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Έρικα θέλει να αγοράσει έναν καινούριο σκύλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο υπάλληλος του καταστήματος λέει ότι ο πιο μικρός σκύλος είναι ο πιο φιλικός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποιος είναι ο πιο φιλικός σκύλος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο υπάλληλος του καταστήματος λέει ότι ο πιο μικρός σκύλος είναι ο πιο φιλικός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Έρικα σκέφτεται ότι ο πιο μικρός, ο πιο φιλικός, ο πιο έξυπνος σκύλος είναι ο καλύτερος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Έρικα ελπίζει ότι στα άλλα της κατοικίδια θα αρέσει ο καινούριος σκύλος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι ελπίζει η Έρικα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ελπίζει ότι στα άλλα της κατοικίδια θα αρέσει ο καινούριος σκύλος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κοιτούσε τους σκύλους σε ένα κατάστημα κατοικίδιων ζώων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Που κοιτούσε τους σκύλους?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κοιτούσε τους σκύλους σε ένα κατάστημα κατοικίδιων ζώων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ρώτησε τον υπάλληλο του καταστήματος, “Ποια ράτσα σκύλου είναι η πιο φιλική?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι ρώτησε τον υπάλληλο του καταστήματος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ρώτησε τον υπάλληλο του καταστήματος, “Ποια ράτσα σκύλου είναι η πιο φιλική?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο πιο μικρός σκύλος είναι επίσης ο πιο έξυπνος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποιος είναι ο πιο έξυπνος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο μικρότερος σκύλος είναι ο πιο έξυπνος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η αδερφή μου αποφάσισε να αγοράσει αυτόν που της άρεσε περισσότερο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποιον σκύλο αποφάσισε να αγοράσει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

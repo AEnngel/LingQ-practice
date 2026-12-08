@@ -1,1 +1,848 @@
-{"id":"44a","num":44,"kind":"a","title":"상준이는 혼자 삽니다 · 3인칭 본문","subtitle":"3인칭 본문 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 라틴어·한국어 — 영국 영어 공식 제목 「Martin Lives Alone」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Martinus in parvo conclavi solus habitat.","p":"마르티누스[강] 인 파르보[강] 콘클라비[강] 솔루스[강] 하비타트[강]","k":"마르티누스는 작은 방에서 혼자 삽니다.","w":[["Martinus","마르티누스[강]","마르티누스 (남자 이름)"],["in","인","~안에, ~로"],["parvo","파르보[강]","작은 (남성·중성 여격·탈격)"],["conclavi","콘클라비[강]","방 (conclave의 탈격)"],["solus","솔루스[강]","혼자 (남성)"],["habitat","하비타트[강]","산다 (habitare)"]]},{"lb":"","o":"Mane ipse ientaculum parat.","p":"마네[강] 이프세[강] 옌타쿨룸[강] 파라트[강]","k":"아침에 직접 아침을 만듭니다.","w":[["Mane","마네[강]","아침"],["ipse","이프세[강]","직접, 그 자신"],["ientaculum","옌타쿨룸[강]","아침 식사 (중성)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Postea ad officium it.","p":"포스테아[강] 아드 오피키움[강] 이트[강]","k":"그다음 회사에 갑니다.","w":[["Postea","포스테아[강]","그 후에"],["ad","아드","~에게로, ~로"],["officium","오피키움[강]","일, 직장 (중성)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Vesperi ipse cenam coquit.","p":"베스페리[강] 이프세[강] 케남[강] 코크위트[강]","k":"저녁에는 직접 요리를 합니다.","w":[["Vesperi","베스페리[강]","저녁에"],["ipse","이프세[강]","직접, 그 자신"],["cenam","케남[강]","저녁 식사 (cena의 대격)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"Cubiculum cotidie purgat.","p":"쿠비쿨룸[강] 코티디에[강] 푸르가트[강]","k":"방을 매일 청소합니다.","w":[["Cubiculum","쿠비쿨룸[강]","방 (중성)"],["cotidie","코티디에[강]","매일"],["purgat","푸르가트[강]","청소한다 (purgare)"]]},{"lb":"","o":"Interdum amicos invitat.","p":"인테르둠[강] 아미코스[강] 인비타트[강]","k":"가끔 친구들을 초대합니다.","w":[["Interdum","인테르둠[강]","때때로"],["amicos","아미코스[강]","친구들 (대격)"],["invitat","인비타트[강]","초대한다 (invitare)"]]},{"lb":"","o":"Una cenant et fabulas narrant.","p":"우나[강] 케난트[강] 에트 파불라스[강] 나란트[강]","k":"함께 저녁을 먹고 이야기를 나눕니다.","w":[["Una","우나[강]","함께"],["cenant","케난트[강]","저녁을 먹는다 (cenare)"],["et","에트","그리고"],["fabulas","파불라스[강]","이야기들 (fabula의 대격)"],["narrant","나란트[강]","이야기한다 (narrare)"]]},{"lb":"","o":"Sed saepe solus est.","p":"세드[강] 세페[강] 솔루스[강] 에스트","k":"그러나 자주 혼자입니다.","w":[["Sed","세드[강]","그러나"],["saepe","세페[강]","자주"],["solus","솔루스[강]","혼자 (남성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Tamen vitam suam amat.","p":"타멘[강] 비탐[강] 수암[강] 아마트[강]","k":"그래도 자기 삶을 사랑합니다.","w":[["Tamen","타멘[강]","그래도"],["vitam","비탐[강]","삶 (vita의 대격)"],["suam","수암[강]","자신의 (여성 대격)"],["amat","아마트[강]","사랑한다 (amare)"]]},{"lb":"","o":"Putat se libertatem habere.","p":"푸타트[강] 세 리베르타템[강] 하베레[강]","k":"자기가 자유를 가진다고 생각합니다.","w":[["Putat","푸타트[강]","생각한다 (putare)"],["se","세","자신을 (재귀 대격)"],["libertatem","리베르타템[강]","자유 (libertas의 대격)"],["habere","하베레[강]","가지고 있다 (habere)"]]}],"title":"Martinus solus habitat","pron":"마르티누스 솔루스 하비타트","ko":"마르티누스는 혼자 산다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"마르티누스는 작은 방에서 혼자 삽니다.","p":"","k":"마르티누스는 작은 방에서 혼자 삽니다.","w":[]},{"lb":"","o":"아침에 직접 아침을 만듭니다.","p":"","k":"아침에 직접 아침을 만듭니다.","w":[]},{"lb":"","o":"그다음 회사에 갑니다.","p":"","k":"그다음 회사에 갑니다.","w":[]},{"lb":"","o":"저녁에는 직접 요리를 합니다.","p":"","k":"저녁에는 직접 요리를 합니다.","w":[]},{"lb":"","o":"방을 매일 청소합니다.","p":"","k":"방을 매일 청소합니다.","w":[]},{"lb":"","o":"가끔 친구들을 초대합니다.","p":"","k":"가끔 친구들을 초대합니다.","w":[]},{"lb":"","o":"함께 저녁을 먹고 이야기를 나눕니다.","p":"","k":"함께 저녁을 먹고 이야기를 나눕니다.","w":[]},{"lb":"","o":"그러나 자주 혼자입니다.","p":"","k":"그러나 자주 혼자입니다.","w":[]},{"lb":"","o":"그래도 자기 삶을 사랑합니다.","p":"","k":"그래도 자기 삶을 사랑합니다.","w":[]},{"lb":"","o":"자기가 자유를 가진다고 생각합니다.","p":"","k":"자기가 자유를 가진다고 생각합니다.","w":[]}],"title":"상준이는 혼자 삽니다","pron":"상준이는 혼자 삽니다","ko":"상준이는 혼자 삽니다"}]}
+{
+ "id": "44a",
+ "num": 44,
+ "kind": "a",
+ "title": "상준이는 혼자 삽니다 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "마르티누스는 작은 방에서 혼자 삽니다.",
+     "p": "",
+     "k": "마르티누스는 작은 방에서 혼자 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 직접 아침을 만듭니다.",
+     "p": "",
+     "k": "아침에 직접 아침을 만듭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그다음 회사에 갑니다.",
+     "p": "",
+     "k": "그다음 회사에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁에는 직접 요리를 합니다.",
+     "p": "",
+     "k": "저녁에는 직접 요리를 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "방을 매일 청소합니다.",
+     "p": "",
+     "k": "방을 매일 청소합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가끔 친구들을 초대합니다.",
+     "p": "",
+     "k": "가끔 친구들을 초대합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "함께 저녁을 먹고 이야기를 나눕니다.",
+     "p": "",
+     "k": "함께 저녁을 먹고 이야기를 나눕니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그러나 자주 혼자입니다.",
+     "p": "",
+     "k": "그러나 자주 혼자입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그래도 자기 삶을 사랑합니다.",
+     "p": "",
+     "k": "그래도 자기 삶을 사랑합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "자기가 자유를 가진다고 생각합니다.",
+     "p": "",
+     "k": "자기가 자유를 가진다고 생각합니다.",
+     "w": []
+    }
+   ],
+   "title": "상준이는 혼자 삽니다",
+   "pron": "상준이는 혼자 삽니다",
+   "ko": "상준이는 혼자 삽니다"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin lives alone in a small apartment.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He has to do all the housework alone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But he works a lot, so he never has time to clean.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "His clothes and dishes are always dirty.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He is trying to get dressed for work.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But he doesn't have any clean socks.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He only has a little time before work starts.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He could try to wash them.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He realizes that if he goes to a store before work, he can buy some new socks.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Instead, he decides to try washing all his clothes after work.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin lebt alleine in einer kleinen Wohnung.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er muss die ganze Hausarbeit alleine machen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aber er arbeitet sehr viel, sodass er nie Zeit hat, zu putzen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Seine Wäsche und sein Geschirr sind immer schmutzig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er versucht, sich für die Arbeit anzuziehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aber er hat keine frischen Socken mehr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hat nur noch wenig Zeit bis zum Arbeitsbeginn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er könnte versuchen, sie zu waschen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er bemerkt, dass, wenn er vor der Arbeit in einen Laden ginge, er neue Socken kaufen könnte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vielmehr entscheidet er sich, heute nach der Arbeit zu versuchen, alle seine Kleider zu waschen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin habite seul dans un petit appartement.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il doit faire toutes les tâches ménagères tout seul.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais il travaille beaucoup, alors il n'a jamais le temps de faire le ménage.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ses vêtements et sa vaisselle sont toujours sales.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aujourd'hui, il veut s'habiller pour le travail, mais il n'a pas de chaussettes propres.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il n'a que peu de temps avant le début de son travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il pourrait essayer de les laver.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il se rend compte que si il va dans un magasin avant le travail, il pourra acheter de nouvelles chaussettes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "À la place, il décide d'essayer de laver tous ses vêtements après le travail aujourd'hui.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin woont alleen in een klein appartement.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moet alleen het huishouden doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar hij werkt veel, dus heeft hij nooit tijd om op te ruimen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zijn was en afwas zijn altijd vies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vandaag probeert hij zich aan te kleden voor zijn werk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar hij heeft geen schone sokken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij heeft even de tijd voordat zijn werk begint.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij kan ze proberen te wassen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij realiseert zich dat als hij voor zijn werk naar de winkel gaat, hij nieuwe sokken kan kopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In plaats daarvan besluit hij om na zijn werk al zijn kleren te wassen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin bor alene i en lille lejlighed. Han må gøre al husarbejdet alene.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men han arbejder meget, så han har aldrig tid til at gøre rent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hans vasketøj er altid snavset og opvasken bliver aldrig gjort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I dag forsøger han at tage tøj på til arbejde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men han har ikke nogen rene sokker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han har kun kort tid før arbejdet begynder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han kunne forsøge at vaske dem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han indser at, hvis han går til en butik før arbejde, kunne han købe nogle nye sokker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I stedet beslutter han i dag at forsøge at vaske alt sit tøj efter arbejde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martinus in parvo conclavi solus habitat.",
+     "p": "마르티누스[강] 인 파르보[강] 콘클라비[강] 솔루스[강] 하비타트[강]",
+     "k": "마르티누스는 작은 방에서 혼자 삽니다.",
+     "w": [
+      [
+       "Martinus",
+       "마르티누스[강]",
+       "마르티누스 (남자 이름)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "parvo",
+       "파르보[강]",
+       "작은 (남성·중성 여격·탈격)"
+      ],
+      [
+       "conclavi",
+       "콘클라비[강]",
+       "방 (conclave의 탈격)"
+      ],
+      [
+       "solus",
+       "솔루스[강]",
+       "혼자 (남성)"
+      ],
+      [
+       "habitat",
+       "하비타트[강]",
+       "산다 (habitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane ipse ientaculum parat.",
+     "p": "마네[강] 이프세[강] 옌타쿨룸[강] 파라트[강]",
+     "k": "아침에 직접 아침을 만듭니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "ipse",
+       "이프세[강]",
+       "직접, 그 자신"
+      ],
+      [
+       "ientaculum",
+       "옌타쿨룸[강]",
+       "아침 식사 (중성)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Postea ad officium it.",
+     "p": "포스테아[강] 아드 오피키움[강] 이트[강]",
+     "k": "그다음 회사에 갑니다.",
+     "w": [
+      [
+       "Postea",
+       "포스테아[강]",
+       "그 후에"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "officium",
+       "오피키움[강]",
+       "일, 직장 (중성)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi ipse cenam coquit.",
+     "p": "베스페리[강] 이프세[강] 케남[강] 코크위트[강]",
+     "k": "저녁에는 직접 요리를 합니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "ipse",
+       "이프세[강]",
+       "직접, 그 자신"
+      ],
+      [
+       "cenam",
+       "케남[강]",
+       "저녁 식사 (cena의 대격)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cubiculum cotidie purgat.",
+     "p": "쿠비쿨룸[강] 코티디에[강] 푸르가트[강]",
+     "k": "방을 매일 청소합니다.",
+     "w": [
+      [
+       "Cubiculum",
+       "쿠비쿨룸[강]",
+       "방 (중성)"
+      ],
+      [
+       "cotidie",
+       "코티디에[강]",
+       "매일"
+      ],
+      [
+       "purgat",
+       "푸르가트[강]",
+       "청소한다 (purgare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Interdum amicos invitat.",
+     "p": "인테르둠[강] 아미코스[강] 인비타트[강]",
+     "k": "가끔 친구들을 초대합니다.",
+     "w": [
+      [
+       "Interdum",
+       "인테르둠[강]",
+       "때때로"
+      ],
+      [
+       "amicos",
+       "아미코스[강]",
+       "친구들 (대격)"
+      ],
+      [
+       "invitat",
+       "인비타트[강]",
+       "초대한다 (invitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Una cenant et fabulas narrant.",
+     "p": "우나[강] 케난트[강] 에트 파불라스[강] 나란트[강]",
+     "k": "함께 저녁을 먹고 이야기를 나눕니다.",
+     "w": [
+      [
+       "Una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "cenant",
+       "케난트[강]",
+       "저녁을 먹는다 (cenare)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "fabulas",
+       "파불라스[강]",
+       "이야기들 (fabula의 대격)"
+      ],
+      [
+       "narrant",
+       "나란트[강]",
+       "이야기한다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed saepe solus est.",
+     "p": "세드[강] 세페[강] 솔루스[강] 에스트",
+     "k": "그러나 자주 혼자입니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "solus",
+       "솔루스[강]",
+       "혼자 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tamen vitam suam amat.",
+     "p": "타멘[강] 비탐[강] 수암[강] 아마트[강]",
+     "k": "그래도 자기 삶을 사랑합니다.",
+     "w": [
+      [
+       "Tamen",
+       "타멘[강]",
+       "그래도"
+      ],
+      [
+       "vitam",
+       "비탐[강]",
+       "삶 (vita의 대격)"
+      ],
+      [
+       "suam",
+       "수암[강]",
+       "자신의 (여성 대격)"
+      ],
+      [
+       "amat",
+       "아마트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Putat se libertatem habere.",
+     "p": "푸타트[강] 세 리베르타템[강] 하베레[강]",
+     "k": "자기가 자유를 가진다고 생각합니다.",
+     "w": [
+      [
+       "Putat",
+       "푸타트[강]",
+       "생각한다 (putare)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "libertatem",
+       "리베르타템[강]",
+       "자유 (libertas의 대격)"
+      ],
+      [
+       "habere",
+       "하베레[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Martinus solus habitat",
+   "pron": "마르티누스 솔루스 하비타트",
+   "ko": "마르티누스는 혼자 산다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Μαρίνος ζει μόνος σε ένα μικρό διαμέρισμα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πρέπει να κάνει όλες τις δουλειές του σπιτιού μόνος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά δουλεύει πολύ, έτσι ποτέ δεν έχει χρόνο να καθαρίσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η μπουγάδα και τα πιάτα του είναι πάντα βρώμικα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σήμερα, προσπαθεί να ντυθεί για δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά δεν έχει καθόλου καθαρές κάλτσες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έχει μόνο λίγο χρόνο πριν αρχίσει η δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα μπορούσε να προσπαθήσει να τις πλύνει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Συνειδητοποιεί ότι, αν πάει σε ένα κατάστημα πριν τη δουλειά, θα μπορούσε να αγοράσει μερικές καινούριες κάλτσες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αντί αυτού,αποφάσισε να δοκιμάσει να πλύνει όλα του τα ρούχα μετά τη δουλειά σήμερα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

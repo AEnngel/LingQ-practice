@@ -1,1 +1,1617 @@
-{"id":"50c","num":50,"kind":"c","title":"대학 시간표 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 라틴어·한국어 — 영국 영어 공식 제목 「University Schedule」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Clara tabulam universitatis suae monstrat.","p":"클라라[강] 타불람[강] 우니베르시타티스[강] 수에[강] 몬스트라트[강]","k":"클라라는 자기 대학 시간표를 보여 줍니다.","w":[["Clara","클라라[강]","클라라 (여자 이름)"],["tabulam","타불람[강]","표, 장부 (tabula의 대격)"],["universitatis","우니베르시타티스[강]","대학의 (universitas의 속격)"],["suae","수에[강]","자기 (suus의 여성 속격/여격)"],["monstrat","몬스트라트[강]","보여 준다 (monstrare)"]]},{"lb":"","o":"Quis tabulam monstrat?","p":"크위스[강] 타불람[강] 몬스트라트[강]","k":"누가 시간표를 보여 줍니까?","w":[["Quis","크위스[강]","누구"],["tabulam","타불람[강]","표, 장부 (tabula의 대격)"],["monstrat","몬스트라트[강]","보여 준다 (monstrare)"]]},{"lb":"","o":"Clara monstrat.","p":"클라라[강] 몬스트라트[강]","k":"클라라가 보여 줍니다.","w":[["Clara","클라라[강]","클라라 (여자 이름)"],["monstrat","몬스트라트[강]","보여 준다 (monstrare)"]]},{"lb":"","o":"Die Lunae tres lectiones habet.","p":"디에[강] 루네[강] 트레스[강] 레크티오네스[강] 하베트[강]","k":"월요일에 세 수업이 있습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Lunae","루네[강]","월요일 (Lunae)"],["tres","트레스[강]","셋 (tres)"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Quot lectiones die Lunae habet?","p":"크보트[강] 레크티오네스[강] 디에[강] 루네[강] 하베트[강]","k":"월요일에 수업이 몇 개입니까?","w":[["Quot","크보트[강]","몇"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["die","디에[강]","날에 (dies의 탈격)"],["Lunae","루네[강]","월요일 (Lunae)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Tres lectiones.","p":"트레스[강] 레크티오네스[강]","k":"세 수업입니다.","w":[["Tres","트레스[강]","셋 (tres)"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"]]},{"lb":"","o":"Lectiones mane incipiunt.","p":"레크티오네스[강] 마네[강] 인키피운트[강]","k":"수업은 아침에 시작합니다.","w":[["Lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["mane","마네[강]","아침"],["incipiunt","인키피운트[강]","시작한다 (incipere)"]]},{"lb":"","o":"Quando lectiones incipiunt?","p":"크반도[강] 레크티오네스[강] 인키피운트[강]","k":"수업은 언제 시작합니까?","w":[["Quando","크반도[강]","언제"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["incipiunt","인키피운트[강]","시작한다 (incipere)"]]},{"lb":"","o":"Mane incipiunt.","p":"마네[강] 인키피운트[강]","k":"아침에 시작합니다.","w":[["Mane","마네[강]","아침"],["incipiunt","인키피운트[강]","시작한다 (incipere)"]]},{"lb":"","o":"Die Martis nullas lectiones habet.","p":"디에[강] 마르티스[강] 눌라스[강] 레크티오네스[강] 하베트[강]","k":"화요일에는 수업이 없습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Martis","마르티스[강]","화요일 (Martis)"],["nullas","눌라스[강]","아무 ~도 없는 (nullus의 여성 복수 대격)"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Quot lectiones die Martis habet?","p":"크보트[강] 레크티오네스[강] 디에[강] 마르티스[강] 하베트[강]","k":"화요일에는 수업이 몇 개입니까?","w":[["Quot","크보트[강]","몇"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["die","디에[강]","날에 (dies의 탈격)"],["Martis","마르티스[강]","화요일 (Martis)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Nullas lectiones habet.","p":"눌라스[강] 레크티오네스[강] 하베트[강]","k":"수업이 없습니다.","w":[["Nullas","눌라스[강]","아무 ~도 없는 (nullus의 여성 복수 대격)"],["lectiones","레크티오네스[강]","수업들 (lectio의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"In bibliotheca studet.","p":"인 비블리오테카[강] 스투데트[강]","k":"도서관에서 공부합니다.","w":[["In","인","~안에, ~로"],["bibliotheca","비블리오테카[강]","도서관 (여성)"],["studet","스투데트[강]","공부한다 (studere)"]]},{"lb":"","o":"Ubi studet?","p":"우비[강] 스투데트[강]","k":"어디에서 공부합니까?","w":[["Ubi","우비[강]","어디에서"],["studet","스투데트[강]","공부한다 (studere)"]]},{"lb":"","o":"In bibliotheca.","p":"인 비블리오테카[강]","k":"도서관입니다.","w":[["In","인","~안에, ~로"],["bibliotheca","비블리오테카[강]","도서관 (여성)"]]},{"lb":"","o":"Die Iovis examen magnum est.","p":"디에[강] 이오비스[강] 엑사멘[강] 마그눔[강] 에스트","k":"목요일에는 큰 시험이 있습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Iovis","이오비스[강]","목요일 (Iovis)"],["examen","엑사멘[강]","시험 (중성)"],["magnum","마그눔[강]","큰 (magnus의 중성/남성 대격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Quando examen magnum est?","p":"크반도[강] 엑사멘[강] 마그눔[강] 에스트","k":"언제 큰 시험입니까?","w":[["Quando","크반도[강]","언제"],["examen","엑사멘[강]","시험 (중성)"],["magnum","마그눔[강]","큰 (magnus의 중성/남성 대격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Die Iovis.","p":"디에[강] 이오비스[강]","k":"목요일입니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Iovis","이오비스[강]","목요일 (Iovis)"]]},{"lb":"","o":"Clara tota hebdomada se parat.","p":"클라라[강] 토타[강] 헤브도마다[강] 세 파라트[강]","k":"클라라는 일주일 내내 준비합니다.","w":[["Clara","클라라[강]","클라라 (여자 이름)"],["tota","토타[강]","전체의 (totus의 여성)"],["hebdomada","헤브도마다[강]","주 (여성)"],["se","세","자신을 (재귀 대격)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Quamdiu se parat?","p":"크밤디우[강] 세 파라트[강]","k":"얼마 동안 준비합니까?","w":[["Quamdiu","크밤디우[강]","얼마 동안"],["se","세","자신을 (재귀 대격)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Tota hebdomada.","p":"토타[강] 헤브도마다[강]","k":"일주일 내내입니다.","w":[["Tota","토타[강]","전체의 (totus의 여성)"],["hebdomada","헤브도마다[강]","주 (여성)"]]},{"lb":"","o":"Examina bene superat.","p":"엑사미나[강] 베네[강] 수페라트[강]","k":"시험을 잘 통과합니다.","w":[["Examina","엑사미나[강]","시험들 (examen의 복수)"],["bene","베네[강]","잘"],["superat","수페라트[강]","통과한다, 이긴다 (superare)"]]},{"lb":"","o":"Quomodo examina superat?","p":"크보모도[강] 엑사미나[강] 수페라트[강]","k":"시험을 어떻게 통과합니까?","w":[["Quomodo","크보모도[강]","어떻게"],["examina","엑사미나[강]","시험들 (examen의 복수)"],["superat","수페라트[강]","통과한다, 이긴다 (superare)"]]},{"lb":"","o":"Bene superat.","p":"베네[강] 수페라트[강]","k":"잘 통과합니다.","w":[["Bene","베네[강]","잘"],["superat","수페라트[강]","통과한다, 이긴다 (superare)"]]}],"title":"Tabula universitatis","pron":"타불라 우니베르시타티스","ko":"대학 시간표"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"클라라는 자기 대학 시간표를 보여 줍니다.","p":"","k":"클라라는 자기 대학 시간표를 보여 줍니다.","w":[]},{"lb":"","o":"누가 시간표를 보여 줍니까?","p":"","k":"누가 시간표를 보여 줍니까?","w":[]},{"lb":"","o":"클라라가 보여 줍니다.","p":"","k":"클라라가 보여 줍니다.","w":[]},{"lb":"","o":"월요일에 세 수업이 있습니다.","p":"","k":"월요일에 세 수업이 있습니다.","w":[]},{"lb":"","o":"월요일에 수업이 몇 개입니까?","p":"","k":"월요일에 수업이 몇 개입니까?","w":[]},{"lb":"","o":"세 수업입니다.","p":"","k":"세 수업입니다.","w":[]},{"lb":"","o":"수업은 아침에 시작합니다.","p":"","k":"수업은 아침에 시작합니다.","w":[]},{"lb":"","o":"수업은 언제 시작합니까?","p":"","k":"수업은 언제 시작합니까?","w":[]},{"lb":"","o":"아침에 시작합니다.","p":"","k":"아침에 시작합니다.","w":[]},{"lb":"","o":"화요일에는 수업이 없습니다.","p":"","k":"화요일에는 수업이 없습니다.","w":[]},{"lb":"","o":"화요일에는 수업이 몇 개입니까?","p":"","k":"화요일에는 수업이 몇 개입니까?","w":[]},{"lb":"","o":"수업이 없습니다.","p":"","k":"수업이 없습니다.","w":[]},{"lb":"","o":"도서관에서 공부합니다.","p":"","k":"도서관에서 공부합니다.","w":[]},{"lb":"","o":"어디에서 공부합니까?","p":"","k":"어디에서 공부합니까?","w":[]},{"lb":"","o":"도서관입니다.","p":"","k":"도서관입니다.","w":[]},{"lb":"","o":"목요일에는 큰 시험이 있습니다.","p":"","k":"목요일에는 큰 시험이 있습니다.","w":[]},{"lb":"","o":"언제 큰 시험입니까?","p":"","k":"언제 큰 시험입니까?","w":[]},{"lb":"","o":"목요일입니다.","p":"","k":"목요일입니다.","w":[]},{"lb":"","o":"클라라는 일주일 내내 준비합니다.","p":"","k":"클라라는 일주일 내내 준비합니다.","w":[]},{"lb":"","o":"얼마 동안 준비합니까?","p":"","k":"얼마 동안 준비합니까?","w":[]},{"lb":"","o":"일주일 내내입니다.","p":"","k":"일주일 내내입니다.","w":[]},{"lb":"","o":"시험을 잘 통과합니다.","p":"","k":"시험을 잘 통과합니다.","w":[]},{"lb":"","o":"시험을 어떻게 통과합니까?","p":"","k":"시험을 어떻게 통과합니까?","w":[]},{"lb":"","o":"잘 통과합니다.","p":"","k":"잘 통과합니다.","w":[]}],"title":"대학 시간표","pron":"대학 시간표","ko":"대학 시간표"}]}
+{
+ "id": "50c",
+ "num": 50,
+ "kind": "c",
+ "title": "대학 시간표 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "클라라는 자기 대학 시간표를 보여 줍니다.",
+     "p": "",
+     "k": "클라라는 자기 대학 시간표를 보여 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 시간표를 보여 줍니까?",
+     "p": "",
+     "k": "누가 시간표를 보여 줍니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "클라라가 보여 줍니다.",
+     "p": "",
+     "k": "클라라가 보여 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "월요일에 세 수업이 있습니다.",
+     "p": "",
+     "k": "월요일에 세 수업이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "월요일에 수업이 몇 개입니까?",
+     "p": "",
+     "k": "월요일에 수업이 몇 개입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "세 수업입니다.",
+     "p": "",
+     "k": "세 수업입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "수업은 아침에 시작합니다.",
+     "p": "",
+     "k": "수업은 아침에 시작합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "수업은 언제 시작합니까?",
+     "p": "",
+     "k": "수업은 언제 시작합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 시작합니다.",
+     "p": "",
+     "k": "아침에 시작합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "화요일에는 수업이 없습니다.",
+     "p": "",
+     "k": "화요일에는 수업이 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "화요일에는 수업이 몇 개입니까?",
+     "p": "",
+     "k": "화요일에는 수업이 몇 개입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "수업이 없습니다.",
+     "p": "",
+     "k": "수업이 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "도서관에서 공부합니다.",
+     "p": "",
+     "k": "도서관에서 공부합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어디에서 공부합니까?",
+     "p": "",
+     "k": "어디에서 공부합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "도서관입니다.",
+     "p": "",
+     "k": "도서관입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "목요일에는 큰 시험이 있습니다.",
+     "p": "",
+     "k": "목요일에는 큰 시험이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 큰 시험입니까?",
+     "p": "",
+     "k": "언제 큰 시험입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "목요일입니다.",
+     "p": "",
+     "k": "목요일입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "클라라는 일주일 내내 준비합니다.",
+     "p": "",
+     "k": "클라라는 일주일 내내 준비합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "얼마 동안 준비합니까?",
+     "p": "",
+     "k": "얼마 동안 준비합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "일주일 내내입니다.",
+     "p": "",
+     "k": "일주일 내내입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "시험을 잘 통과합니다.",
+     "p": "",
+     "k": "시험을 잘 통과합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "시험을 어떻게 통과합니까?",
+     "p": "",
+     "k": "시험을 어떻게 통과합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "잘 통과합니다.",
+     "p": "",
+     "k": "잘 통과합니다.",
+     "w": []
+    }
+   ],
+   "title": "대학 시간표",
+   "pron": "대학 시간표",
+   "ko": "대학 시간표"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Marty has been organizing his university schedule.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What has Marty been organizing?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marty has been organizing his university schedule.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He intends to graduate at the end of this year.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When does he intend to graduate?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He intends to graduate at the end of this year.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Therefore, he has to select the appropriate number of classes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How many classes does he have to select?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He has to select the appropriate number of classes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "One class he has selected is Sociology.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What is one class he has selected?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "One class he has selected is Sociology.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The students are majoring in Humanities.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What are the students majoring in?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The students are majoring in Humanities.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The students must take Sociology to meet the degree requirements.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why must the students take Sociology?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The students must take Sociology to meet the degree requirements.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Maxime a organisé son emploi du temps universitaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Maxime a organisé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maxime a organisé son emploi du temps universitaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a l'intention de terminer ses études à la fin de cette année.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand a-t-il l'intention de terminer ses études ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a l'intention de terminer ses études à la fin de cette année.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Par conséquent, il doit sélectionner un nombre de cours approprié.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Combien de cours doit-il sélectionner ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il doit sélectionner un nombre de cours approprié.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Un des cours qu'il a choisi est la sociologie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quelle classe a-t-il choisie ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Un des cours qu'il a choisi est la sociologie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les étudiants se spécialisent en sciences humaines.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que font les étudiants ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les étudiants se spécialisent en sciences humaines.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les étudiants doivent prendre le cours de sociologie pour répondre aux exigences du diplôme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi les étudiants doivent-ils suivre le cours de sociologie ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les étudiants doivent prendre le cours de sociologie pour répondre aux exigences du diplôme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ne savent pas trop pourquoi cela est nécessaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que les étudiants comprennent pourquoi cela est-t-il nécessaire ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, ils ne savent pas trop pourquoi cela est nécessaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils espèrent que le cours de sociologie ne sera pas trop ennuyeux.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Souhaitent-ils que le cours de sociologie soient ennuyeux ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, ils espèrent que le cours de sociologie ne sera pas trop ennuyeux.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mark deelt zijn rooster van de universiteit in.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat deelt Mark in?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mark deelt zijn rooster van de universiteit in.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij wil aan het eind van het jaar afstuderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer wil hij afstuderen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij wil aan het eind van het jaar afstuderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moet een geschikt aantal vakken kiezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoeveel vakken moet hij kiezen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moet een geschikt aantal vakken kiezen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sociologie is een van de vakken die hij heeft gekozen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat is een van de vakken die hij heeft gekozen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sociologie is een van de vakken die hij heeft gekozen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De studenten studeren af in geesteswetenschappen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar studeren de studenten in af?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De studenten studeren af in geesteswetenschappen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De studenten moeten sociologie volgen om aan de afstudeereisen te voldoen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom moeten de studenten sociologie volgen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De studenten moeten sociologie volgen om aan de afstudeereisen te voldoen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze snappen niet waarom dit nodig is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Snappen de studenten waarom dit nodig is?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, ze snappen niet waarom dit nodig is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hopen dat sociologie niet te saai zal zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Willen ze dat sociologie saai zal zijn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, ze hopen dat sociologie niet te saai zal zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bjørn tilrettelægger sin læseplan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad tilrettelægger Bjørn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bjørn tilrettelægger sin læseplan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han planlægger at tage afslutningseksamen i slutningen af året.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår vil han gerne tage afslutningseksamen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han planlægger at tage afslutningseksamen i slutningen af året.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derfor skal han vælge den rigtige kombination af kurser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor mange kurser skal han vælge?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han skal vælge den rigtige kombination af kurser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et kursus, som han har valgt, er sociologi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvilket er et af kurserne, som han har valgt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et kursus, som han har valgt, er sociologi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Studenterne tager kandidatuddannelsen inden for humaniora.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad studerer studenterne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Studenterne tager kandidatuddannelsen inden for humaniora.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Studenterne skal tage sociologikurset for at møde kravene til afslutningseksaminerne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor skal studenterne tage Sociologikurset?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Studenterne skal tage sociologi-kurset for at møde kravene til afslutningseksaminerne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De er ikke sikre på, hvorfor det er nødvendigt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Forstår studenterne, hvorfor dette er nødvendigt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, de er ikke sikre på, hvorfor dette er nødvendigt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De håber, at sociologikurset ikke vil være for kedeligt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ønsker de, at sociologikurset skal være kedeligt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, de håber, at sociologikurset ikke vil være for kedeligt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Clara tabulam universitatis suae monstrat.",
+     "p": "클라라[강] 타불람[강] 우니베르시타티스[강] 수에[강] 몬스트라트[강]",
+     "k": "클라라는 자기 대학 시간표를 보여 줍니다.",
+     "w": [
+      [
+       "Clara",
+       "클라라[강]",
+       "클라라 (여자 이름)"
+      ],
+      [
+       "tabulam",
+       "타불람[강]",
+       "표, 장부 (tabula의 대격)"
+      ],
+      [
+       "universitatis",
+       "우니베르시타티스[강]",
+       "대학의 (universitas의 속격)"
+      ],
+      [
+       "suae",
+       "수에[강]",
+       "자기 (suus의 여성 속격/여격)"
+      ],
+      [
+       "monstrat",
+       "몬스트라트[강]",
+       "보여 준다 (monstrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis tabulam monstrat?",
+     "p": "크위스[강] 타불람[강] 몬스트라트[강]",
+     "k": "누가 시간표를 보여 줍니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "tabulam",
+       "타불람[강]",
+       "표, 장부 (tabula의 대격)"
+      ],
+      [
+       "monstrat",
+       "몬스트라트[강]",
+       "보여 준다 (monstrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Clara monstrat.",
+     "p": "클라라[강] 몬스트라트[강]",
+     "k": "클라라가 보여 줍니다.",
+     "w": [
+      [
+       "Clara",
+       "클라라[강]",
+       "클라라 (여자 이름)"
+      ],
+      [
+       "monstrat",
+       "몬스트라트[강]",
+       "보여 준다 (monstrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Lunae tres lectiones habet.",
+     "p": "디에[강] 루네[강] 트레스[강] 레크티오네스[강] 하베트[강]",
+     "k": "월요일에 세 수업이 있습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Lunae",
+       "루네[강]",
+       "월요일 (Lunae)"
+      ],
+      [
+       "tres",
+       "트레스[강]",
+       "셋 (tres)"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot lectiones die Lunae habet?",
+     "p": "크보트[강] 레크티오네스[강] 디에[강] 루네[강] 하베트[강]",
+     "k": "월요일에 수업이 몇 개입니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Lunae",
+       "루네[강]",
+       "월요일 (Lunae)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tres lectiones.",
+     "p": "트레스[강] 레크티오네스[강]",
+     "k": "세 수업입니다.",
+     "w": [
+      [
+       "Tres",
+       "트레스[강]",
+       "셋 (tres)"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Lectiones mane incipiunt.",
+     "p": "레크티오네스[강] 마네[강] 인키피운트[강]",
+     "k": "수업은 아침에 시작합니다.",
+     "w": [
+      [
+       "Lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "incipiunt",
+       "인키피운트[강]",
+       "시작한다 (incipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando lectiones incipiunt?",
+     "p": "크반도[강] 레크티오네스[강] 인키피운트[강]",
+     "k": "수업은 언제 시작합니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "incipiunt",
+       "인키피운트[강]",
+       "시작한다 (incipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane incipiunt.",
+     "p": "마네[강] 인키피운트[강]",
+     "k": "아침에 시작합니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "incipiunt",
+       "인키피운트[강]",
+       "시작한다 (incipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Martis nullas lectiones habet.",
+     "p": "디에[강] 마르티스[강] 눌라스[강] 레크티오네스[강] 하베트[강]",
+     "k": "화요일에는 수업이 없습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Martis",
+       "마르티스[강]",
+       "화요일 (Martis)"
+      ],
+      [
+       "nullas",
+       "눌라스[강]",
+       "아무 ~도 없는 (nullus의 여성 복수 대격)"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot lectiones die Martis habet?",
+     "p": "크보트[강] 레크티오네스[강] 디에[강] 마르티스[강] 하베트[강]",
+     "k": "화요일에는 수업이 몇 개입니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Martis",
+       "마르티스[강]",
+       "화요일 (Martis)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nullas lectiones habet.",
+     "p": "눌라스[강] 레크티오네스[강] 하베트[강]",
+     "k": "수업이 없습니다.",
+     "w": [
+      [
+       "Nullas",
+       "눌라스[강]",
+       "아무 ~도 없는 (nullus의 여성 복수 대격)"
+      ],
+      [
+       "lectiones",
+       "레크티오네스[강]",
+       "수업들 (lectio의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In bibliotheca studet.",
+     "p": "인 비블리오테카[강] 스투데트[강]",
+     "k": "도서관에서 공부합니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "bibliotheca",
+       "비블리오테카[강]",
+       "도서관 (여성)"
+      ],
+      [
+       "studet",
+       "스투데트[강]",
+       "공부한다 (studere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi studet?",
+     "p": "우비[강] 스투데트[강]",
+     "k": "어디에서 공부합니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "studet",
+       "스투데트[강]",
+       "공부한다 (studere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In bibliotheca.",
+     "p": "인 비블리오테카[강]",
+     "k": "도서관입니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "bibliotheca",
+       "비블리오테카[강]",
+       "도서관 (여성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Iovis examen magnum est.",
+     "p": "디에[강] 이오비스[강] 엑사멘[강] 마그눔[강] 에스트",
+     "k": "목요일에는 큰 시험이 있습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Iovis",
+       "이오비스[강]",
+       "목요일 (Iovis)"
+      ],
+      [
+       "examen",
+       "엑사멘[강]",
+       "시험 (중성)"
+      ],
+      [
+       "magnum",
+       "마그눔[강]",
+       "큰 (magnus의 중성/남성 대격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando examen magnum est?",
+     "p": "크반도[강] 엑사멘[강] 마그눔[강] 에스트",
+     "k": "언제 큰 시험입니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "examen",
+       "엑사멘[강]",
+       "시험 (중성)"
+      ],
+      [
+       "magnum",
+       "마그눔[강]",
+       "큰 (magnus의 중성/남성 대격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Iovis.",
+     "p": "디에[강] 이오비스[강]",
+     "k": "목요일입니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Iovis",
+       "이오비스[강]",
+       "목요일 (Iovis)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Clara tota hebdomada se parat.",
+     "p": "클라라[강] 토타[강] 헤브도마다[강] 세 파라트[강]",
+     "k": "클라라는 일주일 내내 준비합니다.",
+     "w": [
+      [
+       "Clara",
+       "클라라[강]",
+       "클라라 (여자 이름)"
+      ],
+      [
+       "tota",
+       "토타[강]",
+       "전체의 (totus의 여성)"
+      ],
+      [
+       "hebdomada",
+       "헤브도마다[강]",
+       "주 (여성)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quamdiu se parat?",
+     "p": "크밤디우[강] 세 파라트[강]",
+     "k": "얼마 동안 준비합니까?",
+     "w": [
+      [
+       "Quamdiu",
+       "크밤디우[강]",
+       "얼마 동안"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tota hebdomada.",
+     "p": "토타[강] 헤브도마다[강]",
+     "k": "일주일 내내입니다.",
+     "w": [
+      [
+       "Tota",
+       "토타[강]",
+       "전체의 (totus의 여성)"
+      ],
+      [
+       "hebdomada",
+       "헤브도마다[강]",
+       "주 (여성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Examina bene superat.",
+     "p": "엑사미나[강] 베네[강] 수페라트[강]",
+     "k": "시험을 잘 통과합니다.",
+     "w": [
+      [
+       "Examina",
+       "엑사미나[강]",
+       "시험들 (examen의 복수)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "superat",
+       "수페라트[강]",
+       "통과한다, 이긴다 (superare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quomodo examina superat?",
+     "p": "크보모도[강] 엑사미나[강] 수페라트[강]",
+     "k": "시험을 어떻게 통과합니까?",
+     "w": [
+      [
+       "Quomodo",
+       "크보모도[강]",
+       "어떻게"
+      ],
+      [
+       "examina",
+       "엑사미나[강]",
+       "시험들 (examen의 복수)"
+      ],
+      [
+       "superat",
+       "수페라트[강]",
+       "통과한다, 이긴다 (superare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Bene superat.",
+     "p": "베네[강] 수페라트[강]",
+     "k": "잘 통과합니다.",
+     "w": [
+      [
+       "Bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "superat",
+       "수페라트[강]",
+       "통과한다, 이긴다 (superare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Tabula universitatis",
+   "pron": "타불라 우니베르시타티스",
+   "ko": "대학 시간표"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Μαρτίνος οργάνωνε το πρόγραμμά του για το πανεπιστήμιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι οργάνωνε ο Μαρτίνος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Μαρτίνος οργάνωνε το πρόγραμμά του για το πανεπιστήμιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκοπεύει να αποφοιτήσει στο τέλος αυτού του χρόνου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε σκοπεύει να αποφοιτήσει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκοπεύει να αποφοιτήσει στο τέλος αυτού του χρόνου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γι' αυτό, πρέπει να επιλέξει τον κατάλληλο αριθμό μαθημάτων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσα μαθήματα πρέπει να επιλέξει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πρέπει να επιλέξει τον κατάλληλο αριθμό μαθημάτων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ένα μάθημα που πρέπει να επιλέξει είναι η κοινωνιολογία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μπορείς να πεις το όνομα ενός μαθήματος που πρέπει να επιλέξει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ένα μάθημα που πρέπει να επιλέξει είναι η κοινωνιολογία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι φοιτητές ειδικεύονται στις κλασικές σπουδές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σε ποιο θέμα ειδικεύονται οι φοιτητές?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι φοιτητές ειδικεύονται στις κλασικές σπουδές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι φοιτητές χρειάζεται να πάρουν την κοινωνιολογία για να πληρούν τις απαιτήσεις του πτυχίου τους.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί πρέπει οι φοιτητές να πάρουν την κοινωνιολογία?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι φοιτητές πρέπει να πάρουν την κοινωνιολογία για να πληρούν τις απαιτήσεις του πτυχίου τους.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν είναι σίγουροι γιατί αυτό είναι απαραίτητο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Καταλαβαίνουν οι φοιτητές γιατί αυτό είναι απαραίτητο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, δεν είναι σίγουροι, γιατί αυτό είναι απαραίτητο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ελπίζουν ότι το μάθημα της κοινωνιολογίας δεν θα είναι πολύ βαρετό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

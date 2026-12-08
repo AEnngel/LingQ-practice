@@ -1,1 +1,819 @@
-{"id":"54a","num":54,"kind":"a","title":"공원에 있는 지원이 · 3인칭 본문","subtitle":"3인칭 본문 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 라틴어·한국어 — 영국 영어 공식 제목 「Mariah At The Park」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Maria die Solis in hortum publicum it.","p":"마리아[강] 디에[강] 솔리스[강] 인 호르툼[강] 푸블리쿰[강] 이트[강]","k":"마리아는 일요일에 공원에 갑니다.","w":[["Maria","마리아[강]","마리아 (여자 이름)"],["die","디에[강]","날에 (dies의 탈격)"],["Solis","솔리스[강]","해의, 일요일의 (sol의 속격)"],["in","인","~안에, ~로"],["hortum","호르툼[강]","정원 (hortus의 대격)"],["publicum","푸블리쿰[강]","공공의 (중성)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Mane aer frigidus et serenus est.","p":"마네[강] 에르[강] 프리기두스[강] 에트 세레누스[강] 에스트","k":"아침 공기는 차갑고 맑습니다.","w":[["Mane","마네[강]","아침"],["aer","에르[강]","공기 (남성)"],["frigidus","프리기두스[강]","차가운 (남성)"],["et","에트","그리고"],["serenus","세레누스[강]","맑은 (남성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Per vias ambulat et arbores spectat.","p":"페르 비아스[강] 암불라트[강] 에트 아르보레스[강] 스페크타트[강]","k":"길을 따라 걸으며 나무를 봅니다.","w":[["Per","페르","~을 통해, ~을 따라"],["vias","비아스[강]","길들 (via의 복수 대격)"],["ambulat","암불라트[강]","걷는다 (ambulare)"],["et","에트","그리고"],["arbores","아르보레스[강]","나무들 (arbor의 복수)"],["spectat","스페크타트[강]","본다 (spectare)"]]},{"lb":"","o":"Anates in stagno natant.","p":"아나테스[강] 인 스타그노[강] 나탄트[강]","k":"오리들이 연못에서 헤엄칩니다.","w":[["Anates","아나테스[강]","오리들 (anas의 복수)"],["in","인","~안에, ~로"],["stagno","스타그노[강]","연못 (stagnum의 탈격)"],["natant","나탄트[강]","헤엄친다 (natare)"]]},{"lb":"","o":"Eas pane pascit.","p":"에아스[강] 파네[강] 파스키트[강]","k":"그들에게 빵을 먹입니다.","w":[["Eas","에아스[강]","그들을 (여성 대격)"],["pane","파네[강]","빵 (panis의 탈격)"],["pascit","파스키트[강]","먹인다 (pascere)"]]},{"lb":"","o":"In scamno sedet et librum legit.","p":"인 스캄노[강] 세데트[강] 에트 리브룸[강] 레기트[강]","k":"벤치에 앉아 책을 읽습니다.","w":[["In","인","~안에, ~로"],["scamno","스캄노[강]","벤치 (scamnum의 탈격)"],["sedet","세데트[강]","앉아 있다 (sedere)"],["et","에트","그리고"],["librum","리브룸[강]","책 (liber의 대격)"],["legit","레기트[강]","읽는다 (legere)"]]},{"lb":"","o":"Amicum ibi videt.","p":"아미쿰[강] 이비[강] 비데트[강]","k":"거기서 친구를 만납니다.","w":[["Amicum","아미쿰[강]","친구를 (amicus의 대격)"],["ibi","이비[강]","거기에"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Una ambulant et loquuntur.","p":"우나[강] 암불란트[강] 에트 로크분투르[강]","k":"함께 걷고 이야기합니다.","w":[["Una","우나[강]","함께"],["ambulant","암불란트[강]","걷는다 (ambulare)"],["et","에트","그리고"],["loquuntur","로크분투르[강]","말한다 (loqui의 복수)"]]},{"lb":"","o":"Sole occidente domum redit.","p":"솔레[강] 오키덴테[강] 도뭄[강] 레디트[강]","k":"해가 질 때 집으로 돌아갑니다.","w":[["Sole","솔레[강]","해가 (sol의 탈격)"],["occidente","오키덴테[강]","질 때 (occidere의 탈격)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Laeta est.","p":"레타[강] 에스트","k":"기분이 좋습니다.","w":[["Laeta","레타[강]","기쁜 (laetus의 여성)"],["est","에스트","~이다 (esse)"]]}],"title":"Maria in horto publico","pron":"마리아 인 호르토 푸블리코","ko":"공원에 있는 마리아"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"마리아는 일요일에 공원에 갑니다.","p":"","k":"마리아는 일요일에 공원에 갑니다.","w":[]},{"lb":"","o":"아침 공기는 차갑고 맑습니다.","p":"","k":"아침 공기는 차갑고 맑습니다.","w":[]},{"lb":"","o":"길을 따라 걸으며 나무를 봅니다.","p":"","k":"길을 따라 걸으며 나무를 봅니다.","w":[]},{"lb":"","o":"오리들이 연못에서 헤엄칩니다.","p":"","k":"오리들이 연못에서 헤엄칩니다.","w":[]},{"lb":"","o":"그들에게 빵을 먹입니다.","p":"","k":"그들에게 빵을 먹입니다.","w":[]},{"lb":"","o":"벤치에 앉아 책을 읽습니다.","p":"","k":"벤치에 앉아 책을 읽습니다.","w":[]},{"lb":"","o":"거기서 친구를 만납니다.","p":"","k":"거기서 친구를 만납니다.","w":[]},{"lb":"","o":"함께 걷고 이야기합니다.","p":"","k":"함께 걷고 이야기합니다.","w":[]},{"lb":"","o":"해가 질 때 집으로 돌아갑니다.","p":"","k":"해가 질 때 집으로 돌아갑니다.","w":[]},{"lb":"","o":"기분이 좋습니다.","p":"","k":"기분이 좋습니다.","w":[]}],"title":"공원에 있는 지원이","pron":"공원에 있는 지원이","ko":"공원에 있는 지원이"}]}
+{
+ "id": "54a",
+ "num": 54,
+ "kind": "a",
+ "title": "공원에 있는 지원이 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Mariah At The Park」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "마리아는 일요일에 공원에 갑니다.",
+     "p": "",
+     "k": "마리아는 일요일에 공원에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침 공기는 차갑고 맑습니다.",
+     "p": "",
+     "k": "아침 공기는 차갑고 맑습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길을 따라 걸으며 나무를 봅니다.",
+     "p": "",
+     "k": "길을 따라 걸으며 나무를 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오리들이 연못에서 헤엄칩니다.",
+     "p": "",
+     "k": "오리들이 연못에서 헤엄칩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들에게 빵을 먹입니다.",
+     "p": "",
+     "k": "그들에게 빵을 먹입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "벤치에 앉아 책을 읽습니다.",
+     "p": "",
+     "k": "벤치에 앉아 책을 읽습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "거기서 친구를 만납니다.",
+     "p": "",
+     "k": "거기서 친구를 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "함께 걷고 이야기합니다.",
+     "p": "",
+     "k": "함께 걷고 이야기합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "해가 질 때 집으로 돌아갑니다.",
+     "p": "",
+     "k": "해가 질 때 집으로 돌아갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기분이 좋습니다.",
+     "p": "",
+     "k": "기분이 좋습니다.",
+     "w": []
+    }
+   ],
+   "title": "공원에 있는 지원이",
+   "pron": "공원에 있는 지원이",
+   "ko": "공원에 있는 지원이"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mariah is stranded at the park.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She'd gone to a summer music festival there, but it had ended later than she'd expected.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Now, the buses have stopped running, and there are hundreds of people trying to leave at once.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mariah has requested an Uber driver on her phone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She's never used Uber before and hopes it's safe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She's watching the car approaching on her phone screen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It seems to be moving very slowly.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Next time, she'll leave before the buses stop running.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Maria ist im Park gestrandet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie war dort zu einem Sommer-Musikfestival gegangen, aber es endete später, als sie erwartet hatte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jetzt fahren die Busse nicht mehr und es gibt Hunderte von Leuten, die auf einmal versuchen, den Park zu verlassen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maria hat mit dem Handy einen Uber-Fahrer angefordert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hat Uber noch nie vorher benutzt und hofft, dass es sicher ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie beobachtet auf dem Handy-Bildschirm, wie sich das Auto nähert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es scheint sich sehr langsam zu bewegen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nächstes Mal wird sie nach Hause gehen, bevor die Busse nicht mehr fahren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Cécile est bloquée au parc.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle était partie assister à un festival de musique d'été là-bas, mais cela s'était terminé plus tard que prévu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maintenant, les bus ont cessé de circuler,et il y a des centaines de personnes qui essaient de partir en même temps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cécile a contacté un chauffeur Uber avec son téléphone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle n'a jamais utilisé Uber auparavant et espère que ce sera sûr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle regarde la voiture approcher sur l'écran de son téléphone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle semble avancer très lentement.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La prochaine fois, elle partira avant la fin pour attraper un bus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Maria is in het park gestrand.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze was in het park naar een muziekfestival geweest, maar dat eindigde later dan ze had verwacht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu rijden er geen bussen meer, en proberen honderden mensen tegelijkertijd te vertrekken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maria heeft via haar telefoon een Uber geregeld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze heeft Uber nog nooit gebruikt en hoopt dat het veilig is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze ziet de auto op haar telefoonscherm aankomen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het lijkt alsof de auto niet snel rijdt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De volgende keer zal ze vertrekken als er nog bussen rijden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu doet Paul, een vriend van Maria, mee in het verhaal:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Lærke er strandet i en park.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun var gået til en sommermusikfestival der og den sluttede senere, end hun forventede.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu er busserne stoppet med at køre og hundreder af mennesker forsøger samtidigt at forlade stedet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lærke har bestilt en Uber med sin mobil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun har aldrig benyttet Uber før og håber, at det er sikkert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun ser på mobilen, at vognen nærmer sig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det lader til, at den bevæger sig meget langsomt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Næste gang vil hun forlade parken, før busserne stopper med at køre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu er Lærkes ven, Anker, i historien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Maria die Solis in hortum publicum it.",
+     "p": "마리아[강] 디에[강] 솔리스[강] 인 호르툼[강] 푸블리쿰[강] 이트[강]",
+     "k": "마리아는 일요일에 공원에 갑니다.",
+     "w": [
+      [
+       "Maria",
+       "마리아[강]",
+       "마리아 (여자 이름)"
+      ],
+      [
+       "die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Solis",
+       "솔리스[강]",
+       "해의, 일요일의 (sol의 속격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "hortum",
+       "호르툼[강]",
+       "정원 (hortus의 대격)"
+      ],
+      [
+       "publicum",
+       "푸블리쿰[강]",
+       "공공의 (중성)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane aer frigidus et serenus est.",
+     "p": "마네[강] 에르[강] 프리기두스[강] 에트 세레누스[강] 에스트",
+     "k": "아침 공기는 차갑고 맑습니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "aer",
+       "에르[강]",
+       "공기 (남성)"
+      ],
+      [
+       "frigidus",
+       "프리기두스[강]",
+       "차가운 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "serenus",
+       "세레누스[강]",
+       "맑은 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Per vias ambulat et arbores spectat.",
+     "p": "페르 비아스[강] 암불라트[강] 에트 아르보레스[강] 스페크타트[강]",
+     "k": "길을 따라 걸으며 나무를 봅니다.",
+     "w": [
+      [
+       "Per",
+       "페르",
+       "~을 통해, ~을 따라"
+      ],
+      [
+       "vias",
+       "비아스[강]",
+       "길들 (via의 복수 대격)"
+      ],
+      [
+       "ambulat",
+       "암불라트[강]",
+       "걷는다 (ambulare)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "arbores",
+       "아르보레스[강]",
+       "나무들 (arbor의 복수)"
+      ],
+      [
+       "spectat",
+       "스페크타트[강]",
+       "본다 (spectare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Anates in stagno natant.",
+     "p": "아나테스[강] 인 스타그노[강] 나탄트[강]",
+     "k": "오리들이 연못에서 헤엄칩니다.",
+     "w": [
+      [
+       "Anates",
+       "아나테스[강]",
+       "오리들 (anas의 복수)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "stagno",
+       "스타그노[강]",
+       "연못 (stagnum의 탈격)"
+      ],
+      [
+       "natant",
+       "나탄트[강]",
+       "헤엄친다 (natare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Eas pane pascit.",
+     "p": "에아스[강] 파네[강] 파스키트[강]",
+     "k": "그들에게 빵을 먹입니다.",
+     "w": [
+      [
+       "Eas",
+       "에아스[강]",
+       "그들을 (여성 대격)"
+      ],
+      [
+       "pane",
+       "파네[강]",
+       "빵 (panis의 탈격)"
+      ],
+      [
+       "pascit",
+       "파스키트[강]",
+       "먹인다 (pascere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In scamno sedet et librum legit.",
+     "p": "인 스캄노[강] 세데트[강] 에트 리브룸[강] 레기트[강]",
+     "k": "벤치에 앉아 책을 읽습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "scamno",
+       "스캄노[강]",
+       "벤치 (scamnum의 탈격)"
+      ],
+      [
+       "sedet",
+       "세데트[강]",
+       "앉아 있다 (sedere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "legit",
+       "레기트[강]",
+       "읽는다 (legere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicum ibi videt.",
+     "p": "아미쿰[강] 이비[강] 비데트[강]",
+     "k": "거기서 친구를 만납니다.",
+     "w": [
+      [
+       "Amicum",
+       "아미쿰[강]",
+       "친구를 (amicus의 대격)"
+      ],
+      [
+       "ibi",
+       "이비[강]",
+       "거기에"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Una ambulant et loquuntur.",
+     "p": "우나[강] 암불란트[강] 에트 로크분투르[강]",
+     "k": "함께 걷고 이야기합니다.",
+     "w": [
+      [
+       "Una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "ambulant",
+       "암불란트[강]",
+       "걷는다 (ambulare)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "loquuntur",
+       "로크분투르[강]",
+       "말한다 (loqui의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sole occidente domum redit.",
+     "p": "솔레[강] 오키덴테[강] 도뭄[강] 레디트[강]",
+     "k": "해가 질 때 집으로 돌아갑니다.",
+     "w": [
+      [
+       "Sole",
+       "솔레[강]",
+       "해가 (sol의 탈격)"
+      ],
+      [
+       "occidente",
+       "오키덴테[강]",
+       "질 때 (occidere의 탈격)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Laeta est.",
+     "p": "레타[강] 에스트",
+     "k": "기분이 좋습니다.",
+     "w": [
+      [
+       "Laeta",
+       "레타[강]",
+       "기쁜 (laetus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    }
+   ],
+   "title": "Maria in horto publico",
+   "pron": "마리아 인 호르토 푸블리코",
+   "ko": "공원에 있는 마리아"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Μαρία έχει ξεμείνει στο πάρκο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε πάει σε μια καλοκαιρινή συναυλία εκεί, αλλά τελείωσε αργότερα από ό,τι περίμενε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τώρα, τα λεωφορεία έχουν σταματήσει, και υπάρχουν εκατοντάδες άνθρωποι που προσπαθούν να φύγουν ταυτόχρονα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Μαρία ζήτησε έναν οδηγό από το Uber μέσω του τηλεφώνου της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν έχει χρησιμοποιήσει το Uber ποτέ πριν και ελπίζει ότι είναι ασφαλές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρακολουθεί το αυτοκίνητο να προσεγγίζει στην οθόνη του τηλεφώνου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Φαίνεται να κινείται πολύ αργά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Την επόμενη φορά, θα φύγει πριν σταματήσουν τα λεωφορεία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τώρα ο φίλος της Μαρίας, ο Παύλος, είναι στην ιστορία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

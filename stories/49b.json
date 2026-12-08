@@ -1,1 +1,812 @@
-{"id":"49b","num":49,"kind":"b","title":"잠을 자고 싶어요 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 라틴어·한국어 — 영국 영어 공식 제목 「Trying To Go to Sleep」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Nocte dormire non possum.","p":"노크테[강] 도르미레[강] 논 포숨[강]","k":"저는 밤에 잠을 잘 수 없습니다.","w":[["Nocte","노크테[강]","밤에 (nox의 탈격)"],["dormire","도르미레[강]","자다 (dormire)"],["non","논","아니다, ~않다"],["possum","포숨[강]","~할 수 있다 (posse)"]]},{"lb":"","o":"In lecto diu iaceo.","p":"인 레크토[강] 디우[강] 이아케오[강]","k":"침대에 오래 누워 있습니다.","w":[["In","인","~안에, ~로"],["lecto","레크토[강]","침대 (lectus의 탈격)"],["diu","디우[강]","오래"],["iaceo","이아케오[강]","눕는다 (iacere)"]]},{"lb":"","o":"Calidum lac bibo.","p":"칼리둠[강] 라크[강] 비보[강]","k":"따뜻한 우유를 마십니다.","w":[["Calidum","칼리둠[강]","따뜻한 (중성)"],["lac","라크[강]","우유 (중성)"],["bibo","비보[강]","마신다 (bibere)"]]},{"lb":"","o":"Librum paulum lego.","p":"리브룸[강] 파울룸[강] 레고[강]","k":"책을 조금 읽습니다.","w":[["Librum","리브룸[강]","책 (liber의 대격)"],["paulum","파울룸[강]","조금"],["lego","레고[강]","읽습니다 (legere)"]]},{"lb":"","o":"Fenestram aperio.","p":"페네스트람[강] 아페리오[강]","k":"창문을 엽니다.","w":[["Fenestram","페네스트람[강]","창문 (fenestra의 대격)"],["aperio","아페리오[강]","엽니다 (aperire)"]]},{"lb":"","o":"Numeros numero.","p":"누메로스[강] 누메로[강]","k":"숫자를 셉니다.","w":[["Numeros","누메로스[강]","숫자들 (numerus의 대격)"],["numero","누메로[강]","센다 (numerare)"]]},{"lb":"","o":"Tandem oculos claudo.","p":"탄뎀[강] 오쿨로스[강] 클라우도[강]","k":"마침내 눈을 감습니다.","w":[["Tandem","탄뎀[강]","마침내, 결국"],["oculos","오쿨로스[강]","눈 (oculus의 복수 대격)"],["claudo","클라우도[강]","감는다 (claudere)"]]},{"lb":"","o":"Somnus me capit.","p":"솜누스[강] 메 카피트[강]","k":"잠이 저를 사로잡습니다.","w":[["Somnus","솜누스[강]","잠 (남성)"],["me","메","나를 (대격)"],["capit","카피트[강]","잡는다, 사로잡는다 (capere)"]]},{"lb":"","o":"Mane laetus surgo.","p":"마네[강] 레투스[강] 수르고[강]","k":"아침에 기분 좋게 일어납니다.","w":[["Mane","마네[강]","아침"],["laetus","레투스[강]","기쁜 (남성)"],["surgo","수르고[강]","일어납니다 (surgere)"]]},{"lb":"","o":"Dico me bene dormivisse.","p":"디코[강] 메 베네[강] 도르미비세[강]","k":"저는 잘 잤다고 말합니다.","w":[["Dico","디코[강]","말합니다 (dicere)"],["me","메","나를 (대격)"],["bene","베네[강]","잘"],["dormivisse","도르미비세[강]","잤다고 (dormire의 완료 부정사)"]]}],"title":"Dormire conatur","pron":"도르미레 코나투르","ko":"잠을 자려고 한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 밤에 잠을 잘 수 없습니다.","p":"","k":"저는 밤에 잠을 잘 수 없습니다.","w":[]},{"lb":"","o":"침대에 오래 누워 있습니다.","p":"","k":"침대에 오래 누워 있습니다.","w":[]},{"lb":"","o":"따뜻한 우유를 마십니다.","p":"","k":"따뜻한 우유를 마십니다.","w":[]},{"lb":"","o":"책을 조금 읽습니다.","p":"","k":"책을 조금 읽습니다.","w":[]},{"lb":"","o":"창문을 엽니다.","p":"","k":"창문을 엽니다.","w":[]},{"lb":"","o":"숫자를 셉니다.","p":"","k":"숫자를 셉니다.","w":[]},{"lb":"","o":"마침내 눈을 감습니다.","p":"","k":"마침내 눈을 감습니다.","w":[]},{"lb":"","o":"잠이 저를 사로잡습니다.","p":"","k":"잠이 저를 사로잡습니다.","w":[]},{"lb":"","o":"아침에 기분 좋게 일어납니다.","p":"","k":"아침에 기분 좋게 일어납니다.","w":[]},{"lb":"","o":"저는 잘 잤다고 말합니다.","p":"","k":"저는 잘 잤다고 말합니다.","w":[]}],"title":"잠을 자고 싶어요","pron":"잠을 자고 싶어요","ko":"잠을 자고 싶어요"}]}
+{
+ "id": "49b",
+ "num": 49,
+ "kind": "b",
+ "title": "잠을 자고 싶어요 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 밤에 잠을 잘 수 없습니다.",
+     "p": "",
+     "k": "저는 밤에 잠을 잘 수 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "침대에 오래 누워 있습니다.",
+     "p": "",
+     "k": "침대에 오래 누워 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "따뜻한 우유를 마십니다.",
+     "p": "",
+     "k": "따뜻한 우유를 마십니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "책을 조금 읽습니다.",
+     "p": "",
+     "k": "책을 조금 읽습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "창문을 엽니다.",
+     "p": "",
+     "k": "창문을 엽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "숫자를 셉니다.",
+     "p": "",
+     "k": "숫자를 셉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 눈을 감습니다.",
+     "p": "",
+     "k": "마침내 눈을 감습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "잠이 저를 사로잡습니다.",
+     "p": "",
+     "k": "잠이 저를 사로잡습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 기분 좋게 일어납니다.",
+     "p": "",
+     "k": "아침에 기분 좋게 일어납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 잘 잤다고 말합니다.",
+     "p": "",
+     "k": "저는 잘 잤다고 말합니다.",
+     "w": []
+    }
+   ],
+   "title": "잠을 자고 싶어요",
+   "pron": "잠을 자고 싶어요",
+   "ko": "잠을 자고 싶어요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I had been trying to get to sleep for two hours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But I hadn't been able to close my eyes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I had been thinking about that day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It was my first day at the new job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I kept wondering if I did a good job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I was wondering if I was going to be able to get along with my co-workers.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The recruiter had said I was very qualified for the job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If that were true, the first day on the job should have been easier.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I thought I should write some of the feelings down.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I felt that if I did, perhaps I would be able to get some sleep.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ich habe zwei Stunden lang versucht, einzuschlafen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aber ich konnte meine Augen nicht schließen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich habe über den heutigen Tag nachgedacht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es war mein erster Tag bei der neuen Arbeit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich frage mich immer wieder, ob ich gute Arbeit geleistet habe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich frage mich, ob ich mit meinen Arbeitskollegen zurechtkomme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der Personalvermittler sagte, ich sei sehr qualifiziert für die Stelle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn das stimmt, dann hätte der erste Tag einfacher sein sollen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich denke, ich sollte vielleicht einige dieser Gefühle niederschreiben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn ich es tue, kann ich vielleicht etwas schlafen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "J'essaye de m'endormir depuis deux heures.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais je n'ai pas pu fermer les yeux.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai pensé à ce qui s'est passé aujourd'hui.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'était mon premier jour à mon nouveau poste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je me demande si j'ai fait du bon travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je me demande si je peux bien m'entendre avec mes collègues.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le recruteur a dit que j'étais très qualifié pour le poste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si c'est vrai, j'ai le sentiment que le premier jour aurait dû être plus facile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je pense que je devrais peut-être noter certaines de ces émotions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si je le fais, je pourrai peut-être dormir un peu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik probeer al twee uur in slaap te komen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar ik kan mijn ogen gewoon niet sluiten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik denk steeds aan vandaag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik heb mijn eerste werkdag gehad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik twijfel steeds of ik het goed heb gedaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik vraag me af of ik goed overweg kan met mijn collega's.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De recruiter zei dat ik erg geschikt was voor deze baan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als dat zo was, had de eerste dag eenvoudiger moeten gaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik denk dat ik deze gevoelens misschien eens op moet gaan schrijven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als ik dat doe, kan ik misschien in slaap komen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jeg har forsøgt at sove i to timer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men, jeg har ikke været i stand til at lukke øjnene.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg har tænkt på i dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det var min første dag i det nye job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg bliver ved med at tænke på, om jeg gjorde det godt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg spørger mig selv, om jeg kan komme ud af det med mine kolleger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rekrutteringsmedarbejderen sagde, at jeg var meget kvalificeret til jobbet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis det er sandt, føler jeg, at den første dag skulle have været nemmere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg tænker, at jeg måske skulle skrive nogle af disse følelser ned.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Så vil jeg måske være i stand til at få noget søvn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Nocte dormire non possum.",
+     "p": "노크테[강] 도르미레[강] 논 포숨[강]",
+     "k": "저는 밤에 잠을 잘 수 없습니다.",
+     "w": [
+      [
+       "Nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "dormire",
+       "도르미레[강]",
+       "자다 (dormire)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "possum",
+       "포숨[강]",
+       "~할 수 있다 (posse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In lecto diu iaceo.",
+     "p": "인 레크토[강] 디우[강] 이아케오[강]",
+     "k": "침대에 오래 누워 있습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "lecto",
+       "레크토[강]",
+       "침대 (lectus의 탈격)"
+      ],
+      [
+       "diu",
+       "디우[강]",
+       "오래"
+      ],
+      [
+       "iaceo",
+       "이아케오[강]",
+       "눕는다 (iacere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Calidum lac bibo.",
+     "p": "칼리둠[강] 라크[강] 비보[강]",
+     "k": "따뜻한 우유를 마십니다.",
+     "w": [
+      [
+       "Calidum",
+       "칼리둠[강]",
+       "따뜻한 (중성)"
+      ],
+      [
+       "lac",
+       "라크[강]",
+       "우유 (중성)"
+      ],
+      [
+       "bibo",
+       "비보[강]",
+       "마신다 (bibere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Librum paulum lego.",
+     "p": "리브룸[강] 파울룸[강] 레고[강]",
+     "k": "책을 조금 읽습니다.",
+     "w": [
+      [
+       "Librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "paulum",
+       "파울룸[강]",
+       "조금"
+      ],
+      [
+       "lego",
+       "레고[강]",
+       "읽습니다 (legere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Fenestram aperio.",
+     "p": "페네스트람[강] 아페리오[강]",
+     "k": "창문을 엽니다.",
+     "w": [
+      [
+       "Fenestram",
+       "페네스트람[강]",
+       "창문 (fenestra의 대격)"
+      ],
+      [
+       "aperio",
+       "아페리오[강]",
+       "엽니다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Numeros numero.",
+     "p": "누메로스[강] 누메로[강]",
+     "k": "숫자를 셉니다.",
+     "w": [
+      [
+       "Numeros",
+       "누메로스[강]",
+       "숫자들 (numerus의 대격)"
+      ],
+      [
+       "numero",
+       "누메로[강]",
+       "센다 (numerare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tandem oculos claudo.",
+     "p": "탄뎀[강] 오쿨로스[강] 클라우도[강]",
+     "k": "마침내 눈을 감습니다.",
+     "w": [
+      [
+       "Tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "oculos",
+       "오쿨로스[강]",
+       "눈 (oculus의 복수 대격)"
+      ],
+      [
+       "claudo",
+       "클라우도[강]",
+       "감는다 (claudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Somnus me capit.",
+     "p": "솜누스[강] 메 카피트[강]",
+     "k": "잠이 저를 사로잡습니다.",
+     "w": [
+      [
+       "Somnus",
+       "솜누스[강]",
+       "잠 (남성)"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "capit",
+       "카피트[강]",
+       "잡는다, 사로잡는다 (capere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane laetus surgo.",
+     "p": "마네[강] 레투스[강] 수르고[강]",
+     "k": "아침에 기분 좋게 일어납니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "surgo",
+       "수르고[강]",
+       "일어납니다 (surgere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dico me bene dormivisse.",
+     "p": "디코[강] 메 베네[강] 도르미비세[강]",
+     "k": "저는 잘 잤다고 말합니다.",
+     "w": [
+      [
+       "Dico",
+       "디코[강]",
+       "말합니다 (dicere)"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "dormivisse",
+       "도르미비세[강]",
+       "잤다고 (dormire의 완료 부정사)"
+      ]
+     ]
+    }
+   ],
+   "title": "Dormire conatur",
+   "pron": "도르미레 코나투르",
+   "ko": "잠을 자려고 한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Προσπαθούσα να πάω για ύπνο για δύο ώρες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά δεν μπορούσα να κλείσω τα μάτια μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκεφτόμουν για τη σημερινή ημέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν η πρώτη μου μέρα στην καινούρια δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Συνεχίζω να αναρωτιέμαι αν έκανα καλή δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αναρωτιέμαι αν θα μπορέσω να τα πάω καλά με τους συναδέλφους μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο υπεύθυνος προσωπικού είπε ότι διαθέτω όλα τα προσόντα για αυτή τη δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν αυτό είναι αλήθεια, αισθάνομαι ότι η πρώτη μέρα έπρεπε να ήταν ευκολότερη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκεφτόμουν ότι έπρεπε να σημειώσω μερικά από αυτά τα συναισθήματα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν το κάνω, ίσως να μπορέσω να κοιμηθώ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

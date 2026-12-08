@@ -1,1 +1,1965 @@
-{"id":"37c","num":37,"kind":"c","title":"지원이의 스케줄 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 라틴어·한국어 — 영국 영어 공식 제목 「Adam's Schedule」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Anna in officio magno laborat.","p":"안나[강] 인 오피키오[강] 마그노[강] 라보라트[강]","k":"안나는 큰 회사에서 일합니다.","w":[["Anna","안나[강]","안나 (여자 이름)"],["in","인","~안에, ~로"],["officio","오피키오[강]","사무실 (officium의 탈격)"],["magno","마그노[강]","큰 (magnus의 남성·중성 여격·탈격)"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Ubi Anna laborat?","p":"우비[강] 안나[강] 라보라트[강]","k":"안나는 어디에서 일합니까?","w":[["Ubi","우비[강]","어디에서"],["Anna","안나[강]","안나 (여자 이름)"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"In officio magno.","p":"인 오피키오[강] 마그노[강]","k":"큰 회사에서 일합니다.","w":[["In","인","~안에, ~로"],["officio","오피키오[강]","사무실 (officium의 탈격)"],["magno","마그노[강]","큰 (magnus의 남성·중성 여격·탈격)"]]},{"lb":"","o":"Hoc mense multum laboris habet.","p":"호크[강] 멘세[강] 물툼[강] 라보리스[강] 하베트[강]","k":"이번 달 그녀는 일이 아주 많습니다.","w":[["Hoc","호크[강]","이 (hic의 중성)"],["mense","멘세[강]","달, 월 (mensis의 탈격)"],["multum","물툼[강]","많이"],["laboris","라보리스[강]","일의 (labor의 속격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Quando multum laboris habet?","p":"크반도[강] 물툼[강] 라보리스[강] 하베트[강]","k":"그녀는 언제 일이 아주 많습니까?","w":[["Quando","크반도[강]","언제"],["multum","물툼[강]","많이"],["laboris","라보리스[강]","일의 (labor의 속격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Hoc mense.","p":"호크[강] 멘세[강]","k":"이번 달입니다.","w":[["Hoc","호크[강]","이 (hic의 중성)"],["mense","멘세[강]","달, 월 (mensis의 탈격)"]]},{"lb":"","o":"Mane septima hora ad officium venit.","p":"마네[강] 세프티마[강] 호라[강] 아드 오피키움[강] 베니트[강]","k":"아침 일곱 시에 사무실에 도착합니다.","w":[["Mane","마네[강]","아침"],["septima","세프티마[강]","일곱째의 (septimus의 여성)"],["hora","호라[강]","시, 시간 (탈격)"],["ad","아드","~에게로, ~로"],["officium","오피키움[강]","일, 직장 (중성)"],["venit","베니트[강]","온다 (venire)"]]},{"lb":"","o":"Quando ad officium venit?","p":"크반도[강] 아드 오피키움[강] 베니트[강]","k":"그녀는 언제 사무실에 도착합니까?","w":[["Quando","크반도[강]","언제"],["ad","아드","~에게로, ~로"],["officium","오피키움[강]","일, 직장 (중성)"],["venit","베니트[강]","온다 (venire)"]]},{"lb":"","o":"Mane septima hora.","p":"마네[강] 세프티마[강] 호라[강]","k":"아침 일곱 시입니다.","w":[["Mane","마네[강]","아침"],["septima","세프티마[강]","일곱째의 (septimus의 여성)"],["hora","호라[강]","시, 시간 (탈격)"]]},{"lb":"","o":"Multas epistulas respondet.","p":"물타스[강] 에피스툴라스[강] 레스폰데트[강]","k":"그녀는 많은 편지에 답합니다.","w":[["Multas","물타스[강]","많은 (복수 대격)"],["epistulas","에피스툴라스[강]","편지들 (복수 대격)"],["respondet","레스폰데트[강]","답한다 (respondere)"]]},{"lb":"","o":"Quid respondet?","p":"크위드[강] 레스폰데트[강]","k":"그녀는 무엇에 답합니까?","w":[["Quid","크위드[강]","무엇"],["respondet","레스폰데트[강]","답한다 (respondere)"]]},{"lb":"","o":"Multas epistulas respondet.","p":"물타스[강] 에피스툴라스[강] 레스폰데트[강]","k":"많은 편지에 답합니다.","w":[["Multas","물타스[강]","많은 (복수 대격)"],["epistulas","에피스툴라스[강]","편지들 (복수 대격)"],["respondet","레스폰데트[강]","답한다 (respondere)"]]},{"lb":"","o":"Multa colloquia habet.","p":"물타[강] 콜로크위아[강] 하베트[강]","k":"회의도 많습니다.","w":[["Multa","물타[강]","많은 (중성 복수)"],["colloquia","콜로크위아[강]","회의들 (colloquium의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Quot colloquia habet?","p":"크보트[강] 콜로크위아[강] 하베트[강]","k":"회의가 몇 개나 됩니까?","w":[["Quot","크보트[강]","몇"],["colloquia","콜로크위아[강]","회의들 (colloquium의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Multa colloquia habet.","p":"물타[강] 콜로크위아[강] 하베트[강]","k":"회의가 아주 많습니다.","w":[["Multa","물타[강]","많은 (중성 복수)"],["colloquia","콜로크위아[강]","회의들 (colloquium의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Meridie vix unum panem edit.","p":"메리디에[강] 빅스[강] 우눔[강] 파넴[강] 에디트[강]","k":"정오에는 겨우 빵 하나를 먹습니다.","w":[["Meridie","메리디에[강]","정오에"],["vix","빅스[강]","겨우, 간신히"],["unum","우눔[강]","하나의 (중성)"],["panem","파넴[강]","빵 (panis의 대격)"],["edit","에디트[강]","먹는다 (edere)"]]},{"lb":"","o":"Quid meridie edit?","p":"크위드[강] 메리디에[강] 에디트[강]","k":"그녀는 정오에 무엇을 먹습니까?","w":[["Quid","크위드[강]","무엇"],["meridie","메리디에[강]","정오에"],["edit","에디트[강]","먹는다 (edere)"]]},{"lb":"","o":"Vix unum panem edit.","p":"빅스[강] 우눔[강] 파넴[강] 에디트[강]","k":"겨우 빵 하나를 먹습니다.","w":[["Vix","빅스[강]","겨우, 간신히"],["unum","우눔[강]","하나의 (중성)"],["panem","파넴[강]","빵 (panis의 대격)"],["edit","에디트[강]","먹는다 (edere)"]]},{"lb":"","o":"Vesperi sero domum redit.","p":"베스페리[강] 세로[강] 도뭄[강] 레디트[강]","k":"저녁 늦게 집으로 돌아옵니다.","w":[["Vesperi","베스페리[강]","저녁에"],["sero","세로[강]","늦게"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Quando domum redit?","p":"크반도[강] 도뭄[강] 레디트[강]","k":"그녀는 언제 집으로 돌아옵니까?","w":[["Quando","크반도[강]","언제"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Vesperi sero.","p":"베스페리[강] 세로[강]","k":"저녁 늦게입니다.","w":[["Vesperi","베스페리[강]","저녁에"],["sero","세로[강]","늦게"]]},{"lb":"","o":"Nimis fessa est.","p":"니미스[강] 페사[강] 에스트","k":"그녀는 너무 지쳐 있습니다.","w":[["Nimis","니미스[강]","너무, 지나치게"],["fessa","페사[강]","지친 (fessus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Qualis est Anna?","p":"크발리스[강] 에스트 안나[강]","k":"안나는 어떤 상태입니까?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["est","에스트","~이다 (esse)"],["Anna","안나[강]","안나 (여자 이름)"]]},{"lb":"","o":"Nimis fessa est.","p":"니미스[강] 페사[강] 에스트","k":"너무 지쳐 있습니다.","w":[["Nimis","니미스[강]","너무, 지나치게"],["fessa","페사[강]","지친 (fessus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Anna plus dormire vult.","p":"안나[강] 플루스[강] 도르미레[강] 불트[강]","k":"안나는 더 자고 싶어 합니다.","w":[["Anna","안나[강]","안나 (여자 이름)"],["plus","플루스[강]","더 (plus의 대격)"],["dormire","도르미레[강]","자다 (dormire)"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Quid Anna facere vult?","p":"크위드[강] 안나[강] 파케레[강] 불트[강]","k":"안나는 무엇을 하고 싶어 합니까?","w":[["Quid","크위드[강]","무엇"],["Anna","안나[강]","안나 (여자 이름)"],["facere","파케레[강]","하다"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Plus dormire vult.","p":"플루스[강] 도르미레[강] 불트[강]","k":"더 자고 싶어 합니다.","w":[["Plus","플루스[강]","더 (plus의 대격)"],["dormire","도르미레[강]","자다 (dormire)"],["vult","불트[강]","원한다 (velle)"]]}],"title":"Tabula dierum Adae","pron":"타불라 디에룸 아다이","ko":"아다의 일정표"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"안나는 큰 회사에서 일합니다.","p":"","k":"안나는 큰 회사에서 일합니다.","w":[]},{"lb":"","o":"안나는 어디에서 일합니까?","p":"","k":"안나는 어디에서 일합니까?","w":[]},{"lb":"","o":"큰 회사에서 일합니다.","p":"","k":"큰 회사에서 일합니다.","w":[]},{"lb":"","o":"이번 달 그녀는 일이 아주 많습니다.","p":"","k":"이번 달 그녀는 일이 아주 많습니다.","w":[]},{"lb":"","o":"그녀는 언제 일이 아주 많습니까?","p":"","k":"그녀는 언제 일이 아주 많습니까?","w":[]},{"lb":"","o":"이번 달입니다.","p":"","k":"이번 달입니다.","w":[]},{"lb":"","o":"아침 일곱 시에 사무실에 도착합니다.","p":"","k":"아침 일곱 시에 사무실에 도착합니다.","w":[]},{"lb":"","o":"그녀는 언제 사무실에 도착합니까?","p":"","k":"그녀는 언제 사무실에 도착합니까?","w":[]},{"lb":"","o":"아침 일곱 시입니다.","p":"","k":"아침 일곱 시입니다.","w":[]},{"lb":"","o":"그녀는 많은 편지에 답합니다.","p":"","k":"그녀는 많은 편지에 답합니다.","w":[]},{"lb":"","o":"그녀는 무엇에 답합니까?","p":"","k":"그녀는 무엇에 답합니까?","w":[]},{"lb":"","o":"많은 편지에 답합니다.","p":"","k":"많은 편지에 답합니다.","w":[]},{"lb":"","o":"회의도 많습니다.","p":"","k":"회의도 많습니다.","w":[]},{"lb":"","o":"회의가 몇 개나 됩니까?","p":"","k":"회의가 몇 개나 됩니까?","w":[]},{"lb":"","o":"회의가 아주 많습니다.","p":"","k":"회의가 아주 많습니다.","w":[]},{"lb":"","o":"정오에는 겨우 빵 하나를 먹습니다.","p":"","k":"정오에는 겨우 빵 하나를 먹습니다.","w":[]},{"lb":"","o":"그녀는 정오에 무엇을 먹습니까?","p":"","k":"그녀는 정오에 무엇을 먹습니까?","w":[]},{"lb":"","o":"겨우 빵 하나를 먹습니다.","p":"","k":"겨우 빵 하나를 먹습니다.","w":[]},{"lb":"","o":"저녁 늦게 집으로 돌아옵니다.","p":"","k":"저녁 늦게 집으로 돌아옵니다.","w":[]},{"lb":"","o":"그녀는 언제 집으로 돌아옵니까?","p":"","k":"그녀는 언제 집으로 돌아옵니까?","w":[]},{"lb":"","o":"저녁 늦게입니다.","p":"","k":"저녁 늦게입니다.","w":[]},{"lb":"","o":"그녀는 너무 지쳐 있습니다.","p":"","k":"그녀는 너무 지쳐 있습니다.","w":[]},{"lb":"","o":"안나는 어떤 상태입니까?","p":"","k":"안나는 어떤 상태입니까?","w":[]},{"lb":"","o":"너무 지쳐 있습니다.","p":"","k":"너무 지쳐 있습니다.","w":[]},{"lb":"","o":"안나는 더 자고 싶어 합니다.","p":"","k":"안나는 더 자고 싶어 합니다.","w":[]},{"lb":"","o":"안나는 무엇을 하고 싶어 합니까?","p":"","k":"안나는 무엇을 하고 싶어 합니까?","w":[]},{"lb":"","o":"더 자고 싶어 합니다.","p":"","k":"더 자고 싶어 합니다.","w":[]}],"title":"지원이의 스케줄","pron":"지원이의 스케줄","ko":"지원이의 스케줄"}]}
+{
+ "id": "37c",
+ "num": 37,
+ "kind": "c",
+ "title": "지원이의 스케줄 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "안나는 큰 회사에서 일합니다.",
+     "p": "",
+     "k": "안나는 큰 회사에서 일합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안나는 어디에서 일합니까?",
+     "p": "",
+     "k": "안나는 어디에서 일합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "큰 회사에서 일합니다.",
+     "p": "",
+     "k": "큰 회사에서 일합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "이번 달 그녀는 일이 아주 많습니다.",
+     "p": "",
+     "k": "이번 달 그녀는 일이 아주 많습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 언제 일이 아주 많습니까?",
+     "p": "",
+     "k": "그녀는 언제 일이 아주 많습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "이번 달입니다.",
+     "p": "",
+     "k": "이번 달입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침 일곱 시에 사무실에 도착합니다.",
+     "p": "",
+     "k": "아침 일곱 시에 사무실에 도착합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 언제 사무실에 도착합니까?",
+     "p": "",
+     "k": "그녀는 언제 사무실에 도착합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침 일곱 시입니다.",
+     "p": "",
+     "k": "아침 일곱 시입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 많은 편지에 답합니다.",
+     "p": "",
+     "k": "그녀는 많은 편지에 답합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 무엇에 답합니까?",
+     "p": "",
+     "k": "그녀는 무엇에 답합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "많은 편지에 답합니다.",
+     "p": "",
+     "k": "많은 편지에 답합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "회의도 많습니다.",
+     "p": "",
+     "k": "회의도 많습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "회의가 몇 개나 됩니까?",
+     "p": "",
+     "k": "회의가 몇 개나 됩니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "회의가 아주 많습니다.",
+     "p": "",
+     "k": "회의가 아주 많습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "정오에는 겨우 빵 하나를 먹습니다.",
+     "p": "",
+     "k": "정오에는 겨우 빵 하나를 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 정오에 무엇을 먹습니까?",
+     "p": "",
+     "k": "그녀는 정오에 무엇을 먹습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "겨우 빵 하나를 먹습니다.",
+     "p": "",
+     "k": "겨우 빵 하나를 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁 늦게 집으로 돌아옵니다.",
+     "p": "",
+     "k": "저녁 늦게 집으로 돌아옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 언제 집으로 돌아옵니까?",
+     "p": "",
+     "k": "그녀는 언제 집으로 돌아옵니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁 늦게입니다.",
+     "p": "",
+     "k": "저녁 늦게입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 너무 지쳐 있습니다.",
+     "p": "",
+     "k": "그녀는 너무 지쳐 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안나는 어떤 상태입니까?",
+     "p": "",
+     "k": "안나는 어떤 상태입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "너무 지쳐 있습니다.",
+     "p": "",
+     "k": "너무 지쳐 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안나는 더 자고 싶어 합니다.",
+     "p": "",
+     "k": "안나는 더 자고 싶어 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안나는 무엇을 하고 싶어 합니까?",
+     "p": "",
+     "k": "안나는 무엇을 하고 싶어 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "더 자고 싶어 합니다.",
+     "p": "",
+     "k": "더 자고 싶어 합니다.",
+     "w": []
+    }
+   ],
+   "title": "지원이의 스케줄",
+   "pron": "지원이의 스케줄",
+   "ko": "지원이의 스케줄"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adam had been feeling very stressed out before he came to work today.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How had Adam been feeling before he came to work?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam had been feeling very stressed out before he came to work today.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'd had to call many clients on Monday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did he have to do on Monday?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'd had to call many clients on Monday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'd had to go to a meeting after he'd called the clients.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had he had to do after he'd called the clients?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'd had to go to a meeting after he'd called the clients.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Then, Adam had to go to another office.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When did Adam have to go to another office?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He had to go to another office then.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'll be going to lunch with his boss after he goes to another office.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When will he be going to lunch with his boss?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'll be going to lunch with his boss after he goes to another office.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam will be doing a presentation on Friday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When will Adam be doing a presentation?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam will be doing a presentation on Friday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam will be working late in the evening on Friday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What else will he be doing on Friday?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam will be working late in the evening on Friday.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam hasn't had a light schedule in a long time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What hasn't Adam had in a long time?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam hasn't had a light schedule in a long time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adam hatte sich völlig gestresst gefühlt, bevor er zur Arbeit kam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie hatte sich Adam gefühlt, bevor er zur Arbeit kam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam hatte sich völlig gestresst gefühlt, bevor er zur Arbeit kam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte am Montag viele Kunden anrufen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hatte er am Montag tun müssen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte am Montag viele Kunden anrufen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte zu einer Besprechung gehen müssen, nachdem er die Kunden angerufen hatte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hatte er tun müssen, nachdem er die Kunden angerufen hatte?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte zu einer Besprechung gehen müssen, nachdem er die Kunden angerufen hatte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Danach hatte Adam in ein anderes Büro gehen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann hatte Adam in ein anderes Büro gehen müssen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte danach in ein anderes Büro gehen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er wird mit seinem Chef zu Mittag essen gehen, nachdem er in ein anderes Büro gegangen ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann wird er mit seinem Chef zu Mittag essen gehen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er wird mit seinem Chef zu Mittag essen gehen, nachdem er in ein anderes Büro gegangen ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam wird am Freitag einen Vortrag halten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann wird Adam einen Vortrag halten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam wird am Freitag einen Vortrag halten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam wird am Freitag bis spät in den Abend arbeiten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was wird er am Freitag noch tun?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam wird am Freitag bis spät in den Abend arbeiten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam hat seit langer Zeit keinen entspannten Terminplan gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hat Adam seit langer Zeit nicht gehabt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam hat seit langer Zeit keinen entspannten Terminplan gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adam se sentait très stressé avant d'aller au travail aujourd'hui.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Comment Adam se sentait-il avant d'aller au travail ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam se sentait très stressé avant d'aller au travail aujourd'hui.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il devait appeler de nombreux clients lundi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que devait-il faire lundi ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il devait appeler de nombreux clients.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a dû aller à une réunion après avoir appelé les clients.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que devait-il faire après avoir appelé les clients ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il devait aller à une réunion après avoir appelé les clients.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ensuite, Adam devait aller dans un autre bureau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand Adam devait-il aller dans un autre bureau ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il devait aller dans un autre bureau ensuite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il ira déjeuner avec son chef après être aller dans un autre bureau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand va-t-il déjeuner avec son chef ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il ira déjeuner avec son chef après être allé dans un autre bureau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam fera une présentation vendredi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand Adam fera-t-il une présentation ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam fera une présentation vendredi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam travaillera tard le soir vendredi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que fera-t-il d'autre vendredi ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam travaillera tard le soir vendredi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam n'a pas eu un emploi du temps léger depuis longtemps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce qu'Adam n'a pas eu depuis longtemps ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam n'a pas eu un emploi du temps léger depuis longtemps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adam voelde zich erg gestrest voordat hij naar werk kwam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe voelde Adam zich voordat hij naar werk kwam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam voelde zich erg gestrest voordat hij naar werk kwam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op maandag moest hij veel klanten bellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat moest hij op maandag doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op maandag moest hij veel klanten bellen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moest naar een vergadering nadat hij de klanten had gebeld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was moest hij doen nadat hij de klanten had gebeld?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moest naar een vergadering nadat hij de klanten had gebeld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarna moest Adam naar een ander kantoor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer moest Adam naar een ander kantoor?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarna moest Adam naar een ander kantoor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij zal met zijn baas gaan lunchen nadat hij naar een ander kantoor is gegaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer gaat hij met zijn baas lunchen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij zal met zijn baas gaan lunchen nadat hij naar een ander kantoor is gegaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op vrijdag zal Adam een presentatie geven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer zal Adam een presentatie geven?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op vrijdag zal Adam een presentatie geven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op vrijdagavond moet Adam overwerken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat moet hij op vrijdag nog meer doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op vrijdagavond moet Adam overwerken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam heeft al heel lang geen rustig rooster gehad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft Adam al heel lang niet gehad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam heeft al heel lang geen rustig rooster gehad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adam havde følt sig meget stresset, inden han mødte på arbejde i dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvordan havde Adam haft det, inden han mødte på arbejde?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam havde følt sig meget stresset, inden han mødte op på arbejde i dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han skulle ringe til mange klienter om mandagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad skulle han gøre om mandagen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han skulle ringe til mange klienter om mandagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han skulle tage til et møde, efter han havde ringet til klienterne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad skulle han gøre efter, han havde ringet til klienterne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han skulle tage til et møde, efter han havde ringet til klienterne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derefter skulle Adam tage til et andet kontor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår blev Adam nødt til at tage til et andet kontor?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han skulle tage til et andet kontor bagefter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han vil tage til frokost med sin chef, efter han tager til et andet kontor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår vil han tage til frokost med sin chef?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han vil tage til frokost med sin chef, efter han tager til et andet kontor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam vil lave en præsentation fredag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår vil Adam lave en præsentation?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam vil lave en præsentation fredag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam vil arbejde sent om aftenen om fredagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad vil han ellers lave om fredagen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam vil arbejde sent om aftenen på fredag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam har ikke haft en let tidsplan i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Adam ikke haft i lang tid?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adam har ikke haft et let tidsplan i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Anna in officio magno laborat.",
+     "p": "안나[강] 인 오피키오[강] 마그노[강] 라보라트[강]",
+     "k": "안나는 큰 회사에서 일합니다.",
+     "w": [
+      [
+       "Anna",
+       "안나[강]",
+       "안나 (여자 이름)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "officio",
+       "오피키오[강]",
+       "사무실 (officium의 탈격)"
+      ],
+      [
+       "magno",
+       "마그노[강]",
+       "큰 (magnus의 남성·중성 여격·탈격)"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi Anna laborat?",
+     "p": "우비[강] 안나[강] 라보라트[강]",
+     "k": "안나는 어디에서 일합니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "Anna",
+       "안나[강]",
+       "안나 (여자 이름)"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In officio magno.",
+     "p": "인 오피키오[강] 마그노[강]",
+     "k": "큰 회사에서 일합니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "officio",
+       "오피키오[강]",
+       "사무실 (officium의 탈격)"
+      ],
+      [
+       "magno",
+       "마그노[강]",
+       "큰 (magnus의 남성·중성 여격·탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Hoc mense multum laboris habet.",
+     "p": "호크[강] 멘세[강] 물툼[강] 라보리스[강] 하베트[강]",
+     "k": "이번 달 그녀는 일이 아주 많습니다.",
+     "w": [
+      [
+       "Hoc",
+       "호크[강]",
+       "이 (hic의 중성)"
+      ],
+      [
+       "mense",
+       "멘세[강]",
+       "달, 월 (mensis의 탈격)"
+      ],
+      [
+       "multum",
+       "물툼[강]",
+       "많이"
+      ],
+      [
+       "laboris",
+       "라보리스[강]",
+       "일의 (labor의 속격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando multum laboris habet?",
+     "p": "크반도[강] 물툼[강] 라보리스[강] 하베트[강]",
+     "k": "그녀는 언제 일이 아주 많습니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "multum",
+       "물툼[강]",
+       "많이"
+      ],
+      [
+       "laboris",
+       "라보리스[강]",
+       "일의 (labor의 속격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Hoc mense.",
+     "p": "호크[강] 멘세[강]",
+     "k": "이번 달입니다.",
+     "w": [
+      [
+       "Hoc",
+       "호크[강]",
+       "이 (hic의 중성)"
+      ],
+      [
+       "mense",
+       "멘세[강]",
+       "달, 월 (mensis의 탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane septima hora ad officium venit.",
+     "p": "마네[강] 세프티마[강] 호라[강] 아드 오피키움[강] 베니트[강]",
+     "k": "아침 일곱 시에 사무실에 도착합니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "septima",
+       "세프티마[강]",
+       "일곱째의 (septimus의 여성)"
+      ],
+      [
+       "hora",
+       "호라[강]",
+       "시, 시간 (탈격)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "officium",
+       "오피키움[강]",
+       "일, 직장 (중성)"
+      ],
+      [
+       "venit",
+       "베니트[강]",
+       "온다 (venire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando ad officium venit?",
+     "p": "크반도[강] 아드 오피키움[강] 베니트[강]",
+     "k": "그녀는 언제 사무실에 도착합니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "officium",
+       "오피키움[강]",
+       "일, 직장 (중성)"
+      ],
+      [
+       "venit",
+       "베니트[강]",
+       "온다 (venire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane septima hora.",
+     "p": "마네[강] 세프티마[강] 호라[강]",
+     "k": "아침 일곱 시입니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "septima",
+       "세프티마[강]",
+       "일곱째의 (septimus의 여성)"
+      ],
+      [
+       "hora",
+       "호라[강]",
+       "시, 시간 (탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multas epistulas respondet.",
+     "p": "물타스[강] 에피스툴라스[강] 레스폰데트[강]",
+     "k": "그녀는 많은 편지에 답합니다.",
+     "w": [
+      [
+       "Multas",
+       "물타스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "epistulas",
+       "에피스툴라스[강]",
+       "편지들 (복수 대격)"
+      ],
+      [
+       "respondet",
+       "레스폰데트[강]",
+       "답한다 (respondere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid respondet?",
+     "p": "크위드[강] 레스폰데트[강]",
+     "k": "그녀는 무엇에 답합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "respondet",
+       "레스폰데트[강]",
+       "답한다 (respondere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multas epistulas respondet.",
+     "p": "물타스[강] 에피스툴라스[강] 레스폰데트[강]",
+     "k": "많은 편지에 답합니다.",
+     "w": [
+      [
+       "Multas",
+       "물타스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "epistulas",
+       "에피스툴라스[강]",
+       "편지들 (복수 대격)"
+      ],
+      [
+       "respondet",
+       "레스폰데트[강]",
+       "답한다 (respondere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multa colloquia habet.",
+     "p": "물타[강] 콜로크위아[강] 하베트[강]",
+     "k": "회의도 많습니다.",
+     "w": [
+      [
+       "Multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "colloquia",
+       "콜로크위아[강]",
+       "회의들 (colloquium의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot colloquia habet?",
+     "p": "크보트[강] 콜로크위아[강] 하베트[강]",
+     "k": "회의가 몇 개나 됩니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "colloquia",
+       "콜로크위아[강]",
+       "회의들 (colloquium의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multa colloquia habet.",
+     "p": "물타[강] 콜로크위아[강] 하베트[강]",
+     "k": "회의가 아주 많습니다.",
+     "w": [
+      [
+       "Multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "colloquia",
+       "콜로크위아[강]",
+       "회의들 (colloquium의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Meridie vix unum panem edit.",
+     "p": "메리디에[강] 빅스[강] 우눔[강] 파넴[강] 에디트[강]",
+     "k": "정오에는 겨우 빵 하나를 먹습니다.",
+     "w": [
+      [
+       "Meridie",
+       "메리디에[강]",
+       "정오에"
+      ],
+      [
+       "vix",
+       "빅스[강]",
+       "겨우, 간신히"
+      ],
+      [
+       "unum",
+       "우눔[강]",
+       "하나의 (중성)"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid meridie edit?",
+     "p": "크위드[강] 메리디에[강] 에디트[강]",
+     "k": "그녀는 정오에 무엇을 먹습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "meridie",
+       "메리디에[강]",
+       "정오에"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vix unum panem edit.",
+     "p": "빅스[강] 우눔[강] 파넴[강] 에디트[강]",
+     "k": "겨우 빵 하나를 먹습니다.",
+     "w": [
+      [
+       "Vix",
+       "빅스[강]",
+       "겨우, 간신히"
+      ],
+      [
+       "unum",
+       "우눔[강]",
+       "하나의 (중성)"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi sero domum redit.",
+     "p": "베스페리[강] 세로[강] 도뭄[강] 레디트[강]",
+     "k": "저녁 늦게 집으로 돌아옵니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "sero",
+       "세로[강]",
+       "늦게"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando domum redit?",
+     "p": "크반도[강] 도뭄[강] 레디트[강]",
+     "k": "그녀는 언제 집으로 돌아옵니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi sero.",
+     "p": "베스페리[강] 세로[강]",
+     "k": "저녁 늦게입니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "sero",
+       "세로[강]",
+       "늦게"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nimis fessa est.",
+     "p": "니미스[강] 페사[강] 에스트",
+     "k": "그녀는 너무 지쳐 있습니다.",
+     "w": [
+      [
+       "Nimis",
+       "니미스[강]",
+       "너무, 지나치게"
+      ],
+      [
+       "fessa",
+       "페사[강]",
+       "지친 (fessus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis est Anna?",
+     "p": "크발리스[강] 에스트 안나[강]",
+     "k": "안나는 어떤 상태입니까?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ],
+      [
+       "Anna",
+       "안나[강]",
+       "안나 (여자 이름)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nimis fessa est.",
+     "p": "니미스[강] 페사[강] 에스트",
+     "k": "너무 지쳐 있습니다.",
+     "w": [
+      [
+       "Nimis",
+       "니미스[강]",
+       "너무, 지나치게"
+      ],
+      [
+       "fessa",
+       "페사[강]",
+       "지친 (fessus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Anna plus dormire vult.",
+     "p": "안나[강] 플루스[강] 도르미레[강] 불트[강]",
+     "k": "안나는 더 자고 싶어 합니다.",
+     "w": [
+      [
+       "Anna",
+       "안나[강]",
+       "안나 (여자 이름)"
+      ],
+      [
+       "plus",
+       "플루스[강]",
+       "더 (plus의 대격)"
+      ],
+      [
+       "dormire",
+       "도르미레[강]",
+       "자다 (dormire)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Anna facere vult?",
+     "p": "크위드[강] 안나[강] 파케레[강] 불트[강]",
+     "k": "안나는 무엇을 하고 싶어 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Anna",
+       "안나[강]",
+       "안나 (여자 이름)"
+      ],
+      [
+       "facere",
+       "파케레[강]",
+       "하다"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Plus dormire vult.",
+     "p": "플루스[강] 도르미레[강] 불트[강]",
+     "k": "더 자고 싶어 합니다.",
+     "w": [
+      [
+       "Plus",
+       "플루스[강]",
+       "더 (plus의 대격)"
+      ],
+      [
+       "dormire",
+       "도르미레[강]",
+       "자다 (dormire)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    }
+   ],
+   "title": "Tabula dierum Adae",
+   "pron": "타불라 디에룸 아다이",
+   "ko": "아다의 일정표"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Αδάμ αισθανόταν πολύ αγχωμένος προτού έρθει στη δουλειά σήμερα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πώς αισθανόταν ο Αδάμ πριν έρθει στη δουλειά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ αισθανόταν πολύ αγχωμένος πριν έρθει στη δουλειά σήμερα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να καλέσει πολλούς πελάτες τη Δευτέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι έπρεπε να κάνει τη Δευτέρα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να καλέσει πολλούς πελάτες τη Δευτέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να πάει σε μια συνάντηση αφού είχε καλέσει τους πελάτες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα έπρεπε να κάνει αφού θα είχε καλέσει τους πελάτες?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να πάει σε μια συνάντηση, αφού θα είχε καλέσει τους πελάτες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μετά ο Αδάμ έπρεπε να πάει σε άλλο γραφείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε έπρεπε να πάει σε άλλο γραφείο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να πάει σε άλλο γραφείο μετά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα πηγαίνει για γεύμα με το αφεντικό του αφού πάει σε άλλο γραφείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε θα πηγαίνει για γεύμα με το αφεντικό του?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα πηγαίνει για γεύμα με το αφεντικό του αφού πάει σε άλλο γραφείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ θα κάνει μια παρουσίαση τη Παρασκευή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε θα κάνει ο Αδάμ μια παρουσίαση?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ θα κάνει μια παρουσίαση τη Παρασκευή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ θα δουλεύει μέχρι αργά το απόγευμα τη Παρασκευή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι άλλο θα κάνει τη Παρασκευή?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ θα δουλεύει μέχρι αργά το απόγευμα τη Παρασκευή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ δεν είχε ελαφρύ πρόγραμμα για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι δεν είχε ο Αδάμ για πολύ καιρό?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αδάμ δεν είχε ελαφρύ πρόγραμμα για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

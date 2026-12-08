@@ -1,1 +1,904 @@
-{"id":"33a","num":33,"kind":"a","title":"영호가 대학교에서 수업을 들어요 · 3인칭 본문","subtitle":"3인칭 본문 — 「Ericus in schola universitatis erat」 (에리쿠스[강] 인 스콜라[강] 우니베르시타티스[강] 에라트[강]) · 영호가 대학교에서 수업을 들어요 × 라틴어·한국어 — 영국 영어 공식 제목 「Eric Was in Class at University」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Ericus librum ex bibliotheca accipit.","p":"에리쿠스[강] 리브룸[강] 엑스 비블리오테카[강] 아키피트[강]","k":"에리쿠스는 도서관에서 책을 빌립니다.","w":[["Ericus","에리쿠스[강]","에리쿠스 (남자 이름)"],["librum","리브룸[강]","책 (liber의 대격)"],["ex","엑스","~로부터, ~으로 (탈격)"],["bibliotheca","비블리오테카[강]","도서관 (여성)"],["accipit","아키피트[강]","받는다, 빌린다 (accipere)"]]},{"lb":"","o":"Librum domum fert.","p":"리브룸[강] 도뭄[강] 페르트[강]","k":"그는 책을 집으로 가져갑니다.","w":[["Librum","리브룸[강]","책 (liber의 대격)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["fert","페르트[강]","가져간다, 나른다 (ferre)"]]},{"lb":"","o":"In autobus librum legit.","p":"인 아우토부스[강] 리브룸[강] 레기트[강]","k":"버스에서 책을 읽습니다.","w":[["In","인","~안에, ~로"],["autobus","아우토부스[강]","버스 (autobus)"],["librum","리브룸[강]","책 (liber의 대격)"],["legit","레기트[강]","읽는다 (legere)"]]},{"lb":"","o":"Librum in autobus relinquit.","p":"리브룸[강] 인 아우토부스[강] 렐린크위트[강]","k":"그는 책을 버스에 두고 내립니다.","w":[["Librum","리브룸[강]","책 (liber의 대격)"],["in","인","~안에, ~로"],["autobus","아우토부스[강]","버스 (autobus)"],["relinquit","렐린크위트[강]","두고 온다 (relinquere)"]]},{"lb":"","o":"Domi librum quaerit.","p":"도미[강] 리브룸[강] 크베리트[강]","k":"집에서 책을 찾습니다.","w":[["Domi","도미[강]","집에서"],["librum","리브룸[강]","책 (liber의 대격)"],["quaerit","크베리트[강]","찾는다 (quaerere)"]]},{"lb":"","o":"Librum non invenit.","p":"리브룸[강] 논 인베니트[강]","k":"책을 찾지 못합니다.","w":[["Librum","리브룸[강]","책 (liber의 대격)"],["non","논","아니다, ~않다"],["invenit","인베니트[강]","찾는다 (invenire)"]]},{"lb":"","o":"Cras ad bibliothecam ire debet.","p":"크라스[강] 아드 비블리오테캄[강] 이레[강] 데베트[강]","k":"내일 도서관에 가야 합니다.","w":[["Cras","크라스[강]","내일"],["ad","아드","~에게로, ~로"],["bibliothecam","비블리오테캄[강]","도서관 (대격)"],["ire","이레[강]","가다"],["debet","데베트[강]","~해야 한다 (debere)"]]},{"lb":"","o":"Amico dicit se librum perdidisse.","p":"아미코[강] 디키트[강] 세 리브룸[강] 페르디디세[강]","k":"친구에게 책을 잃어버렸다고 말합니다.","w":[["Amico","아미코[강]","친구에게 (amicus의 여격)"],["dicit","디키트[강]","말한다 (dicere)"],["se","세","자신을 (재귀 대격)"],["librum","리브룸[강]","책 (liber의 대격)"],["perdidisse","페르디디세[강]","잃어버렸다 (perdere의 완료 부정사)"]]},{"lb":"","o":"Amicus eum adiuvat librum quaerere.","p":"아미쿠스[강] 에움[강] 아디우바트[강] 리브룸[강] 크베레레[강]","k":"친구가 책을 찾도록 돕습니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["eum","에움[강]","그를 (대격)"],["adiuvat","아디우바트[강]","돕는다 (adiuvare)"],["librum","리브룸[강]","책 (liber의 대격)"],["quaerere","크베레레[강]","찾다 (quaerere)"]]},{"lb":"","o":"Tandem librum in autobus inveniunt.","p":"탄뎀[강] 리브룸[강] 인 아우토부스[강] 인베니운트[강]","k":"마침내 버스에서 책을 찾습니다.","w":[["Tandem","탄뎀[강]","마침내, 결국"],["librum","리브룸[강]","책 (liber의 대격)"],["in","인","~안에, ~로"],["autobus","아우토부스[강]","버스 (autobus)"],["inveniunt","인베니운트[강]","찾는다 (invenire의 복수)"]]}],"title":"Ericus in schola universitatis erat","pron":"에리쿠스 인 스콜라 우니베르시타티스 에라트","ko":"에리쿠스는 대학교에 있었다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"에리쿠스는 도서관에서 책을 빌립니다.","p":"","k":"에리쿠스는 도서관에서 책을 빌립니다.","w":[]},{"lb":"","o":"그는 책을 집으로 가져갑니다.","p":"","k":"그는 책을 집으로 가져갑니다.","w":[]},{"lb":"","o":"버스에서 책을 읽습니다.","p":"","k":"버스에서 책을 읽습니다.","w":[]},{"lb":"","o":"그는 책을 버스에 두고 내립니다.","p":"","k":"그는 책을 버스에 두고 내립니다.","w":[]},{"lb":"","o":"집에서 책을 찾습니다.","p":"","k":"집에서 책을 찾습니다.","w":[]},{"lb":"","o":"책을 찾지 못합니다.","p":"","k":"책을 찾지 못합니다.","w":[]},{"lb":"","o":"내일 도서관에 가야 합니다.","p":"","k":"내일 도서관에 가야 합니다.","w":[]},{"lb":"","o":"친구에게 책을 잃어버렸다고 말합니다.","p":"","k":"친구에게 책을 잃어버렸다고 말합니다.","w":[]},{"lb":"","o":"친구가 책을 찾도록 돕습니다.","p":"","k":"친구가 책을 찾도록 돕습니다.","w":[]},{"lb":"","o":"마침내 버스에서 책을 찾습니다.","p":"","k":"마침내 버스에서 책을 찾습니다.","w":[]}],"title":"영호가 대학교에서 수업을 들어요","pron":"영호가 대학교에서 수업을 들어요","ko":"영호가 대학교에서 수업을 들어요"}]}
+{
+ "id": "33a",
+ "num": 33,
+ "kind": "a",
+ "title": "영호가 대학교에서 수업을 들어요 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Ericus in schola universitatis erat」 (에리쿠스[강] 인 스콜라[강] 우니베르시타티스[강] 에라트[강]) · 영호가 대학교에서 수업을 들어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·북경어·그리스어·헝가리어 — 영국 영어 공식 제목 「Eric Was in Class at University」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "에리쿠스는 도서관에서 책을 빌립니다.",
+     "p": "",
+     "k": "에리쿠스는 도서관에서 책을 빌립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그는 책을 집으로 가져갑니다.",
+     "p": "",
+     "k": "그는 책을 집으로 가져갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "버스에서 책을 읽습니다.",
+     "p": "",
+     "k": "버스에서 책을 읽습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그는 책을 버스에 두고 내립니다.",
+     "p": "",
+     "k": "그는 책을 버스에 두고 내립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에서 책을 찾습니다.",
+     "p": "",
+     "k": "집에서 책을 찾습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "책을 찾지 못합니다.",
+     "p": "",
+     "k": "책을 찾지 못합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "내일 도서관에 가야 합니다.",
+     "p": "",
+     "k": "내일 도서관에 가야 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구에게 책을 잃어버렸다고 말합니다.",
+     "p": "",
+     "k": "친구에게 책을 잃어버렸다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구가 책을 찾도록 돕습니다.",
+     "p": "",
+     "k": "친구가 책을 찾도록 돕습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 버스에서 책을 찾습니다.",
+     "p": "",
+     "k": "마침내 버스에서 책을 찾습니다.",
+     "w": []
+    }
+   ],
+   "title": "영호가 대학교에서 수업을 들어요",
+   "pron": "영호가 대학교에서 수업을 들어요",
+   "ko": "영호가 대학교에서 수업을 들어요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eric was in class at university last week.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He had been listening to the professor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But Eric had forgotten his textbook.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "So he was confused by the class.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eric had asked another classmate for help.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He'd asked to look at the classmate's textbook.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eric's classmate had said he could look at his textbook.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eric had said “thank you”, and looked at the textbook.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He had tried to take notes about the class, but then, Eric realized he'd forgotten a pen, too.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Éric était en cours à l'université la semaine dernière.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il écoutait le professeur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais Éric avait oublié son manuel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il ne comprenait donc pas bien le cours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Éric avait demandé de l'aide à un autre étudiant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il avait demandé à regarder le manuel de l'étudiant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'autre étudiant avait dit qu'il pouvait regarder son manuel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Éric avait dit « Merci », et avait regardé le manuel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il avait voulu prendre des notes sur le cours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais ensuite, Éric a réalisé qu'il avait aussi oublié son stylo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erik had vorige week college.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij zat naar de professor te luisteren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar Erik was zijn tekstboek vergeten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dus snapte hij de les niet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik vroeg een klasgenoot om hulp.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij vroeg of hij naar het tekstboek van zijn klasgenoot mocht kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eriks klasgenoot vond dit goed.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik zei ‘dankjewel' en keek in het tekstboek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij probeerde notities over de les te maken, maar toen realiseerde Erik zich dat hij ook zijn pen was vergeten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erik var til lektion på universitetet i sidste uge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde lyttet til proffesoren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men Erik havde glemt sin tekstbog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Så han var forvirret over lektionen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik spurgte en anden skolekammerat om hjælp.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde spurgt om han måtte kigge i skolekammeratens tekstbog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eriks klassekammerat havde sagt, at han kunne kigge i hans tekstbog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik havde sagt \"tak\" og havde kigget i tekstbogen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde forsøgt at tage noter til lektionen,",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men så opdagede Erik, at han også havde glemt sin kuglepen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ericus librum ex bibliotheca accipit.",
+     "p": "에리쿠스[강] 리브룸[강] 엑스 비블리오테카[강] 아키피트[강]",
+     "k": "에리쿠스는 도서관에서 책을 빌립니다.",
+     "w": [
+      [
+       "Ericus",
+       "에리쿠스[강]",
+       "에리쿠스 (남자 이름)"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "ex",
+       "엑스",
+       "~로부터, ~으로 (탈격)"
+      ],
+      [
+       "bibliotheca",
+       "비블리오테카[강]",
+       "도서관 (여성)"
+      ],
+      [
+       "accipit",
+       "아키피트[강]",
+       "받는다, 빌린다 (accipere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Librum domum fert.",
+     "p": "리브룸[강] 도뭄[강] 페르트[강]",
+     "k": "그는 책을 집으로 가져갑니다.",
+     "w": [
+      [
+       "Librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "fert",
+       "페르트[강]",
+       "가져간다, 나른다 (ferre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In autobus librum legit.",
+     "p": "인 아우토부스[강] 리브룸[강] 레기트[강]",
+     "k": "버스에서 책을 읽습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "autobus",
+       "아우토부스[강]",
+       "버스 (autobus)"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "legit",
+       "레기트[강]",
+       "읽는다 (legere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Librum in autobus relinquit.",
+     "p": "리브룸[강] 인 아우토부스[강] 렐린크위트[강]",
+     "k": "그는 책을 버스에 두고 내립니다.",
+     "w": [
+      [
+       "Librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "autobus",
+       "아우토부스[강]",
+       "버스 (autobus)"
+      ],
+      [
+       "relinquit",
+       "렐린크위트[강]",
+       "두고 온다 (relinquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domi librum quaerit.",
+     "p": "도미[강] 리브룸[강] 크베리트[강]",
+     "k": "집에서 책을 찾습니다.",
+     "w": [
+      [
+       "Domi",
+       "도미[강]",
+       "집에서"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "quaerit",
+       "크베리트[강]",
+       "찾는다 (quaerere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Librum non invenit.",
+     "p": "리브룸[강] 논 인베니트[강]",
+     "k": "책을 찾지 못합니다.",
+     "w": [
+      [
+       "Librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "invenit",
+       "인베니트[강]",
+       "찾는다 (invenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cras ad bibliothecam ire debet.",
+     "p": "크라스[강] 아드 비블리오테캄[강] 이레[강] 데베트[강]",
+     "k": "내일 도서관에 가야 합니다.",
+     "w": [
+      [
+       "Cras",
+       "크라스[강]",
+       "내일"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "bibliothecam",
+       "비블리오테캄[강]",
+       "도서관 (대격)"
+      ],
+      [
+       "ire",
+       "이레[강]",
+       "가다"
+      ],
+      [
+       "debet",
+       "데베트[강]",
+       "~해야 한다 (debere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amico dicit se librum perdidisse.",
+     "p": "아미코[강] 디키트[강] 세 리브룸[강] 페르디디세[강]",
+     "k": "친구에게 책을 잃어버렸다고 말합니다.",
+     "w": [
+      [
+       "Amico",
+       "아미코[강]",
+       "친구에게 (amicus의 여격)"
+      ],
+      [
+       "dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "perdidisse",
+       "페르디디세[강]",
+       "잃어버렸다 (perdere의 완료 부정사)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicus eum adiuvat librum quaerere.",
+     "p": "아미쿠스[강] 에움[강] 아디우바트[강] 리브룸[강] 크베레레[강]",
+     "k": "친구가 책을 찾도록 돕습니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "adiuvat",
+       "아디우바트[강]",
+       "돕는다 (adiuvare)"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "quaerere",
+       "크베레레[강]",
+       "찾다 (quaerere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tandem librum in autobus inveniunt.",
+     "p": "탄뎀[강] 리브룸[강] 인 아우토부스[강] 인베니운트[강]",
+     "k": "마침내 버스에서 책을 찾습니다.",
+     "w": [
+      [
+       "Tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "librum",
+       "리브룸[강]",
+       "책 (liber의 대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "autobus",
+       "아우토부스[강]",
+       "버스 (autobus)"
+      ],
+      [
+       "inveniunt",
+       "인베니운트[강]",
+       "찾는다 (invenire의 복수)"
+      ]
+     ]
+    }
+   ],
+   "title": "Ericus in schola universitatis erat",
+   "pron": "에리쿠스 인 스콜라 우니베르시타티스 에라트",
+   "ko": "에리쿠스는 대학교에 있었다"
+  },
+  {
+   "no": 18,
+   "code": "zh",
+   "name": "중국어 보통화",
+   "native": "普通话",
+   "tts": "zh-CN",
+   "sents": [
+    {
+     "lb": "",
+     "o": "埃里克 上周 还 在 大学 教室 里 上课 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 正 听 一个 教授 讲课 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但 埃里克 忘 了 带 他 的 课本 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以 他 有些 跟不上 课程 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "埃里克 向 另 一 个 同学 寻求 帮助 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 问 这个 同学 借 课本 看 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "埃里克 的 同学 说 他 可以 看 他 的 课本 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "埃里克 说 了 声 “谢谢 ”然后 看 了 课本 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 尝试 做 些 课堂 笔记 ，但是 埃里克 意识到 他 还 忘 带 了 笔 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Ερρίκος ήταν στο μάθημα του πανεπιστημίου τη τελευταία εβδομάδα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Άκουγε τον καθηγητή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά ο Ερρίκος είχε ξεχάσει το βιβλίο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έτσι μπερδεύτηκε με το μάθημα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Ερρίκος ζήτησε βοήθεια από έναν άλλο συμμαθητή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ζήτησε να κοιτάξει το βιβλίο του συμμαθητή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο συμμαθητής του Ερρίκου είπε ότι αυτός μπορούσε να κοιτάξει το βιβλίο του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Ερρίκος είπε “Ευχαριστώ” και κοίταξε το βιβλίο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erik múlt héten órán volt az egyetemen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egy professzort hallgatott.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De Erik elfelejtette a tankönyvét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Így összezavarta az óra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik megkért egy másik osztálytársat, hogy segítsen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Megkérte, hogy hadd nézze az osztálytársa tankönyvét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik osztálytársa azt mondta, hogy nézheti az ő tankönyvét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erik azt mondta “Köszönöm”, és nézte a tankönyvet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Megpróbált jegyzetet készíteni az óráról, de ekkor Erik észrevette, hogy a tollat is elfelejtette.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

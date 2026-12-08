@@ -1,1 +1,872 @@
-{"id":"55a","num":55,"kind":"a","title":"새로운 집 · 3인칭 본문","subtitle":"3인칭 본문 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 라틴어·한국어 — 영국 영어 공식 제목 「A New Home」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Familia domum novam emit.","p":"파밀리아[강] 도뭄[강] 노밤[강] 에미트[강]","k":"가족이 새 집을 삽니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["novam","노밤[강]","새로운 (여성 대격)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Multas sarcinas habent.","p":"물타스[강] 사르키나스[강] 하벤트[강]","k":"많은 짐이 있습니다.","w":[["Multas","물타스[강]","많은 (복수 대격)"],["sarcinas","사르키나스[강]","짐 (sarcina의 복수 대격)"],["habent","하벤트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Die Saturni eas in vehiculo ponunt.","p":"디에[강] 사투르니[강] 에아스[강] 인 베히쿨로[강] 포눈트[강]","k":"토요일에 차에 짐을 싣습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Saturni","사투르니[강]","토요일의 (Saturnus의 속격)"],["eas","에아스[강]","그들을 (여성 대격)"],["in","인","~안에, ~로"],["vehiculo","베히쿨로[강]","차 (vehiculum의 탈격)"],["ponunt","포눈트[강]","넣는다 (ponere의 복수)"]]},{"lb":"","o":"Domus parva sed pulchra est.","p":"도무스[강] 파르바[강] 세드[강] 풀크라[강] 에스트","k":"집은 작지만 아름답습니다.","w":[["Domus","도무스[강]","집 (여성)"],["parva","파르바[강]","작은 (parvus의 여성·중성 복수)"],["sed","세드[강]","그러나"],["pulchra","풀크라[강]","아름다운 (pulcher의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Tres cubicula et hortum habet.","p":"트레스[강] 쿠비쿨라[강] 에트 호르툼[강] 하베트[강]","k":"방 세 개와 정원이 있습니다.","w":[["Tres","트레스[강]","셋 (tres)"],["cubicula","쿠비쿨라[강]","방들 (cubiculum의 복수)"],["et","에트","그리고"],["hortum","호르툼[강]","정원 (hortus의 대격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Mater culina gaudet.","p":"마테르[강] 쿨리나[강] 가우데트[강]","k":"어머니는 부엌을 좋아합니다.","w":[["Mater","마테르[강]","어머니"],["culina","쿨리나[강]","부엌 (여성)"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]},{"lb":"","o":"Pater in horto laborat.","p":"파테르[강] 인 호르토[강] 라보라트[강]","k":"아버지는 정원에서 일합니다.","w":[["Pater","파테르[강]","아버지"],["in","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Pueri cubicula sua ornant.","p":"푸에리[강] 쿠비쿨라[강] 수아[강] 오르난트[강]","k":"아이들은 자기 방을 꾸밉니다.","w":[["Pueri","푸에리[강]","남자아이의 (속격)"],["cubicula","쿠비쿨라[강]","방들 (cubiculum의 복수)"],["sua","수아[강]","자신의 (여성)"],["ornant","오르난트[강]","꾸민다 (ornare)"]]},{"lb":"","o":"Vesperi omnes fessi sunt.","p":"베스페리[강] 옴네스[강] 페시[강] 순트[강]","k":"저녁에 모두 피곤합니다.","w":[["Vesperi","베스페리[강]","저녁에"],["omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["fessi","페시[강]","피곤한 (복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"In domo nova bene dormiunt.","p":"인 도모[강] 노바[강] 베네[강] 도르미운트[강]","k":"새 집에서 잘 잡니다.","w":[["In","인","~안에, ~로"],["domo","도모[강]","집 (domus의 탈격)"],["nova","노바[강]","새 (novus의 여성·중성 복수)"],["bene","베네[강]","잘"],["dormiunt","도르미운트[강]","잔다 (dormire)"]]}],"title":"Domus nova","pron":"도무스 노바","ko":"새 집"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"가족이 새 집을 삽니다.","p":"","k":"가족이 새 집을 삽니다.","w":[]},{"lb":"","o":"많은 짐이 있습니다.","p":"","k":"많은 짐이 있습니다.","w":[]},{"lb":"","o":"토요일에 차에 짐을 싣습니다.","p":"","k":"토요일에 차에 짐을 싣습니다.","w":[]},{"lb":"","o":"집은 작지만 아름답습니다.","p":"","k":"집은 작지만 아름답습니다.","w":[]},{"lb":"","o":"방 세 개와 정원이 있습니다.","p":"","k":"방 세 개와 정원이 있습니다.","w":[]},{"lb":"","o":"어머니는 부엌을 좋아합니다.","p":"","k":"어머니는 부엌을 좋아합니다.","w":[]},{"lb":"","o":"아버지는 정원에서 일합니다.","p":"","k":"아버지는 정원에서 일합니다.","w":[]},{"lb":"","o":"아이들은 자기 방을 꾸밉니다.","p":"","k":"아이들은 자기 방을 꾸밉니다.","w":[]},{"lb":"","o":"저녁에 모두 피곤합니다.","p":"","k":"저녁에 모두 피곤합니다.","w":[]},{"lb":"","o":"새 집에서 잘 잡니다.","p":"","k":"새 집에서 잘 잡니다.","w":[]}],"title":"새로운 집","pron":"새로운 집","ko":"새로운 집"}]}
+{
+ "id": "55a",
+ "num": 55,
+ "kind": "a",
+ "title": "새로운 집 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Home」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "가족이 새 집을 삽니다.",
+     "p": "",
+     "k": "가족이 새 집을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "많은 짐이 있습니다.",
+     "p": "",
+     "k": "많은 짐이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "토요일에 차에 짐을 싣습니다.",
+     "p": "",
+     "k": "토요일에 차에 짐을 싣습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집은 작지만 아름답습니다.",
+     "p": "",
+     "k": "집은 작지만 아름답습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "방 세 개와 정원이 있습니다.",
+     "p": "",
+     "k": "방 세 개와 정원이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어머니는 부엌을 좋아합니다.",
+     "p": "",
+     "k": "어머니는 부엌을 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아버지는 정원에서 일합니다.",
+     "p": "",
+     "k": "아버지는 정원에서 일합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아이들은 자기 방을 꾸밉니다.",
+     "p": "",
+     "k": "아이들은 자기 방을 꾸밉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁에 모두 피곤합니다.",
+     "p": "",
+     "k": "저녁에 모두 피곤합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 집에서 잘 잡니다.",
+     "p": "",
+     "k": "새 집에서 잘 잡니다.",
+     "w": []
+    }
+   ],
+   "title": "새로운 집",
+   "pron": "새로운 집",
+   "ko": "새로운 집"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sally and George would like to buy a new home because their two children are growing.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Unfortunately, it has become difficult to buy a new home because the cost of housing has risen faster than people's incomes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In order to be able to buy a new home, they have been saving money for years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If they want to buy a single-family house, they would have to live far from the city.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "This would mean a long commute to their jobs for both of them.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They looked at apartments but these were either too small or in neighbourhoods they don't like.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They realize that even though they both work hard and don't spend money unwisely, they still can't afford the home that they want.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They thought, at one point, of renting a home, but really felt they wanted to own their own home.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finally, they decided to move to a smaller town.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They feel they can live a simpler life there and enjoy a better family life.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sandra und Gernot möchten ein neues Zuhause kaufen, weil ihre beiden Kinder älter werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leider ist es schwierig geworden, ein neues Haus zu kaufen, weil die Kosten für Wohnungen schneller gestiegen sind als ihr Einkommen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Um ein neues Haus kaufen zu können, sparen sie seit Jahren Geld an.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn sie sich ein Einfamilienhaus kaufen wollen, müssten sie weit weg von der Stadt leben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Das würde für beide einen langen Weg zu ihren Arbeitsplätzen bedeuten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie haben sich Wohnungen angesehen, aber diese waren entweder zu klein oder in Gegenden, die ihnen nicht gefielen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie realisieren, dass, obwohl beide hart arbeiten und vorsichtig Geld ausgeben, sie sich immer noch nicht das Haus leisten können, das sie gerne haben wollen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Irgendwann dachten sie darüber nach, ein Haus zu mieten, hatten aber wirklich das Gefühl, dass sie ein eigenes Haus besitzen wollten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Schließlich beschlossen sie, in eine kleinere Stadt zu ziehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie finden, sie können dort ein einfacheres Leben leben und ein schöneres Familienleben genießen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sarah et George aimeraient acheter une nouvelle maison car leurs deux enfants grandissent vite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Malheureusement, il est devenu difficile d'acheter une nouvelle maison parce que le coût du logement a augmenté plus rapidement que les revenus des gens.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Afin de pouvoir acheter une nouvelle maison, ils économisent de l'argent depuis des années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "S'ils veulent acheter une maison familiale, ils devront vivre loin de la ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cela signifierait pour eux deux un long trajet afin d'aller au travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont visité des appartements mais ceux-ci étaient soit trop petits, soit dans des quartiers qui ne leur plaisaient pas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils réalisent que même s'ils travaillent dur tous les deux et ne dépensent pas de l'argent sans réfléchir, ils ne peuvent toujours pas se payer la maison qu'ils souhaitent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont pensé à un moment donné, louer une maison, mais le désir de posséder leur propre maison était plus fort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finalement, ils ont décidé de déménager dans une petite ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils pensaient pouvoir y trouver une qualité de vie plus simple et profiter d'une meilleure vie de famille.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sara en Sjors willen graag een nieuw huis kopen omdat hun twee kinderen ouder worden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jammer genoeg is het moeilijk om een nieuw huis te kopen, want de huizenprijzen zijn meer gestegen dan de salarissen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Om een nieuw huis te kunnen kopen, hebben ze een hele tijd gespaard.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als ze een eengezinswoning willen kopen, moeten ze ver buiten de stad wonen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dan zullen ze beiden lang onderweg zijn naar hun werk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben naar appartementen gekeken, maar deze waren of te klein of lagen in buurten die ze niet zo fijn vonden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze realiseren zich dat ondanks dat ze beiden hard werken en ze slim met hun geld omgaan, ze nog steeds hun droomhuis niet kunnen betalen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben er op een bepaald moment aan gedacht om een huis te huren, maar ze wilden echt liever hun eigen huis hebben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uiteindelijk besloten ze om naar een dorp te verhuizen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hadden het gevoel dat ze daar een simpeler bestaan en een beter gezinsleven konden hebben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Gry og Viggo vil gerne købe en ny bolig, fordi deres to børn bliver større.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Desværre er det blevet vanskeligt at købe en ny bolig, fordi boligpriserne er steget hurtigere end folks lønninger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "For at kunne være i stand til at købe en ny bolig, har de i årevis sparet penge op.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis de vil købe et énfamiliehus, ville de skulle bo langt fra byen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det ville betyde en lang pendling til og fra arbejde for dem begge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De kiggede på lejligheder og disse var enten for små eller lå i bydele, som de ikke kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De indser, at selvom de begge arbejder hårdt og ikke rutter med pengene, har de stadig ikke råd til den bolig, som de ønsker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "På et tidspunkt tænkte de på at leje en bolig; men følte stærkt at de foretrak at eje deres egen bolig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Endelig besluttede de at flytte til en mindre by.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De følte, at de kunne leve et simplere liv der og nyde et bedre familieliv.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Familia domum novam emit.",
+     "p": "파밀리아[강] 도뭄[강] 노밤[강] 에미트[강]",
+     "k": "가족이 새 집을 삽니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "novam",
+       "노밤[강]",
+       "새로운 (여성 대격)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multas sarcinas habent.",
+     "p": "물타스[강] 사르키나스[강] 하벤트[강]",
+     "k": "많은 짐이 있습니다.",
+     "w": [
+      [
+       "Multas",
+       "물타스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "sarcinas",
+       "사르키나스[강]",
+       "짐 (sarcina의 복수 대격)"
+      ],
+      [
+       "habent",
+       "하벤트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Saturni eas in vehiculo ponunt.",
+     "p": "디에[강] 사투르니[강] 에아스[강] 인 베히쿨로[강] 포눈트[강]",
+     "k": "토요일에 차에 짐을 싣습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Saturni",
+       "사투르니[강]",
+       "토요일의 (Saturnus의 속격)"
+      ],
+      [
+       "eas",
+       "에아스[강]",
+       "그들을 (여성 대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "vehiculo",
+       "베히쿨로[강]",
+       "차 (vehiculum의 탈격)"
+      ],
+      [
+       "ponunt",
+       "포눈트[강]",
+       "넣는다 (ponere의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domus parva sed pulchra est.",
+     "p": "도무스[강] 파르바[강] 세드[강] 풀크라[강] 에스트",
+     "k": "집은 작지만 아름답습니다.",
+     "w": [
+      [
+       "Domus",
+       "도무스[강]",
+       "집 (여성)"
+      ],
+      [
+       "parva",
+       "파르바[강]",
+       "작은 (parvus의 여성·중성 복수)"
+      ],
+      [
+       "sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "pulchra",
+       "풀크라[강]",
+       "아름다운 (pulcher의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tres cubicula et hortum habet.",
+     "p": "트레스[강] 쿠비쿨라[강] 에트 호르툼[강] 하베트[강]",
+     "k": "방 세 개와 정원이 있습니다.",
+     "w": [
+      [
+       "Tres",
+       "트레스[강]",
+       "셋 (tres)"
+      ],
+      [
+       "cubicula",
+       "쿠비쿨라[강]",
+       "방들 (cubiculum의 복수)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "hortum",
+       "호르툼[강]",
+       "정원 (hortus의 대격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mater culina gaudet.",
+     "p": "마테르[강] 쿨리나[강] 가우데트[강]",
+     "k": "어머니는 부엌을 좋아합니다.",
+     "w": [
+      [
+       "Mater",
+       "마테르[강]",
+       "어머니"
+      ],
+      [
+       "culina",
+       "쿨리나[강]",
+       "부엌 (여성)"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pater in horto laborat.",
+     "p": "파테르[강] 인 호르토[강] 라보라트[강]",
+     "k": "아버지는 정원에서 일합니다.",
+     "w": [
+      [
+       "Pater",
+       "파테르[강]",
+       "아버지"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pueri cubicula sua ornant.",
+     "p": "푸에리[강] 쿠비쿨라[강] 수아[강] 오르난트[강]",
+     "k": "아이들은 자기 방을 꾸밉니다.",
+     "w": [
+      [
+       "Pueri",
+       "푸에리[강]",
+       "남자아이의 (속격)"
+      ],
+      [
+       "cubicula",
+       "쿠비쿨라[강]",
+       "방들 (cubiculum의 복수)"
+      ],
+      [
+       "sua",
+       "수아[강]",
+       "자신의 (여성)"
+      ],
+      [
+       "ornant",
+       "오르난트[강]",
+       "꾸민다 (ornare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi omnes fessi sunt.",
+     "p": "베스페리[강] 옴네스[강] 페시[강] 순트[강]",
+     "k": "저녁에 모두 피곤합니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "fessi",
+       "페시[강]",
+       "피곤한 (복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In domo nova bene dormiunt.",
+     "p": "인 도모[강] 노바[강] 베네[강] 도르미운트[강]",
+     "k": "새 집에서 잘 잡니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "domo",
+       "도모[강]",
+       "집 (domus의 탈격)"
+      ],
+      [
+       "nova",
+       "노바[강]",
+       "새 (novus의 여성·중성 복수)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "dormiunt",
+       "도르미운트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    }
+   ],
+   "title": "Domus nova",
+   "pron": "도무스 노바",
+   "ko": "새 집"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Σία και ο Γιώργος θα ήθελαν να αγοράσουν ένα καινούριο σπίτι επειδή τα δύο τους παιδιά μεγαλώνουν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δυστυχώς, έχει γίνει δύσκολο να αγοράσουν ένα καινούριο σπίτι γιατί το κόστος των σπιτιών έχει ανέβει περισσότερο από τα εισοδήματα των ανθρώπων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για να μπορέσουν να αγοράσουν ένα καινούριο σπίτι, εξοικονομούσαν χρήματα για χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν ήθελαν να αγοράσουν μια μονοκατοικία, θα έπρεπε να ζουν μακριά από την πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αυτό θα σήμαινε μια μεγάλη διαδρομή για τη δουλειά και για τους δύο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κοίταζαν για διαμερίσματα, αλλά αυτά είτε ήταν πολύ μικρά ή ήταν σε γειτονιές που δεν τους άρεσαν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Συνειδητοποιούν ότι ακόμη και αν και οι δύο δουλεύουν σκληρά και δεν ξοδεύουν χρήματα απερίσκεπτα, δεν μπορούν να αντέξουν οικονομικά το σπίτι που θέλουν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτηκαν, κάποια στιγμή, να νοικιάσουν ένα σπίτι, αλλά πραγματικά αισθάνθηκαν ότι ήθελαν να έχουν το δικό τους σπίτι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τελικά αποφάσισαν να μετακομίσουν σε μια πιο μικρή πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αισθάνονταν ότι μπορούσαν να ζήσουν μια πιο απλή ζωή και να απολαύσουν μια καλύτερη οικογενειακή ζωή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,764 @@
-{"id":"52a","num":52,"kind":"a","title":"손녀의 아이 · 3인칭 본문","subtitle":"3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 라틴어·한국어 — 영국 영어 공식 제목 「My Granddaughter's Baby」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Senex femina neptem suam visitat.","p":"세넥스[강] 페미나[강] 네프템[강] 수암[강] 비시타트[강]","k":"한 할머니가 자기 손녀를 방문합니다.","w":[["Senex","세넥스[강]","늙은, 노인"],["femina","페미나[강]","여자 (여성)"],["neptem","네프템[강]","손녀 (neptis의 대격)"],["suam","수암[강]","자신의 (여성 대격)"],["visitat","비시타트[강]","방문한다 (visitare)"]]},{"lb":"","o":"Neptis recens peperit.","p":"네프티스[강] 레켄스[강] 페페리트[강]","k":"손녀가 최근에 아이를 낳았습니다.","w":[["Neptis","네프티스[강]","손녀 (여성)"],["recens","레켄스[강]","최근에"],["peperit","페페리트[강]","낳았다 (parere 완료)"]]},{"lb":"","o":"Infans parvus est et dormit.","p":"인판스[강] 파르부스[강] 에스트 에트 도르미트[강]","k":"아기는 작고 잠을 잡니다.","w":[["Infans","인판스[강]","아기 (주격)"],["parvus","파르부스[강]","작은 (남성)"],["est","에스트","~이다 (esse)"],["et","에트","그리고"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"Avia eum in ulnis tenet.","p":"아비아[강] 에움[강] 인 울니스[강] 테네트[강]","k":"할머니는 그를 품에 안습니다.","w":[["Avia","아비아[강]","할머니"],["eum","에움[강]","그를 (대격)"],["in","인","~안에, ~로"],["ulnis","울니스[강]","팔, 품 (ulna의 복수 탈격)"],["tenet","테네트[강]","안는다 (tenere)"]]},{"lb":"","o":"Infans oculos aperit et ridet.","p":"인판스[강] 오쿨로스[강] 아페리트[강] 에트 리데트[강]","k":"아기가 눈을 뜨고 웃습니다.","w":[["Infans","인판스[강]","아기 (주격)"],["oculos","오쿨로스[강]","눈 (oculus의 복수 대격)"],["aperit","아페리트[강]","연다 (aperire)"],["et","에트","그리고"],["ridet","리데트[강]","웃는다 (ridere)"]]},{"lb":"","o":"Avia ei canticum cantat.","p":"아비아[강] 에이[강] 칸티쿰[강] 칸타트[강]","k":"할머니가 그에게 노래를 불러 줍니다.","w":[["Avia","아비아[강]","할머니"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["canticum","칸티쿰[강]","노래 (중성)"],["cantat","칸타트[강]","노래한다 (cantare)"]]},{"lb":"","o":"Infans tandem dormit.","p":"인판스[강] 탄뎀[강] 도르미트[강]","k":"아기는 마침내 잡니다.","w":[["Infans","인판스[강]","아기 (주격)"],["tandem","탄뎀[강]","마침내, 결국"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"Avia laeta domum redit.","p":"아비아[강] 레타[강] 도뭄[강] 레디트[강]","k":"할머니는 기분 좋게 집으로 돌아갑니다.","w":[["Avia","아비아[강]","할머니"],["laeta","레타[강]","기쁜 (laetus의 여성)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"]]},{"lb":"","o":"Dicit se infantem amare.","p":"디키트[강] 세 인판템[강] 아마레[강]","k":"아기를 사랑한다고 말합니다.","w":[["Dicit","디키트[강]","말한다 (dicere)"],["se","세","자신을 (재귀 대격)"],["infantem","인판템[강]","아기 (대격)"],["amare","아마레[강]","사랑하다 (amare)"]]},{"lb":"","o":"Cras iterum visitabit.","p":"크라스[강] 이테룸[강] 비시타비트[강]","k":"내일 다시 방문할 것입니다.","w":[["Cras","크라스[강]","내일"],["iterum","이테룸[강]","다시"],["visitabit","비시타비트[강]","방문할 것이다 (visitare)"]]}],"title":"Infans neptis meae","pron":"인판스 넵티스 메아이","ko":"내 손녀의 아기"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"한 할머니가 자기 손녀를 방문합니다.","p":"","k":"한 할머니가 자기 손녀를 방문합니다.","w":[]},{"lb":"","o":"손녀가 최근에 아이를 낳았습니다.","p":"","k":"손녀가 최근에 아이를 낳았습니다.","w":[]},{"lb":"","o":"아기는 작고 잠을 잡니다.","p":"","k":"아기는 작고 잠을 잡니다.","w":[]},{"lb":"","o":"할머니는 그를 품에 안습니다.","p":"","k":"할머니는 그를 품에 안습니다.","w":[]},{"lb":"","o":"아기가 눈을 뜨고 웃습니다.","p":"","k":"아기가 눈을 뜨고 웃습니다.","w":[]},{"lb":"","o":"할머니가 그에게 노래를 불러 줍니다.","p":"","k":"할머니가 그에게 노래를 불러 줍니다.","w":[]},{"lb":"","o":"아기는 마침내 잡니다.","p":"","k":"아기는 마침내 잡니다.","w":[]},{"lb":"","o":"할머니는 기분 좋게 집으로 돌아갑니다.","p":"","k":"할머니는 기분 좋게 집으로 돌아갑니다.","w":[]},{"lb":"","o":"아기를 사랑한다고 말합니다.","p":"","k":"아기를 사랑한다고 말합니다.","w":[]},{"lb":"","o":"내일 다시 방문할 것입니다.","p":"","k":"내일 다시 방문할 것입니다.","w":[]}],"title":"손녀의 아이","pron":"손녀의 아이","ko":"손녀의 아이"}]}
+{
+ "id": "52a",
+ "num": 52,
+ "kind": "a",
+ "title": "손녀의 아이 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "한 할머니가 자기 손녀를 방문합니다.",
+     "p": "",
+     "k": "한 할머니가 자기 손녀를 방문합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "손녀가 최근에 아이를 낳았습니다.",
+     "p": "",
+     "k": "손녀가 최근에 아이를 낳았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아기는 작고 잠을 잡니다.",
+     "p": "",
+     "k": "아기는 작고 잠을 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "할머니는 그를 품에 안습니다.",
+     "p": "",
+     "k": "할머니는 그를 품에 안습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아기가 눈을 뜨고 웃습니다.",
+     "p": "",
+     "k": "아기가 눈을 뜨고 웃습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "할머니가 그에게 노래를 불러 줍니다.",
+     "p": "",
+     "k": "할머니가 그에게 노래를 불러 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아기는 마침내 잡니다.",
+     "p": "",
+     "k": "아기는 마침내 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "할머니는 기분 좋게 집으로 돌아갑니다.",
+     "p": "",
+     "k": "할머니는 기분 좋게 집으로 돌아갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아기를 사랑한다고 말합니다.",
+     "p": "",
+     "k": "아기를 사랑한다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "내일 다시 방문할 것입니다.",
+     "p": "",
+     "k": "내일 다시 방문할 것입니다.",
+     "w": []
+    }
+   ],
+   "title": "손녀의 아이",
+   "pron": "손녀의 아이",
+   "ko": "손녀의 아이"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "My granddaughter just had a baby!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She brought her baby son to our house today so we could meet him for the first time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I had forgotten how tiny babies could be.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He had tiny fingers and toes, and he didn't cry very much while he was visiting.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We took turns holding and carrying him and I even helped change his diaper once.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "At that moment, I felt happy to be an older woman with adult children.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I don't miss changing my daughter's diaper at all.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Meine Enkelin hat gerade ein Baby bekommen!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hat heute ihren kleinen Sohn zu uns nach Hause mitgebracht, damit wir ihn zum ersten Mal sehen können.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich hatte vergessen, wie winzig kleine Babys sein können.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte winzige Finger und Zehen und er weinte nicht sehr viel, während er zu Besuch war.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir haben ihn abwechselnd gehalten und getragen, und ich habe sogar einmal geholfen, seine Windeln zu wechseln.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In diesem Moment war ich glücklich, eine ältere Frau mit erwachsenen Kindern zu sein.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich vermisse es überhaupt nicht, die Windeln meiner Tochter zu wechseln.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ma petite-fille vient d'avoir un bébé !",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle a amené son bébé chez nous aujourd'hui afin que nous puissions le voir pour la première fois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'avais oublié à quel point les bébés pouvaient être minuscule.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il avait de tout petit doigts et orteils,et il n'a pas beaucoup pleuré pendant sa visite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous le tenions et le transportions à tour de rôle,et j'ai même aidé à changer sa couche une fois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "À ce moment précis, je me suis sentie heureuse d'être une femme plus âgée avec des enfants adultes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Changer la couche de ma fille ne me manque absolument pas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mijn kleindochter is onlangs bevallen!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze heeft haar zoontje vandaag meegenomen naar ons huis, zodat we hem voor het eerst konden ontmoeten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik was vergeten hoe klein baby's konden zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had kleine vingers en tenen, en hij huilde niet veel tijdens het bezoek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We droegen hem en hielden hem om de beurt vast, en ik heb een keer geholpen om zijn luier te verschonen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toen was ik blij dat ik een oudere vrouw met volwassen kinderen was.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik mis het verschonen van de luier van mijn dochter niet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu wordt het verhaal op een andere manier verteld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mit barnebarn har lige fået et barn!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun bragte i dag sit nyfødte drengebarn til os, så vi kunne se ham for første gang.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg havde glemt, hvor bitte små nyfødte kunne være.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han havde bitte små fingre og tæer og han græd ikke særligt meget, mens han var på besøg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi skiftedes til at holde ham og bære ham og på et tidspunkt hjalp jeg endda med at skifte hans ble.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I det øjeblik var jeg glad for at være en ældre dame med voksne børn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg savner overhovedet ikke at skifte min datters ble.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu, den same historie fortalt på en anden måde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Senex femina neptem suam visitat.",
+     "p": "세넥스[강] 페미나[강] 네프템[강] 수암[강] 비시타트[강]",
+     "k": "한 할머니가 자기 손녀를 방문합니다.",
+     "w": [
+      [
+       "Senex",
+       "세넥스[강]",
+       "늙은, 노인"
+      ],
+      [
+       "femina",
+       "페미나[강]",
+       "여자 (여성)"
+      ],
+      [
+       "neptem",
+       "네프템[강]",
+       "손녀 (neptis의 대격)"
+      ],
+      [
+       "suam",
+       "수암[강]",
+       "자신의 (여성 대격)"
+      ],
+      [
+       "visitat",
+       "비시타트[강]",
+       "방문한다 (visitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Neptis recens peperit.",
+     "p": "네프티스[강] 레켄스[강] 페페리트[강]",
+     "k": "손녀가 최근에 아이를 낳았습니다.",
+     "w": [
+      [
+       "Neptis",
+       "네프티스[강]",
+       "손녀 (여성)"
+      ],
+      [
+       "recens",
+       "레켄스[강]",
+       "최근에"
+      ],
+      [
+       "peperit",
+       "페페리트[강]",
+       "낳았다 (parere 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Infans parvus est et dormit.",
+     "p": "인판스[강] 파르부스[강] 에스트 에트 도르미트[강]",
+     "k": "아기는 작고 잠을 잡니다.",
+     "w": [
+      [
+       "Infans",
+       "인판스[강]",
+       "아기 (주격)"
+      ],
+      [
+       "parvus",
+       "파르부스[강]",
+       "작은 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Avia eum in ulnis tenet.",
+     "p": "아비아[강] 에움[강] 인 울니스[강] 테네트[강]",
+     "k": "할머니는 그를 품에 안습니다.",
+     "w": [
+      [
+       "Avia",
+       "아비아[강]",
+       "할머니"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "ulnis",
+       "울니스[강]",
+       "팔, 품 (ulna의 복수 탈격)"
+      ],
+      [
+       "tenet",
+       "테네트[강]",
+       "안는다 (tenere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Infans oculos aperit et ridet.",
+     "p": "인판스[강] 오쿨로스[강] 아페리트[강] 에트 리데트[강]",
+     "k": "아기가 눈을 뜨고 웃습니다.",
+     "w": [
+      [
+       "Infans",
+       "인판스[강]",
+       "아기 (주격)"
+      ],
+      [
+       "oculos",
+       "오쿨로스[강]",
+       "눈 (oculus의 복수 대격)"
+      ],
+      [
+       "aperit",
+       "아페리트[강]",
+       "연다 (aperire)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ridet",
+       "리데트[강]",
+       "웃는다 (ridere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Avia ei canticum cantat.",
+     "p": "아비아[강] 에이[강] 칸티쿰[강] 칸타트[강]",
+     "k": "할머니가 그에게 노래를 불러 줍니다.",
+     "w": [
+      [
+       "Avia",
+       "아비아[강]",
+       "할머니"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "canticum",
+       "칸티쿰[강]",
+       "노래 (중성)"
+      ],
+      [
+       "cantat",
+       "칸타트[강]",
+       "노래한다 (cantare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Infans tandem dormit.",
+     "p": "인판스[강] 탄뎀[강] 도르미트[강]",
+     "k": "아기는 마침내 잡니다.",
+     "w": [
+      [
+       "Infans",
+       "인판스[강]",
+       "아기 (주격)"
+      ],
+      [
+       "tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Avia laeta domum redit.",
+     "p": "아비아[강] 레타[강] 도뭄[강] 레디트[강]",
+     "k": "할머니는 기분 좋게 집으로 돌아갑니다.",
+     "w": [
+      [
+       "Avia",
+       "아비아[강]",
+       "할머니"
+      ],
+      [
+       "laeta",
+       "레타[강]",
+       "기쁜 (laetus의 여성)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dicit se infantem amare.",
+     "p": "디키트[강] 세 인판템[강] 아마레[강]",
+     "k": "아기를 사랑한다고 말합니다.",
+     "w": [
+      [
+       "Dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "infantem",
+       "인판템[강]",
+       "아기 (대격)"
+      ],
+      [
+       "amare",
+       "아마레[강]",
+       "사랑하다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cras iterum visitabit.",
+     "p": "크라스[강] 이테룸[강] 비시타비트[강]",
+     "k": "내일 다시 방문할 것입니다.",
+     "w": [
+      [
+       "Cras",
+       "크라스[강]",
+       "내일"
+      ],
+      [
+       "iterum",
+       "이테룸[강]",
+       "다시"
+      ],
+      [
+       "visitabit",
+       "비시타비트[강]",
+       "방문할 것이다 (visitare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Infans neptis meae",
+   "pron": "인판스 넵티스 메아이",
+   "ko": "내 손녀의 아기"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η σύζυγος τους εγγονού μου μόλις απέκτησε μωρό!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έφεραν τον μικρό γιο τους στο σπίτι μας σήμερα ώστε να μπορέσουμε να το συναντήσουμε για πρώτη φορά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχαμε ξεχάσει πόσο μικροσκοπικά μπορούσαν να είναι τα μωρά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε μικροσκοπικά δάχτυλα χεριών και ποδιών, και δεν έκλαψε πολύ κατά τη διάρκεια της επίσκεψης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πήραμε σειρά για να τον κρατήσουμε, και ακόμη βοηθήσαμε στην αλλαγή της πάνας του μια φορά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αυτή τη στιγμή, αισθανόμασταν ευτυχισμένοι που μεγάλοι γονείς με ενήλικα παιδιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν μας λείπει καθόλου το να αλλάζουμε την πάνα της κόρης μας.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα διαβάσω μερικές ερωτήσεις για την ιστορία τώρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Απάντησε κι εσύ φωναχτά αν θέλεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

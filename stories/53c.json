@@ -1,1 +1,1858 @@
-{"id":"53c","num":53,"kind":"c","title":"레슬링 대회 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 라틴어·한국어 — 영국 영어 공식 제목 「Wrestling Competition」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Frater meus in certamine luctae certat.","p":"프라테르[강] 메우스[강] 인 케르타미네[강] 루크테[강] 케르타트[강]","k":"내 동생은 레슬링 대회에 나갑니다.","w":[["Frater","프라테르[강]","형제 (남성)"],["meus","메우스[강]","나의 (남성)"],["in","인","~안에, ~로"],["certamine","케르타미네[강]","경기 (certamen의 탈격)"],["luctae","루크테[강]","레슬링의 (lucta의 속격/여격)"],["certat","케르타트[강]","겨룬다 (certare)"]]},{"lb":"","o":"Ubi frater certat?","p":"우비[강] 프라테르[강] 케르타트[강]","k":"동생은 어디에서 경기합니까?","w":[["Ubi","우비[강]","어디에서"],["frater","프라테르[강]","형제 (남성)"],["certat","케르타트[강]","겨룬다 (certare)"]]},{"lb":"","o":"In certamine luctae.","p":"인 케르타미네[강] 루크테[강]","k":"레슬링 대회입니다.","w":[["In","인","~안에, ~로"],["certamine","케르타미네[강]","경기 (certamen의 탈격)"],["luctae","루크테[강]","레슬링의 (lucta의 속격/여격)"]]},{"lb":"","o":"Familia tota ad spectandum venit.","p":"파밀리아[강] 토타[강] 아드 스페크탄둠[강] 베니트[강]","k":"온 가족이 구경하러 옵니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["tota","토타[강]","전체의 (totus의 여성)"],["ad","아드","~에게로, ~로"],["spectandum","스페크탄둠[강]","구경하는 것 (spectare)"],["venit","베니트[강]","온다 (venire)"]]},{"lb":"","o":"Quis ad spectandum venit?","p":"크위스[강] 아드 스페크탄둠[강] 베니트[강]","k":"누가 구경하러 옵니까?","w":[["Quis","크위스[강]","누구"],["ad","아드","~에게로, ~로"],["spectandum","스페크탄둠[강]","구경하는 것 (spectare)"],["venit","베니트[강]","온다 (venire)"]]},{"lb":"","o":"Familia tota.","p":"파밀리아[강] 토타[강]","k":"온 가족입니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["tota","토타[강]","전체의 (totus의 여성)"]]},{"lb":"","o":"In palaestra multi athletae sunt.","p":"인 팔레스트라[강] 물티[강] 아틀레테[강] 순트[강]","k":"경기장에 많은 선수들이 있습니다.","w":[["In","인","~안에, ~로"],["palaestra","팔레스트라[강]","경기장 (여성)"],["multi","물티[강]","많은 (남성 복수)"],["athletae","아틀레테[강]","선수들 (athleta의 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Quot athletae in palaestra sunt?","p":"크보트[강] 아틀레테[강] 인 팔레스트라[강] 순트[강]","k":"경기장에 선수가 몇 명입니까?","w":[["Quot","크보트[강]","몇"],["athletae","아틀레테[강]","선수들 (athleta의 복수)"],["in","인","~안에, ~로"],["palaestra","팔레스트라[강]","경기장 (여성)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Multi athletae sunt.","p":"물티[강] 아틀레테[강] 순트[강]","k":"많습니다.","w":[["Multi","물티[강]","많은 (남성 복수)"],["athletae","아틀레테[강]","선수들 (athleta의 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Frater meus adversarium fortem habet.","p":"프라테르[강] 메우스[강] 아드베르사리움[강] 포르템[강] 하베트[강]","k":"동생은 강한 상대를 만납니다.","w":[["Frater","프라테르[강]","형제 (남성)"],["meus","메우스[강]","나의 (남성)"],["adversarium","아드베르사리움[강]","상대 (adversarius의 대격)"],["fortem","포르템[강]","강한 (fortis의 대격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Qualem adversarium habet?","p":"크발렘[강] 아드베르사리움[강] 하베트[강]","k":"어떤 상대를 만납니까?","w":[["Qualem","크발렘[강]","어떤 (qualis의 대격)"],["adversarium","아드베르사리움[강]","상대 (adversarius의 대격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Fortem adversarium.","p":"포르템[강] 아드베르사리움[강]","k":"강한 상대입니다.","w":[["Fortem","포르템[강]","강한 (fortis의 대격)"],["adversarium","아드베르사리움[강]","상대 (adversarius의 대격)"]]},{"lb":"","o":"Diu pugnant.","p":"디우[강] 푸그난트[강]","k":"오래 싸웁니다.","w":[["Diu","디우[강]","오래"],["pugnant","푸그난트[강]","싸운다 (pugnare)"]]},{"lb":"","o":"Quamdiu pugnant?","p":"크밤디우[강] 푸그난트[강]","k":"얼마나 오래 싸웁니까?","w":[["Quamdiu","크밤디우[강]","얼마 동안"],["pugnant","푸그난트[강]","싸운다 (pugnare)"]]},{"lb":"","o":"Diu pugnant.","p":"디우[강] 푸그난트[강]","k":"오래 싸웁니다.","w":[["Diu","디우[강]","오래"],["pugnant","푸그난트[강]","싸운다 (pugnare)"]]},{"lb":"","o":"Tandem frater meus eum vincit.","p":"탄뎀[강] 프라테르[강] 메우스[강] 에움[강] 빈키트[강]","k":"마침내 동생이 그를 이깁니다.","w":[["Tandem","탄뎀[강]","마침내, 결국"],["frater","프라테르[강]","형제 (남성)"],["meus","메우스[강]","나의 (남성)"],["eum","에움[강]","그를 (대격)"],["vincit","빈키트[강]","이긴다 (vincere)"]]},{"lb":"","o":"Quis tandem vincit?","p":"크위스[강] 탄뎀[강] 빈키트[강]","k":"마침내 누가 이깁니까?","w":[["Quis","크위스[강]","누구"],["tandem","탄뎀[강]","마침내, 결국"],["vincit","빈키트[강]","이긴다 (vincere)"]]},{"lb":"","o":"Frater meus vincit.","p":"프라테르[강] 메우스[강] 빈키트[강]","k":"동생이 이깁니다.","w":[["Frater","프라테르[강]","형제 (남성)"],["meus","메우스[강]","나의 (남성)"],["vincit","빈키트[강]","이긴다 (vincere)"]]},{"lb":"","o":"Familia gaudet et clamat.","p":"파밀리아[강] 가우데트[강] 에트 클라마트[강]","k":"가족은 기뻐하며 소리칩니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"],["et","에트","그리고"],["clamat","클라마트[강]","소리친다 (clamare)"]]},{"lb":"","o":"Quid familia facit?","p":"크위드[강] 파밀리아[강] 파키트[강]","k":"가족은 무엇을 합니까?","w":[["Quid","크위드[강]","무엇"],["familia","파밀리아[강]","가족 (여성)"],["facit","파키트[강]","한다 (facere)"]]},{"lb":"","o":"Gaudet et clamat.","p":"가우데트[강] 에트 클라마트[강]","k":"기뻐하며 소리칩니다.","w":[["Gaudet","가우데트[강]","기뻐한다 (gaudere)"],["et","에트","그리고"],["clamat","클라마트[강]","소리친다 (clamare)"]]},{"lb":"","o":"Omnes eum celebrant.","p":"옴네스[강] 에움[강] 켈레브란트[강]","k":"모두 그를 축하합니다.","w":[["Omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["eum","에움[강]","그를 (대격)"],["celebrant","켈레브란트[강]","축하한다 (celebrare)"]]},{"lb":"","o":"Quis eum celebrat?","p":"크위스[강] 에움[강] 켈레브라트[강]","k":"누가 그를 축하합니까?","w":[["Quis","크위스[강]","누구"],["eum","에움[강]","그를 (대격)"],["celebrat","켈레브라트[강]","지낸다, 축하한다 (celebrare)"]]},{"lb":"","o":"Omnes eum celebrant.","p":"옴네스[강] 에움[강] 켈레브란트[강]","k":"모두 축하합니다.","w":[["Omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["eum","에움[강]","그를 (대격)"],["celebrant","켈레브란트[강]","축하한다 (celebrare)"]]}],"title":"Certamen luctae","pron":"케르타멘 룩타이","ko":"레슬링 시합"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"내 동생은 레슬링 대회에 나갑니다.","p":"","k":"내 동생은 레슬링 대회에 나갑니다.","w":[]},{"lb":"","o":"동생은 어디에서 경기합니까?","p":"","k":"동생은 어디에서 경기합니까?","w":[]},{"lb":"","o":"레슬링 대회입니다.","p":"","k":"레슬링 대회입니다.","w":[]},{"lb":"","o":"온 가족이 구경하러 옵니다.","p":"","k":"온 가족이 구경하러 옵니다.","w":[]},{"lb":"","o":"누가 구경하러 옵니까?","p":"","k":"누가 구경하러 옵니까?","w":[]},{"lb":"","o":"온 가족입니다.","p":"","k":"온 가족입니다.","w":[]},{"lb":"","o":"경기장에 많은 선수들이 있습니다.","p":"","k":"경기장에 많은 선수들이 있습니다.","w":[]},{"lb":"","o":"경기장에 선수가 몇 명입니까?","p":"","k":"경기장에 선수가 몇 명입니까?","w":[]},{"lb":"","o":"많습니다.","p":"","k":"많습니다.","w":[]},{"lb":"","o":"동생은 강한 상대를 만납니다.","p":"","k":"동생은 강한 상대를 만납니다.","w":[]},{"lb":"","o":"어떤 상대를 만납니까?","p":"","k":"어떤 상대를 만납니까?","w":[]},{"lb":"","o":"강한 상대입니다.","p":"","k":"강한 상대입니다.","w":[]},{"lb":"","o":"오래 싸웁니다.","p":"","k":"오래 싸웁니다.","w":[]},{"lb":"","o":"얼마나 오래 싸웁니까?","p":"","k":"얼마나 오래 싸웁니까?","w":[]},{"lb":"","o":"오래 싸웁니다.","p":"","k":"오래 싸웁니다.","w":[]},{"lb":"","o":"마침내 동생이 그를 이깁니다.","p":"","k":"마침내 동생이 그를 이깁니다.","w":[]},{"lb":"","o":"마침내 누가 이깁니까?","p":"","k":"마침내 누가 이깁니까?","w":[]},{"lb":"","o":"동생이 이깁니다.","p":"","k":"동생이 이깁니다.","w":[]},{"lb":"","o":"가족은 기뻐하며 소리칩니다.","p":"","k":"가족은 기뻐하며 소리칩니다.","w":[]},{"lb":"","o":"가족은 무엇을 합니까?","p":"","k":"가족은 무엇을 합니까?","w":[]},{"lb":"","o":"기뻐하며 소리칩니다.","p":"","k":"기뻐하며 소리칩니다.","w":[]},{"lb":"","o":"모두 그를 축하합니다.","p":"","k":"모두 그를 축하합니다.","w":[]},{"lb":"","o":"누가 그를 축하합니까?","p":"","k":"누가 그를 축하합니까?","w":[]},{"lb":"","o":"모두 축하합니다.","p":"","k":"모두 축하합니다.","w":[]}],"title":"레슬링 대회","pron":"레슬링 대회","ko":"레슬링 대회"}]}
+{
+ "id": "53c",
+ "num": 53,
+ "kind": "c",
+ "title": "레슬링 대회 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "내 동생은 레슬링 대회에 나갑니다.",
+     "p": "",
+     "k": "내 동생은 레슬링 대회에 나갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "동생은 어디에서 경기합니까?",
+     "p": "",
+     "k": "동생은 어디에서 경기합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "레슬링 대회입니다.",
+     "p": "",
+     "k": "레슬링 대회입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "온 가족이 구경하러 옵니다.",
+     "p": "",
+     "k": "온 가족이 구경하러 옵니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 구경하러 옵니까?",
+     "p": "",
+     "k": "누가 구경하러 옵니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "온 가족입니다.",
+     "p": "",
+     "k": "온 가족입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "경기장에 많은 선수들이 있습니다.",
+     "p": "",
+     "k": "경기장에 많은 선수들이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "경기장에 선수가 몇 명입니까?",
+     "p": "",
+     "k": "경기장에 선수가 몇 명입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "많습니다.",
+     "p": "",
+     "k": "많습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "동생은 강한 상대를 만납니다.",
+     "p": "",
+     "k": "동생은 강한 상대를 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어떤 상대를 만납니까?",
+     "p": "",
+     "k": "어떤 상대를 만납니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강한 상대입니다.",
+     "p": "",
+     "k": "강한 상대입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오래 싸웁니다.",
+     "p": "",
+     "k": "오래 싸웁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "얼마나 오래 싸웁니까?",
+     "p": "",
+     "k": "얼마나 오래 싸웁니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "오래 싸웁니다.",
+     "p": "",
+     "k": "오래 싸웁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 동생이 그를 이깁니다.",
+     "p": "",
+     "k": "마침내 동생이 그를 이깁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 누가 이깁니까?",
+     "p": "",
+     "k": "마침내 누가 이깁니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "동생이 이깁니다.",
+     "p": "",
+     "k": "동생이 이깁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가족은 기뻐하며 소리칩니다.",
+     "p": "",
+     "k": "가족은 기뻐하며 소리칩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가족은 무엇을 합니까?",
+     "p": "",
+     "k": "가족은 무엇을 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기뻐하며 소리칩니다.",
+     "p": "",
+     "k": "기뻐하며 소리칩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "모두 그를 축하합니다.",
+     "p": "",
+     "k": "모두 그를 축하합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 그를 축하합니까?",
+     "p": "",
+     "k": "누가 그를 축하합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "모두 축하합니다.",
+     "p": "",
+     "k": "모두 축하합니다.",
+     "w": []
+    }
+   ],
+   "title": "레슬링 대회",
+   "pron": "레슬링 대회",
+   "ko": "레슬링 대회"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kendra's been on a wrestling team for about fifteen years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How long has Kendra been on a wrestling team?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kendra's been on a wrestling team for about fifteen years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Today, her coach told her there is a competition coming up.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When is there a competition?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "There is a competition coming up.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He wants her to compete in a lower-weight class.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How does he want her to compete?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He wants her to compete in a lower-weight class.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "As a result, Kendra will have to change her diet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What will Kendra have to do as a result?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She will have to change her diet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The girls have always loved wrestling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Have the girls always loved wrestling?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yes, the girls have always loved wrestling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It's gotten more difficult as they've gotten older.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Since when has it gotten more difficult?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It's gotten more difficult as they've gotten older.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They don't have as much time as they used to.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Did they use to have more time?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yes, they don't have as much time as they used to.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nonetheless, Kendra and her friend will find a way to compete.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Will Kendra and her friend find a way to compete?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yes, Kendra and her friend will find a way to compete.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Carola ist seit etwa fünfzehn Jahren in einer Ringermannschaft.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie lange ist Carola schon in einer Ringermannschaft?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Carola ist seit etwa fünfzehn Jahren in einer Ringermannschaft.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Heute sagte ihr Trainer ihr, dass es einen Ring-Wettkampf geben wird.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann gibt es einen Ring-Wettkampf?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es steht bald ein Ring-Wettkampf bevor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er möchte, dass sie in einer niedrigeren Gewichtsklasse antritt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er will, dass sie wo antritt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er will, dass sie in einer niedrigeren Gewichtsklasse antritt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Infolgedessen wird Carola ihre Ernährung umstellen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was wird Carola als Folge davon tun müssen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie wird ihre Ernährung umstellen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die Mädchen haben Ringen schon immer geliebt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Haben die Mädchen schon immer Ringen geliebt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, die Mädchen haben Ringen schon immer geliebt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es ist schwieriger geworden, seit sie älter geworden sind.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Seit wann ist es schwieriger geworden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es ist schwieriger geworden, seit sie älter geworden sind.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie haben nicht mehr so viel Zeit wie früher.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hatten sie früher mehr Zeit?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, sie haben nicht mehr so viel Zeit wie früher.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dennoch werden Carola und ihre Freundin eine Möglichkeit finden, anzutreten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Werden Carola und ihre Freundin eine Möglichkeit finden, anzutreten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Carola und ihre Freundin werden einen Weg finden, anzutreten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sandra fait partie d'une équipe de catch depuis une quinzaine d'années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depuis combien de temps Sandra fait-elle partie d'une équipe de catch ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sandra fait partie d'une équipe de catch depuis une quinzaine d'années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aujourd'hui, son entraîneur lui a dit qu'il y aurait bientôt une compétition.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand est-ce-que la compétition aura lieu ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La compétition aura lieu bientôt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il souhaite qu'elle participe mais dans une catégorie de poids en-dessous de son poids actuel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Comment souhaite-t-il qu'elle participe ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il souhaite qu'elle participe mais dans une catégorie de poids en-dessous de son poids actuel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En conséquence, Sandra devra changer son régime alimentaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que devra faire Sandra en conséquence?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle devra changer son régime alimentaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les filles ont toujours aimé la lutte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce-que les filles ont toujours aimé la lutte ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oui, filles ont toujours aimé la lutte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'est devenu plus difficile à mesure qu'elles vieillissaient.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depuis quand est-ce devenu plus difficile ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'est devenu plus difficile à mesure qu'elles vieillissaient.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elles n'ont plus autant de temps qu'auparavant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avaient-elles plus de temps auparavant?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oui, mais maintenant elles n'ont plus autant de temps qu'auparavant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néanmoins, Sandra et son amie trouveront un moyen de participer à la compétition.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce-que Sandra et son amie trouveront un moyen de participer à la compétition ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oui, Sandra et son amie trouveront un moyen de participer à la compétition.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kendra zit ongeveer vijftien jaar in een worstelteam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe lang zit Kendra al in het worstelteam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kendra zit ongeveer vijftien jaar in een worstelteam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vandaag zei haar coach dat er een wedstrijd aankomt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wanneer zal er een wedstrijd plaatsvinden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vandaag zei haar coach dat er een wedstrijd aankomt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij wil dat ze in de lagere gewichtsklasse meedoet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In welke gewichtsklasse wil hij dat ze meedoet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij wil dat ze in de lagere gewichtsklasse meedoet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarom zal Kendra anders moeten gaan eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat moet Kendra daarom doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze zal anders moeten gaan eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De meiden zijn altijd dol geweest op worstelen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zijn de meiden altijd dol geweest op worstelen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, de meiden zijn altijd dol geweest op worstelen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het is moeilijker geworden nu ze ouder zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sinds wanneer is het moeilijker geworden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het is moeilijker geworden nu ze ouder zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben niet meer zoveel tijd als vroeger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hadden ze vroeger meer tijd?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, ze hebben niet meer zoveel tijd als vroeger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toch zullen Kendra en haar vriendin meedoen aan de wedstrijd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zullen Kendra en haar vriendin toch meedoen aan de wedstrijd?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, toch zullen Kendra en haar vriendin meedoen aan de wedstrijd.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Alberte har i omkring femten år været på et brydehold.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor lang tid har Alberte været på et brydehold?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alberte har i omkring femten år været på et brydehold.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I dag fortalte hendes træner hende, at en turnering nærmer sig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår er der en turnering?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En turnering nærmer sig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han vil gerne, at hun kæmper i en lavere vægtklasse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorledes ønsker han, at hun deltager i turneringen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han vil gerne, at hun kæmper i en lavere vægtklasse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derfor skal Alberte ændre sin diæt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad er konsekvensen for Alberte?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun skal ændre sin diæt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Damerne har altid elsket brydning.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Har damerne altid elsket brydning?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, damerne har altid elsket brydning.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det er blevet vanskeligere efterhånden, som de er blevet ældre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Siden hvornår er det blevet vanskeligere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det er blevet vanskeligere efterhånden, som de er blevet ældre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De har ikke så meget tid, som tidligere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde de mere tid tidligere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, de havde mere tid tidligere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alligevel vil Alberte og hendes veninde finde en måde at deltage i turneringen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vil Alberte og hendes veninde finde en måde at deltage i turneringen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Alberte og hendes veninde vil alligevel finde en måde at deltage i turneringen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Frater meus in certamine luctae certat.",
+     "p": "프라테르[강] 메우스[강] 인 케르타미네[강] 루크테[강] 케르타트[강]",
+     "k": "내 동생은 레슬링 대회에 나갑니다.",
+     "w": [
+      [
+       "Frater",
+       "프라테르[강]",
+       "형제 (남성)"
+      ],
+      [
+       "meus",
+       "메우스[강]",
+       "나의 (남성)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "certamine",
+       "케르타미네[강]",
+       "경기 (certamen의 탈격)"
+      ],
+      [
+       "luctae",
+       "루크테[강]",
+       "레슬링의 (lucta의 속격/여격)"
+      ],
+      [
+       "certat",
+       "케르타트[강]",
+       "겨룬다 (certare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi frater certat?",
+     "p": "우비[강] 프라테르[강] 케르타트[강]",
+     "k": "동생은 어디에서 경기합니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "frater",
+       "프라테르[강]",
+       "형제 (남성)"
+      ],
+      [
+       "certat",
+       "케르타트[강]",
+       "겨룬다 (certare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In certamine luctae.",
+     "p": "인 케르타미네[강] 루크테[강]",
+     "k": "레슬링 대회입니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "certamine",
+       "케르타미네[강]",
+       "경기 (certamen의 탈격)"
+      ],
+      [
+       "luctae",
+       "루크테[강]",
+       "레슬링의 (lucta의 속격/여격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia tota ad spectandum venit.",
+     "p": "파밀리아[강] 토타[강] 아드 스페크탄둠[강] 베니트[강]",
+     "k": "온 가족이 구경하러 옵니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "tota",
+       "토타[강]",
+       "전체의 (totus의 여성)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "spectandum",
+       "스페크탄둠[강]",
+       "구경하는 것 (spectare)"
+      ],
+      [
+       "venit",
+       "베니트[강]",
+       "온다 (venire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis ad spectandum venit?",
+     "p": "크위스[강] 아드 스페크탄둠[강] 베니트[강]",
+     "k": "누가 구경하러 옵니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "spectandum",
+       "스페크탄둠[강]",
+       "구경하는 것 (spectare)"
+      ],
+      [
+       "venit",
+       "베니트[강]",
+       "온다 (venire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia tota.",
+     "p": "파밀리아[강] 토타[강]",
+     "k": "온 가족입니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "tota",
+       "토타[강]",
+       "전체의 (totus의 여성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In palaestra multi athletae sunt.",
+     "p": "인 팔레스트라[강] 물티[강] 아틀레테[강] 순트[강]",
+     "k": "경기장에 많은 선수들이 있습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "palaestra",
+       "팔레스트라[강]",
+       "경기장 (여성)"
+      ],
+      [
+       "multi",
+       "물티[강]",
+       "많은 (남성 복수)"
+      ],
+      [
+       "athletae",
+       "아틀레테[강]",
+       "선수들 (athleta의 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot athletae in palaestra sunt?",
+     "p": "크보트[강] 아틀레테[강] 인 팔레스트라[강] 순트[강]",
+     "k": "경기장에 선수가 몇 명입니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "athletae",
+       "아틀레테[강]",
+       "선수들 (athleta의 복수)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "palaestra",
+       "팔레스트라[강]",
+       "경기장 (여성)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multi athletae sunt.",
+     "p": "물티[강] 아틀레테[강] 순트[강]",
+     "k": "많습니다.",
+     "w": [
+      [
+       "Multi",
+       "물티[강]",
+       "많은 (남성 복수)"
+      ],
+      [
+       "athletae",
+       "아틀레테[강]",
+       "선수들 (athleta의 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Frater meus adversarium fortem habet.",
+     "p": "프라테르[강] 메우스[강] 아드베르사리움[강] 포르템[강] 하베트[강]",
+     "k": "동생은 강한 상대를 만납니다.",
+     "w": [
+      [
+       "Frater",
+       "프라테르[강]",
+       "형제 (남성)"
+      ],
+      [
+       "meus",
+       "메우스[강]",
+       "나의 (남성)"
+      ],
+      [
+       "adversarium",
+       "아드베르사리움[강]",
+       "상대 (adversarius의 대격)"
+      ],
+      [
+       "fortem",
+       "포르템[강]",
+       "강한 (fortis의 대격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualem adversarium habet?",
+     "p": "크발렘[강] 아드베르사리움[강] 하베트[강]",
+     "k": "어떤 상대를 만납니까?",
+     "w": [
+      [
+       "Qualem",
+       "크발렘[강]",
+       "어떤 (qualis의 대격)"
+      ],
+      [
+       "adversarium",
+       "아드베르사리움[강]",
+       "상대 (adversarius의 대격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Fortem adversarium.",
+     "p": "포르템[강] 아드베르사리움[강]",
+     "k": "강한 상대입니다.",
+     "w": [
+      [
+       "Fortem",
+       "포르템[강]",
+       "강한 (fortis의 대격)"
+      ],
+      [
+       "adversarium",
+       "아드베르사리움[강]",
+       "상대 (adversarius의 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Diu pugnant.",
+     "p": "디우[강] 푸그난트[강]",
+     "k": "오래 싸웁니다.",
+     "w": [
+      [
+       "Diu",
+       "디우[강]",
+       "오래"
+      ],
+      [
+       "pugnant",
+       "푸그난트[강]",
+       "싸운다 (pugnare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quamdiu pugnant?",
+     "p": "크밤디우[강] 푸그난트[강]",
+     "k": "얼마나 오래 싸웁니까?",
+     "w": [
+      [
+       "Quamdiu",
+       "크밤디우[강]",
+       "얼마 동안"
+      ],
+      [
+       "pugnant",
+       "푸그난트[강]",
+       "싸운다 (pugnare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Diu pugnant.",
+     "p": "디우[강] 푸그난트[강]",
+     "k": "오래 싸웁니다.",
+     "w": [
+      [
+       "Diu",
+       "디우[강]",
+       "오래"
+      ],
+      [
+       "pugnant",
+       "푸그난트[강]",
+       "싸운다 (pugnare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tandem frater meus eum vincit.",
+     "p": "탄뎀[강] 프라테르[강] 메우스[강] 에움[강] 빈키트[강]",
+     "k": "마침내 동생이 그를 이깁니다.",
+     "w": [
+      [
+       "Tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "frater",
+       "프라테르[강]",
+       "형제 (남성)"
+      ],
+      [
+       "meus",
+       "메우스[강]",
+       "나의 (남성)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "vincit",
+       "빈키트[강]",
+       "이긴다 (vincere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis tandem vincit?",
+     "p": "크위스[강] 탄뎀[강] 빈키트[강]",
+     "k": "마침내 누가 이깁니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "vincit",
+       "빈키트[강]",
+       "이긴다 (vincere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Frater meus vincit.",
+     "p": "프라테르[강] 메우스[강] 빈키트[강]",
+     "k": "동생이 이깁니다.",
+     "w": [
+      [
+       "Frater",
+       "프라테르[강]",
+       "형제 (남성)"
+      ],
+      [
+       "meus",
+       "메우스[강]",
+       "나의 (남성)"
+      ],
+      [
+       "vincit",
+       "빈키트[강]",
+       "이긴다 (vincere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia gaudet et clamat.",
+     "p": "파밀리아[강] 가우데트[강] 에트 클라마트[강]",
+     "k": "가족은 기뻐하며 소리칩니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "clamat",
+       "클라마트[강]",
+       "소리친다 (clamare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid familia facit?",
+     "p": "크위드[강] 파밀리아[강] 파키트[강]",
+     "k": "가족은 무엇을 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "facit",
+       "파키트[강]",
+       "한다 (facere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Gaudet et clamat.",
+     "p": "가우데트[강] 에트 클라마트[강]",
+     "k": "기뻐하며 소리칩니다.",
+     "w": [
+      [
+       "Gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "clamat",
+       "클라마트[강]",
+       "소리친다 (clamare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Omnes eum celebrant.",
+     "p": "옴네스[강] 에움[강] 켈레브란트[강]",
+     "k": "모두 그를 축하합니다.",
+     "w": [
+      [
+       "Omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "celebrant",
+       "켈레브란트[강]",
+       "축하한다 (celebrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis eum celebrat?",
+     "p": "크위스[강] 에움[강] 켈레브라트[강]",
+     "k": "누가 그를 축하합니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "celebrat",
+       "켈레브라트[강]",
+       "지낸다, 축하한다 (celebrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Omnes eum celebrant.",
+     "p": "옴네스[강] 에움[강] 켈레브란트[강]",
+     "k": "모두 축하합니다.",
+     "w": [
+      [
+       "Omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "celebrant",
+       "켈레브란트[강]",
+       "축하한다 (celebrare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Certamen luctae",
+   "pron": "케르타멘 룩타이",
+   "ko": "레슬링 시합"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Κυριακή ήταν σε μια ομάδα πάλης για περίπου δεκαπέντε χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για πόσο ήταν η Κυριακή σε μια ομάδα πάλης?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Κυριακή ήταν σε μια ομάδα πάλης για περίπου δεκαπέντε χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σήμερα, ο προπονητής της τής είπε ότι πρόκειται σύντομα να γίνει ένας αγώνας.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε πρόκειται να γίνει ο αγώνας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αγώνας πρόκειται να γίνει σύντομα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Την θέλει να αγωνιστεί στην κατηγορία ελαφρών βαρών.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πού την θέλει να αγωνιστεί?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Την θέλει να αγωνιστεί στην κατηγορία ελαφρών βαρών.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ως εκ τούτου, η Κυριακή θα πρέπει να αλλάξει τη δίαιτά της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα πρέπει ως εκ τούτου να κάνει η Κυριακή?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα πρέπει να αλλάξει τη δίαιτά της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τα κορίτσια πάντοτε αγαπούσαν την πάλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αγαπούσαν πάντοτε τα κορίτσια την πάλη?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, τα κορίτσια αγαπούσαν πάντοτε την πάλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γινόταν όλο και πιο δύσκολο όσο μεγάλωναν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Από πότε γινόταν όλο και πιο δύσκολο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γινόταν όλο και πιο δύσκολο όσο μεγάλωναν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν έχουν τόσο χρόνο, όσο είχαν παλιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχαν περισσότερο χρόνο παλιά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, δεν έχουν τόσο χρόνο, όσο είχαν παλιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρόλα αυτά, η Κυριακή και η φίλη της θα βρουν έναν τρόπο να αγωνιστούν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα βρουν η Κυριακή και η φίλη της έναν τρόπο να αγωνιστούν?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

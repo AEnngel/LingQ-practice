@@ -1,1 +1,956 @@
-{"id":"35a","num":35,"kind":"a","title":"코코라는 이름을 가진 강아지 · 3인칭 본문","subtitle":"3인칭 본문 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 라틴어·한국어 — 영국 영어 공식 제목 「A Dog Called Max」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Familia nostra canem habet.","p":"파밀리아[강] 노스트라[강] 카넴[강] 하베트[강]","k":"우리 가족은 개를 키웁니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["nostra","노스트라[강]","우리의 (여성)"],["canem","카넴[강]","개를 (canis의 대격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Canis Max appellatur.","p":"카니스[강] 막스[강] 아펠라투르[강]","k":"그 개는 맥스라고 불립니다.","w":[["Canis","카니스[강]","개 (주격)"],["Max","막스[강]","맥스 (개 이름)"],["appellatur","아펠라투르[강]","불린다 (appellari)"]]},{"lb":"","o":"Max magnus et niger est.","p":"막스[강] 마그누스[강] 에트 니게르[강] 에스트","k":"맥스는 크고 검습니다.","w":[["Max","막스[강]","맥스 (개 이름)"],["magnus","마그누스[강]","큰 (남성)"],["et","에트","그리고"],["niger","니게르[강]","검은 (남성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Mane eum ad hortum ducimus.","p":"마네[강] 에움[강] 아드 호르툼[강] 두키무스[강]","k":"아침에 우리는 그를 정원으로 데려갑니다.","w":[["Mane","마네[강]","아침"],["eum","에움[강]","그를 (대격)"],["ad","아드","~에게로, ~로"],["hortum","호르툼[강]","정원 (hortus의 대격)"],["ducimus","두키무스[강]","데려갑니다 (ducere)"]]},{"lb":"","o":"Max in horto currit et ludit.","p":"막스[강] 인 호르토[강] 쿠리트[강] 에트 루디트[강]","k":"맥스는 정원에서 달리고 놉니다.","w":[["Max","막스[강]","맥스 (개 이름)"],["in","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"],["currit","쿠리트[강]","달린다 (currere)"],["et","에트","그리고"],["ludit","루디트[강]","논다 (ludere)"]]},{"lb":"","o":"Pila eius cara est.","p":"필라[강] 에이우스[강] 카라[강] 에스트","k":"공은 그의 소중한 것입니다.","w":[["Pila","필라[강]","공 (여성)"],["eius","에이우스[강]","그의, 그녀의 (속격)"],["cara","카라[강]","소중한 (carus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Pueri cum eo saepe ludunt.","p":"푸에리[강] 쿰 에오[강] 세페[강] 루둔트[강]","k":"아이들은 그와 자주 놉니다.","w":[["Pueri","푸에리[강]","남자아이의 (속격)"],["cum","쿰","~와 함께"],["eo","에오[강]","갑니다 (ire)"],["saepe","세페[강]","자주"],["ludunt","루둔트[강]","논다 (ludere의 복수)"]]},{"lb":"","o":"Max carnem et panem edit.","p":"막스[강] 카르넴[강] 에트 파넴[강] 에디트[강]","k":"맥스는 고기와 빵을 먹습니다.","w":[["Max","막스[강]","맥스 (개 이름)"],["carnem","카르넴[강]","고기 (caro의 대격)"],["et","에트","그리고"],["panem","파넴[강]","빵 (panis의 대격)"],["edit","에디트[강]","먹는다 (edere)"]]},{"lb":"","o":"Vesperi in lecto dormit.","p":"베스페리[강] 인 레크토[강] 도르미트[강]","k":"저녁에는 침대에서 잡니다.","w":[["Vesperi","베스페리[강]","저녁에"],["in","인","~안에, ~로"],["lecto","레크토[강]","침대 (lectus의 탈격)"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"Omnes Max amant.","p":"옴네스[강] 막스[강] 아만트[강]","k":"모두 맥스를 사랑합니다.","w":[["Omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["Max","막스[강]","맥스 (개 이름)"],["amant","아만트[강]","사랑한다 (amare)"]]}],"title":"Canis cui nomen Max","pron":"카니스 쿠이 노멘 막스","ko":"막스라는 이름의 개"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"우리 가족은 개를 키웁니다.","p":"","k":"우리 가족은 개를 키웁니다.","w":[]},{"lb":"","o":"그 개는 맥스라고 불립니다.","p":"","k":"그 개는 맥스라고 불립니다.","w":[]},{"lb":"","o":"맥스는 크고 검습니다.","p":"","k":"맥스는 크고 검습니다.","w":[]},{"lb":"","o":"아침에 우리는 그를 정원으로 데려갑니다.","p":"","k":"아침에 우리는 그를 정원으로 데려갑니다.","w":[]},{"lb":"","o":"맥스는 정원에서 달리고 놉니다.","p":"","k":"맥스는 정원에서 달리고 놉니다.","w":[]},{"lb":"","o":"공은 그의 소중한 것입니다.","p":"","k":"공은 그의 소중한 것입니다.","w":[]},{"lb":"","o":"아이들은 그와 자주 놉니다.","p":"","k":"아이들은 그와 자주 놉니다.","w":[]},{"lb":"","o":"맥스는 고기와 빵을 먹습니다.","p":"","k":"맥스는 고기와 빵을 먹습니다.","w":[]},{"lb":"","o":"저녁에는 침대에서 잡니다.","p":"","k":"저녁에는 침대에서 잡니다.","w":[]},{"lb":"","o":"모두 맥스를 사랑합니다.","p":"","k":"모두 맥스를 사랑합니다.","w":[]}],"title":"코코라는 이름을 가진 강아지","pron":"코코라는 이름을 가진 강아지","ko":"코코라는 이름을 가진 강아지"}]}
+{
+ "id": "35a",
+ "num": 35,
+ "kind": "a",
+ "title": "코코라는 이름을 가진 강아지 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「A Dog Called Max」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "우리 가족은 개를 키웁니다.",
+     "p": "",
+     "k": "우리 가족은 개를 키웁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그 개는 맥스라고 불립니다.",
+     "p": "",
+     "k": "그 개는 맥스라고 불립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "맥스는 크고 검습니다.",
+     "p": "",
+     "k": "맥스는 크고 검습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 우리는 그를 정원으로 데려갑니다.",
+     "p": "",
+     "k": "아침에 우리는 그를 정원으로 데려갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "맥스는 정원에서 달리고 놉니다.",
+     "p": "",
+     "k": "맥스는 정원에서 달리고 놉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "공은 그의 소중한 것입니다.",
+     "p": "",
+     "k": "공은 그의 소중한 것입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아이들은 그와 자주 놉니다.",
+     "p": "",
+     "k": "아이들은 그와 자주 놉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "맥스는 고기와 빵을 먹습니다.",
+     "p": "",
+     "k": "맥스는 고기와 빵을 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁에는 침대에서 잡니다.",
+     "p": "",
+     "k": "저녁에는 침대에서 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "모두 맥스를 사랑합니다.",
+     "p": "",
+     "k": "모두 맥스를 사랑합니다.",
+     "w": []
+    }
+   ],
+   "title": "코코라는 이름을 가진 강아지",
+   "pron": "코코라는 이름을 가진 강아지",
+   "ko": "코코라는 이름을 가진 강아지"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "My son had never had a dog before.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Then, he got a dog named Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My son loved Max very much.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max was a small, cute dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He liked to run and play when he was a puppy.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My son and Max always played together.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max liked to get dirty.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "So my son often cleaned him and cut his long, dirty fur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max lived for a long time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He was fifteen years old when he passed away.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mein Sohn hatte niemals vorher einen Hund gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dann bekam er einen Hund namens Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mein Sohn liebte Max sehr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max war ein kleiner, niedlicher Hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte es immer sehr gemocht zu laufen und zu spielen, als er ein Welpe war.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mein Sohn und Max spielten immer zusammen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max mochte es sich schmutzig zu machen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deswegen machte mein Sohn ihn oft sauber und schnitt seine langen, schmutzigen Haare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max lebte lange.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er war 15 Jahre alt, als er starb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mon fils n'avait jamais eu de chien avant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Puis, il a eu un chien, appelé Rex.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mon fils aimait beaucoup Rex.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rex était un chien petit et mignon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quand il était un chiot, il aimait courir et jouer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mon fils et Rex jouaient toujours ensemble.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rex aimait se salir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alors mon fils le lavait souvent et coupait ses poils longs et sales.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rex a vécu longtemps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il avait quinze ans lorsqu'il est mort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mijn zoon heeft nooit eerder een hond gehad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toen kreeg hij een hond die Max heette.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn zoon hield erg veel van Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max was een kleine, schattige hond.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toen hij een puppy was vond hij het leuk om te rennen en te spelen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn zoon en Max speelden altijd samen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max werd graag vies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarom maakte mijn zoon hem vaak schoon en knipte hij zijn lange, vieze vacht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max heeft een lang leven gehad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij was 15 toen hij overleed.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Min søn havde aldrig haft en hund før.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Så fik han en hund kaldet Max.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min søn elskede Max meget højt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max var en lille og nuttet hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han har kunnet lide at løbe og lege, da han var en hvalp.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min søn og Max legede altid sammen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max kunne godt lide at blive beskidt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derfor vaskede min søn ham ofte og klippede hans lange beskidte hår.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Max levede i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han var 15 år gammel, da han gik bort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Familia nostra canem habet.",
+     "p": "파밀리아[강] 노스트라[강] 카넴[강] 하베트[강]",
+     "k": "우리 가족은 개를 키웁니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "nostra",
+       "노스트라[강]",
+       "우리의 (여성)"
+      ],
+      [
+       "canem",
+       "카넴[강]",
+       "개를 (canis의 대격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Canis Max appellatur.",
+     "p": "카니스[강] 막스[강] 아펠라투르[강]",
+     "k": "그 개는 맥스라고 불립니다.",
+     "w": [
+      [
+       "Canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "Max",
+       "막스[강]",
+       "맥스 (개 이름)"
+      ],
+      [
+       "appellatur",
+       "아펠라투르[강]",
+       "불린다 (appellari)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Max magnus et niger est.",
+     "p": "막스[강] 마그누스[강] 에트 니게르[강] 에스트",
+     "k": "맥스는 크고 검습니다.",
+     "w": [
+      [
+       "Max",
+       "막스[강]",
+       "맥스 (개 이름)"
+      ],
+      [
+       "magnus",
+       "마그누스[강]",
+       "큰 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "niger",
+       "니게르[강]",
+       "검은 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane eum ad hortum ducimus.",
+     "p": "마네[강] 에움[강] 아드 호르툼[강] 두키무스[강]",
+     "k": "아침에 우리는 그를 정원으로 데려갑니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "hortum",
+       "호르툼[강]",
+       "정원 (hortus의 대격)"
+      ],
+      [
+       "ducimus",
+       "두키무스[강]",
+       "데려갑니다 (ducere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Max in horto currit et ludit.",
+     "p": "막스[강] 인 호르토[강] 쿠리트[강] 에트 루디트[강]",
+     "k": "맥스는 정원에서 달리고 놉니다.",
+     "w": [
+      [
+       "Max",
+       "막스[강]",
+       "맥스 (개 이름)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ],
+      [
+       "currit",
+       "쿠리트[강]",
+       "달린다 (currere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ludit",
+       "루디트[강]",
+       "논다 (ludere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pila eius cara est.",
+     "p": "필라[강] 에이우스[강] 카라[강] 에스트",
+     "k": "공은 그의 소중한 것입니다.",
+     "w": [
+      [
+       "Pila",
+       "필라[강]",
+       "공 (여성)"
+      ],
+      [
+       "eius",
+       "에이우스[강]",
+       "그의, 그녀의 (속격)"
+      ],
+      [
+       "cara",
+       "카라[강]",
+       "소중한 (carus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pueri cum eo saepe ludunt.",
+     "p": "푸에리[강] 쿰 에오[강] 세페[강] 루둔트[강]",
+     "k": "아이들은 그와 자주 놉니다.",
+     "w": [
+      [
+       "Pueri",
+       "푸에리[강]",
+       "남자아이의 (속격)"
+      ],
+      [
+       "cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "eo",
+       "에오[강]",
+       "갑니다 (ire)"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "ludunt",
+       "루둔트[강]",
+       "논다 (ludere의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Max carnem et panem edit.",
+     "p": "막스[강] 카르넴[강] 에트 파넴[강] 에디트[강]",
+     "k": "맥스는 고기와 빵을 먹습니다.",
+     "w": [
+      [
+       "Max",
+       "막스[강]",
+       "맥스 (개 이름)"
+      ],
+      [
+       "carnem",
+       "카르넴[강]",
+       "고기 (caro의 대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi in lecto dormit.",
+     "p": "베스페리[강] 인 레크토[강] 도르미트[강]",
+     "k": "저녁에는 침대에서 잡니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "lecto",
+       "레크토[강]",
+       "침대 (lectus의 탈격)"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Omnes Max amant.",
+     "p": "옴네스[강] 막스[강] 아만트[강]",
+     "k": "모두 맥스를 사랑합니다.",
+     "w": [
+      [
+       "Omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "Max",
+       "막스[강]",
+       "맥스 (개 이름)"
+      ],
+      [
+       "amant",
+       "아만트[강]",
+       "사랑한다 (amare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Canis cui nomen Max",
+   "pron": "카니스 쿠이 노멘 막스",
+   "ko": "막스라는 이름의 개"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Θα πάρω έναν σκύλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το όνομα του σκύλου μου θα είναι Μαξ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα αγαπώ τον Μαξ πάρα πολύ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα είναι ένας μικρός, γλυκός σκύλος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Μαξ θα τρέχει και θα παίζει πολύ όσο μεγαλώνει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Μαξ κι εγώ θα παίζουμε επίσης μαζί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα έχει μακρύ, καφέ τρίχωμα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Μαξ θα λερώνεται πολύ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν θα καθαρίζω τον Μαξ.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έτσι η μητέρα μου θα τον καθαρίζει και θα του κόβει το μακρύ, βρώμικο τρίχωμα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A fiamnak korábban soha nem volt kutyája.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Majd kapott egy Morzsi nevű kutyát.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A fiam nagyon szerette Morzsit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Morzsi egy kicsi, aranyos kutya volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Szeretett szaladgálni és játszani, amikor kölyök volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A fiam és Morzsi mindig együtt játszottak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Morzsi szerette összekoszolni magát.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ezért a fiam gyakran megfürdette őt és lenyírta a hosszú, koszos szőrét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Morzsi sokáig élt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "15 (tizenöt) éves volt, amikor meghalt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,891 @@
-{"id":"42b","num":42,"kind":"b","title":"새 강아지 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 라틴어·한국어 — 영국 영어 공식 제목 「A New Dog」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Familia nostra canem novum vult.","p":"파밀리아[강] 노스트라[강] 카넴[강] 노붐[강] 불트[강]","k":"우리 가족은 새 강아지를 원합니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["nostra","노스트라[강]","우리의 (여성)"],["canem","카넴[강]","개를 (canis의 대격)"],["novum","노붐[강]","새로운 (중성)"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Die Saturni ad asylum imus.","p":"디에[강] 사투르니[강] 아드 아쉴룸[강] 이무스[강]","k":"토요일에 보호소에 갑니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Saturni","사투르니[강]","토요일의 (Saturnus의 속격)"],["ad","아드","~에게로, ~로"],["asylum","아쉴룸[강]","보호소 (중성)"],["imus","이무스[강]","갑니다 (ire의 복수)"]]},{"lb":"","o":"Ibi canis parvus et niger sedet.","p":"이비[강] 카니스[강] 파르부스[강] 에트 니게르[강] 세데트[강]","k":"거기에 작고 검은 강아지가 앉아 있습니다.","w":[["Ibi","이비[강]","거기에"],["canis","카니스[강]","개 (주격)"],["parvus","파르부스[강]","작은 (남성)"],["et","에트","그리고"],["niger","니게르[강]","검은 (남성)"],["sedet","세데트[강]","앉아 있다 (sedere)"]]},{"lb":"","o":"Eum video et gaudeo.","p":"에움[강] 비데오[강] 에트 가우데오[강]","k":"저는 그를 보고 기뻐합니다.","w":[["Eum","에움[강]","그를 (대격)"],["video","비데오[강]","봅니다 (videre)"],["et","에트","그리고"],["gaudeo","가우데오[강]","기쁩니다 (gaudere)"]]},{"lb":"","o":"Canis caudam movet.","p":"카니스[강] 카우담[강] 모베트[강]","k":"강아지가 꼬리를 흔듭니다.","w":[["Canis","카니스[강]","개 (주격)"],["caudam","카우담[강]","꼬리 (cauda의 대격)"],["movet","모베트[강]","움직인다, 흔든다 (movere)"]]},{"lb":"","o":"Eum domum portamus.","p":"에움[강] 도뭄[강] 포르타무스[강]","k":"우리는 그를 집으로 데려갑니다.","w":[["Eum","에움[강]","그를 (대격)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["portamus","포르타무스[강]","가져간다 (portare)"]]},{"lb":"","o":"Pueri ei nomen Coco dant.","p":"푸에리[강] 에이[강] 노멘[강] 코코[강] 단트[강]","k":"아이들은 그에게 코코라는 이름을 줍니다.","w":[["Pueri","푸에리[강]","남자아이의 (속격)"],["ei","에이[강]","그에게, 그녀에게 (여격)"],["nomen","노멘[강]","이름 (중성)"],["Coco","코코[강]","코코 (강아지 이름)"],["dant","단트[강]","준다 (dare)"]]},{"lb":"","o":"Canis in horto currit et ludit.","p":"카니스[강] 인 호르토[강] 쿠리트[강] 에트 루디트[강]","k":"강아지는 정원에서 달리고 놉니다.","w":[["Canis","카니스[강]","개 (주격)"],["in","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"],["currit","쿠리트[강]","달린다 (currere)"],["et","에트","그리고"],["ludit","루디트[강]","논다 (ludere)"]]},{"lb":"","o":"Nocte in culina dormit.","p":"노크테[강] 인 쿨리나[강] 도르미트[강]","k":"밤에는 부엌에서 잡니다.","w":[["Nocte","노크테[강]","밤에 (nox의 탈격)"],["in","인","~안에, ~로"],["culina","쿨리나[강]","부엌 (여성)"],["dormit","도르미트[강]","잔다 (dormire)"]]},{"lb":"","o":"Omnes eum amamus.","p":"옴네스[강] 에움[강] 아마무스[강]","k":"우리 모두 그를 사랑합니다.","w":[["Omnes","옴네스[강]","모든 사람들 (omnis의 복수)"],["eum","에움[강]","그를 (대격)"],["amamus","아마무스[강]","사랑합니다 (amare)"]]}],"title":"Familia canem novum accipit","pron":"파밀리아 카넴 노붐 악키피트","ko":"가족이 새 강아지를 맞이한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"우리 가족은 새 강아지를 원합니다.","p":"","k":"우리 가족은 새 강아지를 원합니다.","w":[]},{"lb":"","o":"토요일에 보호소에 갑니다.","p":"","k":"토요일에 보호소에 갑니다.","w":[]},{"lb":"","o":"거기에 작고 검은 강아지가 앉아 있습니다.","p":"","k":"거기에 작고 검은 강아지가 앉아 있습니다.","w":[]},{"lb":"","o":"저는 그를 보고 기뻐합니다.","p":"","k":"저는 그를 보고 기뻐합니다.","w":[]},{"lb":"","o":"강아지가 꼬리를 흔듭니다.","p":"","k":"강아지가 꼬리를 흔듭니다.","w":[]},{"lb":"","o":"우리는 그를 집으로 데려갑니다.","p":"","k":"우리는 그를 집으로 데려갑니다.","w":[]},{"lb":"","o":"아이들은 그에게 코코라는 이름을 줍니다.","p":"","k":"아이들은 그에게 코코라는 이름을 줍니다.","w":[]},{"lb":"","o":"강아지는 정원에서 달리고 놉니다.","p":"","k":"강아지는 정원에서 달리고 놉니다.","w":[]},{"lb":"","o":"밤에는 부엌에서 잡니다.","p":"","k":"밤에는 부엌에서 잡니다.","w":[]},{"lb":"","o":"우리 모두 그를 사랑합니다.","p":"","k":"우리 모두 그를 사랑합니다.","w":[]}],"title":"새 강아지","pron":"새 강아지","ko":"새 강아지"}]}
+{
+ "id": "42b",
+ "num": 42,
+ "kind": "b",
+ "title": "새 강아지 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Dog」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "우리 가족은 새 강아지를 원합니다.",
+     "p": "",
+     "k": "우리 가족은 새 강아지를 원합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "토요일에 보호소에 갑니다.",
+     "p": "",
+     "k": "토요일에 보호소에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "거기에 작고 검은 강아지가 앉아 있습니다.",
+     "p": "",
+     "k": "거기에 작고 검은 강아지가 앉아 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 그를 보고 기뻐합니다.",
+     "p": "",
+     "k": "저는 그를 보고 기뻐합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지가 꼬리를 흔듭니다.",
+     "p": "",
+     "k": "강아지가 꼬리를 흔듭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 그를 집으로 데려갑니다.",
+     "p": "",
+     "k": "우리는 그를 집으로 데려갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아이들은 그에게 코코라는 이름을 줍니다.",
+     "p": "",
+     "k": "아이들은 그에게 코코라는 이름을 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "강아지는 정원에서 달리고 놉니다.",
+     "p": "",
+     "k": "강아지는 정원에서 달리고 놉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "밤에는 부엌에서 잡니다.",
+     "p": "",
+     "k": "밤에는 부엌에서 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리 모두 그를 사랑합니다.",
+     "p": "",
+     "k": "우리 모두 그를 사랑합니다.",
+     "w": []
+    }
+   ],
+   "title": "새 강아지",
+   "pron": "새 강아지",
+   "ko": "새 강아지"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "My sister wanted to buy a new dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She was looking at dogs in a pet store.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She asked the store clerk some questions.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She asked, “What kind of dog is the friendliest?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The store clerk said, “That one”.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "And he pointed to the smallest dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My sister asked, “Which dog is the smartest?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "The clerk pointed to the same dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My sister thought that dog was the best.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She decided to buy it.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She hoped her other pets would like the new dog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Meine Schwester wollte einen neuen Hund kaufen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie schaute sich Hunde in einer Tierhandlung an.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie stellte dem Ladenverkäufer ein paar Fragen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie fragte: „Welcher Hund ist der zutraulichste?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der Ladenverkäufer sagte: „Dieser hier.“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Und er zeigte auf den kleinsten Hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meine Schwester fragte: „Welcher Hund ist der schlauste?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der Ladenverkäufer zeigte wieder auf denselben Hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie entschied sich, ihn zu kaufen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie hoffte, ihre anderen Haustiere würden den neuen Hund mögen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ma soeur voulait acheter un nouveau chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle regardait les chiens à l'animalerie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle posa quelques questions à l'employé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle demanda, « Quel type de chien est le plus gentil ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'employé répondit, « celui-là »",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et il désigna le plus petit chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma soeur demanda, « Quel chien est le plus intelligent ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'employé désigna le même chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma soeur pensa que ce chien était le meilleur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle décida de l'acheter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle espérait que ses autres animaux de compagnie aimeraient le nouveau chien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik wilde een nieuwe hond kopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik keek in de dierenwinkel naar honden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik stelde een paar vragen aan de medewerker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik vroeg, “Welke hond is het vriendelijkst?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De medewerker zei, “Die.”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En hij wees naar de kleinste hond.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik vroeg, “Welke is het slimst?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De medewerker wees weer naar dezelfde hond.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik vond die hond het leukst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik besloot om hem te kopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik hoopte dat mijn andere huisdieren de nieuwe hond leuk zouden vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu een aantal vragen over het verhaal:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Min søster ville gerne købe en ny hund. Hun kiggede på hunde i en dyrehandel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun stillede nogle spørgsmål til ekspedienten. Hun spurgte: ”Hvilken type hund er den venligste”?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ekspedienten sagde: ”Den dér”. Og han pegede på den mindste hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min søster spurgte: ”Hvilken hund er den klogeste?” Ekspedienten pegede igen på den samme hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min søster tænkte, at den hund var den bedste. Hun besluttede at købe den.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun håbede, at hendes andre kæledyr ville synes om den nye hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu nogle spørgsmål til historien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Familia nostra canem novum vult.",
+     "p": "파밀리아[강] 노스트라[강] 카넴[강] 노붐[강] 불트[강]",
+     "k": "우리 가족은 새 강아지를 원합니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "nostra",
+       "노스트라[강]",
+       "우리의 (여성)"
+      ],
+      [
+       "canem",
+       "카넴[강]",
+       "개를 (canis의 대격)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Saturni ad asylum imus.",
+     "p": "디에[강] 사투르니[강] 아드 아쉴룸[강] 이무스[강]",
+     "k": "토요일에 보호소에 갑니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Saturni",
+       "사투르니[강]",
+       "토요일의 (Saturnus의 속격)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "asylum",
+       "아쉴룸[강]",
+       "보호소 (중성)"
+      ],
+      [
+       "imus",
+       "이무스[강]",
+       "갑니다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ibi canis parvus et niger sedet.",
+     "p": "이비[강] 카니스[강] 파르부스[강] 에트 니게르[강] 세데트[강]",
+     "k": "거기에 작고 검은 강아지가 앉아 있습니다.",
+     "w": [
+      [
+       "Ibi",
+       "이비[강]",
+       "거기에"
+      ],
+      [
+       "canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "parvus",
+       "파르부스[강]",
+       "작은 (남성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "niger",
+       "니게르[강]",
+       "검은 (남성)"
+      ],
+      [
+       "sedet",
+       "세데트[강]",
+       "앉아 있다 (sedere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Eum video et gaudeo.",
+     "p": "에움[강] 비데오[강] 에트 가우데오[강]",
+     "k": "저는 그를 보고 기뻐합니다.",
+     "w": [
+      [
+       "Eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "video",
+       "비데오[강]",
+       "봅니다 (videre)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "gaudeo",
+       "가우데오[강]",
+       "기쁩니다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Canis caudam movet.",
+     "p": "카니스[강] 카우담[강] 모베트[강]",
+     "k": "강아지가 꼬리를 흔듭니다.",
+     "w": [
+      [
+       "Canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "caudam",
+       "카우담[강]",
+       "꼬리 (cauda의 대격)"
+      ],
+      [
+       "movet",
+       "모베트[강]",
+       "움직인다, 흔든다 (movere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Eum domum portamus.",
+     "p": "에움[강] 도뭄[강] 포르타무스[강]",
+     "k": "우리는 그를 집으로 데려갑니다.",
+     "w": [
+      [
+       "Eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "portamus",
+       "포르타무스[강]",
+       "가져간다 (portare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pueri ei nomen Coco dant.",
+     "p": "푸에리[강] 에이[강] 노멘[강] 코코[강] 단트[강]",
+     "k": "아이들은 그에게 코코라는 이름을 줍니다.",
+     "w": [
+      [
+       "Pueri",
+       "푸에리[강]",
+       "남자아이의 (속격)"
+      ],
+      [
+       "ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "nomen",
+       "노멘[강]",
+       "이름 (중성)"
+      ],
+      [
+       "Coco",
+       "코코[강]",
+       "코코 (강아지 이름)"
+      ],
+      [
+       "dant",
+       "단트[강]",
+       "준다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Canis in horto currit et ludit.",
+     "p": "카니스[강] 인 호르토[강] 쿠리트[강] 에트 루디트[강]",
+     "k": "강아지는 정원에서 달리고 놉니다.",
+     "w": [
+      [
+       "Canis",
+       "카니스[강]",
+       "개 (주격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ],
+      [
+       "currit",
+       "쿠리트[강]",
+       "달린다 (currere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ludit",
+       "루디트[강]",
+       "논다 (ludere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nocte in culina dormit.",
+     "p": "노크테[강] 인 쿨리나[강] 도르미트[강]",
+     "k": "밤에는 부엌에서 잡니다.",
+     "w": [
+      [
+       "Nocte",
+       "노크테[강]",
+       "밤에 (nox의 탈격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "culina",
+       "쿨리나[강]",
+       "부엌 (여성)"
+      ],
+      [
+       "dormit",
+       "도르미트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Omnes eum amamus.",
+     "p": "옴네스[강] 에움[강] 아마무스[강]",
+     "k": "우리 모두 그를 사랑합니다.",
+     "w": [
+      [
+       "Omnes",
+       "옴네스[강]",
+       "모든 사람들 (omnis의 복수)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "amamus",
+       "아마무스[강]",
+       "사랑합니다 (amare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Familia canem novum accipit",
+   "pron": "파밀리아 카넴 노붐 악키피트",
+   "ko": "가족이 새 강아지를 맞이한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η αδερφή μου ήθελε να αγοράσει έναν καινούριο σκύλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κοιτούσε τους σκύλους σε ένα κατάστημα κατοικίδιων ζώων.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ρώτησε τον υπάλληλο του καταστήματος μερικές ερωτήσεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ρώτησε, “Ποια ράτσα σκύλου είναι η φιλικότερη?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο υπάλληλος είπε, “Αυτή”.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Και έδειξε τον πιο μικρό σκύλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η αδερφή μου ρώτησε, “Ποιος σκύλος είναι ο πιο έξυπνος?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο υπάλληλος έδειξε τον ίδιο σκύλο ξανά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η αδερφή μου σκέφτηκε ότι αυτός ο σκύλος ήταν ο καλύτερος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφάσισε να τον αγοράσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήλπιζε ότι στα άλλα της κατοικίδια θα άρεσε ο καινούριος σκύλος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

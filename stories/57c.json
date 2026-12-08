@@ -1,1 +1,1856 @@
-{"id":"57c","num":57,"kind":"c","title":"교통 체증에 갇힌 철수 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 라틴어·한국어 — 영국 영어 공식 제목 「Bill In Traffic」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Gulielmus mane ad officium it.","p":"굴리엘무스[강] 마네[강] 아드 오피키움[강] 이트[강]","k":"윌리엄은 아침에 회사에 갑니다.","w":[["Gulielmus","굴리엘무스[강]","윌리엄 (남자 이름)"],["mane","마네[강]","아침"],["ad","아드","~에게로, ~로"],["officium","오피키움[강]","일, 직장 (중성)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Quo Gulielmus mane it?","p":"크보[강] 굴리엘무스[강] 마네[강] 이트[강]","k":"윌리엄은 아침에 어디에 갑니까?","w":[["Quo","크보[강]","어디로"],["Gulielmus","굴리엘무스[강]","윌리엄 (남자 이름)"],["mane","마네[강]","아침"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Ad officium it.","p":"아드 오피키움[강] 이트[강]","k":"회사에 갑니다.","w":[["Ad","아드","~에게로, ~로"],["officium","오피키움[강]","일, 직장 (중성)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Sed via valde occupata est.","p":"세드[강] 비아[강] 발데[강] 오쿠파타[강] 에스트","k":"그러나 길이 아주 막힙니다.","w":[["Sed","세드[강]","그러나"],["via","비아[강]","길 (여성)"],["valde","발데[강]","매우"],["occupata","오쿠파타[강]","막힌 (occupatus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Qualis via est?","p":"크발리스[강] 비아[강] 에스트","k":"길은 어떤가요?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["via","비아[강]","길 (여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Valde occupata est.","p":"발데[강] 오쿠파타[강] 에스트","k":"아주 막힙니다.","w":[["Valde","발데[강]","매우"],["occupata","오쿠파타[강]","막힌 (occupatus의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Magna turba vehiculorum est.","p":"마그나[강] 투르바[강] 베히쿨로룸[강] 에스트","k":"차들이 크게 몰립니다.","w":[["Magna","마그나[강]","큰 (magnus의 여성)"],["turba","투르바[강]","무리, 혼잡 (여성)"],["vehiculorum","베히쿨로룸[강]","차들의 (vehiculum의 복수 속격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Quid in via est?","p":"크위드[강] 인 비아[강] 에스트","k":"길에 무엇이 있습니까?","w":[["Quid","크위드[강]","무엇"],["in","인","~안에, ~로"],["via","비아[강]","길 (여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Magna turba vehiculorum.","p":"마그나[강] 투르바[강] 베히쿨로룸[강]","k":"차들이 크게 몰립니다.","w":[["Magna","마그나[강]","큰 (magnus의 여성)"],["turba","투르바[강]","무리, 혼잡 (여성)"],["vehiculorum","베히쿨로룸[강]","차들의 (vehiculum의 복수 속격)"]]},{"lb":"","o":"Gulielmus in vehiculo sedet et exspectat.","p":"굴리엘무스[강] 인 베히쿨로[강] 세데트[강] 에트 엑스페크타트[강]","k":"윌리엄은 차에 앉아 기다립니다.","w":[["Gulielmus","굴리엘무스[강]","윌리엄 (남자 이름)"],["in","인","~안에, ~로"],["vehiculo","베히쿨로[강]","차 (vehiculum의 탈격)"],["sedet","세데트[강]","앉아 있다 (sedere)"],["et","에트","그리고"],["exspectat","엑스페크타트[강]","기다린다 (exspectare)"]]},{"lb":"","o":"Quid Gulielmus facit?","p":"크위드[강] 굴리엘무스[강] 파키트[강]","k":"윌리엄은 무엇을 합니까?","w":[["Quid","크위드[강]","무엇"],["Gulielmus","굴리엘무스[강]","윌리엄 (남자 이름)"],["facit","파키트[강]","한다 (facere)"]]},{"lb":"","o":"Sedet et exspectat.","p":"세데트[강] 에트 엑스페크타트[강]","k":"앉아서 기다립니다.","w":[["Sedet","세데트[강]","앉아 있다 (sedere)"],["et","에트","그리고"],["exspectat","엑스페크타트[강]","기다린다 (exspectare)"]]},{"lb":"","o":"Timet quia sero erit.","p":"티메트[강] 크위아[강] 세로[강] 에리트[강]","k":"늦을까 봐 걱정됩니다.","w":[["Timet","티메트[강]","두려워한다 (timere)"],["quia","크위아[강]","왜냐하면"],["sero","세로[강]","늦게"],["erit","에리트[강]","~일 것이다 (esse의 미래)"]]},{"lb":"","o":"Cur timet?","p":"쿠르[강] 티메트[강]","k":"왜 걱정합니까?","w":[["Cur","쿠르[강]","왜"],["timet","티메트[강]","두려워한다 (timere)"]]},{"lb":"","o":"Quia sero erit.","p":"크위아[강] 세로[강] 에리트[강]","k":"늦을 것이기 때문입니다.","w":[["Quia","크위아[강]","왜냐하면"],["sero","세로[강]","늦게"],["erit","에리트[강]","~일 것이다 (esse의 미래)"]]},{"lb":"","o":"Magistro officii telephonat.","p":"마기스트로[강] 오피키이[강] 텔레포나트[강]","k":"사무실 상사에게 전화합니다.","w":[["Magistro","마기스트로[강]","상사에게 (magister의 여격)"],["officii","오피키이[강]","사무실의 (officium의 속격)"],["telephonat","텔레포나트[강]","전화한다 (telephonare)"]]},{"lb":"","o":"Cui telephonat?","p":"쿠이[강] 텔레포나트[강]","k":"누구에게 전화합니까?","w":[["Cui","쿠이[강]","누구에게 (qui의 여격)"],["telephonat","텔레포나트[강]","전화한다 (telephonare)"]]},{"lb":"","o":"Magistro officii.","p":"마기스트로[강] 오피키이[강]","k":"사무실 상사입니다.","w":[["Magistro","마기스트로[강]","상사에게 (magister의 여격)"],["officii","오피키이[강]","사무실의 (officium의 속격)"]]},{"lb":"","o":"Magister eum exspectare iubet.","p":"마기스테르[강] 에움[강] 엑스페크타레[강] 유베트[강]","k":"상사는 그에게 기다리라고 합니다.","w":[["Magister","마기스테르[강]","상사, 선생 (남성)"],["eum","에움[강]","그를 (대격)"],["exspectare","엑스페크타레[강]","기다리다 (exspectare)"],["iubet","유베트[강]","명령한다, 시킨다 (iubere)"]]},{"lb":"","o":"Quid magister iubet?","p":"크위드[강] 마기스테르[강] 유베트[강]","k":"상사는 무엇을 시킵니까?","w":[["Quid","크위드[강]","무엇"],["magister","마기스테르[강]","상사, 선생 (남성)"],["iubet","유베트[강]","명령한다, 시킨다 (iubere)"]]},{"lb":"","o":"Eum exspectare iubet.","p":"에움[강] 엑스페크타레[강] 유베트[강]","k":"기다리라고 합니다.","w":[["Eum","에움[강]","그를 (대격)"],["exspectare","엑스페크타레[강]","기다리다 (exspectare)"],["iubet","유베트[강]","명령한다, 시킨다 (iubere)"]]},{"lb":"","o":"Post unam horam via aperitur.","p":"포스트[강] 우남[강] 호람[강] 비아[강] 아페리투르[강]","k":"한 시간 뒤 길이 열립니다.","w":[["Post","포스트[강]","~후에"],["unam","우남[강]","하나의 (unus의 여성 대격)"],["horam","호람[강]","시간 (hora의 대격)"],["via","비아[강]","길 (여성)"],["aperitur","아페리투르[강]","열린다 (aperire의 수동)"]]},{"lb":"","o":"Quando via aperitur?","p":"크반도[강] 비아[강] 아페리투르[강]","k":"언제 길이 열립니까?","w":[["Quando","크반도[강]","언제"],["via","비아[강]","길 (여성)"],["aperitur","아페리투르[강]","열린다 (aperire의 수동)"]]},{"lb":"","o":"Post unam horam.","p":"포스트[강] 우남[강] 호람[강]","k":"한 시간 뒤입니다.","w":[["Post","포스트[강]","~후에"],["unam","우남[강]","하나의 (unus의 여성 대격)"],["horam","호람[강]","시간 (hora의 대격)"]]}],"title":"Gulielmus in magna turba viarum","pron":"굴리엘무스 인 마그나 투르바 비아룸","ko":"굴리엘무스는 큰 교통 체증 속에 있다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"윌리엄은 아침에 회사에 갑니다.","p":"","k":"윌리엄은 아침에 회사에 갑니다.","w":[]},{"lb":"","o":"윌리엄은 아침에 어디에 갑니까?","p":"","k":"윌리엄은 아침에 어디에 갑니까?","w":[]},{"lb":"","o":"회사에 갑니다.","p":"","k":"회사에 갑니다.","w":[]},{"lb":"","o":"그러나 길이 아주 막힙니다.","p":"","k":"그러나 길이 아주 막힙니다.","w":[]},{"lb":"","o":"길은 어떤가요?","p":"","k":"길은 어떤가요?","w":[]},{"lb":"","o":"아주 막힙니다.","p":"","k":"아주 막힙니다.","w":[]},{"lb":"","o":"차들이 크게 몰립니다.","p":"","k":"차들이 크게 몰립니다.","w":[]},{"lb":"","o":"길에 무엇이 있습니까?","p":"","k":"길에 무엇이 있습니까?","w":[]},{"lb":"","o":"차들이 크게 몰립니다.","p":"","k":"차들이 크게 몰립니다.","w":[]},{"lb":"","o":"윌리엄은 차에 앉아 기다립니다.","p":"","k":"윌리엄은 차에 앉아 기다립니다.","w":[]},{"lb":"","o":"윌리엄은 무엇을 합니까?","p":"","k":"윌리엄은 무엇을 합니까?","w":[]},{"lb":"","o":"앉아서 기다립니다.","p":"","k":"앉아서 기다립니다.","w":[]},{"lb":"","o":"늦을까 봐 걱정됩니다.","p":"","k":"늦을까 봐 걱정됩니다.","w":[]},{"lb":"","o":"왜 걱정합니까?","p":"","k":"왜 걱정합니까?","w":[]},{"lb":"","o":"늦을 것이기 때문입니다.","p":"","k":"늦을 것이기 때문입니다.","w":[]},{"lb":"","o":"사무실 상사에게 전화합니다.","p":"","k":"사무실 상사에게 전화합니다.","w":[]},{"lb":"","o":"누구에게 전화합니까?","p":"","k":"누구에게 전화합니까?","w":[]},{"lb":"","o":"사무실 상사입니다.","p":"","k":"사무실 상사입니다.","w":[]},{"lb":"","o":"상사는 그에게 기다리라고 합니다.","p":"","k":"상사는 그에게 기다리라고 합니다.","w":[]},{"lb":"","o":"상사는 무엇을 시킵니까?","p":"","k":"상사는 무엇을 시킵니까?","w":[]},{"lb":"","o":"기다리라고 합니다.","p":"","k":"기다리라고 합니다.","w":[]},{"lb":"","o":"한 시간 뒤 길이 열립니다.","p":"","k":"한 시간 뒤 길이 열립니다.","w":[]},{"lb":"","o":"언제 길이 열립니까?","p":"","k":"언제 길이 열립니까?","w":[]},{"lb":"","o":"한 시간 뒤입니다.","p":"","k":"한 시간 뒤입니다.","w":[]}],"title":"교통 체증에 갇힌 철수","pron":"교통 체증에 갇힌 철수","ko":"교통 체증에 갇힌 철수"}]}
+{
+ "id": "57c",
+ "num": 57,
+ "kind": "c",
+ "title": "교통 체증에 갇힌 철수 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "윌리엄은 아침에 회사에 갑니다.",
+     "p": "",
+     "k": "윌리엄은 아침에 회사에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "윌리엄은 아침에 어디에 갑니까?",
+     "p": "",
+     "k": "윌리엄은 아침에 어디에 갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "회사에 갑니다.",
+     "p": "",
+     "k": "회사에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그러나 길이 아주 막힙니다.",
+     "p": "",
+     "k": "그러나 길이 아주 막힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길은 어떤가요?",
+     "p": "",
+     "k": "길은 어떤가요?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아주 막힙니다.",
+     "p": "",
+     "k": "아주 막힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "차들이 크게 몰립니다.",
+     "p": "",
+     "k": "차들이 크게 몰립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길에 무엇이 있습니까?",
+     "p": "",
+     "k": "길에 무엇이 있습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "차들이 크게 몰립니다.",
+     "p": "",
+     "k": "차들이 크게 몰립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "윌리엄은 차에 앉아 기다립니다.",
+     "p": "",
+     "k": "윌리엄은 차에 앉아 기다립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "윌리엄은 무엇을 합니까?",
+     "p": "",
+     "k": "윌리엄은 무엇을 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "앉아서 기다립니다.",
+     "p": "",
+     "k": "앉아서 기다립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "늦을까 봐 걱정됩니다.",
+     "p": "",
+     "k": "늦을까 봐 걱정됩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "왜 걱정합니까?",
+     "p": "",
+     "k": "왜 걱정합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "늦을 것이기 때문입니다.",
+     "p": "",
+     "k": "늦을 것이기 때문입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "사무실 상사에게 전화합니다.",
+     "p": "",
+     "k": "사무실 상사에게 전화합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누구에게 전화합니까?",
+     "p": "",
+     "k": "누구에게 전화합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "사무실 상사입니다.",
+     "p": "",
+     "k": "사무실 상사입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "상사는 그에게 기다리라고 합니다.",
+     "p": "",
+     "k": "상사는 그에게 기다리라고 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "상사는 무엇을 시킵니까?",
+     "p": "",
+     "k": "상사는 무엇을 시킵니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "기다리라고 합니다.",
+     "p": "",
+     "k": "기다리라고 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "한 시간 뒤 길이 열립니다.",
+     "p": "",
+     "k": "한 시간 뒤 길이 열립니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 길이 열립니까?",
+     "p": "",
+     "k": "언제 길이 열립니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "한 시간 뒤입니다.",
+     "p": "",
+     "k": "한 시간 뒤입니다.",
+     "w": []
+    }
+   ],
+   "title": "교통 체증에 갇힌 철수",
+   "pron": "교통 체증에 갇힌 철수",
+   "ko": "교통 체증에 갇힌 철수"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bill hates being stuck in traffic, especially when commuting to and from work.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "When does Bill especially hate traffic?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He especially hates traffic when commuting to and from work.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He thinks that one way to reduce traffic is to share a car with someone else.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What is one way Bill thinks will reduce traffic?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He thinks that one way to reduce traffic is to share a car with someone else.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharing a car with someone else would mean fewer cars on the road.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Would sharing a car with someone else mean more or fewer cars on the road?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharing a car with someone else would mean fewer cars on the road.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Carpooling first started a few decades previously.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Did carpooling start last year?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, carpooling first started a few decades previously.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I was also a bit concerned about how safe it would be if I traveled in cars driven by strangers.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How did I feel about traveling in cars driven by strangers?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "You were a bit concerned about traveling in cars driven by strangers.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In some cities, there were already special carpooling lanes on the highway.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did some cities already have?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Some cities already had special carpooling lanes on the highway.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Only cars with two, three, or more people could drive in those lanes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How many people must cars that drive in those lanes have?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cars that drive in those lanes must have two, three, or more people.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Over the past few years carpooling has grown, because the traffic has just kept on getting worse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why has carpooling grown over the past few years?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It's grown because the traffic has just kept on getting worse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Björn hasst es, im Verkehr steckenzubleiben, besonders wenn er zur Arbeit pendelt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wann hasst Björn den Verkehr besonders?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Besonders hasst er den Verkehr, wenn er zur Arbeit pendelt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er denkt, dass eine Möglichkeit, den Verkehr zu reduzieren, darin besteht, ein Auto mit jemand anderem zu teilen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was denkt Björn, wäre eine Möglichkeit, den Verkehr zu reduzieren?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er denkt, dass eine Möglichkeit, den Verkehr zu reduzieren, darin besteht, ein Auto mit jemand anderem zu teilen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ein Auto mit jemand anderem zu teilen, würde bedeuten, dass weniger Autos auf der Straße sind.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Würde die gemeinsame Nutzung eines Autos mit jemand anderem mehr oder weniger Autos auf der Straße bedeuten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ein Auto mit jemand anderem zu teilen, würde bedeuten, dass weniger Autos auf der Straße sind.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fahrgemeinschaften wurden vor einigen Jahrzehnten eingeführt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wurden Fahrgemeinschaften letztes Jahr eingeführt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nein, Fahrgemeinschaften wurden vor einigen Jahrzehnten eingeführt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich war auch etwas besorgt darüber, wie sicher es wäre, wenn man in Autos unterwegs ist, die von Fremden gesteuert werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hielt ich davon, in Autos unterwegs zu sein, die von Fremden gesteuert werden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich war etwas besorgt darüber, wie sicher es wäre, wenn man in Autos unterwegs ist, die von Fremden gesteuert werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In einigen Städten gab es bereits spezielle Fahrspuren für Fahrgemeinschaften.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hatten einige Städte bereits?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In einigen Städten gab es bereits spezielle Fahrspuren für Fahrgemeinschaften.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nur Autos mit zwei, drei oder mehr Personen dürfen auf diesen Spuren fahren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie viele Personen müssen die Autos haben, die auf diesen Spuren fahren dürfen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Autos, die auf diesen Spuren fahren, müssen zwei, drei oder mehr Personen haben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In den letzten Jahren ist die Anzahl der Fahrgemeinschaften gestiegen, weil der Verkehr einfach immer schlimmer geworden ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Warum ist die Anzahl der Fahrgemeinschaften in den letzten Jahren gestiegen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie ist gestiegen, weil der Verkehr einfach immer schlimmer geworden ist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jules déteste être coincé dans la circulation, en particulier lors des trajets entre son domicile et le travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Jules déteste-t-il précisément ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il déteste particulièrement la circulation lors des trajets entre son domicile et le travail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il pense qu'une bonne façon de réduire le trafic serait de partager une voiture avec quelqu'un d'autre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De quelle façon Jules pense-t-il qu'il réduira le trafic?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il pense qu'une bonne façon de réduire le trafic serait de partager une voiture avec quelqu'un d'autre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Partager une voiture avec quelqu'un d'autre signifierait moins de voitures sur les routes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce-que partager une voiture avec quelqu'un signifierait-il plus ou moins de voitures sur la route?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Partager une voiture avec quelqu'un d'autre signifierait moins de voitures sur les routes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le covoiturage a fait irruption il y a quelques décennies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que le covoiturage est apparu l'année dernière ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, Le covoiturage a fait irruption il y a quelques décennies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'étais également un peu inquiet par rapport au danger que cela représentait de voyager dans des voitures conduites par des inconnus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quel était mon ressentit par rapport au fait de voyager dans des voitures conduites par des inconnus ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'étais un peu inquiet par rapport au fait de voyager dans des voitures conduites par des inconnus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dans certaines villes, il existait déjà des voies spéciales pour le covoiturage sur l'autoroute.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que possédaient déjà certaines villes?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Certaines villes possédaient déjà des voies spéciales pour le covoiturage sur l'autoroute.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Seules les voitures de deux, trois personnes ou plus pouvaient rouler sur ces voies.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Combien de personnes pouvaient être dans les voitures roulant sur ces voies spéciales ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les voitures roulant sur ces voies doivent contenir au moins 2, 3 personnes ou plus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Au cours des dernières années, le covoiturage s'est répandu, car le trafic n'a cessé de s'accroitre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi le covoiturage s'est-il répandu ces dernières années?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il s'est répandu, car le trafic n'a cessé de s'accroitre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Brian staat niet graag in de file, vooral niet als hij heen en weer reist tussen werk en thuis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Op welke momenten vindt Brian het vooral vervelend om in de file te staan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij staat niet graag in de file, vooral niet als hij heen en weer reist tussen werk en thuis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij denkt dat er minder verkeer kan zijn als mensen carpoolen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe denkt Brian dat er minder verkeer zal zijn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij denkt dat er minder verkeer kan zijn als mensen carpoolen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Een auto met iemand delen zou ervoor zorgen dat er minder auto's op de weg zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zou een auto met iemand delen ervoor zorgen dat er minder auto's op de weg zijn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, een auto met iemand delen zou ervoor zorgen dat er minder auto's op de weg zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Carpoolen werd een paar decennia geleden voor het eerst gedaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Werd carpoolen vorig jaar voor het eerst gedaan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, carpoolen werd een paar decennia geleden voor het eerst gedaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik maakte me ook zorgen over hoe veilig het zou zijn als ik bij vreemden in de auto zou zitten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat zou ik ervan vinden om bij vreemden in de auto te zitten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik maakte me ook zorgen over hoe veilig het zou zijn als ik bij vreemden in de auto te zitten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In sommige steden waren er op de snelweg al van die speciale stroken voor carpoolen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat hebben sommige steden al?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In sommige steden waren er op de snelweg al van die speciale stroken voor carpoolen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alleen auto's met twee, drie of meer mensen mochten op die stroken rijden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoeveel mensen mogen er dan in de auto zitten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alleen auto's met twee, drie of meer mensen mochten op die stroken rijden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De laatste jaren is carpoolen populairder geworden, omdat het verkeer alsmaar drukker is geworden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom is carpoolen de laatste jaren populairder geworden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het is populairder geworden omdat het verkeer alsmaar drukker is geworden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Magnus hader at side fast i trafikken, især når han pendler til og fra arbejde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvornår hader Magnus især trafikken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han hader især trafikken, når han pendler til og fra arbejde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han tænker, at en måde at reducere trafikken på er at dele en bil med en anden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "På hvilken måde tænker Magnus at trafikken kan reduceres?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han tænker, at en måde at reducere trafikken på er at dele en bil med en anden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "At dele en bil med en anden ville betyde færre biler på vejen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ville samkørsel betyde færre biler på vejen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "At dele en bil med en anden ville betyde færre biler på vejen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tidligere, for nogle få årtier siden, startede samkørsel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Startede samkørsel sidste år?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, tidligere - for nogle få årtier siden, startede samkørsel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg var også lidt bekymret over, hvor sikkert det ville være, hvis jeg rejste i en bil med en ukendt fører.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad syntes jeg om at rejse i en bil med en ukendt fører?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg var lidt bekymret over at rejse i en bil med en ukendt fører.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I nogle byer var der allerede specielle samkørsels-spor på motorvejen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde nogle byer allerede?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nogle byer havde allerede specielle samkørsels-spor på motorvejen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kun biler med to, tre eller flere personer kunne køre i disse spor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor mange personer skal biler, som kører i disse spor, transportere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Biler, som kører i disse spor, skal transportere to, tre eller flere personer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gennem de sidste få år er samkørsel vokset, fordi trafikken simpelt hen konstant blev værre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor er samkørsel vokset gennem de sidste få år?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Den er vokset, fordi trafikken simpelt hen konstant blev værre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Gulielmus mane ad officium it.",
+     "p": "굴리엘무스[강] 마네[강] 아드 오피키움[강] 이트[강]",
+     "k": "윌리엄은 아침에 회사에 갑니다.",
+     "w": [
+      [
+       "Gulielmus",
+       "굴리엘무스[강]",
+       "윌리엄 (남자 이름)"
+      ],
+      [
+       "mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "officium",
+       "오피키움[강]",
+       "일, 직장 (중성)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quo Gulielmus mane it?",
+     "p": "크보[강] 굴리엘무스[강] 마네[강] 이트[강]",
+     "k": "윌리엄은 아침에 어디에 갑니까?",
+     "w": [
+      [
+       "Quo",
+       "크보[강]",
+       "어디로"
+      ],
+      [
+       "Gulielmus",
+       "굴리엘무스[강]",
+       "윌리엄 (남자 이름)"
+      ],
+      [
+       "mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ad officium it.",
+     "p": "아드 오피키움[강] 이트[강]",
+     "k": "회사에 갑니다.",
+     "w": [
+      [
+       "Ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "officium",
+       "오피키움[강]",
+       "일, 직장 (중성)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed via valde occupata est.",
+     "p": "세드[강] 비아[강] 발데[강] 오쿠파타[강] 에스트",
+     "k": "그러나 길이 아주 막힙니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "occupata",
+       "오쿠파타[강]",
+       "막힌 (occupatus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis via est?",
+     "p": "크발리스[강] 비아[강] 에스트",
+     "k": "길은 어떤가요?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Valde occupata est.",
+     "p": "발데[강] 오쿠파타[강] 에스트",
+     "k": "아주 막힙니다.",
+     "w": [
+      [
+       "Valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "occupata",
+       "오쿠파타[강]",
+       "막힌 (occupatus의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magna turba vehiculorum est.",
+     "p": "마그나[강] 투르바[강] 베히쿨로룸[강] 에스트",
+     "k": "차들이 크게 몰립니다.",
+     "w": [
+      [
+       "Magna",
+       "마그나[강]",
+       "큰 (magnus의 여성)"
+      ],
+      [
+       "turba",
+       "투르바[강]",
+       "무리, 혼잡 (여성)"
+      ],
+      [
+       "vehiculorum",
+       "베히쿨로룸[강]",
+       "차들의 (vehiculum의 복수 속격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid in via est?",
+     "p": "크위드[강] 인 비아[강] 에스트",
+     "k": "길에 무엇이 있습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magna turba vehiculorum.",
+     "p": "마그나[강] 투르바[강] 베히쿨로룸[강]",
+     "k": "차들이 크게 몰립니다.",
+     "w": [
+      [
+       "Magna",
+       "마그나[강]",
+       "큰 (magnus의 여성)"
+      ],
+      [
+       "turba",
+       "투르바[강]",
+       "무리, 혼잡 (여성)"
+      ],
+      [
+       "vehiculorum",
+       "베히쿨로룸[강]",
+       "차들의 (vehiculum의 복수 속격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Gulielmus in vehiculo sedet et exspectat.",
+     "p": "굴리엘무스[강] 인 베히쿨로[강] 세데트[강] 에트 엑스페크타트[강]",
+     "k": "윌리엄은 차에 앉아 기다립니다.",
+     "w": [
+      [
+       "Gulielmus",
+       "굴리엘무스[강]",
+       "윌리엄 (남자 이름)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "vehiculo",
+       "베히쿨로[강]",
+       "차 (vehiculum의 탈격)"
+      ],
+      [
+       "sedet",
+       "세데트[강]",
+       "앉아 있다 (sedere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "exspectat",
+       "엑스페크타트[강]",
+       "기다린다 (exspectare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Gulielmus facit?",
+     "p": "크위드[강] 굴리엘무스[강] 파키트[강]",
+     "k": "윌리엄은 무엇을 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Gulielmus",
+       "굴리엘무스[강]",
+       "윌리엄 (남자 이름)"
+      ],
+      [
+       "facit",
+       "파키트[강]",
+       "한다 (facere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sedet et exspectat.",
+     "p": "세데트[강] 에트 엑스페크타트[강]",
+     "k": "앉아서 기다립니다.",
+     "w": [
+      [
+       "Sedet",
+       "세데트[강]",
+       "앉아 있다 (sedere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "exspectat",
+       "엑스페크타트[강]",
+       "기다린다 (exspectare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Timet quia sero erit.",
+     "p": "티메트[강] 크위아[강] 세로[강] 에리트[강]",
+     "k": "늦을까 봐 걱정됩니다.",
+     "w": [
+      [
+       "Timet",
+       "티메트[강]",
+       "두려워한다 (timere)"
+      ],
+      [
+       "quia",
+       "크위아[강]",
+       "왜냐하면"
+      ],
+      [
+       "sero",
+       "세로[강]",
+       "늦게"
+      ],
+      [
+       "erit",
+       "에리트[강]",
+       "~일 것이다 (esse의 미래)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cur timet?",
+     "p": "쿠르[강] 티메트[강]",
+     "k": "왜 걱정합니까?",
+     "w": [
+      [
+       "Cur",
+       "쿠르[강]",
+       "왜"
+      ],
+      [
+       "timet",
+       "티메트[강]",
+       "두려워한다 (timere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quia sero erit.",
+     "p": "크위아[강] 세로[강] 에리트[강]",
+     "k": "늦을 것이기 때문입니다.",
+     "w": [
+      [
+       "Quia",
+       "크위아[강]",
+       "왜냐하면"
+      ],
+      [
+       "sero",
+       "세로[강]",
+       "늦게"
+      ],
+      [
+       "erit",
+       "에리트[강]",
+       "~일 것이다 (esse의 미래)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magistro officii telephonat.",
+     "p": "마기스트로[강] 오피키이[강] 텔레포나트[강]",
+     "k": "사무실 상사에게 전화합니다.",
+     "w": [
+      [
+       "Magistro",
+       "마기스트로[강]",
+       "상사에게 (magister의 여격)"
+      ],
+      [
+       "officii",
+       "오피키이[강]",
+       "사무실의 (officium의 속격)"
+      ],
+      [
+       "telephonat",
+       "텔레포나트[강]",
+       "전화한다 (telephonare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cui telephonat?",
+     "p": "쿠이[강] 텔레포나트[강]",
+     "k": "누구에게 전화합니까?",
+     "w": [
+      [
+       "Cui",
+       "쿠이[강]",
+       "누구에게 (qui의 여격)"
+      ],
+      [
+       "telephonat",
+       "텔레포나트[강]",
+       "전화한다 (telephonare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magistro officii.",
+     "p": "마기스트로[강] 오피키이[강]",
+     "k": "사무실 상사입니다.",
+     "w": [
+      [
+       "Magistro",
+       "마기스트로[강]",
+       "상사에게 (magister의 여격)"
+      ],
+      [
+       "officii",
+       "오피키이[강]",
+       "사무실의 (officium의 속격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Magister eum exspectare iubet.",
+     "p": "마기스테르[강] 에움[강] 엑스페크타레[강] 유베트[강]",
+     "k": "상사는 그에게 기다리라고 합니다.",
+     "w": [
+      [
+       "Magister",
+       "마기스테르[강]",
+       "상사, 선생 (남성)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "exspectare",
+       "엑스페크타레[강]",
+       "기다리다 (exspectare)"
+      ],
+      [
+       "iubet",
+       "유베트[강]",
+       "명령한다, 시킨다 (iubere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid magister iubet?",
+     "p": "크위드[강] 마기스테르[강] 유베트[강]",
+     "k": "상사는 무엇을 시킵니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "magister",
+       "마기스테르[강]",
+       "상사, 선생 (남성)"
+      ],
+      [
+       "iubet",
+       "유베트[강]",
+       "명령한다, 시킨다 (iubere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Eum exspectare iubet.",
+     "p": "에움[강] 엑스페크타레[강] 유베트[강]",
+     "k": "기다리라고 합니다.",
+     "w": [
+      [
+       "Eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "exspectare",
+       "엑스페크타레[강]",
+       "기다리다 (exspectare)"
+      ],
+      [
+       "iubet",
+       "유베트[강]",
+       "명령한다, 시킨다 (iubere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post unam horam via aperitur.",
+     "p": "포스트[강] 우남[강] 호람[강] 비아[강] 아페리투르[강]",
+     "k": "한 시간 뒤 길이 열립니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "unam",
+       "우남[강]",
+       "하나의 (unus의 여성 대격)"
+      ],
+      [
+       "horam",
+       "호람[강]",
+       "시간 (hora의 대격)"
+      ],
+      [
+       "via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "aperitur",
+       "아페리투르[강]",
+       "열린다 (aperire의 수동)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando via aperitur?",
+     "p": "크반도[강] 비아[강] 아페리투르[강]",
+     "k": "언제 길이 열립니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "aperitur",
+       "아페리투르[강]",
+       "열린다 (aperire의 수동)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post unam horam.",
+     "p": "포스트[강] 우남[강] 호람[강]",
+     "k": "한 시간 뒤입니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "unam",
+       "우남[강]",
+       "하나의 (unus의 여성 대격)"
+      ],
+      [
+       "horam",
+       "호람[강]",
+       "시간 (hora의 대격)"
+      ]
+     ]
+    }
+   ],
+   "title": "Gulielmus in magna turba viarum",
+   "pron": "굴리엘무스 인 마그나 투르바 비아룸",
+   "ko": "굴리엘무스는 큰 교통 체증 속에 있다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Βασίλης μισεί το να κολλάει στην κίνηση, ειδικά όταν πηγαίνει από και προς τη δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πότε ειδικά μισεί ο Βασίλης την κίνηση?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μισεί την κίνηση ειδικά όταν πηγαίνει από και προς τη δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτεται ότι ένας τρόπος για να μειωθεί η κίνηση είναι να μοιραστεί ένα αυτοκίνητο με κάποιον άλλον.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ποιος είναι ο ένας τρόπος που ο Βασίλης σκέφτεται ότι θα μειώσει την κίνηση?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτεται ότι ένας τρόπος για να μειωθεί η κίνηση είναι να μοιράζεσαι ένα αυτοκίνητο με κάποιον άλλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το να μοιράζεσαι ένα αυτοκίνητο με κάποιον άλλο θα σήμαινε λιγότερα αυτοκίνητα στον δρόμο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το να μοιράζεσαι ένα αυτοκίνητο με κάποιον άλλο, θα σήμαινε περισσότερα ή λιγότερα αυτοκίνητα στον δρόμο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το να μοιράζεσαι ένα αυτοκίνητο με κάποιον άλλο θα σήμαινε λιγότερα αυτοκίνητα στον δρόμο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Το carpooling είχε πρωτοξεκινήσει λίγες δεκαετίες νωρίτερα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Άρχισε το carpooling τον τελευταίο χρόνο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, είχε πρωτοξεκινήσει λίγες δεκαετίες νωρίτερα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήμουν επίσης λίγο ανήσυχος σχετικά με το πόσο ασφαλές θα ήταν το ταξίδι με αυτοκίνητα τα οποία οδηγούν άγνωστοι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πώς αισθανόμουν σχετικά με το ταξίδι με αυτοκίνητα τα οποία οδηγούσαν άγνωστοι?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήμουν λίγο ανήσυχος σχετικά με το ταξίδι με αυτοκίνητα τα οποία οδηγούν άγνωστοι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σε μερικές πόλεις, υπάρχουν ήδη ειδικές λωρίδες για carpooling στον αυτοκινητόδρομο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι έχουν ήδη μερικές πόλεις?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μερικές πόλεις είχαν ήδη λωρίδες για carpooling στον αυτοκινητόδρομο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μόνο αυτοκίνητα με δυο, τρεις ή περισσότερους ανθρώπους θα μπορούσαν να οδηγήσουν σε αυτές τις λωρίδες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πόσους ανθρώπους πρέπει να έχουν τα αυτοκίνητα που κινούνται σε αυτές τις λωρίδες?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τα αυτοκίνητα που κινούνται σε αυτές τις λωρίδες πρέπει να έχουν δύο, τρεις ή περισσότερους ανθρώπους.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κατά τα προηγούμενα λίγα χρόνια το carpooling έχει αναπτυχθεί, επειδή η κίνηση έχει απλά συνεχίσει να χειροτερεύει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,673 @@
-{"id":"51a","num":51,"kind":"a","title":"새 휴대폰 · 3인칭 본문","subtitle":"3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 라틴어·한국어 — 영국 영어 공식 제목 「New phone」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Iulia telephonium novum emit.","p":"율리아[강] 텔레포니움[강] 노붐[강] 에미트[강]","k":"율리아는 새 휴대폰을 삽니다.","w":[["Iulia","율리아[강]","율리아 (여자 이름)"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["novum","노붐[강]","새로운 (중성)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Vetus telephonium saepe non laborat.","p":"베투스[강] 텔레포니움[강] 세페[강] 논 라보라트[강]","k":"옛 휴대폰은 자주 작동하지 않습니다.","w":[["Vetus","베투스[강]","옛"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["saepe","세페[강]","자주"],["non","논","아니다, ~않다"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"In taberna multa telephonia videt.","p":"인 타베르나[강] 물타[강] 텔레포니아[강] 비데트[강]","k":"가게에서 많은 휴대폰을 봅니다.","w":[["In","인","~안에, ~로"],["taberna","타베르나[강]","가게 (여성)"],["multa","물타[강]","많은 (중성 복수)"],["telephonia","텔레포니아[강]","휴대폰들 (telephonium의 복수)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Parvum et nitidum eligit.","p":"파르붐[강] 에트 니티둠[강] 엘리기트[강]","k":"작고 반짝이는 것을 고릅니다.","w":[["Parvum","파르붐[강]","작은 (중성 주격·대격)"],["et","에트","그리고"],["nitidum","니티둠[강]","깨끗한 (nitidus의 중성)"],["eligit","엘리기트[강]","고른다 (eligere)"]]},{"lb":"","o":"Pretium trecentorum nummorum est.","p":"프레티움[강] 트레켄토룸[강] 누모룸[강] 에스트","k":"가격은 삼백 냥입니다.","w":[["Pretium","프레티움[강]","가격 (중성)"],["trecentorum","트레켄토룸[강]","삼백의 (trecenti의 속격)"],["nummorum","누모룸[강]","냥의, 동전의 (nummus의 복수 속격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Ad domum redit et telephonium aperit.","p":"아드 도뭄[강] 레디트[강] 에트 텔레포니움[강] 아페리트[강]","k":"집에 돌아와 휴대폰을 엽니다.","w":[["Ad","아드","~에게로, ~로"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redit","레디트[강]","돌아온다 (redire)"],["et","에트","그리고"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["aperit","아페리트[강]","연다 (aperire)"]]},{"lb":"","o":"Imagines veteres transfert.","p":"이마기네스[강] 베테레스[강] 트란스페르트[강]","k":"옛 사진을 옮깁니다.","w":[["Imagines","이마기네스[강]","사진들 (imago의 복수)"],["veteres","베테레스[강]","옛 (vetus의 복수)"],["transfert","트란스페르트[강]","옮긴다 (transferre)"]]},{"lb":"","o":"Numerum amicae servat.","p":"누메룸[강] 아미케[강] 세르바트[강]","k":"친구 번호를 저장합니다.","w":[["Numerum","누메룸[강]","번호 (numerus의 대격)"],["amicae","아미케[강]","친구의 (amica의 속격/여격)"],["servat","세르바트[강]","지킨다, 저장한다 (servare)"]]},{"lb":"","o":"Telephonium celeriter laborat.","p":"텔레포니움[강] 켈레리테르[강] 라보라트[강]","k":"휴대폰이 빨리 작동합니다.","w":[["Telephonium","텔레포니움[강]","휴대폰 (중성)"],["celeriter","켈레리테르[강]","빨리"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Iulia valde gaudet.","p":"율리아[강] 발데[강] 가우데트[강]","k":"율리아는 아주 기뻐합니다.","w":[["Iulia","율리아[강]","율리아 (여자 이름)"],["valde","발데[강]","매우"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]}],"title":"Telephonium novum","pron":"텔레포니움 노붐","ko":"새 휴대폰"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"율리아는 새 휴대폰을 삽니다.","p":"","k":"율리아는 새 휴대폰을 삽니다.","w":[]},{"lb":"","o":"옛 휴대폰은 자주 작동하지 않습니다.","p":"","k":"옛 휴대폰은 자주 작동하지 않습니다.","w":[]},{"lb":"","o":"가게에서 많은 휴대폰을 봅니다.","p":"","k":"가게에서 많은 휴대폰을 봅니다.","w":[]},{"lb":"","o":"작고 반짝이는 것을 고릅니다.","p":"","k":"작고 반짝이는 것을 고릅니다.","w":[]},{"lb":"","o":"가격은 삼백 냥입니다.","p":"","k":"가격은 삼백 냥입니다.","w":[]},{"lb":"","o":"집에 돌아와 휴대폰을 엽니다.","p":"","k":"집에 돌아와 휴대폰을 엽니다.","w":[]},{"lb":"","o":"옛 사진을 옮깁니다.","p":"","k":"옛 사진을 옮깁니다.","w":[]},{"lb":"","o":"친구 번호를 저장합니다.","p":"","k":"친구 번호를 저장합니다.","w":[]},{"lb":"","o":"휴대폰이 빨리 작동합니다.","p":"","k":"휴대폰이 빨리 작동합니다.","w":[]},{"lb":"","o":"율리아는 아주 기뻐합니다.","p":"","k":"율리아는 아주 기뻐합니다.","w":[]}],"title":"새 휴대폰","pron":"새 휴대폰","ko":"새 휴대폰"}]}
+{
+ "id": "51a",
+ "num": 51,
+ "kind": "a",
+ "title": "새 휴대폰 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「New phone」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "율리아는 새 휴대폰을 삽니다.",
+     "p": "",
+     "k": "율리아는 새 휴대폰을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "옛 휴대폰은 자주 작동하지 않습니다.",
+     "p": "",
+     "k": "옛 휴대폰은 자주 작동하지 않습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가게에서 많은 휴대폰을 봅니다.",
+     "p": "",
+     "k": "가게에서 많은 휴대폰을 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "작고 반짝이는 것을 고릅니다.",
+     "p": "",
+     "k": "작고 반짝이는 것을 고릅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가격은 삼백 냥입니다.",
+     "p": "",
+     "k": "가격은 삼백 냥입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에 돌아와 휴대폰을 엽니다.",
+     "p": "",
+     "k": "집에 돌아와 휴대폰을 엽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "옛 사진을 옮깁니다.",
+     "p": "",
+     "k": "옛 사진을 옮깁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구 번호를 저장합니다.",
+     "p": "",
+     "k": "친구 번호를 저장합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "휴대폰이 빨리 작동합니다.",
+     "p": "",
+     "k": "휴대폰이 빨리 작동합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "율리아는 아주 기뻐합니다.",
+     "p": "",
+     "k": "율리아는 아주 기뻐합니다.",
+     "w": []
+    }
+   ],
+   "title": "새 휴대폰",
+   "pron": "새 휴대폰",
+   "ko": "새 휴대폰"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin has been looking for a new phone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He has looked in many stores in the area where he lives, yet he's been unable to find anything affordable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "So then Kevin decided to look online instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Even though he doesn't really trust online shopping, he hoped that online products would be more affordable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "After searching and scrolling for a few hours, Kevin found a phone that he liked.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It was about half the price of the others, so he bought it.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He hopes it will last a long time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin recherchait un nouveau lecteur mp3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a regardé dans beaucoup de magasins de la région où il vit,mais il n'a rien pu trouver à un prix convenable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Alors, Kevin a décidé de regarder en ligne à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Même s'il ne fait pas vraiment confiance aux achats sur internet,il espère que les produits en ligne seront plus abordables.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Après quelques heures de recherche et de navigation sur différents sites,Kevin a trouvé un lecteur mp3 qui lui plaisait.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'était environ moitié moins cher que les autres, alors il l'a acheté.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il espère qu'il fonctionnera assez longtemps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin is op zoek naar een nieuwe mp3-speler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij heeft in veel winkels in de buurt gezocht, maar toch heeft hij niets betaalbaars kunnen vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dus heeft Kevin besloten om online te kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ondanks dat hij online winkelen niet echt vertrouwt, hij hoopte dat producten online betaalbaarder zouden zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nadat hij een paar uur gezocht en gescrold had, vond Kevin de mp3-speler die hij wilde hebben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij kostte de helft van wat de andere kostten, en daarom kocht hij hem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij hoopt dat hij lang mee zal gaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Valdemar har kigget efter en ny mp3-afspiller.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Selvom han har kigget i mange butikker i området, hvor han bor, har han ikke været i stand til at finde noget, som han har råd til.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Så derfor besluttede Valdemar i stedet at kigge på online-udbuddet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Selvom han ikke rigtig har tillid til online-butikker, håbede han, at online-udbuddet ville være billigere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Efter at have søgt og scrollet i nogle timer, fandt Valdemar en mp3-afspiller, som han syntes om.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Den kostede omtrent halvt så meget som de andre, så han købte den.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han håber, at den vil holde i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Iulia telephonium novum emit.",
+     "p": "율리아[강] 텔레포니움[강] 노붐[강] 에미트[강]",
+     "k": "율리아는 새 휴대폰을 삽니다.",
+     "w": [
+      [
+       "Iulia",
+       "율리아[강]",
+       "율리아 (여자 이름)"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vetus telephonium saepe non laborat.",
+     "p": "베투스[강] 텔레포니움[강] 세페[강] 논 라보라트[강]",
+     "k": "옛 휴대폰은 자주 작동하지 않습니다.",
+     "w": [
+      [
+       "Vetus",
+       "베투스[강]",
+       "옛"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In taberna multa telephonia videt.",
+     "p": "인 타베르나[강] 물타[강] 텔레포니아[강] 비데트[강]",
+     "k": "가게에서 많은 휴대폰을 봅니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "taberna",
+       "타베르나[강]",
+       "가게 (여성)"
+      ],
+      [
+       "multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "telephonia",
+       "텔레포니아[강]",
+       "휴대폰들 (telephonium의 복수)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Parvum et nitidum eligit.",
+     "p": "파르붐[강] 에트 니티둠[강] 엘리기트[강]",
+     "k": "작고 반짝이는 것을 고릅니다.",
+     "w": [
+      [
+       "Parvum",
+       "파르붐[강]",
+       "작은 (중성 주격·대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "nitidum",
+       "니티둠[강]",
+       "깨끗한 (nitidus의 중성)"
+      ],
+      [
+       "eligit",
+       "엘리기트[강]",
+       "고른다 (eligere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pretium trecentorum nummorum est.",
+     "p": "프레티움[강] 트레켄토룸[강] 누모룸[강] 에스트",
+     "k": "가격은 삼백 냥입니다.",
+     "w": [
+      [
+       "Pretium",
+       "프레티움[강]",
+       "가격 (중성)"
+      ],
+      [
+       "trecentorum",
+       "트레켄토룸[강]",
+       "삼백의 (trecenti의 속격)"
+      ],
+      [
+       "nummorum",
+       "누모룸[강]",
+       "냥의, 동전의 (nummus의 복수 속격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ad domum redit et telephonium aperit.",
+     "p": "아드 도뭄[강] 레디트[강] 에트 텔레포니움[강] 아페리트[강]",
+     "k": "집에 돌아와 휴대폰을 엽니다.",
+     "w": [
+      [
+       "Ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redit",
+       "레디트[강]",
+       "돌아온다 (redire)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "aperit",
+       "아페리트[강]",
+       "연다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Imagines veteres transfert.",
+     "p": "이마기네스[강] 베테레스[강] 트란스페르트[강]",
+     "k": "옛 사진을 옮깁니다.",
+     "w": [
+      [
+       "Imagines",
+       "이마기네스[강]",
+       "사진들 (imago의 복수)"
+      ],
+      [
+       "veteres",
+       "베테레스[강]",
+       "옛 (vetus의 복수)"
+      ],
+      [
+       "transfert",
+       "트란스페르트[강]",
+       "옮긴다 (transferre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Numerum amicae servat.",
+     "p": "누메룸[강] 아미케[강] 세르바트[강]",
+     "k": "친구 번호를 저장합니다.",
+     "w": [
+      [
+       "Numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "amicae",
+       "아미케[강]",
+       "친구의 (amica의 속격/여격)"
+      ],
+      [
+       "servat",
+       "세르바트[강]",
+       "지킨다, 저장한다 (servare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Telephonium celeriter laborat.",
+     "p": "텔레포니움[강] 켈레리테르[강] 라보라트[강]",
+     "k": "휴대폰이 빨리 작동합니다.",
+     "w": [
+      [
+       "Telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "celeriter",
+       "켈레리테르[강]",
+       "빨리"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Iulia valde gaudet.",
+     "p": "율리아[강] 발데[강] 가우데트[강]",
+     "k": "율리아는 아주 기뻐합니다.",
+     "w": [
+      [
+       "Iulia",
+       "율리아[강]",
+       "율리아 (여자 이름)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Telephonium novum",
+   "pron": "텔레포니움 노붐",
+   "ko": "새 휴대폰"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Κώστας έψαχνε για ένα νέο mp3 player.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έψαξε σε πολλά καταστήματα στην περιοχή όπου ζει, αλλά δεν μπόρεσε να βρει τίποτα οικονομικά προσιτό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έτσι ο Κώστας αποφάσισε να ψάξει στο διαδίκτυο αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ακόμη και αν δεν εμπιστεύεται πραγματικά τις διαδικτυακές αγορές, ήλπιζε ότι τα προϊόντα στο διαδίκτυο θα ήταν πιο προσιτά οικονομικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αφού έψαξε για λίγες ώρες, ο Κώστας βρήκε ένα mp3 player που του άρεσε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν περίπου στη μισή τιμή από τα άλλα, και έτσι το αγόρασε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ελπίζει ότι θα αντέξει για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

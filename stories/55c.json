@@ -1,1 +1,1848 @@
-{"id":"55c","num":55,"kind":"c","title":"새로운 집 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 라틴어·한국어 — 영국 영어 공식 제목 「A New Home」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Familia domum novam emit.","p":"파밀리아[강] 도뭄[강] 노밤[강] 에미트[강]","k":"가족이 새 집을 삽니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["novam","노밤[강]","새로운 (여성 대격)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Quid familia emit?","p":"크위드[강] 파밀리아[강] 에미트[강]","k":"가족은 무엇을 삽니까?","w":[["Quid","크위드[강]","무엇"],["familia","파밀리아[강]","가족 (여성)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Domum novam emit.","p":"도뭄[강] 노밤[강] 에미트[강]","k":"새 집을 삽니다.","w":[["Domum","도뭄[강]","집으로 (domus의 대격)"],["novam","노밤[강]","새로운 (여성 대격)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Multas sarcinas habent.","p":"물타스[강] 사르키나스[강] 하벤트[강]","k":"많은 짐이 있습니다.","w":[["Multas","물타스[강]","많은 (복수 대격)"],["sarcinas","사르키나스[강]","짐 (sarcina의 복수 대격)"],["habent","하벤트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Quot sarcinas habent?","p":"크보트[강] 사르키나스[강] 하벤트[강]","k":"짐이 얼마나 많습니까?","w":[["Quot","크보트[강]","몇"],["sarcinas","사르키나스[강]","짐 (sarcina의 복수 대격)"],["habent","하벤트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Multas sarcinas.","p":"물타스[강] 사르키나스[강]","k":"많습니다.","w":[["Multas","물타스[강]","많은 (복수 대격)"],["sarcinas","사르키나스[강]","짐 (sarcina의 복수 대격)"]]},{"lb":"","o":"Die Saturni eas in vehiculo ponunt.","p":"디에[강] 사투르니[강] 에아스[강] 인 베히쿨로[강] 포눈트[강]","k":"토요일에 차에 짐을 싣습니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Saturni","사투르니[강]","토요일의 (Saturnus의 속격)"],["eas","에아스[강]","그들을 (여성 대격)"],["in","인","~안에, ~로"],["vehiculo","베히쿨로[강]","차 (vehiculum의 탈격)"],["ponunt","포눈트[강]","넣는다 (ponere의 복수)"]]},{"lb":"","o":"Quando sarcinas ponunt?","p":"크반도[강] 사르키나스[강] 포눈트[강]","k":"언제 짐을 싣습니까?","w":[["Quando","크반도[강]","언제"],["sarcinas","사르키나스[강]","짐 (sarcina의 복수 대격)"],["ponunt","포눈트[강]","넣는다 (ponere의 복수)"]]},{"lb":"","o":"Die Saturni.","p":"디에[강] 사투르니[강]","k":"토요일입니다.","w":[["Die","디에[강]","날에 (dies의 탈격)"],["Saturni","사투르니[강]","토요일의 (Saturnus의 속격)"]]},{"lb":"","o":"Domus parva sed pulchra est.","p":"도무스[강] 파르바[강] 세드[강] 풀크라[강] 에스트","k":"집은 작지만 아름답습니다.","w":[["Domus","도무스[강]","집 (여성)"],["parva","파르바[강]","작은 (parvus의 여성·중성 복수)"],["sed","세드[강]","그러나"],["pulchra","풀크라[강]","아름다운 (pulcher의 여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Qualis domus est?","p":"크발리스[강] 도무스[강] 에스트","k":"집은 어떤가요?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["domus","도무스[강]","집 (여성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Parva sed pulchra.","p":"파르바[강] 세드[강] 풀크라[강]","k":"작지만 아름답습니다.","w":[["Parva","파르바[강]","작은 (parvus의 여성·중성 복수)"],["sed","세드[강]","그러나"],["pulchra","풀크라[강]","아름다운 (pulcher의 여성)"]]},{"lb":"","o":"Tres cubicula et hortum habet.","p":"트레스[강] 쿠비쿨라[강] 에트 호르툼[강] 하베트[강]","k":"방 세 개와 정원이 있습니다.","w":[["Tres","트레스[강]","셋 (tres)"],["cubicula","쿠비쿨라[강]","방들 (cubiculum의 복수)"],["et","에트","그리고"],["hortum","호르툼[강]","정원 (hortus의 대격)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Quot cubicula habet?","p":"크보트[강] 쿠비쿨라[강] 하베트[강]","k":"방이 몇 개입니까?","w":[["Quot","크보트[강]","몇"],["cubicula","쿠비쿨라[강]","방들 (cubiculum의 복수)"],["habet","하베트[강]","가지고 있다 (habere)"]]},{"lb":"","o":"Tres cubicula.","p":"트레스[강] 쿠비쿨라[강]","k":"세 개입니다.","w":[["Tres","트레스[강]","셋 (tres)"],["cubicula","쿠비쿨라[강]","방들 (cubiculum의 복수)"]]},{"lb":"","o":"Mater culina gaudet.","p":"마테르[강] 쿨리나[강] 가우데트[강]","k":"어머니는 부엌을 좋아합니다.","w":[["Mater","마테르[강]","어머니"],["culina","쿨리나[강]","부엌 (여성)"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]},{"lb":"","o":"Qua re mater gaudet?","p":"크바[강] 레 마테르[강] 가우데트[강]","k":"어머니는 무엇을 좋아합니까?","w":[["Qua","크바[강]","어느 (qui의 탈격)"],["re","레","일 (res의 탈격)"],["mater","마테르[강]","어머니"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]},{"lb":"","o":"Culina gaudet.","p":"쿨리나[강] 가우데트[강]","k":"부엌을 좋아합니다.","w":[["Culina","쿨리나[강]","부엌 (여성)"],["gaudet","가우데트[강]","기뻐한다 (gaudere)"]]},{"lb":"","o":"Pater in horto laborat.","p":"파테르[강] 인 호르토[강] 라보라트[강]","k":"아버지는 정원에서 일합니다.","w":[["Pater","파테르[강]","아버지"],["in","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Ubi pater laborat?","p":"우비[강] 파테르[강] 라보라트[강]","k":"아버지는 어디에서 일합니까?","w":[["Ubi","우비[강]","어디에서"],["pater","파테르[강]","아버지"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"In horto.","p":"인 호르토[강]","k":"정원입니다.","w":[["In","인","~안에, ~로"],["horto","호르토[강]","정원 (hortus의 탈격)"]]},{"lb":"","o":"In domo nova bene dormiunt.","p":"인 도모[강] 노바[강] 베네[강] 도르미운트[강]","k":"새 집에서 잘 잡니다.","w":[["In","인","~안에, ~로"],["domo","도모[강]","집 (domus의 탈격)"],["nova","노바[강]","새 (novus의 여성·중성 복수)"],["bene","베네[강]","잘"],["dormiunt","도르미운트[강]","잔다 (dormire)"]]},{"lb":"","o":"Quomodo in domo nova dormiunt?","p":"크보모도[강] 인 도모[강] 노바[강] 도르미운트[강]","k":"새 집에서 어떻게 잡니까?","w":[["Quomodo","크보모도[강]","어떻게"],["in","인","~안에, ~로"],["domo","도모[강]","집 (domus의 탈격)"],["nova","노바[강]","새 (novus의 여성·중성 복수)"],["dormiunt","도르미운트[강]","잔다 (dormire)"]]},{"lb":"","o":"Bene dormiunt.","p":"베네[강] 도르미운트[강]","k":"잘 잡니다.","w":[["Bene","베네[강]","잘"],["dormiunt","도르미운트[강]","잔다 (dormire)"]]}],"title":"Domus nova","pron":"도무스 노바","ko":"새 집"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"가족이 새 집을 삽니다.","p":"","k":"가족이 새 집을 삽니다.","w":[]},{"lb":"","o":"가족은 무엇을 삽니까?","p":"","k":"가족은 무엇을 삽니까?","w":[]},{"lb":"","o":"새 집을 삽니다.","p":"","k":"새 집을 삽니다.","w":[]},{"lb":"","o":"많은 짐이 있습니다.","p":"","k":"많은 짐이 있습니다.","w":[]},{"lb":"","o":"짐이 얼마나 많습니까?","p":"","k":"짐이 얼마나 많습니까?","w":[]},{"lb":"","o":"많습니다.","p":"","k":"많습니다.","w":[]},{"lb":"","o":"토요일에 차에 짐을 싣습니다.","p":"","k":"토요일에 차에 짐을 싣습니다.","w":[]},{"lb":"","o":"언제 짐을 싣습니까?","p":"","k":"언제 짐을 싣습니까?","w":[]},{"lb":"","o":"토요일입니다.","p":"","k":"토요일입니다.","w":[]},{"lb":"","o":"집은 작지만 아름답습니다.","p":"","k":"집은 작지만 아름답습니다.","w":[]},{"lb":"","o":"집은 어떤가요?","p":"","k":"집은 어떤가요?","w":[]},{"lb":"","o":"작지만 아름답습니다.","p":"","k":"작지만 아름답습니다.","w":[]},{"lb":"","o":"방 세 개와 정원이 있습니다.","p":"","k":"방 세 개와 정원이 있습니다.","w":[]},{"lb":"","o":"방이 몇 개입니까?","p":"","k":"방이 몇 개입니까?","w":[]},{"lb":"","o":"세 개입니다.","p":"","k":"세 개입니다.","w":[]},{"lb":"","o":"어머니는 부엌을 좋아합니다.","p":"","k":"어머니는 부엌을 좋아합니다.","w":[]},{"lb":"","o":"어머니는 무엇을 좋아합니까?","p":"","k":"어머니는 무엇을 좋아합니까?","w":[]},{"lb":"","o":"부엌을 좋아합니다.","p":"","k":"부엌을 좋아합니다.","w":[]},{"lb":"","o":"아버지는 정원에서 일합니다.","p":"","k":"아버지는 정원에서 일합니다.","w":[]},{"lb":"","o":"아버지는 어디에서 일합니까?","p":"","k":"아버지는 어디에서 일합니까?","w":[]},{"lb":"","o":"정원입니다.","p":"","k":"정원입니다.","w":[]},{"lb":"","o":"새 집에서 잘 잡니다.","p":"","k":"새 집에서 잘 잡니다.","w":[]},{"lb":"","o":"새 집에서 어떻게 잡니까?","p":"","k":"새 집에서 어떻게 잡니까?","w":[]},{"lb":"","o":"잘 잡니다.","p":"","k":"잘 잡니다.","w":[]}],"title":"새로운 집","pron":"새로운 집","ko":"새로운 집"}]}
+{
+ "id": "55c",
+ "num": 55,
+ "kind": "c",
+ "title": "새로운 집 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「A New Home」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "가족이 새 집을 삽니다.",
+     "p": "",
+     "k": "가족이 새 집을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가족은 무엇을 삽니까?",
+     "p": "",
+     "k": "가족은 무엇을 삽니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 집을 삽니다.",
+     "p": "",
+     "k": "새 집을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "많은 짐이 있습니다.",
+     "p": "",
+     "k": "많은 짐이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "짐이 얼마나 많습니까?",
+     "p": "",
+     "k": "짐이 얼마나 많습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "많습니다.",
+     "p": "",
+     "k": "많습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "토요일에 차에 짐을 싣습니다.",
+     "p": "",
+     "k": "토요일에 차에 짐을 싣습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 짐을 싣습니까?",
+     "p": "",
+     "k": "언제 짐을 싣습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "토요일입니다.",
+     "p": "",
+     "k": "토요일입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집은 작지만 아름답습니다.",
+     "p": "",
+     "k": "집은 작지만 아름답습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집은 어떤가요?",
+     "p": "",
+     "k": "집은 어떤가요?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "작지만 아름답습니다.",
+     "p": "",
+     "k": "작지만 아름답습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "방 세 개와 정원이 있습니다.",
+     "p": "",
+     "k": "방 세 개와 정원이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "방이 몇 개입니까?",
+     "p": "",
+     "k": "방이 몇 개입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "세 개입니다.",
+     "p": "",
+     "k": "세 개입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어머니는 부엌을 좋아합니다.",
+     "p": "",
+     "k": "어머니는 부엌을 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어머니는 무엇을 좋아합니까?",
+     "p": "",
+     "k": "어머니는 무엇을 좋아합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "부엌을 좋아합니다.",
+     "p": "",
+     "k": "부엌을 좋아합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아버지는 정원에서 일합니다.",
+     "p": "",
+     "k": "아버지는 정원에서 일합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아버지는 어디에서 일합니까?",
+     "p": "",
+     "k": "아버지는 어디에서 일합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "정원입니다.",
+     "p": "",
+     "k": "정원입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 집에서 잘 잡니다.",
+     "p": "",
+     "k": "새 집에서 잘 잡니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 집에서 어떻게 잡니까?",
+     "p": "",
+     "k": "새 집에서 어떻게 잡니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "잘 잡니다.",
+     "p": "",
+     "k": "잘 잡니다.",
+     "w": []
+    }
+   ],
+   "title": "새로운 집",
+   "pron": "새로운 집",
+   "ko": "새로운 집"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sally and George want to buy a new home because their two children are growing.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why do Sally and George want to buy a new home?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They want to buy a new home because their children are growing.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They have been saving money for years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How long have Sally and George been saving money?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They have been saving money for years.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If they want to buy a single-family house, they would have to live far from the city.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What would happen if they were to buy a single-family house?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They would have to live far from the city.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They looked at apartments but these were either too small or in neighbourhoods they didn't like.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why don't they like the apartments they looked at?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They don't like the apartments they looked at because they were either too small or in neighbourhoods they didn't like",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We had wanted to buy a new home because our two children had grown older.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had we wanted to do?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "You had wanted to buy a new home because your two children had grown older.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We had thought, at one point, of renting a home.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had we thought about at one point?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "You had thought, at one point, about renting a home.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We really felt we preferred to own our own home.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did we feel we preferred to own?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "You felt you preferred to own your own home.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finally we decided to move to a smaller town.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did we finally decide?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "You finally decided to move to a smaller town.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sandra und Gernot wollen ein neues Haus kaufen, weil ihre beiden Kinder älter werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Warum wollen Sandra und Gernot ein neues Haus kaufen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie wollen ein neues Haus kaufen, weil ihre Kinder älter werden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie sparen seit vielen Jahren Geld an.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie lange sparen Sandra und Gernot schon Geld an?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie sparen seit vielen Jahren Geld an.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn sie ein Einfamilienhaus kaufen wollen, müssten sie weit weg von der Stadt leben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was würde passieren, wenn sie ein Einfamilienhaus kaufen würden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie müssten weit weg von der Stadt leben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie haben sich Wohnungen angesehen, aber diese waren entweder zu klein oder in Gegenden, die ihnen nicht gefielen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Warum mögen sie die Wohnungen, die sie sich angesehen haben, nicht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie mögen die Wohnungen nicht, die sie sich angesehen haben, weil sie entweder zu klein waren oder in Gegenden, die sie nicht mochten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir hatten ein neues Haus kaufen wollen, weil unsere beiden Kinder älter geworden waren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hatten wir tun wollen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir hatten ein neues Haus kaufen wollen, weil unsere beiden Kinder älter geworden waren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir hatten einmal daran gedacht, ein Haus zu mieten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Woran hatten wir einmal gedacht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir hatten einmal darüber nachgedacht, ein Haus zu mieten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir zogen es wirklich vor, unser eigenes Haus zu haben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was zogen wir wirklich vor, was wir haben wollten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir zogen es wirklich vor, unser eigenes Haus zu haben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir hatten einmal darüber nachgedacht, ein Haus zu mieten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Schließlich beschlossen wir, in eine kleinere Stadt zu ziehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was haben wir schließlich entschieden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir haben uns schließlich entschieden, in eine kleinere Stadt zu ziehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sarah et George aimeraient acheter une nouvelle maison car leurs deux enfants grandissent vite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi Sarah et George souhaitent-ils acheter une nouvelle maison ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils aimeraient acheter une nouvelle maison car leurs deux enfants grandissent vite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils économisent de l'argent depuis des années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depuis combien de temps Sarah et George économisent de l'argent?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils économisent de l'argent depuis des années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "S'ils veulent acheter une maison familiale, ils devront vivre loin de la ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que se passerait-il s'ils achetaient une maison familiale?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils devront vivre loin de la ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont visité des appartements mais ceux-ci étaient soit trop petits, soit dans des quartiers qui ne leur plaisaient pas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi n'aiment-ils pas les appartements qu'ils ont visités ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils n'aiment pas les appartements visités car ceux-ci étaient soit trop petits, soit dans des quartiers qui ne leur plaisaient pas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous avons voulu acheter une nouvelle maison car nos deux enfants grandissent vite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'avions-nous voulu faire ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vous aimeriez acheter une nouvelle maison car vos deux enfants grandissent vite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous avons pensé à un moment donné, louer une maison.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "À quoi avions-nous pensé à un moment donné?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vous avez pensé à un moment donné, louer une maison.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le désir de posséder notre propre maison était plus fort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'avons-nous préféré vouloir posséder ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vous avez préféré posséder votre propre maison.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finalement, nous avons décidé de déménager dans une petite ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'avez-vous finalement décidé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vous avez décidé de déménager dans une petite ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sara en Sjors willen graag een nieuw huis kopen omdat hun twee kinderen ouder worden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom willen Sara en Sjors een nieuw huis kopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze willen graag een nieuw huis kopen omdat hun twee kinderen ouder worden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben een hele tijd gespaard.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoelang sparen Sara en Sjors al?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben een hele tijd gespaard.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als ze een eengezinswoning willen kopen, moeten ze ver buiten de stad wonen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat gebeurt er als ze een eengezinswoning willen kopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dan moeten ze ver buiten de stad wonen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben naar appartementen gekeken, maar deze waren of te klein of lagen in buurten die ze niet zo fijn vonden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom vonden ze de appartementen waarnaar ze hadden gekeken niet goed?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vonden die appartementen niet goed omdat ze of te klein waren of in buurten lagen die ze niet zo fijn vonden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We wilden graag een nieuw huis kopen omdat onze twee kinderen ouder waren geworden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat wilden we graag doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We wilden graag een nieuw huis kopen omdat onze twee kinderen ouder waren geworden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We dachten er op een bepaald moment aan om een huis te huren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar dachten we op een bepaald moment aan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We dachten er op een bepaald moment aan om een huis te huren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We wilden echt liever ons eigen huis hebben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat hadden we liever?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We wilden echt liever ons eigen huis hebben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uiteindelijk besloten we om naar een dorp te verhuizen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat besloten we uiteindelijk?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uiteindelijk besloten we om naar een dorp te verhuizen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Gry og Viggo vil gerne købe en ny bolig, fordi deres to børn bliver større.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor vil Gry og Viggo gerne købe en ny bolig?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vil gerne købe en ny bolig, fordi deres to børn bliver større.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De har sparet penge op i mange år.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I hvor lang tid har Gry og Viggo sparet penge op?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De har sparet penge op i mange år.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis de vil købe et énfamiliehus, ville de være nødt til at bo langt fra byen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad ville ske, hvis de købte et énfamiliehus?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De ville være nødt til at bo langt fra byen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De kiggede på lejligheder; men disse var enten for små eller lå i bydele, som de ikke kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor kunne de ikke lide de lejligheder, som de kiggede på?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De kunne ikke lide de lejligheder, som de kiggede på, fordi de enten var for små eller lå i bydele, som de ikke kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi havde ønsket at købe en ny bolig, fordi vore to børn var blevet større.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde vi ønsket at gøre?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I havde ønsket at købe en ny bolig, fordi jeres to børn var blevet større.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "På et tidspunkt havde vi tænkt på at leje en bolig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde vi på et tidspunkt tænkt på?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "På et tidspunkt havde I tænkt på at leje en bolig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi følte stærkt, at vi foretrak at eje vores egen bolig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad følte vi, at vi foretrak?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I følte, at I foretrak at eje jeres egen bolig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Endelig besluttede vi at flytte til en mindre by.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad besluttede vi endelig?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Endelig besluttede I at flytte til en mindre by.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Familia domum novam emit.",
+     "p": "파밀리아[강] 도뭄[강] 노밤[강] 에미트[강]",
+     "k": "가족이 새 집을 삽니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "novam",
+       "노밤[강]",
+       "새로운 (여성 대격)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid familia emit?",
+     "p": "크위드[강] 파밀리아[강] 에미트[강]",
+     "k": "가족은 무엇을 삽니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domum novam emit.",
+     "p": "도뭄[강] 노밤[강] 에미트[강]",
+     "k": "새 집을 삽니다.",
+     "w": [
+      [
+       "Domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "novam",
+       "노밤[강]",
+       "새로운 (여성 대격)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multas sarcinas habent.",
+     "p": "물타스[강] 사르키나스[강] 하벤트[강]",
+     "k": "많은 짐이 있습니다.",
+     "w": [
+      [
+       "Multas",
+       "물타스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "sarcinas",
+       "사르키나스[강]",
+       "짐 (sarcina의 복수 대격)"
+      ],
+      [
+       "habent",
+       "하벤트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot sarcinas habent?",
+     "p": "크보트[강] 사르키나스[강] 하벤트[강]",
+     "k": "짐이 얼마나 많습니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "sarcinas",
+       "사르키나스[강]",
+       "짐 (sarcina의 복수 대격)"
+      ],
+      [
+       "habent",
+       "하벤트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Multas sarcinas.",
+     "p": "물타스[강] 사르키나스[강]",
+     "k": "많습니다.",
+     "w": [
+      [
+       "Multas",
+       "물타스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "sarcinas",
+       "사르키나스[강]",
+       "짐 (sarcina의 복수 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Saturni eas in vehiculo ponunt.",
+     "p": "디에[강] 사투르니[강] 에아스[강] 인 베히쿨로[강] 포눈트[강]",
+     "k": "토요일에 차에 짐을 싣습니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Saturni",
+       "사투르니[강]",
+       "토요일의 (Saturnus의 속격)"
+      ],
+      [
+       "eas",
+       "에아스[강]",
+       "그들을 (여성 대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "vehiculo",
+       "베히쿨로[강]",
+       "차 (vehiculum의 탈격)"
+      ],
+      [
+       "ponunt",
+       "포눈트[강]",
+       "넣는다 (ponere의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando sarcinas ponunt?",
+     "p": "크반도[강] 사르키나스[강] 포눈트[강]",
+     "k": "언제 짐을 싣습니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "sarcinas",
+       "사르키나스[강]",
+       "짐 (sarcina의 복수 대격)"
+      ],
+      [
+       "ponunt",
+       "포눈트[강]",
+       "넣는다 (ponere의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Die Saturni.",
+     "p": "디에[강] 사투르니[강]",
+     "k": "토요일입니다.",
+     "w": [
+      [
+       "Die",
+       "디에[강]",
+       "날에 (dies의 탈격)"
+      ],
+      [
+       "Saturni",
+       "사투르니[강]",
+       "토요일의 (Saturnus의 속격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domus parva sed pulchra est.",
+     "p": "도무스[강] 파르바[강] 세드[강] 풀크라[강] 에스트",
+     "k": "집은 작지만 아름답습니다.",
+     "w": [
+      [
+       "Domus",
+       "도무스[강]",
+       "집 (여성)"
+      ],
+      [
+       "parva",
+       "파르바[강]",
+       "작은 (parvus의 여성·중성 복수)"
+      ],
+      [
+       "sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "pulchra",
+       "풀크라[강]",
+       "아름다운 (pulcher의 여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis domus est?",
+     "p": "크발리스[강] 도무스[강] 에스트",
+     "k": "집은 어떤가요?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "domus",
+       "도무스[강]",
+       "집 (여성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Parva sed pulchra.",
+     "p": "파르바[강] 세드[강] 풀크라[강]",
+     "k": "작지만 아름답습니다.",
+     "w": [
+      [
+       "Parva",
+       "파르바[강]",
+       "작은 (parvus의 여성·중성 복수)"
+      ],
+      [
+       "sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "pulchra",
+       "풀크라[강]",
+       "아름다운 (pulcher의 여성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tres cubicula et hortum habet.",
+     "p": "트레스[강] 쿠비쿨라[강] 에트 호르툼[강] 하베트[강]",
+     "k": "방 세 개와 정원이 있습니다.",
+     "w": [
+      [
+       "Tres",
+       "트레스[강]",
+       "셋 (tres)"
+      ],
+      [
+       "cubicula",
+       "쿠비쿨라[강]",
+       "방들 (cubiculum의 복수)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "hortum",
+       "호르툼[강]",
+       "정원 (hortus의 대격)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quot cubicula habet?",
+     "p": "크보트[강] 쿠비쿨라[강] 하베트[강]",
+     "k": "방이 몇 개입니까?",
+     "w": [
+      [
+       "Quot",
+       "크보트[강]",
+       "몇"
+      ],
+      [
+       "cubicula",
+       "쿠비쿨라[강]",
+       "방들 (cubiculum의 복수)"
+      ],
+      [
+       "habet",
+       "하베트[강]",
+       "가지고 있다 (habere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tres cubicula.",
+     "p": "트레스[강] 쿠비쿨라[강]",
+     "k": "세 개입니다.",
+     "w": [
+      [
+       "Tres",
+       "트레스[강]",
+       "셋 (tres)"
+      ],
+      [
+       "cubicula",
+       "쿠비쿨라[강]",
+       "방들 (cubiculum의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mater culina gaudet.",
+     "p": "마테르[강] 쿨리나[강] 가우데트[강]",
+     "k": "어머니는 부엌을 좋아합니다.",
+     "w": [
+      [
+       "Mater",
+       "마테르[강]",
+       "어머니"
+      ],
+      [
+       "culina",
+       "쿨리나[강]",
+       "부엌 (여성)"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qua re mater gaudet?",
+     "p": "크바[강] 레 마테르[강] 가우데트[강]",
+     "k": "어머니는 무엇을 좋아합니까?",
+     "w": [
+      [
+       "Qua",
+       "크바[강]",
+       "어느 (qui의 탈격)"
+      ],
+      [
+       "re",
+       "레",
+       "일 (res의 탈격)"
+      ],
+      [
+       "mater",
+       "마테르[강]",
+       "어머니"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Culina gaudet.",
+     "p": "쿨리나[강] 가우데트[강]",
+     "k": "부엌을 좋아합니다.",
+     "w": [
+      [
+       "Culina",
+       "쿨리나[강]",
+       "부엌 (여성)"
+      ],
+      [
+       "gaudet",
+       "가우데트[강]",
+       "기뻐한다 (gaudere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pater in horto laborat.",
+     "p": "파테르[강] 인 호르토[강] 라보라트[강]",
+     "k": "아버지는 정원에서 일합니다.",
+     "w": [
+      [
+       "Pater",
+       "파테르[강]",
+       "아버지"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi pater laborat?",
+     "p": "우비[강] 파테르[강] 라보라트[강]",
+     "k": "아버지는 어디에서 일합니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "pater",
+       "파테르[강]",
+       "아버지"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In horto.",
+     "p": "인 호르토[강]",
+     "k": "정원입니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "horto",
+       "호르토[강]",
+       "정원 (hortus의 탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In domo nova bene dormiunt.",
+     "p": "인 도모[강] 노바[강] 베네[강] 도르미운트[강]",
+     "k": "새 집에서 잘 잡니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "domo",
+       "도모[강]",
+       "집 (domus의 탈격)"
+      ],
+      [
+       "nova",
+       "노바[강]",
+       "새 (novus의 여성·중성 복수)"
+      ],
+      [
+       "bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "dormiunt",
+       "도르미운트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quomodo in domo nova dormiunt?",
+     "p": "크보모도[강] 인 도모[강] 노바[강] 도르미운트[강]",
+     "k": "새 집에서 어떻게 잡니까?",
+     "w": [
+      [
+       "Quomodo",
+       "크보모도[강]",
+       "어떻게"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "domo",
+       "도모[강]",
+       "집 (domus의 탈격)"
+      ],
+      [
+       "nova",
+       "노바[강]",
+       "새 (novus의 여성·중성 복수)"
+      ],
+      [
+       "dormiunt",
+       "도르미운트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Bene dormiunt.",
+     "p": "베네[강] 도르미운트[강]",
+     "k": "잘 잡니다.",
+     "w": [
+      [
+       "Bene",
+       "베네[강]",
+       "잘"
+      ],
+      [
+       "dormiunt",
+       "도르미운트[강]",
+       "잔다 (dormire)"
+      ]
+     ]
+    }
+   ],
+   "title": "Domus nova",
+   "pron": "도무스 노바",
+   "ko": "새 집"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Σία και ο Γιώργος θέλουν να αγοράσουν ένα καινούριο σπίτι επειδή τα δύο τους παιδιά μεγαλώνουν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί η Σία και ο Γιώργος θέλουν να αγοράσουν ένα καινούριο σπίτι?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θέλουν να αγοράσουν ένα καινούριο σπίτι επειδή τα παιδιά τους μεγαλώνουν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Εξοικονομούσαν χρήματα για πολλά χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για πόσο η Σία και ο Γιώργος εξοικονομούσαν χρήματα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Εξοικονομούσαν χρήματα για πολλά χρόνια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν θέλουν να αγοράσουν μια μονοκατοικία, θα πρέπει να ζουν μακριά από την πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα συνέβαινε αν αγόραζαν μια μονοκατοικία?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα έπρεπε να ζουν μακριά από την πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κοίταξαν για διαμερίσματα, αλλά αυτά είτε ήταν πολύ μικρά ή ήταν σε γειτονιές που δεν τους άρεσαν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί δεν τους αρέσουν τα διαμερίσματα που κοίταξαν?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν τους αρέσουν τα διαμερίσματα που κοίταξαν επειδή είτε ήταν πολύ μικρά ή ήταν σε γειτονιές που δεν τους άρεσαν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχαμε θελήσει να αγοράσουμε ένα καινούριο σπίτι, επειδή τα δύο μας παιδιά είχαν μεγαλώσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι είχαμε θελήσει να κάνουμε?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχατε θελήσει να αγοράσετε ένα καινούριο σπίτι, επειδή τα παιδιά σας είχαν μεγαλώσει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχαμε σκεφτεί, κάποια στιγμή, να νοικιάσουμε ένα σπίτι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι είχαμε σκεφτεί κάποια στιγμή?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχατε σκεφτεί, κάποια στιγμή, να νοικιάσετε ένα σπίτι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αισθανθήκαμε πραγματικά ότι προτιμούσαμε να έχουμε το δικό μας σπίτι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι αισθανθήκαμε ότι προτιμούσαμε να έχουμε?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αισθανθήκατε ότι προτιμούσατε να έχετε το δικό σας σπίτι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τελικά αποφασίσαμε να μετακομίσουμε σε μια πιο μικρή πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

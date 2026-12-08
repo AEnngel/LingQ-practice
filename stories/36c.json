@@ -3,7 +3,7 @@
  "num": 36,
  "kind": "c",
  "title": "영진 씨의 대가족 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Volt egy felesége és három gyereke」 (볼트 에지 펠레셰게 에시 하롬 제레케) · 영진 씨의 대가족 × 헝가리어·한국어·영어(RP)·프랑스어·스페인어·포르투갈어·이탈리아어·북경어·광둥어·민남어·라틴어·아일랜드어",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Volt egy felesége és három gyereke」 (볼트 에지 펠레셰게 에시 하롬 제레케) · 영진 씨의 대가족 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·아일랜드어·라틴어·북경어·광둥어·그리스어·헝가리어·민남어",
  "langs": [
   {
    "no": 1,
@@ -1601,6 +1601,218 @@
        "여자 형제 (자매)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Philipp hatte eine große Familie gehabt, als er jung war.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hatte Philipp eine große Familie gehabt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Philipp hatte eine große Familie gehabt, als er jung war.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp hatte drei Kinder gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hatte Philipp zwei Kinder gehabt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nein, Philipp hatte nicht zwei Kinder gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hatte drei Kinder gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp hatte auch einen Bruder und eine Schwester gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hatte Philipp eine Schwester gehabt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Philipp hatte einen Bruder und eine Schwester gehabt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp hatte seit langer Zeit nicht mit seinem Bruder gesprochen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hatte Philipp kürzlich mit seinem Bruder gesprochen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nein, Philipp hatte seit langer Zeit nicht mit seinem Bruder gesprochen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp und sein Bruder werden sehr weit voneinander entfernt leben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wo werden Philipp und sein Bruder leben?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie werden sehr weit voneinander entfernt leben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipps Bruder wird eine Ausbildung als Arzt beginnen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was wird Philipps Bruder beginnen zu tun?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipps Bruder wird eine Ausbildung als Arzt beginnen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipps Schwester wird beginnen, Zahnmedizin zu studieren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was wird Philipps Schwester beginnen, zu studieren?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipps Schwester wird beginnen, Zahnmedizin zu studieren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp ist Schauspieler im Kino und im Fernsehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was macht Philipp?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp ist Schauspieler im Kino und im Fernsehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Philipp unterscheidet sich sehr von seinem Bruder und seiner Schwester.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ist Philipp gleich wie sein Bruder und seine Schwester?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nein, Philipp ist nicht gleich.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er unterscheidet sich sehr von seinem Bruder und seiner Schwester.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
@@ -7186,6 +7398,416 @@
    ]
   },
   {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Phil had een groot familie toen hij jong was.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Had Phil een grote familie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Phil had een grote familie toen hij jong was.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had drie kinderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Had Phil twee kinderen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, Phil had niet twee kinderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had drie kinderen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil had ook een broer en een zus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Had Phil een zus?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Phil had een broer en een zus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil had zijn broer al lang niet gesproken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Had Phil onlangs met zijn broer gesproken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, Phil had zijn broer al lang niet gesproken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil en zijn broer zullen ver uit elkaar wonen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoever zullen Phil en zijn broer uit elkaar wonen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil en zijn broer zullen ver uit elkaar wonen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phils broer gaat geneeskunde studeren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat gaat Phils broer doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phils broer gaat geneeskunde studeren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phils zus gaat een opleiding tot tandarts doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Welke opleiding gaat Phils zus doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phils zus gaat een opleiding tot tandarts doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil acteert in films en op tv.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat doet Phil in het dagelijks leven?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil acteert in films en op tv.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Phil is erg anders dan zijn broer en zus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is Phil hetzelfde als zijn broer en zus?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, Phil is niet hetzelfde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij is erg anders dan zijn broer en zus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Filip havde haft en stor familie, da han var ung.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde Filip haft en stor familie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Filip havde haft en stor familie, da han var ung.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip havde fået tre børn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde Filip fået to børn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, Filip havde ikke fået to børn. Han havde fået tre børn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip havde også haft en bror og en søster.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde Filip haft en søster?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Filip havde haft en bror og en søster.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip havde ikke snakket med sin bror i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde Filip snakket med sin bror for nylig?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, Filip havde ikke snakket med sin bror i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip og hans bror vil bo langt væk fra hinanden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor vil Filip og hans bror komme til at bo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vil bo langt væk fra hinanden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filips bror vil starte uddannelse til læge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad vil Filips bror starte på?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filips bror vil starte uddannelse til læge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filips søster vil starte med at studere til tandlæge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad vil Filips søster starte med at studere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filips søster vil starte med at studere til tandlæge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip er en skuespiller i film og på TV.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad laver Filip?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip er en skuespiller i film og på TV.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Filip er meget anderledes end sin bror og søster.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er Filip ens med sin bror og søster?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, Filip er ikke det samme. Han er meget anderledes fra sin bror og søster.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 15,
    "code": "ga",
    "name": "아일랜드어",
@@ -12321,6 +12943,211 @@
       ]
      ],
      "py": "Keoi5 tung4 keoi5 ge3 aa3go1 tung4 gaa1ze1 hou2 m4tung4"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είχε μια μεγάλη οικογένεια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε ο Φίλιππος μια μεγάλη οικογένεια?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, ο Φίλιππος είχε μια μεγάλη οικογένεια.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είχε τρία παιδιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε ο Φίλιππος δύο παιδιά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, ο Φίλιππος δεν είχε δύο παιδιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε τρία παιδιά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είχε επίσης έναν αδερφό και μια αδερφή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε ο Φίλιππος μια αδερφή?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, ο Φίλιππος είχε έναν αδερφό και μια αδερφή.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος δεν είχε μιλήσει με τον αδερφό του για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχε μιλήσει ο Φίλιππος με τον αδερφό του πρόσφατα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, ο Φίλιππος δεν είχε μιλήσει με τον αδερφό του για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος και ο αδερφός του ζουν πολύ μακρυά ο ένας από τον άλλον.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Που ζουν ο Φίλιππος και ο αδερφός του?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ζουν πολύ μακρυά ο ένας από τον άλλον.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αδερφός του Φίλιππου θα σπουδάζει για να γίνει γιατρός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα σπουδάζει ο αδερφός του Φίλιππου?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αδερφός του Φίλιππου θα σπουδάζει για να γίνει γιατρός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η αδερφή του Φίλιππου θα σπουδάζει για να γίνει οδοντίατρος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα σπουδάζει η αδερφή του Φίλιππου?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η αδερφή του Φίλιππου θα σπουδάζει για να γίνει οδοντίατρος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είναι ηθοποιός σε ταινίες και στη τηλεόραση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι κάνει ο Φίλιππος?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος είναι ηθοποιός σε ταινίες και στη τηλεόραση.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Φίλιππος θα είναι πολύ διαφορετικός από τον αδερφό και την αδερφή του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα είναι ο Φίλιππος ίδιος με τον αδερφό και την αδερφή του?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, ο Φίλιππος δεν θα είναι ο ίδιος.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

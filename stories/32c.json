@@ -1,1 +1,1829 @@
-{"id":"32c","num":32,"kind":"c","title":"수지가 아침을 만들어요 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Sara ientaculum familiae parat」 (사라[강] 옌타쿨룸[강] 파밀리에[강] 파라트[강]) · 수지가 아침을 만들어요 × 라틴어·한국어 — 영국 영어 공식 제목 「Sara Makes Breakfast for her Family」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Sara mane surgit.","p":"사라[강] 마네[강] 수르기트[강]","k":"사라는 아침에 일어납니다.","w":[["Sara","사라[강]","사라 (여자 이름)"],["mane","마네[강]","아침"],["surgit","수르기트[강]","일어난다 (surgere)"]]},{"lb":"","o":"Quando Sara surgit?","p":"크반도[강] 사라[강] 수르기트[강]","k":"사라는 언제 일어납니까?","w":[["Quando","크반도[강]","언제"],["Sara","사라[강]","사라 (여자 이름)"],["surgit","수르기트[강]","일어난다 (surgere)"]]},{"lb":"","o":"Mane surgit.","p":"마네[강] 수르기트[강]","k":"아침에 일어납니다.","w":[["Mane","마네[강]","아침"],["surgit","수르기트[강]","일어난다 (surgere)"]]},{"lb":"","o":"Frigidarium aperit.","p":"프리기다리움[강] 아페리트[강]","k":"그녀는 냉장고를 엽니다.","w":[["Frigidarium","프리기다리움[강]","냉장고 (중성)"],["aperit","아페리트[강]","연다 (aperire)"]]},{"lb":"","o":"Quid aperit?","p":"크위드[강] 아페리트[강]","k":"그녀는 무엇을 엽니까?","w":[["Quid","크위드[강]","무엇"],["aperit","아페리트[강]","연다 (aperire)"]]},{"lb":"","o":"Frigidarium aperit.","p":"프리기다리움[강] 아페리트[강]","k":"냉장고를 엽니다.","w":[["Frigidarium","프리기다리움[강]","냉장고 (중성)"],["aperit","아페리트[강]","연다 (aperire)"]]},{"lb":"","o":"Intus lac et ova sunt.","p":"인투스[강] 라크[강] 에트 오바[강] 순트[강]","k":"안에는 우유와 달걀이 있습니다.","w":[["Intus","인투스[강]","안에"],["lac","라크[강]","우유 (중성)"],["et","에트","그리고"],["ova","오바[강]","달걀들 (ovum의 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Quid intus est?","p":"크위드[강] 인투스[강] 에스트","k":"안에 무엇이 있습니까?","w":[["Quid","크위드[강]","무엇"],["intus","인투스[강]","안에"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Lac et ova sunt.","p":"라크[강] 에트 오바[강] 순트[강]","k":"우유와 달걀이 있습니다.","w":[["Lac","라크[강]","우유 (중성)"],["et","에트","그리고"],["ova","오바[강]","달걀들 (ovum의 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"]]},{"lb":"","o":"Panis non est.","p":"파니스[강] 논 에스트","k":"빵이 없습니다.","w":[["Panis","파니스[강]","빵 (주격)"],["non","논","아니다, ~않다"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Estne panis in frigidario?","p":"에스트네[강] 파니스[강] 인 프리기다리오[강]","k":"냉장고에 빵이 있습니까?","w":[["Estne","에스트네[강]","~이 있습니까? (est + -ne)"],["panis","파니스[강]","빵 (주격)"],["in","인","~안에, ~로"],["frigidario","프리기다리오[강]","냉장고 (frigidarium의 탈격)"]]},{"lb":"","o":"Minime, panis non est.","p":"미니메[강] 파니스[강] 논 에스트","k":"아니요, 빵이 없습니다.","w":[["Minime","미니메[강]","아니요, 전혀"],["panis","파니스[강]","빵 (주격)"],["non","논","아니다, ~않다"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Sara ad tabernam it.","p":"사라[강] 아드 타베르남[강] 이트[강]","k":"사라는 가게에 갑니다.","w":[["Sara","사라[강]","사라 (여자 이름)"],["ad","아드","~에게로, ~로"],["tabernam","타베르남[강]","가게 (taberna의 대격)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Quo Sara it?","p":"크보[강] 사라[강] 이트[강]","k":"사라는 어디에 갑니까?","w":[["Quo","크보[강]","어디로"],["Sara","사라[강]","사라 (여자 이름)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Ad tabernam it.","p":"아드 타베르남[강] 이트[강]","k":"가게에 갑니다.","w":[["Ad","아드","~에게로, ~로"],["tabernam","타베르남[강]","가게 (taberna의 대격)"],["it","이트[강]","간다 (ire)"]]},{"lb":"","o":"Panem et butyrum emit.","p":"파넴[강] 에트 부튀룸[강] 에미트[강]","k":"그녀는 빵과 버터를 삽니다.","w":[["Panem","파넴[강]","빵 (panis의 대격)"],["et","에트","그리고"],["butyrum","부튀룸[강]","버터 (중성)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Quid emit?","p":"크위드[강] 에미트[강]","k":"그녀는 무엇을 삽니까?","w":[["Quid","크위드[강]","무엇"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Panem et butyrum emit.","p":"파넴[강] 에트 부튀룸[강] 에미트[강]","k":"빵과 버터를 삽니다.","w":[["Panem","파넴[강]","빵 (panis의 대격)"],["et","에트","그리고"],["butyrum","부튀룸[강]","버터 (중성)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Domi panem secat.","p":"도미[강] 파넴[강] 세카트[강]","k":"집에서 빵을 썹니다.","w":[["Domi","도미[강]","집에서"],["panem","파넴[강]","빵 (panis의 대격)"],["secat","세카트[강]","썬다 (secare)"]]},{"lb":"","o":"Ubi panem secat?","p":"우비[강] 파넴[강] 세카트[강]","k":"그녀는 어디에서 빵을 썹니까?","w":[["Ubi","우비[강]","어디에서"],["panem","파넴[강]","빵 (panis의 대격)"],["secat","세카트[강]","썬다 (secare)"]]},{"lb":"","o":"Domi secat.","p":"도미[강] 세카트[강]","k":"집에서 썹니다.","w":[["Domi","도미[강]","집에서"],["secat","세카트[강]","썬다 (secare)"]]},{"lb":"","o":"Ova in patella coquit.","p":"오바[강] 인 파텔라[강] 코크위트[강]","k":"달걀을 팬에 익힙니다.","w":[["Ova","오바[강]","달걀들 (ovum의 복수)"],["in","인","~안에, ~로"],["patella","파텔라[강]","팬, 접시 (여성)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"Quid in patella coquit?","p":"크위드[강] 인 파텔라[강] 코크위트[강]","k":"팬에 무엇을 익힙니까?","w":[["Quid","크위드[강]","무엇"],["in","인","~안에, ~로"],["patella","파텔라[강]","팬, 접시 (여성)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"Ova coquit.","p":"오바[강] 코크위트[강]","k":"달걀을 익힙니다.","w":[["Ova","오바[강]","달걀들 (ovum의 복수)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"Familia ientaculum edit.","p":"파밀리아[강] 옌타쿨룸[강] 에디트[강]","k":"가족이 아침 식사를 먹습니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["ientaculum","옌타쿨룸[강]","아침 식사 (중성)"],["edit","에디트[강]","먹는다 (edere)"]]},{"lb":"","o":"Quis ientaculum edit?","p":"크위스[강] 옌타쿨룸[강] 에디트[강]","k":"누가 아침 식사를 먹습니까?","w":[["Quis","크위스[강]","누구"],["ientaculum","옌타쿨룸[강]","아침 식사 (중성)"],["edit","에디트[강]","먹는다 (edere)"]]},{"lb":"","o":"Familia ientaculum edit.","p":"파밀리아[강] 옌타쿨룸[강] 에디트[강]","k":"가족이 아침 식사를 먹습니다.","w":[["Familia","파밀리아[강]","가족 (여성)"],["ientaculum","옌타쿨룸[강]","아침 식사 (중성)"],["edit","에디트[강]","먹는다 (edere)"]]}],"title":"Sara ientaculum familiae parat","pron":"사라 이엔타쿨룸 파밀리에 파라트","ko":"사라는 가족을 위해 아침을 준비한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"사라는 아침에 일어납니다.","p":"","k":"사라는 아침에 일어납니다.","w":[]},{"lb":"","o":"사라는 언제 일어납니까?","p":"","k":"사라는 언제 일어납니까?","w":[]},{"lb":"","o":"아침에 일어납니다.","p":"","k":"아침에 일어납니다.","w":[]},{"lb":"","o":"그녀는 냉장고를 엽니다.","p":"","k":"그녀는 냉장고를 엽니다.","w":[]},{"lb":"","o":"그녀는 무엇을 엽니까?","p":"","k":"그녀는 무엇을 엽니까?","w":[]},{"lb":"","o":"냉장고를 엽니다.","p":"","k":"냉장고를 엽니다.","w":[]},{"lb":"","o":"안에는 우유와 달걀이 있습니다.","p":"","k":"안에는 우유와 달걀이 있습니다.","w":[]},{"lb":"","o":"안에 무엇이 있습니까?","p":"","k":"안에 무엇이 있습니까?","w":[]},{"lb":"","o":"우유와 달걀이 있습니다.","p":"","k":"우유와 달걀이 있습니다.","w":[]},{"lb":"","o":"빵이 없습니다.","p":"","k":"빵이 없습니다.","w":[]},{"lb":"","o":"냉장고에 빵이 있습니까?","p":"","k":"냉장고에 빵이 있습니까?","w":[]},{"lb":"","o":"아니요, 빵이 없습니다.","p":"","k":"아니요, 빵이 없습니다.","w":[]},{"lb":"","o":"사라는 가게에 갑니다.","p":"","k":"사라는 가게에 갑니다.","w":[]},{"lb":"","o":"사라는 어디에 갑니까?","p":"","k":"사라는 어디에 갑니까?","w":[]},{"lb":"","o":"가게에 갑니다.","p":"","k":"가게에 갑니다.","w":[]},{"lb":"","o":"그녀는 빵과 버터를 삽니다.","p":"","k":"그녀는 빵과 버터를 삽니다.","w":[]},{"lb":"","o":"그녀는 무엇을 삽니까?","p":"","k":"그녀는 무엇을 삽니까?","w":[]},{"lb":"","o":"빵과 버터를 삽니다.","p":"","k":"빵과 버터를 삽니다.","w":[]},{"lb":"","o":"집에서 빵을 썹니다.","p":"","k":"집에서 빵을 썹니다.","w":[]},{"lb":"","o":"그녀는 어디에서 빵을 썹니까?","p":"","k":"그녀는 어디에서 빵을 썹니까?","w":[]},{"lb":"","o":"집에서 썹니다.","p":"","k":"집에서 썹니다.","w":[]},{"lb":"","o":"달걀을 팬에 익힙니다.","p":"","k":"달걀을 팬에 익힙니다.","w":[]},{"lb":"","o":"팬에 무엇을 익힙니까?","p":"","k":"팬에 무엇을 익힙니까?","w":[]},{"lb":"","o":"달걀을 익힙니다.","p":"","k":"달걀을 익힙니다.","w":[]},{"lb":"","o":"가족이 아침 식사를 먹습니다.","p":"","k":"가족이 아침 식사를 먹습니다.","w":[]},{"lb":"","o":"누가 아침 식사를 먹습니까?","p":"","k":"누가 아침 식사를 먹습니까?","w":[]},{"lb":"","o":"가족이 아침 식사를 먹습니다.","p":"","k":"가족이 아침 식사를 먹습니다.","w":[]}],"title":"수지가 아침을 만들어요","pron":"수지가 아침을 만들어요","ko":"수지가 아침을 만들어요"}]}
+{
+ "id": "32c",
+ "num": 32,
+ "kind": "c",
+ "title": "수지가 아침을 만들어요 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Sara ientaculum familiae parat」 (사라[강] 옌타쿨룸[강] 파밀리에[강] 파라트[강]) · 수지가 아침을 만들어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「Sara Makes Breakfast for her Family」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "사라는 아침에 일어납니다.",
+     "p": "",
+     "k": "사라는 아침에 일어납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "사라는 언제 일어납니까?",
+     "p": "",
+     "k": "사라는 언제 일어납니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 일어납니다.",
+     "p": "",
+     "k": "아침에 일어납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 냉장고를 엽니다.",
+     "p": "",
+     "k": "그녀는 냉장고를 엽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 무엇을 엽니까?",
+     "p": "",
+     "k": "그녀는 무엇을 엽니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "냉장고를 엽니다.",
+     "p": "",
+     "k": "냉장고를 엽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안에는 우유와 달걀이 있습니다.",
+     "p": "",
+     "k": "안에는 우유와 달걀이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안에 무엇이 있습니까?",
+     "p": "",
+     "k": "안에 무엇이 있습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우유와 달걀이 있습니다.",
+     "p": "",
+     "k": "우유와 달걀이 있습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "빵이 없습니다.",
+     "p": "",
+     "k": "빵이 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "냉장고에 빵이 있습니까?",
+     "p": "",
+     "k": "냉장고에 빵이 있습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아니요, 빵이 없습니다.",
+     "p": "",
+     "k": "아니요, 빵이 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "사라는 가게에 갑니다.",
+     "p": "",
+     "k": "사라는 가게에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "사라는 어디에 갑니까?",
+     "p": "",
+     "k": "사라는 어디에 갑니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가게에 갑니다.",
+     "p": "",
+     "k": "가게에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 빵과 버터를 삽니다.",
+     "p": "",
+     "k": "그녀는 빵과 버터를 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 무엇을 삽니까?",
+     "p": "",
+     "k": "그녀는 무엇을 삽니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "빵과 버터를 삽니다.",
+     "p": "",
+     "k": "빵과 버터를 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에서 빵을 썹니다.",
+     "p": "",
+     "k": "집에서 빵을 썹니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 어디에서 빵을 썹니까?",
+     "p": "",
+     "k": "그녀는 어디에서 빵을 썹니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에서 썹니다.",
+     "p": "",
+     "k": "집에서 썹니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "달걀을 팬에 익힙니다.",
+     "p": "",
+     "k": "달걀을 팬에 익힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "팬에 무엇을 익힙니까?",
+     "p": "",
+     "k": "팬에 무엇을 익힙니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "달걀을 익힙니다.",
+     "p": "",
+     "k": "달걀을 익힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가족이 아침 식사를 먹습니다.",
+     "p": "",
+     "k": "가족이 아침 식사를 먹습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누가 아침 식사를 먹습니까?",
+     "p": "",
+     "k": "누가 아침 식사를 먹습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가족이 아침 식사를 먹습니다.",
+     "p": "",
+     "k": "가족이 아침 식사를 먹습니다.",
+     "w": []
+    }
+   ],
+   "title": "수지가 아침을 만들어요",
+   "pron": "수지가 아침을 만들어요",
+   "ko": "수지가 아침을 만들어요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sara had been trying to make breakfast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had Sara been trying to make?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara had been trying to make breakfast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara's husband and son had been waiting for breakfast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had Sara's husband and son been waiting for?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They had been waiting for breakfast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "There wasn't much food in the fridge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was there much food in the fridge?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, there wasn't much food in the fridge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara saw eggs, bread, and milk in the fridge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had Sara seen in the fridge?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara had seen eggs, bread, and milk in the fridge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara has decided to cook some eggs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did Sara decide to cook?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara decided to cook some eggs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara is boiling a pot of water, and has put three eggs into the water.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What has Sara been doing?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara has been boiling a pot of water, and has put three eggs into the water.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara has also been making tea for herself and her husband.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What else has Sara been making?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara has also been making tea for herself and her husband.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara's son is having orange juice.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is Sara's son having tea?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Sara's son isn't having tea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He's having orange juice.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sarah a voulu préparer le petit-déjeuner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Sarah a voulu préparer ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a voulu préparer le petit-déjeuner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le fils et le mari de Sarah ont attendu leur petit-déjeuner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que le fils et le mari de Sarah ont attendu ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le fils et le mari de Sarah ont aussi attendu leur petit-déjeuner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il n'y avait pas grand-chose dans le frigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce qu'il y avait beaucoup de choses dans le frigo ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, il n'y avait pas grand-chose dans le frigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dans le frigo, Sarah a vu des oeufs, du pain et du lait.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Sarah a vu dans le frigo ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dans le frigo, Sarah a vu des oeufs, du pain et du lait.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a décidé de cuisiner quelques oeufs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Sarah a décidé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a décidé de cuisiner quelques oeufs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a fait bouillir de l'eau dans une casserole et a mis trois oeufs dans l'eau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Sarah a fait ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a fait bouillir de l'eau dans une casserole et a mis trois oeufs dans l'eau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a aussi préparé du thé pour elle et son mari.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Sarah a fait d'autre ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarah a aussi préparé du thé pour elle et son mari.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le fils de Sarah a pris un jus d'orange.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que le fils de Sarah a pris du thé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, le fils de Sarah n'a pas pris de thé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a pris un jus d'orange.Histoire trente-trois: Éric était en cours à l'université",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sara heeft geprobeerd om ontbijt te maken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft Sara geprobeerd te maken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara heeft geprobeerd om ontbijt te maken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De man en zoon van Sara zaten op het ontbijt te wachten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar zaten zij op te wachten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zij zaten ook op het ontbijt te wachten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er lag niet veel eten in de koelkast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lag er veel eten in de koelkast?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, er lag niet veel eten in de koelkast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara had eieren, brood en melk in de koelkast gezien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat had Sara in de koelkast zien liggen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara had eieren, brood en melk in de koelkast gezien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara besloot om wat eieren te koken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat besloot Sara?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara besloot om wat eieren te koken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara brengt een pan water aan de kook en heeft daar drie eieren in gedaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft Sara gedaan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara brengt een pan water aan de kook en heeft daar drie eieren in gedaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara heeft ook thee voor haar man en haarzelf gezet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft ze nog meer gedaan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara heeft ook thee voor haar man en haarzelf gezet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De zoon van Sara drinkt jus d'orange.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Drinkt de zoon van Sara thee?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, de zoon van Sara drinkt geen thee.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij drinkt jus d'orange.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sara havde forsøgt at lave morgenmad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Sara forsøgt at lave?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara har forsøgt at lave morgenmad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Saras mand og søn havde ventet på morgenmad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde Saras mand og søn ventet på?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De havde også ventet på morgenmad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der havde ikke været meget mad i køleskabet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Havde der været meget mad i køleskabet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, der havde ikke været meget mad i køleskabet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara havde set æg, brød og mælk i køleskabet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde Sara set i køleskabet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara havde set æg, brød og mælk i køleskabet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara har besluttet sig for at koge nogle æg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Sara besluttet sig for?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara har besluttet sig for at koge nogle æg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara koger en gryde vand og har kommet tre æg i vandet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Sara lavet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara koger en gryde vand og har kommet tre æg i vandet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara har også lavet te til hende selv og sin mand.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Sara ellers lavet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sara har også lavet te til hende selv og sin mand.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Saras søn får appelsinjuice.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Får Saras søn te?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, Saras søn får ikke te. Han drikker appelsinjuice.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sara mane surgit.",
+     "p": "사라[강] 마네[강] 수르기트[강]",
+     "k": "사라는 아침에 일어납니다.",
+     "w": [
+      [
+       "Sara",
+       "사라[강]",
+       "사라 (여자 이름)"
+      ],
+      [
+       "mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "surgit",
+       "수르기트[강]",
+       "일어난다 (surgere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando Sara surgit?",
+     "p": "크반도[강] 사라[강] 수르기트[강]",
+     "k": "사라는 언제 일어납니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "Sara",
+       "사라[강]",
+       "사라 (여자 이름)"
+      ],
+      [
+       "surgit",
+       "수르기트[강]",
+       "일어난다 (surgere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane surgit.",
+     "p": "마네[강] 수르기트[강]",
+     "k": "아침에 일어납니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "surgit",
+       "수르기트[강]",
+       "일어난다 (surgere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Frigidarium aperit.",
+     "p": "프리기다리움[강] 아페리트[강]",
+     "k": "그녀는 냉장고를 엽니다.",
+     "w": [
+      [
+       "Frigidarium",
+       "프리기다리움[강]",
+       "냉장고 (중성)"
+      ],
+      [
+       "aperit",
+       "아페리트[강]",
+       "연다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid aperit?",
+     "p": "크위드[강] 아페리트[강]",
+     "k": "그녀는 무엇을 엽니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "aperit",
+       "아페리트[강]",
+       "연다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Frigidarium aperit.",
+     "p": "프리기다리움[강] 아페리트[강]",
+     "k": "냉장고를 엽니다.",
+     "w": [
+      [
+       "Frigidarium",
+       "프리기다리움[강]",
+       "냉장고 (중성)"
+      ],
+      [
+       "aperit",
+       "아페리트[강]",
+       "연다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Intus lac et ova sunt.",
+     "p": "인투스[강] 라크[강] 에트 오바[강] 순트[강]",
+     "k": "안에는 우유와 달걀이 있습니다.",
+     "w": [
+      [
+       "Intus",
+       "인투스[강]",
+       "안에"
+      ],
+      [
+       "lac",
+       "라크[강]",
+       "우유 (중성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ova",
+       "오바[강]",
+       "달걀들 (ovum의 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid intus est?",
+     "p": "크위드[강] 인투스[강] 에스트",
+     "k": "안에 무엇이 있습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "intus",
+       "인투스[강]",
+       "안에"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Lac et ova sunt.",
+     "p": "라크[강] 에트 오바[강] 순트[강]",
+     "k": "우유와 달걀이 있습니다.",
+     "w": [
+      [
+       "Lac",
+       "라크[강]",
+       "우유 (중성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ova",
+       "오바[강]",
+       "달걀들 (ovum의 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Panis non est.",
+     "p": "파니스[강] 논 에스트",
+     "k": "빵이 없습니다.",
+     "w": [
+      [
+       "Panis",
+       "파니스[강]",
+       "빵 (주격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Estne panis in frigidario?",
+     "p": "에스트네[강] 파니스[강] 인 프리기다리오[강]",
+     "k": "냉장고에 빵이 있습니까?",
+     "w": [
+      [
+       "Estne",
+       "에스트네[강]",
+       "~이 있습니까? (est + -ne)"
+      ],
+      [
+       "panis",
+       "파니스[강]",
+       "빵 (주격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "frigidario",
+       "프리기다리오[강]",
+       "냉장고 (frigidarium의 탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Minime, panis non est.",
+     "p": "미니메[강] 파니스[강] 논 에스트",
+     "k": "아니요, 빵이 없습니다.",
+     "w": [
+      [
+       "Minime",
+       "미니메[강]",
+       "아니요, 전혀"
+      ],
+      [
+       "panis",
+       "파니스[강]",
+       "빵 (주격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sara ad tabernam it.",
+     "p": "사라[강] 아드 타베르남[강] 이트[강]",
+     "k": "사라는 가게에 갑니다.",
+     "w": [
+      [
+       "Sara",
+       "사라[강]",
+       "사라 (여자 이름)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "tabernam",
+       "타베르남[강]",
+       "가게 (taberna의 대격)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quo Sara it?",
+     "p": "크보[강] 사라[강] 이트[강]",
+     "k": "사라는 어디에 갑니까?",
+     "w": [
+      [
+       "Quo",
+       "크보[강]",
+       "어디로"
+      ],
+      [
+       "Sara",
+       "사라[강]",
+       "사라 (여자 이름)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ad tabernam it.",
+     "p": "아드 타베르남[강] 이트[강]",
+     "k": "가게에 갑니다.",
+     "w": [
+      [
+       "Ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "tabernam",
+       "타베르남[강]",
+       "가게 (taberna의 대격)"
+      ],
+      [
+       "it",
+       "이트[강]",
+       "간다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Panem et butyrum emit.",
+     "p": "파넴[강] 에트 부튀룸[강] 에미트[강]",
+     "k": "그녀는 빵과 버터를 삽니다.",
+     "w": [
+      [
+       "Panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "butyrum",
+       "부튀룸[강]",
+       "버터 (중성)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid emit?",
+     "p": "크위드[강] 에미트[강]",
+     "k": "그녀는 무엇을 삽니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Panem et butyrum emit.",
+     "p": "파넴[강] 에트 부튀룸[강] 에미트[강]",
+     "k": "빵과 버터를 삽니다.",
+     "w": [
+      [
+       "Panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "butyrum",
+       "부튀룸[강]",
+       "버터 (중성)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domi panem secat.",
+     "p": "도미[강] 파넴[강] 세카트[강]",
+     "k": "집에서 빵을 썹니다.",
+     "w": [
+      [
+       "Domi",
+       "도미[강]",
+       "집에서"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "secat",
+       "세카트[강]",
+       "썬다 (secare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi panem secat?",
+     "p": "우비[강] 파넴[강] 세카트[강]",
+     "k": "그녀는 어디에서 빵을 썹니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "secat",
+       "세카트[강]",
+       "썬다 (secare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domi secat.",
+     "p": "도미[강] 세카트[강]",
+     "k": "집에서 썹니다.",
+     "w": [
+      [
+       "Domi",
+       "도미[강]",
+       "집에서"
+      ],
+      [
+       "secat",
+       "세카트[강]",
+       "썬다 (secare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ova in patella coquit.",
+     "p": "오바[강] 인 파텔라[강] 코크위트[강]",
+     "k": "달걀을 팬에 익힙니다.",
+     "w": [
+      [
+       "Ova",
+       "오바[강]",
+       "달걀들 (ovum의 복수)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "patella",
+       "파텔라[강]",
+       "팬, 접시 (여성)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid in patella coquit?",
+     "p": "크위드[강] 인 파텔라[강] 코크위트[강]",
+     "k": "팬에 무엇을 익힙니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "patella",
+       "파텔라[강]",
+       "팬, 접시 (여성)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ova coquit.",
+     "p": "오바[강] 코크위트[강]",
+     "k": "달걀을 익힙니다.",
+     "w": [
+      [
+       "Ova",
+       "오바[강]",
+       "달걀들 (ovum의 복수)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia ientaculum edit.",
+     "p": "파밀리아[강] 옌타쿨룸[강] 에디트[강]",
+     "k": "가족이 아침 식사를 먹습니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "ientaculum",
+       "옌타쿨룸[강]",
+       "아침 식사 (중성)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quis ientaculum edit?",
+     "p": "크위스[강] 옌타쿨룸[강] 에디트[강]",
+     "k": "누가 아침 식사를 먹습니까?",
+     "w": [
+      [
+       "Quis",
+       "크위스[강]",
+       "누구"
+      ],
+      [
+       "ientaculum",
+       "옌타쿨룸[강]",
+       "아침 식사 (중성)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Familia ientaculum edit.",
+     "p": "파밀리아[강] 옌타쿨룸[강] 에디트[강]",
+     "k": "가족이 아침 식사를 먹습니다.",
+     "w": [
+      [
+       "Familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "ientaculum",
+       "옌타쿨룸[강]",
+       "아침 식사 (중성)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Sara ientaculum familiae parat",
+   "pron": "사라 이엔타쿨룸 파밀리에 파라트",
+   "ko": "사라는 가족을 위해 아침을 준비한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Σάρα προσπαθούσε να φτιάξει πρωινό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι προσπαθούσε η Σάρα να φτιάξει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα προσπαθούσε να φτιάξει πρωινό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο σύζυγος και ο γιος της Σάρας περίμεναν για πρωινό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι περίμεναν ο σύζυγος και ο γιος της Σάρας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Περίμεναν επίσης για πρωινό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν υπήρχε πολύ φαγητό μέσα στο ψυγείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Υπήρχε πολύ φαγητό μέσα στο ψυγείο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, δεν υπήρχε πολύ φαγητό μέσα στο ψυγείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα είδε αυγά, ψωμί και γάλα μέσα στο ψυγείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι είδε η Σάρα μέσα στο ψυγείο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα είδε αυγά, ψωμί και γάλα μέσα στο ψυγείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα αποφάσισε να μαγειρέψει μερικά αυγά. Τι αποφάσισε η Σάρα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα αποφάσισε να μαγειρέψει μερικά αυγά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα βράζει μια κατσαρόλα με νερό και έβαλε τρία αυγά μέσα στο νερό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι έκανε η Σάρα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα βράζει μια κατσαρόλα με νερό και έβαλε τρία αυγά μέσα στο νερό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα επίσης έφτιαξε τσάι για τον εαυτό της και τον σύζυγο της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι άλλο έφτιαξε η Σάρα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Σάρα επίσης έφτιαξε τσάι για τον εαυτό της και τον σύζυγο της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο γιος της Σάρας πίνει χυμό πορτοκαλιού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πίνει ο γιος της Σάρας τσάι?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, ο γιος της Σάρας δεν πίνει τσάι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πίνει χυμό πορτοκαλιού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sára reggelit próbált készíteni. Mit próbált készíteni Sára? Sára reggelit próbált készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sára férje és fia várt a reggelire. Mire várt Sára férje és fia? Ők is a reggelire vártak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem volt sok ennivaló a hűtőben. Sok ennivaló volt a hűtőben? Nem, nem volt sok ennivaló a hűtőben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sára tojást, kenyeret és tejet látott a hűtőben. Mit látott Sára a hűtőben? Sára tojást, kenyeret és tejet látott a hűtőben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sára úgy döntött, hogy főz néhány tojást. Hogy döntött Sára? Sára úgy döntött, hogy főz néhány tojást.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sára forral egy fazék vizet, és beletett három tojást a vízbe. Mit csinált Sára? Sára forral egy fazék vizet, és beletett három tojást a vízbe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sára készített teát is magának és a férjének. Mi mást készített még Sára? Sára készített teát is magának és a férjének.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sára fia narancslevet iszik. Sára fia teát iszik? Nem, Sára fia nem teát iszik. Ő narancslevet iszik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

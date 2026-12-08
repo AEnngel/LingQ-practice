@@ -1,1 +1,828 @@
-{"id":"32b","num":32,"kind":"b","title":"수지가 아침을 만들어요 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Sara ientaculum familiae parat」 (사라[강] 옌타쿨룸[강] 파밀리에[강] 파라트[강]) · 수지가 아침을 만들어요 × 라틴어·한국어 — 영국 영어 공식 제목 「Sara Makes Breakfast for her Family」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Mane surgo et ientaculum paro.","p":"마네[강] 수르고[강] 에트 옌타쿨룸[강] 파로[강]","k":"저는 아침에 일어나 아침 식사를 준비합니다.","w":[["Mane","마네[강]","아침"],["surgo","수르고[강]","일어납니다 (surgere)"],["et","에트","그리고"],["ientaculum","옌타쿨룸[강]","아침 식사 (중성)"],["paro","파로[강]","준비합니다 (parare)"]]},{"lb":"","o":"Frigidarium aperio.","p":"프리기다리움[강] 아페리오[강]","k":"저는 냉장고를 엽니다.","w":[["Frigidarium","프리기다리움[강]","냉장고 (중성)"],["aperio","아페리오[강]","엽니다 (aperire)"]]},{"lb":"","o":"Intus pauca sunt: lac et ova tantum.","p":"인투스[강] 파우카[강] 순트[강] 라크[강] 에트 오바[강] 탄툼[강]","k":"안에는 우유와 달걀밖에 없습니다.","w":[["Intus","인투스[강]","안에"],["pauca","파우카[강]","적은 (중성 복수)"],["sunt","순트[강]","~이다 (esse의 복수)"],["lac","라크[강]","우유 (중성)"],["et","에트","그리고"],["ova","오바[강]","달걀들 (ovum의 복수)"],["tantum","탄툼[강]","오직, ~만"]]},{"lb":"","o":"Panis non est.","p":"파니스[강] 논 에스트","k":"빵이 없습니다.","w":[["Panis","파니스[강]","빵 (주격)"],["non","논","아니다, ~않다"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Ad tabernam eo.","p":"아드 타베르남[강] 에오[강]","k":"저는 가게에 갑니다.","w":[["Ad","아드","~에게로, ~로"],["tabernam","타베르남[강]","가게 (taberna의 대격)"],["eo","에오[강]","갑니다 (ire)"]]},{"lb":"","o":"Panem et butyrum emo.","p":"파넴[강] 에트 부튀룸[강] 에모[강]","k":"저는 빵과 버터를 삽니다.","w":[["Panem","파넴[강]","빵 (panis의 대격)"],["et","에트","그리고"],["butyrum","부튀룸[강]","버터 (중성)"],["emo","에모[강]","삽니다 (emere)"]]},{"lb":"","o":"Domi panem seco.","p":"도미[강] 파넴[강] 세코[강]","k":"집에서 빵을 썹니다.","w":[["Domi","도미[강]","집에서"],["panem","파넴[강]","빵 (panis의 대격)"],["seco","세코[강]","썹니다 (secare)"]]},{"lb":"","o":"Ova in patella coquo.","p":"오바[강] 인 파텔라[강] 코크보[강]","k":"달걀을 팬에 익힙니다.","w":[["Ova","오바[강]","달걀들 (ovum의 복수)"],["in","인","~안에, ~로"],["patella","파텔라[강]","팬, 접시 (여성)"],["coquo","코크보[강]","익힙니다 (coquere)"]]},{"lb":"","o":"Lac calefacio.","p":"라크[강] 칼레파키오[강]","k":"우유를 데웁니다.","w":[["Lac","라크[강]","우유 (중성)"],["calefacio","칼레파키오[강]","데웁니다 (calefacere)"]]},{"lb":"","o":"Tandem familia ientaculum edit.","p":"탄뎀[강] 파밀리아[강] 옌타쿨룸[강] 에디트[강]","k":"마침내 가족이 아침 식사를 먹습니다.","w":[["Tandem","탄뎀[강]","마침내, 결국"],["familia","파밀리아[강]","가족 (여성)"],["ientaculum","옌타쿨룸[강]","아침 식사 (중성)"],["edit","에디트[강]","먹는다 (edere)"]]}],"title":"Sara ientaculum familiae parat","pron":"사라 이엔타쿨룸 파밀리에 파라트","ko":"사라는 가족을 위해 아침을 준비한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 아침에 일어나 아침 식사를 준비합니다.","p":"","k":"저는 아침에 일어나 아침 식사를 준비합니다.","w":[]},{"lb":"","o":"저는 냉장고를 엽니다.","p":"","k":"저는 냉장고를 엽니다.","w":[]},{"lb":"","o":"안에는 우유와 달걀밖에 없습니다.","p":"","k":"안에는 우유와 달걀밖에 없습니다.","w":[]},{"lb":"","o":"빵이 없습니다.","p":"","k":"빵이 없습니다.","w":[]},{"lb":"","o":"저는 가게에 갑니다.","p":"","k":"저는 가게에 갑니다.","w":[]},{"lb":"","o":"저는 빵과 버터를 삽니다.","p":"","k":"저는 빵과 버터를 삽니다.","w":[]},{"lb":"","o":"집에서 빵을 썹니다.","p":"","k":"집에서 빵을 썹니다.","w":[]},{"lb":"","o":"달걀을 팬에 익힙니다.","p":"","k":"달걀을 팬에 익힙니다.","w":[]},{"lb":"","o":"우유를 데웁니다.","p":"","k":"우유를 데웁니다.","w":[]},{"lb":"","o":"마침내 가족이 아침 식사를 먹습니다.","p":"","k":"마침내 가족이 아침 식사를 먹습니다.","w":[]}],"title":"수지가 아침을 만들어요","pron":"수지가 아침을 만들어요","ko":"수지가 아침을 만들어요"}]}
+{
+ "id": "32b",
+ "num": 32,
+ "kind": "b",
+ "title": "수지가 아침을 만들어요 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Sara ientaculum familiae parat」 (사라[강] 옌타쿨룸[강] 파밀리에[강] 파라트[강]) · 수지가 아침을 만들어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「Sara Makes Breakfast for her Family」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 아침에 일어나 아침 식사를 준비합니다.",
+     "p": "",
+     "k": "저는 아침에 일어나 아침 식사를 준비합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 냉장고를 엽니다.",
+     "p": "",
+     "k": "저는 냉장고를 엽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안에는 우유와 달걀밖에 없습니다.",
+     "p": "",
+     "k": "안에는 우유와 달걀밖에 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "빵이 없습니다.",
+     "p": "",
+     "k": "빵이 없습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 가게에 갑니다.",
+     "p": "",
+     "k": "저는 가게에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 빵과 버터를 삽니다.",
+     "p": "",
+     "k": "저는 빵과 버터를 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에서 빵을 썹니다.",
+     "p": "",
+     "k": "집에서 빵을 썹니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "달걀을 팬에 익힙니다.",
+     "p": "",
+     "k": "달걀을 팬에 익힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우유를 데웁니다.",
+     "p": "",
+     "k": "우유를 데웁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 가족이 아침 식사를 먹습니다.",
+     "p": "",
+     "k": "마침내 가족이 아침 식사를 먹습니다.",
+     "w": []
+    }
+   ],
+   "title": "수지가 아침을 만들어요",
+   "pron": "수지가 아침을 만들어요",
+   "ko": "수지가 아침을 만들어요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I have been trying to make breakfast all morning.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My son and husband have been waiting for breakfast, too.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I looked in the fridge.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But there isn't much food.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I saw eggs, bread, and milk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "So I've decided to cook some eggs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I'm boiling a pot of water and I have put three eggs into the water.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I'm also making tea for myself and my husband.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My son is having orange juice instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "J'ai voulu préparer le petit-déjeuner pendant toute la matinée.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mon fils et mon mari ont aussi attendu leur petit-déjeuner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai regardé dans le frigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais il n'y avait pas grand-chose.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai vu des oeufs, du pain et du lait.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai donc décidé de cuisiner quelques oeufs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai fait bouillir de l'eau dans une casserole.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et j'ai mis trois oeufs dans l'eau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai aussi préparé du thé pour moi et mon mari.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mon fils a pris un jus d'orange à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik probeer al de hele ochtend ontbijt te maken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn zoon en man wachten ook de hele ochtend al op ontbijt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik heb in de koelkast gekeken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar er is niet veel te eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik heb eieren, brood en melk gezien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dus ik heb besloten om wat eieren te koken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik breng een pan water aan de kook, en ik doe drie eieren in het water.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik zet ook thee voor mijn man en mezelf.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn zoon drinkt in plaats daarvan jus d'orange.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jeg har forsøgt at lave morgenmad hele morgnen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min søn og mand havde også ventet på morgenmad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg kiggede i køleskabet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men der er ikke meget mad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg så æg, brød og mælk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Så jeg besluttede mig for at koge nogle æg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg koger en gryde vand.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Og jeg har kommet tre æg i vandet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg har også lavet te til mig selv og min mand.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min søn fik appelsinjuice istedet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mane surgo et ientaculum paro.",
+     "p": "마네[강] 수르고[강] 에트 옌타쿨룸[강] 파로[강]",
+     "k": "저는 아침에 일어나 아침 식사를 준비합니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "surgo",
+       "수르고[강]",
+       "일어납니다 (surgere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ientaculum",
+       "옌타쿨룸[강]",
+       "아침 식사 (중성)"
+      ],
+      [
+       "paro",
+       "파로[강]",
+       "준비합니다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Frigidarium aperio.",
+     "p": "프리기다리움[강] 아페리오[강]",
+     "k": "저는 냉장고를 엽니다.",
+     "w": [
+      [
+       "Frigidarium",
+       "프리기다리움[강]",
+       "냉장고 (중성)"
+      ],
+      [
+       "aperio",
+       "아페리오[강]",
+       "엽니다 (aperire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Intus pauca sunt: lac et ova tantum.",
+     "p": "인투스[강] 파우카[강] 순트[강] 라크[강] 에트 오바[강] 탄툼[강]",
+     "k": "안에는 우유와 달걀밖에 없습니다.",
+     "w": [
+      [
+       "Intus",
+       "인투스[강]",
+       "안에"
+      ],
+      [
+       "pauca",
+       "파우카[강]",
+       "적은 (중성 복수)"
+      ],
+      [
+       "sunt",
+       "순트[강]",
+       "~이다 (esse의 복수)"
+      ],
+      [
+       "lac",
+       "라크[강]",
+       "우유 (중성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "ova",
+       "오바[강]",
+       "달걀들 (ovum의 복수)"
+      ],
+      [
+       "tantum",
+       "탄툼[강]",
+       "오직, ~만"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Panis non est.",
+     "p": "파니스[강] 논 에스트",
+     "k": "빵이 없습니다.",
+     "w": [
+      [
+       "Panis",
+       "파니스[강]",
+       "빵 (주격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ad tabernam eo.",
+     "p": "아드 타베르남[강] 에오[강]",
+     "k": "저는 가게에 갑니다.",
+     "w": [
+      [
+       "Ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "tabernam",
+       "타베르남[강]",
+       "가게 (taberna의 대격)"
+      ],
+      [
+       "eo",
+       "에오[강]",
+       "갑니다 (ire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Panem et butyrum emo.",
+     "p": "파넴[강] 에트 부튀룸[강] 에모[강]",
+     "k": "저는 빵과 버터를 삽니다.",
+     "w": [
+      [
+       "Panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "butyrum",
+       "부튀룸[강]",
+       "버터 (중성)"
+      ],
+      [
+       "emo",
+       "에모[강]",
+       "삽니다 (emere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domi panem seco.",
+     "p": "도미[강] 파넴[강] 세코[강]",
+     "k": "집에서 빵을 썹니다.",
+     "w": [
+      [
+       "Domi",
+       "도미[강]",
+       "집에서"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "seco",
+       "세코[강]",
+       "썹니다 (secare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ova in patella coquo.",
+     "p": "오바[강] 인 파텔라[강] 코크보[강]",
+     "k": "달걀을 팬에 익힙니다.",
+     "w": [
+      [
+       "Ova",
+       "오바[강]",
+       "달걀들 (ovum의 복수)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "patella",
+       "파텔라[강]",
+       "팬, 접시 (여성)"
+      ],
+      [
+       "coquo",
+       "코크보[강]",
+       "익힙니다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Lac calefacio.",
+     "p": "라크[강] 칼레파키오[강]",
+     "k": "우유를 데웁니다.",
+     "w": [
+      [
+       "Lac",
+       "라크[강]",
+       "우유 (중성)"
+      ],
+      [
+       "calefacio",
+       "칼레파키오[강]",
+       "데웁니다 (calefacere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tandem familia ientaculum edit.",
+     "p": "탄뎀[강] 파밀리아[강] 옌타쿨룸[강] 에디트[강]",
+     "k": "마침내 가족이 아침 식사를 먹습니다.",
+     "w": [
+      [
+       "Tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "familia",
+       "파밀리아[강]",
+       "가족 (여성)"
+      ],
+      [
+       "ientaculum",
+       "옌타쿨룸[강]",
+       "아침 식사 (중성)"
+      ],
+      [
+       "edit",
+       "에디트[강]",
+       "먹는다 (edere)"
+      ]
+     ]
+    }
+   ],
+   "title": "Sara ientaculum familiae parat",
+   "pron": "사라 이엔타쿨룸 파밀리에 파라트",
+   "ko": "사라는 가족을 위해 아침을 준비한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Προσπαθούσα να φτιάξω πρωινό όλο το πρωί.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο γιος και ο σύζυγος μου περίμεναν για πρωινό επίσης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Κοίταξα μέσα στο ψυγείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά δεν υπάρχει πολύ φαγητό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είδα αυγά, ψωμί και γάλα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έτσι αποφάσισα να μαγειρέψω μερικά αυγά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Βράζω μια κατσαρόλα με νερό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Και έβαλα τρία αυγά μέσα στο νερό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έφτιαξα επίσης τσάι για τον εαυτό μου και για τον σύζυγο μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο γιος μου ήπιε χυμό πορτοκαλιού αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Egész reggel reggelit próbáltam készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A fiam és a férjem is a reggelire várt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Benéztem a hűtőbe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De ott nincs sok ennivaló.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tojást, kenyeret és tejet láttam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Szóval úgy döntöttem, hogy főzök néhány tojást.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Forralok egy fazék vizet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "És beletettem három tojást a vízbe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Készítettem teát is magamnak és a férjemnek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A fiam inkább narancslevet iszik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

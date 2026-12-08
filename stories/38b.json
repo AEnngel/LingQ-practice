@@ -1,1 +1,946 @@
-{"id":"38b","num":38,"kind":"b","title":"지현이와 유민이가 가장 좋아하는 배우 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 라틴어·한국어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Amicus meus Paulus olim mecum in eadem schola erat.","p":"아미쿠스[강] 메우스[강] 파울루스[강] 올림[강] 메쿰[강] 인 에아뎀[강] 스콜라[강] 에라트[강]","k":"제 친구 파울루스는 오래전 저와 같은 학교에 다녔습니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["meus","메우스[강]","나의 (남성)"],["Paulus","파울루스[강]","파울루스 (남자 이름)"],["olim","올림[강]","오래전에"],["mecum","메쿰[강]","나와 함께"],["in","인","~안에, ~로"],["eadem","에아뎀[강]","같은 (idem의 여성)"],["schola","스콜라[강]","학교 (여성)"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Post multos annos eum in foro convenio.","p":"포스트[강] 물토스[강] 아노스[강] 에움[강] 인 포로[강] 콘베니오[강]","k":"여러 해 후에 저는 시장에서 그를 만납니다.","w":[["Post","포스트[강]","~후에"],["multos","물토스[강]","많은 (복수 대격)"],["annos","아노스[강]","해들 (annus의 복수 대격)"],["eum","에움[강]","그를 (대격)"],["in","인","~안에, ~로"],["foro","포로[강]","시장 (forum의 탈격)"],["convenio","콘베니오[강]","만납니다 (convenire)"]]},{"lb":"","o":"Primus eum video.","p":"프리무스[강] 에움[강] 비데오[강]","k":"제가 먼저 그를 봅니다.","w":[["Primus","프리무스[강]","먼저인, 첫 번째의"],["eum","에움[강]","그를 (대격)"],["video","비데오[강]","봅니다 (videre)"]]},{"lb":"","o":"Valde gaudeo et eum saluto.","p":"발데[강] 가우데오[강] 에트 에움[강] 살루토[강]","k":"저는 매우 기뻐하며 그에게 인사합니다.","w":[["Valde","발데[강]","매우"],["gaudeo","가우데오[강]","기쁩니다 (gaudere)"],["et","에트","그리고"],["eum","에움[강]","그를 (대격)"],["saluto","살루토[강]","인사합니다 (salutare)"]]},{"lb":"","o":"Dicit se paene me non cognovisse.","p":"디키트[강] 세 페네[강] 메 논 코그노비세[강]","k":"그는 거의 저를 알아보지 못했다고 말합니다.","w":[["Dicit","디키트[강]","말한다 (dicere)"],["se","세","자신을 (재귀 대격)"],["paene","페네[강]","거의"],["me","메","나를 (대격)"],["non","논","아니다, ~않다"],["cognovisse","코그노비세[강]","알아보았다 (cognoscere의 완료 부정사)"]]},{"lb":"","o":"Una ad tabernam caffeariam imus.","p":"우나[강] 아드 타베르남[강] 카페아리암[강] 이무스[강]","k":"우리는 함께 커피숍에 갑니다.","w":[["Una","우나[강]","함께"],["ad","아드","~에게로, ~로"],["tabernam","타베르남[강]","가게 (taberna의 대격)"],["caffeariam","카페아리암[강]","커피의 (caffearius의 여성 대격)"],["imus","이무스[강]","갑니다 (ire의 복수)"]]},{"lb":"","o":"De schola et de vita narramus.","p":"데 스콜라[강] 에트 데 비타[강] 나라무스[강]","k":"우리는 학교와 삶에 대해 이야기합니다.","w":[["De","데","~에 관하여"],["schola","스콜라[강]","학교 (여성)"],["et","에트","그리고"],["de","데","~에 관하여"],["vita","비타[강]","삶 (여성)"],["narramus","나라무스[강]","이야기합니다 (narrare)"]]},{"lb":"","o":"Nunc in alia urbe habitat.","p":"눈크[강] 인 알리아[강] 우르베[강] 하비타트[강]","k":"그는 지금 다른 도시에 삽니다.","w":[["Nunc","눈크[강]","지금"],["in","인","~안에, ~로"],["alia","알리아[강]","다른 (alius의 여성)"],["urbe","우르베[강]","도시 (urbs의 탈격)"],["habitat","하비타트[강]","산다 (habitare)"]]},{"lb":"","o":"Ei numerum meum do.","p":"에이[강] 누메룸[강] 메움[강] 도","k":"저는 그에게 제 번호를 줍니다.","w":[["Ei","에이[강]","그에게, 그녀에게 (여격)"],["numerum","누메룸[강]","번호 (numerus의 대격)"],["meum","메움[강]","나의 (중성)"],["do","도","줍니다 (dare)"]]},{"lb":"","o":"Promittimus nos saepe scripturos esse.","p":"프로미티무스[강] 노스[강] 세페[강] 스크리프투로스[강] 에세[강]","k":"우리는 자주 편지를 주고받겠다고 약속합니다.","w":[["Promittimus","프로미티무스[강]","약속합니다 (promittere)"],["nos","노스[강]","우리를 (대격)"],["saepe","세페[강]","자주"],["scripturos","스크리프투로스[강]","쓸 (scribere의 미래 분사)"],["esse","에세[강]","~이다 (esse의 부정사)"]]}],"title":"Actores dilecti Sasae et Jenniae","pron":"악토레스 딜렉티 사사이 에트 옌니아이","ko":"사사와 제니아가 가장 좋아하는 배우들"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"제 친구 파울루스는 오래전 저와 같은 학교에 다녔습니다.","p":"","k":"제 친구 파울루스는 오래전 저와 같은 학교에 다녔습니다.","w":[]},{"lb":"","o":"여러 해 후에 저는 시장에서 그를 만납니다.","p":"","k":"여러 해 후에 저는 시장에서 그를 만납니다.","w":[]},{"lb":"","o":"제가 먼저 그를 봅니다.","p":"","k":"제가 먼저 그를 봅니다.","w":[]},{"lb":"","o":"저는 매우 기뻐하며 그에게 인사합니다.","p":"","k":"저는 매우 기뻐하며 그에게 인사합니다.","w":[]},{"lb":"","o":"그는 거의 저를 알아보지 못했다고 말합니다.","p":"","k":"그는 거의 저를 알아보지 못했다고 말합니다.","w":[]},{"lb":"","o":"우리는 함께 커피숍에 갑니다.","p":"","k":"우리는 함께 커피숍에 갑니다.","w":[]},{"lb":"","o":"우리는 학교와 삶에 대해 이야기합니다.","p":"","k":"우리는 학교와 삶에 대해 이야기합니다.","w":[]},{"lb":"","o":"그는 지금 다른 도시에 삽니다.","p":"","k":"그는 지금 다른 도시에 삽니다.","w":[]},{"lb":"","o":"저는 그에게 제 번호를 줍니다.","p":"","k":"저는 그에게 제 번호를 줍니다.","w":[]},{"lb":"","o":"우리는 자주 편지를 주고받겠다고 약속합니다.","p":"","k":"우리는 자주 편지를 주고받겠다고 약속합니다.","w":[]}],"title":"지현이와 유민이가 가장 좋아하는 배우","pron":"지현이와 유민이가 가장 좋아하는 배우","ko":"지현이와 유민이가 가장 좋아하는 배우"}]}
+{
+ "id": "38b",
+ "num": 38,
+ "kind": "b",
+ "title": "지현이와 유민이가 가장 좋아하는 배우 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "제 친구 파울루스는 오래전 저와 같은 학교에 다녔습니다.",
+     "p": "",
+     "k": "제 친구 파울루스는 오래전 저와 같은 학교에 다녔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "여러 해 후에 저는 시장에서 그를 만납니다.",
+     "p": "",
+     "k": "여러 해 후에 저는 시장에서 그를 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제가 먼저 그를 봅니다.",
+     "p": "",
+     "k": "제가 먼저 그를 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 매우 기뻐하며 그에게 인사합니다.",
+     "p": "",
+     "k": "저는 매우 기뻐하며 그에게 인사합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그는 거의 저를 알아보지 못했다고 말합니다.",
+     "p": "",
+     "k": "그는 거의 저를 알아보지 못했다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 함께 커피숍에 갑니다.",
+     "p": "",
+     "k": "우리는 함께 커피숍에 갑니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 학교와 삶에 대해 이야기합니다.",
+     "p": "",
+     "k": "우리는 학교와 삶에 대해 이야기합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그는 지금 다른 도시에 삽니다.",
+     "p": "",
+     "k": "그는 지금 다른 도시에 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 그에게 제 번호를 줍니다.",
+     "p": "",
+     "k": "저는 그에게 제 번호를 줍니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 자주 편지를 주고받겠다고 약속합니다.",
+     "p": "",
+     "k": "우리는 자주 편지를 주고받겠다고 약속합니다.",
+     "w": []
+    }
+   ],
+   "title": "지현이와 유민이가 가장 좋아하는 배우",
+   "pron": "지현이와 유민이가 가장 좋아하는 배우",
+   "ko": "지현이와 유민이가 가장 좋아하는 배우"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jen and I are friends from school.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We like watching movies and listening to music.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My favourite actor is tall and handsome.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He is in many movies, and is very popular.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jen's favourite actor is also very popular.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "And she thinks he is the most handsome actor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I don't agree with Jen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I will keep thinking my favourite actor is more handsome than Jen's.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We keep talking about this every day at school.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We've always wanted to meet a famous person.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jennifer und ich sind Freundinnen auf dem Gymnasium.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalerweise schauen wir Filme und hören Musik zusammen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mein momentaner Lieblingsschauspieler ist groß und attraktiv.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er wird weiterhin in vielen Filmen vorkommen und sehr berühmt bleiben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jennifers Lieblingsschauspieler ist auch sehr berühmt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Und sie denkt, er sei der attraktivste Schauspieler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich bin nicht einverstanden mit Jennifer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich werde weiterhin denken, dass mein Lieblingsschauspieler attraktiver ist als der von Jennifer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir werden uns weiter in der Schule darüber unterhalten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wir werden uns immer wünschen, eines Tages eine berühmte Person zu treffen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Louise et moi sommes amies au lycée.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "On a l'habitude de regarder des films et d'écouter de la musique ensemble.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mon acteur préféré est grand et beau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il va jouer dans de nombreux films et il sera toujours très populaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'acteur préféré de Louise est aussi très populaire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Et elle pense que c'est le plus beau des acteurs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je ne suis pas d'accord avec Louise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je vais continuer à penser que mon acteur préféré est plus beau que celui de Louise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "On va continuer à en parler tous les jours à l'école.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous voudrons toujours rencontrer quelqu'un de célèbre un jour.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jenna en ik zijn vriendinnen op de middelbare school.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We kijken meestal samen naar films en luisteren samen naar muziek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn favoriete acteur is lang en knap.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij zal in veel films blijven spelen en hij zal populair blijven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De favoriete acteur van Jenna is ook erg populair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En zij vindt hem de knapste acteur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik ben het niet met Jenna eens.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik zal van mening blijven dat mijn favoriete acteur knapper is dan die van Jenna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We zullen hier op school elke dag over blijven praten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We willen nog steeds een beroemdheid ontmoeten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu een aantal vragen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kijk of je deze kunt beantwoorden, of je gewoon mee kunt luisteren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jenni og jeg er venner i gymnasiet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi ser normalt film og lytter til musik sammen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Min nuværende yndlingsskuespiller er høj og flot.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han vil forsat være med i mange film og vil forblive meget populær.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jennis yndlingsskuespiller er også meget populær.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Og hun synes, at han er den flotteste skuespiller.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg er uenig med Jenni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg vil forsætte med at synes, at min yndlingsskuespiller er flottere end Jennis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi vil forsætte med at tale om det hver dag i skolen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi vil altid ønske at møde en kendt person en dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Amicus meus Paulus olim mecum in eadem schola erat.",
+     "p": "아미쿠스[강] 메우스[강] 파울루스[강] 올림[강] 메쿰[강] 인 에아뎀[강] 스콜라[강] 에라트[강]",
+     "k": "제 친구 파울루스는 오래전 저와 같은 학교에 다녔습니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "meus",
+       "메우스[강]",
+       "나의 (남성)"
+      ],
+      [
+       "Paulus",
+       "파울루스[강]",
+       "파울루스 (남자 이름)"
+      ],
+      [
+       "olim",
+       "올림[강]",
+       "오래전에"
+      ],
+      [
+       "mecum",
+       "메쿰[강]",
+       "나와 함께"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "eadem",
+       "에아뎀[강]",
+       "같은 (idem의 여성)"
+      ],
+      [
+       "schola",
+       "스콜라[강]",
+       "학교 (여성)"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post multos annos eum in foro convenio.",
+     "p": "포스트[강] 물토스[강] 아노스[강] 에움[강] 인 포로[강] 콘베니오[강]",
+     "k": "여러 해 후에 저는 시장에서 그를 만납니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "multos",
+       "물토스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "annos",
+       "아노스[강]",
+       "해들 (annus의 복수 대격)"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "foro",
+       "포로[강]",
+       "시장 (forum의 탈격)"
+      ],
+      [
+       "convenio",
+       "콘베니오[강]",
+       "만납니다 (convenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Primus eum video.",
+     "p": "프리무스[강] 에움[강] 비데오[강]",
+     "k": "제가 먼저 그를 봅니다.",
+     "w": [
+      [
+       "Primus",
+       "프리무스[강]",
+       "먼저인, 첫 번째의"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "video",
+       "비데오[강]",
+       "봅니다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Valde gaudeo et eum saluto.",
+     "p": "발데[강] 가우데오[강] 에트 에움[강] 살루토[강]",
+     "k": "저는 매우 기뻐하며 그에게 인사합니다.",
+     "w": [
+      [
+       "Valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "gaudeo",
+       "가우데오[강]",
+       "기쁩니다 (gaudere)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "eum",
+       "에움[강]",
+       "그를 (대격)"
+      ],
+      [
+       "saluto",
+       "살루토[강]",
+       "인사합니다 (salutare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dicit se paene me non cognovisse.",
+     "p": "디키트[강] 세 페네[강] 메 논 코그노비세[강]",
+     "k": "그는 거의 저를 알아보지 못했다고 말합니다.",
+     "w": [
+      [
+       "Dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "paene",
+       "페네[강]",
+       "거의"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "cognovisse",
+       "코그노비세[강]",
+       "알아보았다 (cognoscere의 완료 부정사)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Una ad tabernam caffeariam imus.",
+     "p": "우나[강] 아드 타베르남[강] 카페아리암[강] 이무스[강]",
+     "k": "우리는 함께 커피숍에 갑니다.",
+     "w": [
+      [
+       "Una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "tabernam",
+       "타베르남[강]",
+       "가게 (taberna의 대격)"
+      ],
+      [
+       "caffeariam",
+       "카페아리암[강]",
+       "커피의 (caffearius의 여성 대격)"
+      ],
+      [
+       "imus",
+       "이무스[강]",
+       "갑니다 (ire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "De schola et de vita narramus.",
+     "p": "데 스콜라[강] 에트 데 비타[강] 나라무스[강]",
+     "k": "우리는 학교와 삶에 대해 이야기합니다.",
+     "w": [
+      [
+       "De",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "schola",
+       "스콜라[강]",
+       "학교 (여성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "de",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "vita",
+       "비타[강]",
+       "삶 (여성)"
+      ],
+      [
+       "narramus",
+       "나라무스[강]",
+       "이야기합니다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Nunc in alia urbe habitat.",
+     "p": "눈크[강] 인 알리아[강] 우르베[강] 하비타트[강]",
+     "k": "그는 지금 다른 도시에 삽니다.",
+     "w": [
+      [
+       "Nunc",
+       "눈크[강]",
+       "지금"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "alia",
+       "알리아[강]",
+       "다른 (alius의 여성)"
+      ],
+      [
+       "urbe",
+       "우르베[강]",
+       "도시 (urbs의 탈격)"
+      ],
+      [
+       "habitat",
+       "하비타트[강]",
+       "산다 (habitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ei numerum meum do.",
+     "p": "에이[강] 누메룸[강] 메움[강] 도",
+     "k": "저는 그에게 제 번호를 줍니다.",
+     "w": [
+      [
+       "Ei",
+       "에이[강]",
+       "그에게, 그녀에게 (여격)"
+      ],
+      [
+       "numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "meum",
+       "메움[강]",
+       "나의 (중성)"
+      ],
+      [
+       "do",
+       "도",
+       "줍니다 (dare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Promittimus nos saepe scripturos esse.",
+     "p": "프로미티무스[강] 노스[강] 세페[강] 스크리프투로스[강] 에세[강]",
+     "k": "우리는 자주 편지를 주고받겠다고 약속합니다.",
+     "w": [
+      [
+       "Promittimus",
+       "프로미티무스[강]",
+       "약속합니다 (promittere)"
+      ],
+      [
+       "nos",
+       "노스[강]",
+       "우리를 (대격)"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "scripturos",
+       "스크리프투로스[강]",
+       "쓸 (scribere의 미래 분사)"
+      ],
+      [
+       "esse",
+       "에세[강]",
+       "~이다 (esse의 부정사)"
+      ]
+     ]
+    }
+   ],
+   "title": "Actores dilecti Sasae et Jenniae",
+   "pron": "악토레스 딜렉티 사사이 에트 옌니아이",
+   "ko": "사사와 제니아가 가장 좋아하는 배우들"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η Τζένη κι εγώ είμαστε φίλες από το σχολείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μας αρέσει να παρακολουθούμε ταινίες και να ακούμε μουσική.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αγαπημένος μου ηθοποιός είναι ψηλός και όμορφος.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα συνεχίσει να είναι σε πολλές ταινίες και θα παραμείνει πολύ δημοφιλής.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο αγαπημένος ηθοποιός της Τζένης είναι επίσης πολύ δημοφιλής.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Και πιστεύει ότι αυτός είναι ο πιο όμορφος ηθοποιός.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Εγώ δεν συμφωνώ με την Τζένη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα συνεχίσω να πιστεύω ότι ο αγαπημένος μου ηθοποιός είναι πιο όμορφος από της Τζένης.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα συνεχίσουμε να μιλάμε για αυτό κάθε μέρα στο σχολείο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πάντα θα θέλουμε να συναντήσουμε ένα διάσημο πρόσωπο μια μέρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

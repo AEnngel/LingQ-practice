@@ -1,1 +1,1825 @@
-{"id":"45c","num":45,"kind":"c","title":"준상이가 등산해요 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 라틴어·한국어 — 영국 영어 공식 제목 「Tony Has Been Hiking」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Antonius heri in montes iit.","p":"안토니우스[강] 헤리[강] 인 몬테스[강] 이이트[강]","k":"안토니우스는 어제 산에 갔습니다.","w":[["Antonius","안토니우스[강]","안토니우스 (남자 이름)"],["heri","헤리[강]","어제"],["in","인","~안에, ~로"],["montes","몬테스[강]","산들 (mons의 복수)"],["iit","이이트[강]","갔다 (ire 완료 3인칭)"]]},{"lb":"","o":"Quo Antonius heri iit?","p":"크보[강] 안토니우스[강] 헤리[강] 이이트[강]","k":"안토니우스는 어제 어디에 갔습니까?","w":[["Quo","크보[강]","어디로"],["Antonius","안토니우스[강]","안토니우스 (남자 이름)"],["heri","헤리[강]","어제"],["iit","이이트[강]","갔다 (ire 완료 3인칭)"]]},{"lb":"","o":"In montes iit.","p":"인 몬테스[강] 이이트[강]","k":"산에 갔습니다.","w":[["In","인","~안에, ~로"],["montes","몬테스[강]","산들 (mons의 복수)"],["iit","이이트[강]","갔다 (ire 완료 3인칭)"]]},{"lb":"","o":"Cum amicis diu ambulavit.","p":"쿰 아미키스[강] 디우[강] 암불라비트[강]","k":"친구들과 오래 걸었습니다.","w":[["Cum","쿰","~와 함께"],["amicis","아미키스[강]","친구들과 (복수 여격·탈격)"],["diu","디우[강]","오래"],["ambulavit","암불라비트[강]","걸었다 (ambulare 완료)"]]},{"lb":"","o":"Quibuscum ambulavit?","p":"크위부스쿰[강] 암불라비트[강]","k":"누구와 걸었습니까?","w":[["Quibuscum","크위부스쿰[강]","누구와"],["ambulavit","암불라비트[강]","걸었다 (ambulare 완료)"]]},{"lb":"","o":"Cum amicis ambulavit.","p":"쿰 아미키스[강] 암불라비트[강]","k":"친구들과 걸었습니다.","w":[["Cum","쿰","~와 함께"],["amicis","아미키스[강]","친구들과 (복수 여격·탈격)"],["ambulavit","암불라비트[강]","걸었다 (ambulare 완료)"]]},{"lb":"","o":"Via longa et difficilis erat.","p":"비아[강] 론가[강] 에트 디피킬리스[강] 에라트[강]","k":"길은 길고 힘들었습니다.","w":[["Via","비아[강]","길 (여성)"],["longa","론가[강]","긴 (longus의 여성)"],["et","에트","그리고"],["difficilis","디피킬리스[강]","어려운"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Qualis via erat?","p":"크발리스[강] 비아[강] 에라트[강]","k":"길은 어땠습니까?","w":[["Qualis","크발리스[강]","어떤 (의문 형용사)"],["via","비아[강]","길 (여성)"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Longa et difficilis.","p":"론가[강] 에트 디피킬리스[강]","k":"길고 힘들었습니다.","w":[["Longa","론가[강]","긴 (longus의 여성)"],["et","에트","그리고"],["difficilis","디피킬리스[강]","어려운"]]},{"lb":"","o":"In summo monte consederunt.","p":"인 수모[강] 몬테[강] 콘세데룬트[강]","k":"산꼭대기에 앉았습니다.","w":[["In","인","~안에, ~로"],["summo","수모[강]","꼭대기의 (summus)"],["monte","몬테[강]","산 (mons의 탈격)"],["consederunt","콘세데룬트[강]","앉았다 (considere 완료)"]]},{"lb":"","o":"Ubi consederunt?","p":"우비[강] 콘세데룬트[강]","k":"어디에 앉았습니까?","w":[["Ubi","우비[강]","어디에서"],["consederunt","콘세데룬트[강]","앉았다 (considere 완료)"]]},{"lb":"","o":"In summo monte.","p":"인 수모[강] 몬테[강]","k":"산꼭대기입니다.","w":[["In","인","~안에, ~로"],["summo","수모[강]","꼭대기의 (summus)"],["monte","몬테[강]","산 (mons의 탈격)"]]},{"lb":"","o":"Pulchram terram viderunt.","p":"풀크람[강] 테람[강] 비데룬트[강]","k":"아름다운 땅을 보았습니다.","w":[["Pulchram","풀크람[강]","아름다운 (pulcher의 여성 대격)"],["terram","테람[강]","땅, 나라 (terra의 대격)"],["viderunt","비데룬트[강]","보았다 (videre 완료)"]]},{"lb":"","o":"Quid viderunt?","p":"크위드[강] 비데룬트[강]","k":"무엇을 보았습니까?","w":[["Quid","크위드[강]","무엇"],["viderunt","비데룬트[강]","보았다 (videre 완료)"]]},{"lb":"","o":"Pulchram terram viderunt.","p":"풀크람[강] 테람[강] 비데룬트[강]","k":"아름다운 땅을 보았습니다.","w":[["Pulchram","풀크람[강]","아름다운 (pulcher의 여성 대격)"],["terram","테람[강]","땅, 나라 (terra의 대격)"],["viderunt","비데룬트[강]","보았다 (videre 완료)"]]},{"lb":"","o":"Aquam et panem ederunt.","p":"아크밤[강] 에트 파넴[강] 에데룬트[강]","k":"물과 빵을 먹었습니다.","w":[["Aquam","아크밤[강]","물을 (대격)"],["et","에트","그리고"],["panem","파넴[강]","빵 (panis의 대격)"],["ederunt","에데룬트[강]","먹었다 (edere 완료)"]]},{"lb":"","o":"Quid ederunt?","p":"크위드[강] 에데룬트[강]","k":"무엇을 먹었습니까?","w":[["Quid","크위드[강]","무엇"],["ederunt","에데룬트[강]","먹었다 (edere 완료)"]]},{"lb":"","o":"Aquam et panem.","p":"아크밤[강] 에트 파넴[강]","k":"물과 빵입니다.","w":[["Aquam","아크밤[강]","물을 (대격)"],["et","에트","그리고"],["panem","파넴[강]","빵 (panis의 대격)"]]},{"lb":"","o":"Caelum serenum erat.","p":"켈룸[강] 세레눔[강] 에라트[강]","k":"하늘은 맑았습니다.","w":[["Caelum","켈룸[강]","하늘 (중성)"],["serenum","세레눔[강]","맑은 (중성)"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Quale caelum erat?","p":"크발레[강] 켈룸[강] 에라트[강]","k":"하늘은 어땠습니까?","w":[["Quale","크발레[강]","어떤 (qualis의 중성)"],["caelum","켈룸[강]","하늘 (중성)"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Serenum erat.","p":"세레눔[강] 에라트[강]","k":"맑았습니다.","w":[["Serenum","세레눔[강]","맑은 (중성)"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Vesperi domum redierunt.","p":"베스페리[강] 도뭄[강] 레디에룬트[강]","k":"저녁에 집으로 돌아왔습니다.","w":[["Vesperi","베스페리[강]","저녁에"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redierunt","레디에룬트[강]","돌아왔다 (redire 완료)"]]},{"lb":"","o":"Quando domum redierunt?","p":"크반도[강] 도뭄[강] 레디에룬트[강]","k":"언제 집으로 돌아왔습니까?","w":[["Quando","크반도[강]","언제"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redierunt","레디에룬트[강]","돌아왔다 (redire 완료)"]]},{"lb":"","o":"Vesperi redierunt.","p":"베스페리[강] 레디에룬트[강]","k":"저녁에 돌아왔습니다.","w":[["Vesperi","베스페리[강]","저녁에"],["redierunt","레디에룬트[강]","돌아왔다 (redire 완료)"]]}],"title":"Antonius in montibus ambulavit","pron":"안토니우스 인 몬티부스 암불라비트","ko":"안토니우스는 산길을 걸었다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"안토니우스는 어제 산에 갔습니다.","p":"","k":"안토니우스는 어제 산에 갔습니다.","w":[]},{"lb":"","o":"안토니우스는 어제 어디에 갔습니까?","p":"","k":"안토니우스는 어제 어디에 갔습니까?","w":[]},{"lb":"","o":"산에 갔습니다.","p":"","k":"산에 갔습니다.","w":[]},{"lb":"","o":"친구들과 오래 걸었습니다.","p":"","k":"친구들과 오래 걸었습니다.","w":[]},{"lb":"","o":"누구와 걸었습니까?","p":"","k":"누구와 걸었습니까?","w":[]},{"lb":"","o":"친구들과 걸었습니다.","p":"","k":"친구들과 걸었습니다.","w":[]},{"lb":"","o":"길은 길고 힘들었습니다.","p":"","k":"길은 길고 힘들었습니다.","w":[]},{"lb":"","o":"길은 어땠습니까?","p":"","k":"길은 어땠습니까?","w":[]},{"lb":"","o":"길고 힘들었습니다.","p":"","k":"길고 힘들었습니다.","w":[]},{"lb":"","o":"산꼭대기에 앉았습니다.","p":"","k":"산꼭대기에 앉았습니다.","w":[]},{"lb":"","o":"어디에 앉았습니까?","p":"","k":"어디에 앉았습니까?","w":[]},{"lb":"","o":"산꼭대기입니다.","p":"","k":"산꼭대기입니다.","w":[]},{"lb":"","o":"아름다운 땅을 보았습니다.","p":"","k":"아름다운 땅을 보았습니다.","w":[]},{"lb":"","o":"무엇을 보았습니까?","p":"","k":"무엇을 보았습니까?","w":[]},{"lb":"","o":"아름다운 땅을 보았습니다.","p":"","k":"아름다운 땅을 보았습니다.","w":[]},{"lb":"","o":"물과 빵을 먹었습니다.","p":"","k":"물과 빵을 먹었습니다.","w":[]},{"lb":"","o":"무엇을 먹었습니까?","p":"","k":"무엇을 먹었습니까?","w":[]},{"lb":"","o":"물과 빵입니다.","p":"","k":"물과 빵입니다.","w":[]},{"lb":"","o":"하늘은 맑았습니다.","p":"","k":"하늘은 맑았습니다.","w":[]},{"lb":"","o":"하늘은 어땠습니까?","p":"","k":"하늘은 어땠습니까?","w":[]},{"lb":"","o":"맑았습니다.","p":"","k":"맑았습니다.","w":[]},{"lb":"","o":"저녁에 집으로 돌아왔습니다.","p":"","k":"저녁에 집으로 돌아왔습니다.","w":[]},{"lb":"","o":"언제 집으로 돌아왔습니까?","p":"","k":"언제 집으로 돌아왔습니까?","w":[]},{"lb":"","o":"저녁에 돌아왔습니다.","p":"","k":"저녁에 돌아왔습니다.","w":[]}],"title":"준상이가 등산해요","pron":"준상이가 등산해요","ko":"준상이가 등산해요"}]}
+{
+ "id": "45c",
+ "num": 45,
+ "kind": "c",
+ "title": "준상이가 등산해요 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "안토니우스는 어제 산에 갔습니다.",
+     "p": "",
+     "k": "안토니우스는 어제 산에 갔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "안토니우스는 어제 어디에 갔습니까?",
+     "p": "",
+     "k": "안토니우스는 어제 어디에 갔습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "산에 갔습니다.",
+     "p": "",
+     "k": "산에 갔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구들과 오래 걸었습니다.",
+     "p": "",
+     "k": "친구들과 오래 걸었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누구와 걸었습니까?",
+     "p": "",
+     "k": "누구와 걸었습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구들과 걸었습니다.",
+     "p": "",
+     "k": "친구들과 걸었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길은 길고 힘들었습니다.",
+     "p": "",
+     "k": "길은 길고 힘들었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길은 어땠습니까?",
+     "p": "",
+     "k": "길은 어땠습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길고 힘들었습니다.",
+     "p": "",
+     "k": "길고 힘들었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "산꼭대기에 앉았습니다.",
+     "p": "",
+     "k": "산꼭대기에 앉았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어디에 앉았습니까?",
+     "p": "",
+     "k": "어디에 앉았습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "산꼭대기입니다.",
+     "p": "",
+     "k": "산꼭대기입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아름다운 땅을 보았습니다.",
+     "p": "",
+     "k": "아름다운 땅을 보았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "무엇을 보았습니까?",
+     "p": "",
+     "k": "무엇을 보았습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아름다운 땅을 보았습니다.",
+     "p": "",
+     "k": "아름다운 땅을 보았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "물과 빵을 먹었습니다.",
+     "p": "",
+     "k": "물과 빵을 먹었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "무엇을 먹었습니까?",
+     "p": "",
+     "k": "무엇을 먹었습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "물과 빵입니다.",
+     "p": "",
+     "k": "물과 빵입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "하늘은 맑았습니다.",
+     "p": "",
+     "k": "하늘은 맑았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "하늘은 어땠습니까?",
+     "p": "",
+     "k": "하늘은 어땠습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "맑았습니다.",
+     "p": "",
+     "k": "맑았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁에 집으로 돌아왔습니다.",
+     "p": "",
+     "k": "저녁에 집으로 돌아왔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "언제 집으로 돌아왔습니까?",
+     "p": "",
+     "k": "언제 집으로 돌아왔습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁에 돌아왔습니다.",
+     "p": "",
+     "k": "저녁에 돌아왔습니다.",
+     "w": []
+    }
+   ],
+   "title": "준상이가 등산해요",
+   "pron": "준상이가 등산해요",
+   "ko": "준상이가 등산해요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tony has been hiking in the mountains for three days.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How long has Tony been hiking for?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tony has been hiking in the mountains for three days.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He's had to stop to look at his map.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why has he had to stop?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He's had to stop to look at his map.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He should have been going West.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Which direction should he have been going?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He should have been going West.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If he had been going West, he should have come to a lake by now.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What should have happened if he'd been going West?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He should have come to a lake if he'd been going West.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He thought He might have been going North instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What direction did he think he might have been going?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He thought he might have been going North instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He would have liked to use his phone map to check, but the hiking brochure had said there would be no reception in the mountains.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why wasn't he able to use his phone map?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Because the hiking brochure had said there would be no reception.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He decided to set up camp for the night.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did he decide to do?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He decided to set up camp for the night.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maybe if he got some sleep, he would be able to figure it out tomorrow.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If he got some sleep, when would he be able to figure it out?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If he got some sleep, he would be able to figure it out tomorrow.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Toni war für drei Tage in den Bergen beim Wandern.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wie lange war Toni beim Wandern?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toni war für drei Tage in den Bergen beim Wandern.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hat anhalten müssen, um auf seine Karte zu schauen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Warum hat er anhalten müssen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hat anhalten müssen, um auf seine Karte zu schauen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hätte nach Westen gehen sollen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In welche Richtung hätte er gehen sollen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hätte nach Westen gehen sollen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn er nach Westen gegangen wäre, hätte er inzwischen an einen See kommen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was hätte passieren müssen, wenn er nach Westen gegangen wäre?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er hätte zu einem See kommen müssen, wenn er nach Westen gegangen wäre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er dachte, er wäre stattdessen vielleicht nach Norden gegangen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In welche Richtung glaubte er, dass er gegangen sein könnte?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er dachte, er wäre stattdessen vielleicht nach Norden gegangen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich hätte gerne meine Handykarte zum Abgleich verwendet, aber laut Wanderbroschüre würde es dort in den Bergen keinen Empfang geben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Warum war es dir nicht möglich deine Handykarte zu verwenden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Weil im Wanderprospekt gestanden hatte, es würde dort keinen Empfang geben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich entschied mich, mein Nachtlager aufzuschlagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was entschiedst du dich zu tun?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich entschied mich, das Nachtlager aufzuschlagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn er etwas Schlaf bekäme, würde er es vielleicht morgen herausfinden können.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn er etwas Schlaf bekäme, wann wäre es ihm möglich es herauszufinden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn er etwas Schlaf bekäme, würde er es vielleicht morgen herausfinden können.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Thomas randonnait dans les montagnes depuis trois jours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depuis combien de temps Thomas randonnait-il ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thomas randonnait dans les montagnes depuis trois jours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a dû s'arrêter pour regarder sa carte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi a-t-il dû s'arrêter ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a dû s'arrêter pour regarder sa carte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il aurait dû aller vers l'ouest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quelle direction aurait-il dû prendre ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il aurait dû aller vers l'ouest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "S'il avait été vers l'ouest, il serait arrivé à un lac à présent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'aurait dû arriver s'il avait été vers l'ouest ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il serait arrivé à un lac s'il avait été vers l'ouest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai pensé que j'avais peut-être été vers le nord à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dans quelle direction pensais-tu avoir été ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai pensé que j'avais peut-être été vers le nord à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais voulu utiliser la carte de mon téléphone pour vérifier, mais la brochure de randonnée disait qu'il n'y avait pas de réseau dans les montagnes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi n'as-tu pas pu utiliser la carte de ton téléphone ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parce que la brochure de randonnée disait qu'il n'y avait pas de réseau.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai décidé de monter mon camp pour la nuit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'as-tu décidé de faire ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai décidé de monter mon camp pour la nuit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Peut-être que si je dors bien, je serai capable de résoudre le problème demain.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si tu dors bien, quand seras-tu capable de résoudre le problème ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si je dors bien, je serai capable de résoudre le problème demain.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Teun wandelt al drie dagen in de bergen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoelang wandelt Teun al?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Teun wandelt al drie dagen in de bergen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moest stoppen om naar zijn plattegrond te kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom moest hij stoppen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij moest stoppen om naar zijn plattegrond te kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had naar het westen moeten lopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In welke richting had hij moeten lopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij had naar het westen moeten lopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als hij naar het westen was gelopen, was hij onderhand een meer tegengekomen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat was er gebeurd als hij naar het westen was gelopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als hij naar het westen was gelopen, was hij onderhand een meer tegengekomen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik dacht dat ik in plaats daarvan naar het noorden was gelopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In welke richting was je volgens jou gelopen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik dacht dat ik in plaats daarvan naar het noorden was gelopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had graag een plattegrond op mijn telefoon willen gebruiken om het te checken, maar in de brochure stond dat er in de bergen geen bereik zou zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom kon je de plattegrond op je telefoon niet gebruiken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had graag een plattegrond op mijn telefoon willen gebruiken om het te checken, maar in de brochure stond dat er in de bergen geen bereik zou zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik besloot om te overnachten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat besloot je te doen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik besloot om te overnachten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Misschien kon ik het morgen uitvogelen, nadat ik wat had geslapen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als je wat had geslapen, wanneer zou je het dan kunnen uitvogelen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Misschien kon ik het morgen uitvogelen, nadat ik wat had geslapen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ida har vandret i bjergene i tre dage.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I hvor lang tid har Ida vandret?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ida har vandret i bjergene i tre dage.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun måtte stoppe for at kigge på sit kort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor måtte hun stoppe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun måtte stoppe for at kigge på sit kort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun skulle have gået mod vest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I hvilken retning skulle hun have gået?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun skulle have gået mod vest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis hun havde gået mod vest, skulle hun nu være kommet til en sø.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad ville være sket, hvis hun havde gået mod vest?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun skulle være kommet til en sø, hvis hun havde gået mod vest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg troede, at jeg måske i stedet var gået mod nord.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I hvilken retning troede du, at du måske var gået?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg troede, at jeg måske i stedet var gået mod nord.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville gerne have tjekket på mobiltelefonens kort; men vandrebrochuren havde sagde, at der ingen dækning ville være i bjergene.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor var du ikke i stand til at tjekke på mobiltelefonens kort?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fordi vandrebrochuren havde sagt, at der ingen dækning ville være.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg besluttede at campere for natten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad besluttede du at gøre?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg besluttede at campere for natten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Måske vil jeg i morgen, efter noget søvn, være i stand til at finde ud af det.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis du fik noget søvn, hvornår ville du være i stand til at finde ud af det?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis jeg fik noget søvn, ville jeg i morgen være i stand til at finde ud af det.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Antonius heri in montes iit.",
+     "p": "안토니우스[강] 헤리[강] 인 몬테스[강] 이이트[강]",
+     "k": "안토니우스는 어제 산에 갔습니다.",
+     "w": [
+      [
+       "Antonius",
+       "안토니우스[강]",
+       "안토니우스 (남자 이름)"
+      ],
+      [
+       "heri",
+       "헤리[강]",
+       "어제"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "montes",
+       "몬테스[강]",
+       "산들 (mons의 복수)"
+      ],
+      [
+       "iit",
+       "이이트[강]",
+       "갔다 (ire 완료 3인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quo Antonius heri iit?",
+     "p": "크보[강] 안토니우스[강] 헤리[강] 이이트[강]",
+     "k": "안토니우스는 어제 어디에 갔습니까?",
+     "w": [
+      [
+       "Quo",
+       "크보[강]",
+       "어디로"
+      ],
+      [
+       "Antonius",
+       "안토니우스[강]",
+       "안토니우스 (남자 이름)"
+      ],
+      [
+       "heri",
+       "헤리[강]",
+       "어제"
+      ],
+      [
+       "iit",
+       "이이트[강]",
+       "갔다 (ire 완료 3인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In montes iit.",
+     "p": "인 몬테스[강] 이이트[강]",
+     "k": "산에 갔습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "montes",
+       "몬테스[강]",
+       "산들 (mons의 복수)"
+      ],
+      [
+       "iit",
+       "이이트[강]",
+       "갔다 (ire 완료 3인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cum amicis diu ambulavit.",
+     "p": "쿰 아미키스[강] 디우[강] 암불라비트[강]",
+     "k": "친구들과 오래 걸었습니다.",
+     "w": [
+      [
+       "Cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "amicis",
+       "아미키스[강]",
+       "친구들과 (복수 여격·탈격)"
+      ],
+      [
+       "diu",
+       "디우[강]",
+       "오래"
+      ],
+      [
+       "ambulavit",
+       "암불라비트[강]",
+       "걸었다 (ambulare 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quibuscum ambulavit?",
+     "p": "크위부스쿰[강] 암불라비트[강]",
+     "k": "누구와 걸었습니까?",
+     "w": [
+      [
+       "Quibuscum",
+       "크위부스쿰[강]",
+       "누구와"
+      ],
+      [
+       "ambulavit",
+       "암불라비트[강]",
+       "걸었다 (ambulare 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cum amicis ambulavit.",
+     "p": "쿰 아미키스[강] 암불라비트[강]",
+     "k": "친구들과 걸었습니다.",
+     "w": [
+      [
+       "Cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "amicis",
+       "아미키스[강]",
+       "친구들과 (복수 여격·탈격)"
+      ],
+      [
+       "ambulavit",
+       "암불라비트[강]",
+       "걸었다 (ambulare 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Via longa et difficilis erat.",
+     "p": "비아[강] 론가[강] 에트 디피킬리스[강] 에라트[강]",
+     "k": "길은 길고 힘들었습니다.",
+     "w": [
+      [
+       "Via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "longa",
+       "론가[강]",
+       "긴 (longus의 여성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "difficilis",
+       "디피킬리스[강]",
+       "어려운"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Qualis via erat?",
+     "p": "크발리스[강] 비아[강] 에라트[강]",
+     "k": "길은 어땠습니까?",
+     "w": [
+      [
+       "Qualis",
+       "크발리스[강]",
+       "어떤 (의문 형용사)"
+      ],
+      [
+       "via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Longa et difficilis.",
+     "p": "론가[강] 에트 디피킬리스[강]",
+     "k": "길고 힘들었습니다.",
+     "w": [
+      [
+       "Longa",
+       "론가[강]",
+       "긴 (longus의 여성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "difficilis",
+       "디피킬리스[강]",
+       "어려운"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In summo monte consederunt.",
+     "p": "인 수모[강] 몬테[강] 콘세데룬트[강]",
+     "k": "산꼭대기에 앉았습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "summo",
+       "수모[강]",
+       "꼭대기의 (summus)"
+      ],
+      [
+       "monte",
+       "몬테[강]",
+       "산 (mons의 탈격)"
+      ],
+      [
+       "consederunt",
+       "콘세데룬트[강]",
+       "앉았다 (considere 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi consederunt?",
+     "p": "우비[강] 콘세데룬트[강]",
+     "k": "어디에 앉았습니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "consederunt",
+       "콘세데룬트[강]",
+       "앉았다 (considere 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In summo monte.",
+     "p": "인 수모[강] 몬테[강]",
+     "k": "산꼭대기입니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "summo",
+       "수모[강]",
+       "꼭대기의 (summus)"
+      ],
+      [
+       "monte",
+       "몬테[강]",
+       "산 (mons의 탈격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pulchram terram viderunt.",
+     "p": "풀크람[강] 테람[강] 비데룬트[강]",
+     "k": "아름다운 땅을 보았습니다.",
+     "w": [
+      [
+       "Pulchram",
+       "풀크람[강]",
+       "아름다운 (pulcher의 여성 대격)"
+      ],
+      [
+       "terram",
+       "테람[강]",
+       "땅, 나라 (terra의 대격)"
+      ],
+      [
+       "viderunt",
+       "비데룬트[강]",
+       "보았다 (videre 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid viderunt?",
+     "p": "크위드[강] 비데룬트[강]",
+     "k": "무엇을 보았습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "viderunt",
+       "비데룬트[강]",
+       "보았다 (videre 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pulchram terram viderunt.",
+     "p": "풀크람[강] 테람[강] 비데룬트[강]",
+     "k": "아름다운 땅을 보았습니다.",
+     "w": [
+      [
+       "Pulchram",
+       "풀크람[강]",
+       "아름다운 (pulcher의 여성 대격)"
+      ],
+      [
+       "terram",
+       "테람[강]",
+       "땅, 나라 (terra의 대격)"
+      ],
+      [
+       "viderunt",
+       "비데룬트[강]",
+       "보았다 (videre 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Aquam et panem ederunt.",
+     "p": "아크밤[강] 에트 파넴[강] 에데룬트[강]",
+     "k": "물과 빵을 먹었습니다.",
+     "w": [
+      [
+       "Aquam",
+       "아크밤[강]",
+       "물을 (대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "ederunt",
+       "에데룬트[강]",
+       "먹었다 (edere 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid ederunt?",
+     "p": "크위드[강] 에데룬트[강]",
+     "k": "무엇을 먹었습니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "ederunt",
+       "에데룬트[강]",
+       "먹었다 (edere 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Aquam et panem.",
+     "p": "아크밤[강] 에트 파넴[강]",
+     "k": "물과 빵입니다.",
+     "w": [
+      [
+       "Aquam",
+       "아크밤[강]",
+       "물을 (대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Caelum serenum erat.",
+     "p": "켈룸[강] 세레눔[강] 에라트[강]",
+     "k": "하늘은 맑았습니다.",
+     "w": [
+      [
+       "Caelum",
+       "켈룸[강]",
+       "하늘 (중성)"
+      ],
+      [
+       "serenum",
+       "세레눔[강]",
+       "맑은 (중성)"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quale caelum erat?",
+     "p": "크발레[강] 켈룸[강] 에라트[강]",
+     "k": "하늘은 어땠습니까?",
+     "w": [
+      [
+       "Quale",
+       "크발레[강]",
+       "어떤 (qualis의 중성)"
+      ],
+      [
+       "caelum",
+       "켈룸[강]",
+       "하늘 (중성)"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Serenum erat.",
+     "p": "세레눔[강] 에라트[강]",
+     "k": "맑았습니다.",
+     "w": [
+      [
+       "Serenum",
+       "세레눔[강]",
+       "맑은 (중성)"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi domum redierunt.",
+     "p": "베스페리[강] 도뭄[강] 레디에룬트[강]",
+     "k": "저녁에 집으로 돌아왔습니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redierunt",
+       "레디에룬트[강]",
+       "돌아왔다 (redire 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando domum redierunt?",
+     "p": "크반도[강] 도뭄[강] 레디에룬트[강]",
+     "k": "언제 집으로 돌아왔습니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redierunt",
+       "레디에룬트[강]",
+       "돌아왔다 (redire 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi redierunt.",
+     "p": "베스페리[강] 레디에룬트[강]",
+     "k": "저녁에 돌아왔습니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "redierunt",
+       "레디에룬트[강]",
+       "돌아왔다 (redire 완료)"
+      ]
+     ]
+    }
+   ],
+   "title": "Antonius in montibus ambulavit",
+   "pron": "안토니우스 인 몬티부스 암불라비트",
+   "ko": "안토니우스는 산길을 걸었다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Αντώνης είχε πάει για πεζοπορία στα βουνά για τρεις ημέρες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για πόσο είχε πάει ο Αντώνης για πεζοπορία?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Αντώνης είχε πάει για πεζοπορία στα βουνά για τρεις ημέρες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να σταματήσει για να κοιτάξει τον χάρτη του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί έπρεπε να σταματήσει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να σταματήσει για να κοιτάξει τον χάρτη του.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να πηγαίνει δυτικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Προς ποια κατεύθυνση έπρεπε να πηγαίνει?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να πηγαίνει δυτικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν πήγαινε δυτικά, θα είχε φτάσει σε μια λίμνη έως τώρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι θα έπρεπε να έχει συμβεί άν πήγαινε δυτικά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα έπρεπε να είχε φτάσει σε μια λίμνη αν πήγαινε δυτικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτηκα ότι ίσως πήγαινα βόρεια, αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Προς ποια κατεύθυνση σκέφτηκες ότι ίσως πήγαινες?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτηκα ότι ίσως πήγαινα βόρεια, αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα μου άρεσε να χρησιμοποιήσω τον χάρτη του τηλεφώνου μου για να ελέγξω, αλλά το φυλλάδιο της πεζοπορίας είχε πει ότι δεν θα υπήρχε λήψη στα βουνά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί δεν είχες τη δυνατότητα να χρησιμοποιήσεις τον χάρτη του τηλεφώνου σου?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Επειδή το φυλλάδιο της πεζοπορίας είχε πει ότι δεν θα υπήρχε λήψη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφάσισα να κατασκηνώσω για τη νύχτα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι αποφάσισες να κάνεις?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφάσισα να κατασκηνώσω για τη νύχτα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ίσως αν κοιμηθώ λίγο, να έχω τη δυνατότητα να βρω λύση αύριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν κοιμόσουν λίγο, πότε θα είχες τη δυνατότητα να βρεις λύση?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν κοιμόμουν λίγο, θα είχα τη δυνατότητα να βρω λύση αύριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

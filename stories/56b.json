@@ -1,1 +1,810 @@
-{"id":"56b","num":56,"kind":"b","title":"영업부장 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 라틴어·한국어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Societatem parvi negotii duco.","p":"소키에타템[강] 파르비[강] 네고티이[강] 두코[강]","k":"저는 작은 사업체를 운영합니다.","w":[["Societatem","소키에타템[강]","회사 (societas의 대격)"],["parvi","파르비[강]","작은 (parvus의 속격)"],["negotii","네고티이[강]","사업의 (negotium의 속격)"],["duco","두코[강]","운영한다 (ducere)"]]},{"lb":"","o":"Societas vestes vendit.","p":"소키에타스[강] 베스테스[강] 벤디트[강]","k":"회사는 옷을 판매합니다.","w":[["Societas","소키에타스[강]","회사 (여성)"],["vestes","베스테스[강]","옷들 (vestis의 복수)"],["vendit","벤디트[강]","판다 (vendere)"]]},{"lb":"","o":"Sed hiems appropinquat et quaestus minuitur.","p":"세드[강] 히엠스[강] 아프로핀크바트[강] 에트 크베스투스[강] 미누이투르[강]","k":"겨울이 다가오고 수익이 줄어듭니다.","w":[["Sed","세드[강]","그러나"],["hiems","히엠스[강]","겨울 (여성)"],["appropinquat","아프로핀크바트[강]","다가온다 (appropinquare)"],["et","에트","그리고"],["quaestus","크베스투스[강]","수익 (남성)"],["minuitur","미누이투르[강]","줄어든다 (minuere의 수동)"]]},{"lb":"","o":"Consilium capere debeo.","p":"콘실리움[강] 카페레[강] 데베오[강]","k":"저는 결정을 내려야 합니다.","w":[["Consilium","콘실리움[강]","계획, 결정 (중성)"],["capere","카페레[강]","잡다, 취하다 (capere)"],["debeo","데베오[강]","~해야 합니다 (debere)"]]},{"lb":"","o":"Per noctem tabulas numero.","p":"페르 노크템[강] 타불라스[강] 누메로[강]","k":"밤새 장부를 계산합니다.","w":[["Per","페르","~을 통해, ~을 따라"],["noctem","노크템[강]","밤 (nox의 대격)"],["tabulas","타불라스[강]","표들, 장부 (tabula의 복수 대격)"],["numero","누메로[강]","센다 (numerare)"]]},{"lb":"","o":"Mane collegae convoco.","p":"마네[강] 콜레게[강] 콘보코[강]","k":"아침에 동료들을 부릅니다.","w":[["Mane","마네[강]","아침"],["collegae","콜레게[강]","동료들, 동료에게 (collega)"],["convoco","콘보코[강]","부른다 (convocare)"]]},{"lb":"","o":"Dico me res interrete vendere velle.","p":"디코[강] 메 레스[강] 인테레테[강] 벤데레[강] 벨레[강]","k":"인터넷으로 물건을 팔고 싶다고 말합니다.","w":[["Dico","디코[강]","말합니다 (dicere)"],["me","메","나를 (대격)"],["res","레스[강]","일, 물건 (여성)"],["interrete","인테레테[강]","인터넷 (중성)"],["vendere","벤데레[강]","팔다 (vendere)"],["velle","벨레[강]","원하다 (velle)"]]},{"lb":"","o":"Collegae novum consilium probant.","p":"콜레게[강] 노붐[강] 콘실리움[강] 프로반트[강]","k":"동료들이 새 계획을 받아들입니다.","w":[["Collegae","콜레게[강]","동료들, 동료에게 (collega)"],["novum","노붐[강]","새로운 (중성)"],["consilium","콘실리움[강]","계획, 결정 (중성)"],["probant","프로반트[강]","받아들인다, 승인한다 (probare)"]]},{"lb":"","o":"Mense proximo venditiones crescunt.","p":"멘세[강] 프록시모[강] 벤디티오네스[강] 크레스쿤트[강]","k":"다음 달에 판매가 늘어납니다.","w":[["Mense","멘세[강]","달, 월 (mensis의 탈격)"],["proximo","프록시모[강]","다음의 (proximus의 여격·탈격)"],["venditiones","벤디티오네스[강]","판매들 (venditio의 복수)"],["crescunt","크레스쿤트[강]","늘어난다 (crescere)"]]},{"lb":"","o":"Felix sum.","p":"펠릭스[강] 숨","k":"저는 행복합니다.","w":[["Felix","펠릭스[강]","행복한"],["sum","숨","~입니다 (esse의 1인칭)"]]}],"title":"Margarita consilium mercatorium capit","pron":"마르가리타 콘실리움 메르카토리움 카피트","ko":"마르가리타는 영업 계획을 세운다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 작은 사업체를 운영합니다.","p":"","k":"저는 작은 사업체를 운영합니다.","w":[]},{"lb":"","o":"회사는 옷을 판매합니다.","p":"","k":"회사는 옷을 판매합니다.","w":[]},{"lb":"","o":"겨울이 다가오고 수익이 줄어듭니다.","p":"","k":"겨울이 다가오고 수익이 줄어듭니다.","w":[]},{"lb":"","o":"저는 결정을 내려야 합니다.","p":"","k":"저는 결정을 내려야 합니다.","w":[]},{"lb":"","o":"밤새 장부를 계산합니다.","p":"","k":"밤새 장부를 계산합니다.","w":[]},{"lb":"","o":"아침에 동료들을 부릅니다.","p":"","k":"아침에 동료들을 부릅니다.","w":[]},{"lb":"","o":"인터넷으로 물건을 팔고 싶다고 말합니다.","p":"","k":"인터넷으로 물건을 팔고 싶다고 말합니다.","w":[]},{"lb":"","o":"동료들이 새 계획을 받아들입니다.","p":"","k":"동료들이 새 계획을 받아들입니다.","w":[]},{"lb":"","o":"다음 달에 판매가 늘어납니다.","p":"","k":"다음 달에 판매가 늘어납니다.","w":[]},{"lb":"","o":"저는 행복합니다.","p":"","k":"저는 행복합니다.","w":[]}],"title":"영업부장","pron":"영업부장","ko":"영업부장"}]}
+{
+ "id": "56b",
+ "num": 56,
+ "kind": "b",
+ "title": "영업부장 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 작은 사업체를 운영합니다.",
+     "p": "",
+     "k": "저는 작은 사업체를 운영합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "회사는 옷을 판매합니다.",
+     "p": "",
+     "k": "회사는 옷을 판매합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "겨울이 다가오고 수익이 줄어듭니다.",
+     "p": "",
+     "k": "겨울이 다가오고 수익이 줄어듭니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 결정을 내려야 합니다.",
+     "p": "",
+     "k": "저는 결정을 내려야 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "밤새 장부를 계산합니다.",
+     "p": "",
+     "k": "밤새 장부를 계산합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아침에 동료들을 부릅니다.",
+     "p": "",
+     "k": "아침에 동료들을 부릅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "인터넷으로 물건을 팔고 싶다고 말합니다.",
+     "p": "",
+     "k": "인터넷으로 물건을 팔고 싶다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "동료들이 새 계획을 받아들입니다.",
+     "p": "",
+     "k": "동료들이 새 계획을 받아들입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "다음 달에 판매가 늘어납니다.",
+     "p": "",
+     "k": "다음 달에 판매가 늘어납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 행복합니다.",
+     "p": "",
+     "k": "저는 행복합니다.",
+     "w": []
+    }
+   ],
+   "title": "영업부장",
+   "pron": "영업부장",
+   "ko": "영업부장"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I was marketing manager for a manufacturing company, a few years ago.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I was convinced that it was time for our company to expand overseas since demand was growing for our company's products in foreign markets.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Not only were exports growing, but there were excellent parts suppliers in certain foreign countries.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Therefore expanding overseas could increase market share and reduce costs at the same time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Any move overseas was going to require careful planning.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Since conditions in each foreign country were different, I knew that I would need to find people with local expertise to help me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I had visited most of the important overseas markets.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I didn't want to make a wrong move and therefore decided to ask my existing overseas customers for advice.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It was going to take a while for me to do the necessary research to make sure that the new expansion plan was completed successfully.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Vor einigen Jahren war ich Marketingmanager bei einem Produktionsbetrieb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich war überzeugt, dass es an der Zeit war, dass unser Unternehmen ins Ausland expandiert, da die Nachfrage nach den Produkten unseres Unternehmens auf den Auslandsmärkten wuchs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nicht nur der Export wuchs, auch die Zulieferer in einigen Ländern waren hervorragend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Die Expansion ins Ausland könnte daher den Marktanteil erhöhen und gleichzeitig die Kosten senken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeder Vorstoß im Ausland würde eine sorgfältige Planung erfordern.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Da die Bedingungen in jedem Land anders waren, wusste ich, dass ich Leute mit lokaler Expertise finden musste, die mir zur Seite stehen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich hatte bereits die meisten wichtigen internationalen Märkte besucht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich wollte keinen falschen Zug machen und entschied mich daher, meine bestehenden Auslandskunden um Rat zu bitten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es würde eine Weile dauern, bis ich die notwendigen Recherchen angestellt hatte, um sicherzustellen, dass der neue Expansionsplan erfolgreich abgeschlossen werden konnte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "J'étais directeur marketing d'une entreprise manufacturière il y a quelques années.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'étais convaincu qu'il était temps pour notre entreprise de se développer à l'étranger car la demande augmentait pour les produits de notre entreprise sur les marchés extérieurs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non seulement les exportations augmentaient, mais il y avait d'excellents fournisseurs de pièces dans certains pays étrangers.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Par conséquent, l'expansion à l'étranger pourrait augmenter la part de marché et réduire les coûts en même temps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tout déménagement à l'étranger allait nécessiter une planification minutieuse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Étant donné que les conditions étaient différentes dans chaque pays étranger, je savais que je devrais trouver des personnes possédant une expertise locale pour m'aider.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'avais visité la plupart des marchés importants d'outre-mer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je ne voulais pas faire un mauvais choix et j'ai donc décidé de demander conseil à mes clients existants à l'étranger.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Faire les recherches nécessaires allait prendre pour moi un certain temps afin de m'assurer que le nouveau plan d'expansion soit mené à bien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik was een paar jaar geleden hoofd marketing bij een productiebedrijf.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik was ervan overtuigd dat het tijd was om ons bedrijf naar het buitenland uit te breiden, aangezien er meer vraag van buitenlandse markten was naar onze producten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Niet alleen de export groeide, maar er zaten fantastische leveranciers van onderdelen in bepaalde andere landen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarom kon naar het buitenland uitbreiden het marktaandeel vergroten en tegelijkertijd de kosten verlagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als dit door zou gaan moest er zorgvuldig worden gepland.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aangezien de omstandigheden voor elk land anders waren, wist ik dat ik locale experts moest zien te vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had de belangrijkste buitenlandse markten grotendeels bezocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik wilde niet de verkeerde keuze maken en besloot daarom om mijn bestaande buitenlandse klantenbestand om advies te vragen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Het zou even duren voordat ik het nodige onderzoek had gedaan om ervoor te zorgen dat het nieuwe uitbreidingsplan succesvol volbracht zou worden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "For nogle få år siden var jeg marketingchef i en fremstillingsvirksomhed.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg var overbevist om, at tiden var inde for vores virksomhed til at udvide i udlandet, fordi efterspørgslen efter virksomhedens produkter voksede på eksportmarkedet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ikke alene var eksporten voksende; der var også excellente underleverandører i bestemte fremmede lande.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En udvidelse i udlandet kunne derfor samtidigt udvide markedsandelen og reducere omkostningerne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Enhver udvidelse i udlandet ville kræve omsorgsfuld planlægning.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Da forholdene var forskellige fra land til land, vidste jeg, at jeg havde stærkt brug for at finde folk med lokal ekspertise til hjælp.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg havde besøgt de fleste vigtige eksportmarkeder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville ikke lave fejltagelser og besluttede derfor at spørge de eksisterende udenlandske kunder til råds.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det ville tage mig noget tid at gennemføre den nødvendige research for at sikre, at den nye udvidelsesplan kunne færdiggøres med succes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Societatem parvi negotii duco.",
+     "p": "소키에타템[강] 파르비[강] 네고티이[강] 두코[강]",
+     "k": "저는 작은 사업체를 운영합니다.",
+     "w": [
+      [
+       "Societatem",
+       "소키에타템[강]",
+       "회사 (societas의 대격)"
+      ],
+      [
+       "parvi",
+       "파르비[강]",
+       "작은 (parvus의 속격)"
+      ],
+      [
+       "negotii",
+       "네고티이[강]",
+       "사업의 (negotium의 속격)"
+      ],
+      [
+       "duco",
+       "두코[강]",
+       "운영한다 (ducere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Societas vestes vendit.",
+     "p": "소키에타스[강] 베스테스[강] 벤디트[강]",
+     "k": "회사는 옷을 판매합니다.",
+     "w": [
+      [
+       "Societas",
+       "소키에타스[강]",
+       "회사 (여성)"
+      ],
+      [
+       "vestes",
+       "베스테스[강]",
+       "옷들 (vestis의 복수)"
+      ],
+      [
+       "vendit",
+       "벤디트[강]",
+       "판다 (vendere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed hiems appropinquat et quaestus minuitur.",
+     "p": "세드[강] 히엠스[강] 아프로핀크바트[강] 에트 크베스투스[강] 미누이투르[강]",
+     "k": "겨울이 다가오고 수익이 줄어듭니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "hiems",
+       "히엠스[강]",
+       "겨울 (여성)"
+      ],
+      [
+       "appropinquat",
+       "아프로핀크바트[강]",
+       "다가온다 (appropinquare)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "quaestus",
+       "크베스투스[강]",
+       "수익 (남성)"
+      ],
+      [
+       "minuitur",
+       "미누이투르[강]",
+       "줄어든다 (minuere의 수동)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Consilium capere debeo.",
+     "p": "콘실리움[강] 카페레[강] 데베오[강]",
+     "k": "저는 결정을 내려야 합니다.",
+     "w": [
+      [
+       "Consilium",
+       "콘실리움[강]",
+       "계획, 결정 (중성)"
+      ],
+      [
+       "capere",
+       "카페레[강]",
+       "잡다, 취하다 (capere)"
+      ],
+      [
+       "debeo",
+       "데베오[강]",
+       "~해야 합니다 (debere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Per noctem tabulas numero.",
+     "p": "페르 노크템[강] 타불라스[강] 누메로[강]",
+     "k": "밤새 장부를 계산합니다.",
+     "w": [
+      [
+       "Per",
+       "페르",
+       "~을 통해, ~을 따라"
+      ],
+      [
+       "noctem",
+       "노크템[강]",
+       "밤 (nox의 대격)"
+      ],
+      [
+       "tabulas",
+       "타불라스[강]",
+       "표들, 장부 (tabula의 복수 대격)"
+      ],
+      [
+       "numero",
+       "누메로[강]",
+       "센다 (numerare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mane collegae convoco.",
+     "p": "마네[강] 콜레게[강] 콘보코[강]",
+     "k": "아침에 동료들을 부릅니다.",
+     "w": [
+      [
+       "Mane",
+       "마네[강]",
+       "아침"
+      ],
+      [
+       "collegae",
+       "콜레게[강]",
+       "동료들, 동료에게 (collega)"
+      ],
+      [
+       "convoco",
+       "콘보코[강]",
+       "부른다 (convocare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dico me res interrete vendere velle.",
+     "p": "디코[강] 메 레스[강] 인테레테[강] 벤데레[강] 벨레[강]",
+     "k": "인터넷으로 물건을 팔고 싶다고 말합니다.",
+     "w": [
+      [
+       "Dico",
+       "디코[강]",
+       "말합니다 (dicere)"
+      ],
+      [
+       "me",
+       "메",
+       "나를 (대격)"
+      ],
+      [
+       "res",
+       "레스[강]",
+       "일, 물건 (여성)"
+      ],
+      [
+       "interrete",
+       "인테레테[강]",
+       "인터넷 (중성)"
+      ],
+      [
+       "vendere",
+       "벤데레[강]",
+       "팔다 (vendere)"
+      ],
+      [
+       "velle",
+       "벨레[강]",
+       "원하다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Collegae novum consilium probant.",
+     "p": "콜레게[강] 노붐[강] 콘실리움[강] 프로반트[강]",
+     "k": "동료들이 새 계획을 받아들입니다.",
+     "w": [
+      [
+       "Collegae",
+       "콜레게[강]",
+       "동료들, 동료에게 (collega)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "consilium",
+       "콘실리움[강]",
+       "계획, 결정 (중성)"
+      ],
+      [
+       "probant",
+       "프로반트[강]",
+       "받아들인다, 승인한다 (probare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mense proximo venditiones crescunt.",
+     "p": "멘세[강] 프록시모[강] 벤디티오네스[강] 크레스쿤트[강]",
+     "k": "다음 달에 판매가 늘어납니다.",
+     "w": [
+      [
+       "Mense",
+       "멘세[강]",
+       "달, 월 (mensis의 탈격)"
+      ],
+      [
+       "proximo",
+       "프록시모[강]",
+       "다음의 (proximus의 여격·탈격)"
+      ],
+      [
+       "venditiones",
+       "벤디티오네스[강]",
+       "판매들 (venditio의 복수)"
+      ],
+      [
+       "crescunt",
+       "크레스쿤트[강]",
+       "늘어난다 (crescere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Felix sum.",
+     "p": "펠릭스[강] 숨",
+     "k": "저는 행복합니다.",
+     "w": [
+      [
+       "Felix",
+       "펠릭스[강]",
+       "행복한"
+      ],
+      [
+       "sum",
+       "숨",
+       "~입니다 (esse의 1인칭)"
+      ]
+     ]
+    }
+   ],
+   "title": "Margarita consilium mercatorium capit",
+   "pron": "마르가리타 콘실리움 메르카토리움 카피트",
+   "ko": "마르가리타는 영업 계획을 세운다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ήμουν διευθυντής marketing για μια κατασκευαστική εταιρεία, λίγα χρόνια πριν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήμουν πεπεισμένος ότι ήταν η ώρα για την εταιρεία μας να επεκταθεί στο εξωτερικό, καθώς η ζήτηση μεγάλωνε για τα προϊόντα της εταιρείας μας στις ξένες αγορές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι μόνο οι εξαγωγές αυξάνονταν, αλλά υπήρχαν εξαιρετικοί προμηθευτές ανταλλακτικών σε ορισμένες ξένες χώρες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γι' αυτό η επέκταση στο εξωτερικό θα μπορούσε να αυξήσει το μερίδιο αγοράς και να μειώσει τα κόστη ταυτόχρονα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οποιαδήποτε κίνηση στο εξωτερικό θα απαιτούσε προσεκτικό σχεδιασμό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Καθώς οι συνθήκες σε κάθε ξένη χώρα ήταν διαφορετικές, ήξερα ότι θα χρειαζόταν να βρω ανθρώπους με τοπική τεχνογνωσία για να με βοηθήσουν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είχα επισκεφθεί τις περισσότερες από τις σημαντικές αγορές στο εξωτερικό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Δεν ήθελα να κάνω καμία λάθος κίνηση και γι' αυτό αποφάσισα να ζητήσω συμβουλές από υπάρχοντες πελάτες στο εξωτερικό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Επρόκειτο να μου πάρει αρκετό καιρό να κάνω την απαραίτητη έρευνα για να σιγουρευτώ ότι το σχέδιο της νέας επέκτασης θα ολοκληρωνόταν με επιτυχία.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

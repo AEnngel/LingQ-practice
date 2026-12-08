@@ -1,1 +1,1662 @@
-{"id":"51c","num":51,"kind":"c","title":"새 휴대폰 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 라틴어·한국어 — 영국 영어 공식 제목 「New phone」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Iulia telephonium novum emit.","p":"율리아[강] 텔레포니움[강] 노붐[강] 에미트[강]","k":"율리아는 새 휴대폰을 삽니다.","w":[["Iulia","율리아[강]","율리아 (여자 이름)"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["novum","노붐[강]","새로운 (중성)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Quid Iulia emit?","p":"크위드[강] 율리아[강] 에미트[강]","k":"율리아는 무엇을 삽니까?","w":[["Quid","크위드[강]","무엇"],["Iulia","율리아[강]","율리아 (여자 이름)"],["emit","에미트[강]","산다 (emere의 완료)"]]},{"lb":"","o":"Telephonium novum.","p":"텔레포니움[강] 노붐[강]","k":"새 휴대폰입니다.","w":[["Telephonium","텔레포니움[강]","휴대폰 (중성)"],["novum","노붐[강]","새로운 (중성)"]]},{"lb":"","o":"Vetus telephonium saepe non laborat.","p":"베투스[강] 텔레포니움[강] 세페[강] 논 라보라트[강]","k":"옛 휴대폰은 자주 작동하지 않습니다.","w":[["Vetus","베투스[강]","옛"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["saepe","세페[강]","자주"],["non","논","아니다, ~않다"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Quale telephonium non laborat?","p":"크발레[강] 텔레포니움[강] 논 라보라트[강]","k":"어떤 휴대폰이 작동하지 않습니까?","w":[["Quale","크발레[강]","어떤 (qualis의 중성)"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["non","논","아니다, ~않다"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Vetus telephonium.","p":"베투스[강] 텔레포니움[강]","k":"옛 휴대폰입니다.","w":[["Vetus","베투스[강]","옛"],["telephonium","텔레포니움[강]","휴대폰 (중성)"]]},{"lb":"","o":"In taberna multa telephonia videt.","p":"인 타베르나[강] 물타[강] 텔레포니아[강] 비데트[강]","k":"가게에서 많은 휴대폰을 봅니다.","w":[["In","인","~안에, ~로"],["taberna","타베르나[강]","가게 (여성)"],["multa","물타[강]","많은 (중성 복수)"],["telephonia","텔레포니아[강]","휴대폰들 (telephonium의 복수)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"Ubi multa telephonia videt?","p":"우비[강] 물타[강] 텔레포니아[강] 비데트[강]","k":"어디에서 많은 휴대폰을 봅니까?","w":[["Ubi","우비[강]","어디에서"],["multa","물타[강]","많은 (중성 복수)"],["telephonia","텔레포니아[강]","휴대폰들 (telephonium의 복수)"],["videt","비데트[강]","본다 (videre)"]]},{"lb":"","o":"In taberna.","p":"인 타베르나[강]","k":"가게입니다.","w":[["In","인","~안에, ~로"],["taberna","타베르나[강]","가게 (여성)"]]},{"lb":"","o":"Parvum et nitidum eligit.","p":"파르붐[강] 에트 니티둠[강] 엘리기트[강]","k":"작고 반짝이는 것을 고릅니다.","w":[["Parvum","파르붐[강]","작은 (중성 주격·대격)"],["et","에트","그리고"],["nitidum","니티둠[강]","깨끗한 (nitidus의 중성)"],["eligit","엘리기트[강]","고른다 (eligere)"]]},{"lb":"","o":"Quale telephonium eligit?","p":"크발레[강] 텔레포니움[강] 엘리기트[강]","k":"어떤 휴대폰을 고릅니까?","w":[["Quale","크발레[강]","어떤 (qualis의 중성)"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["eligit","엘리기트[강]","고른다 (eligere)"]]},{"lb":"","o":"Parvum et nitidum.","p":"파르붐[강] 에트 니티둠[강]","k":"작고 반짝이는 것입니다.","w":[["Parvum","파르붐[강]","작은 (중성 주격·대격)"],["et","에트","그리고"],["nitidum","니티둠[강]","깨끗한 (nitidus의 중성)"]]},{"lb":"","o":"Pretium trecentorum nummorum est.","p":"프레티움[강] 트레켄토룸[강] 누모룸[강] 에스트","k":"가격은 삼백 냥입니다.","w":[["Pretium","프레티움[강]","가격 (중성)"],["trecentorum","트레켄토룸[강]","삼백의 (trecenti의 속격)"],["nummorum","누모룸[강]","냥의, 동전의 (nummus의 복수 속격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Quantum pretium est?","p":"크반툼[강] 프레티움[강] 에스트","k":"가격은 얼마입니까?","w":[["Quantum","크반툼[강]","얼마"],["pretium","프레티움[강]","가격 (중성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Trecentorum nummorum.","p":"트레켄토룸[강] 누모룸[강]","k":"삼백 냥입니다.","w":[["Trecentorum","트레켄토룸[강]","삼백의 (trecenti의 속격)"],["nummorum","누모룸[강]","냥의, 동전의 (nummus의 복수 속격)"]]},{"lb":"","o":"Imagines veteres transfert.","p":"이마기네스[강] 베테레스[강] 트란스페르트[강]","k":"옛 사진을 옮깁니다.","w":[["Imagines","이마기네스[강]","사진들 (imago의 복수)"],["veteres","베테레스[강]","옛 (vetus의 복수)"],["transfert","트란스페르트[강]","옮긴다 (transferre)"]]},{"lb":"","o":"Quas imagines transfert?","p":"크바스[강] 이마기네스[강] 트란스페르트[강]","k":"어떤 사진을 옮깁니까?","w":[["Quas","크바스[강]","어떤 (qui의 여성 복수 대격)"],["imagines","이마기네스[강]","사진들 (imago의 복수)"],["transfert","트란스페르트[강]","옮긴다 (transferre)"]]},{"lb":"","o":"Imagines veteres.","p":"이마기네스[강] 베테레스[강]","k":"옛 사진입니다.","w":[["Imagines","이마기네스[강]","사진들 (imago의 복수)"],["veteres","베테레스[강]","옛 (vetus의 복수)"]]},{"lb":"","o":"Numerum amicae servat.","p":"누메룸[강] 아미케[강] 세르바트[강]","k":"친구 번호를 저장합니다.","w":[["Numerum","누메룸[강]","번호 (numerus의 대격)"],["amicae","아미케[강]","친구의 (amica의 속격/여격)"],["servat","세르바트[강]","지킨다, 저장한다 (servare)"]]},{"lb":"","o":"Cuius numerum servat?","p":"쿠이우스[강] 누메룸[강] 세르바트[강]","k":"누구의 번호를 저장합니까?","w":[["Cuius","쿠이우스[강]","누구의 (속격)"],["numerum","누메룸[강]","번호 (numerus의 대격)"],["servat","세르바트[강]","지킨다, 저장한다 (servare)"]]},{"lb":"","o":"Numerum amicae.","p":"누메룸[강] 아미케[강]","k":"친구 번호입니다.","w":[["Numerum","누메룸[강]","번호 (numerus의 대격)"],["amicae","아미케[강]","친구의 (amica의 속격/여격)"]]},{"lb":"","o":"Telephonium celeriter laborat.","p":"텔레포니움[강] 켈레리테르[강] 라보라트[강]","k":"휴대폰이 빨리 작동합니다.","w":[["Telephonium","텔레포니움[강]","휴대폰 (중성)"],["celeriter","켈레리테르[강]","빨리"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Quomodo telephonium laborat?","p":"크보모도[강] 텔레포니움[강] 라보라트[강]","k":"휴대폰이 어떻게 작동합니까?","w":[["Quomodo","크보모도[강]","어떻게"],["telephonium","텔레포니움[강]","휴대폰 (중성)"],["laborat","라보라트[강]","일한다 (laborare)"]]},{"lb":"","o":"Celeriter laborat.","p":"켈레리테르[강] 라보라트[강]","k":"빨리 작동합니다.","w":[["Celeriter","켈레리테르[강]","빨리"],["laborat","라보라트[강]","일한다 (laborare)"]]}],"title":"Telephonium novum","pron":"텔레포니움 노붐","ko":"새 휴대폰"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"율리아는 새 휴대폰을 삽니다.","p":"","k":"율리아는 새 휴대폰을 삽니다.","w":[]},{"lb":"","o":"율리아는 무엇을 삽니까?","p":"","k":"율리아는 무엇을 삽니까?","w":[]},{"lb":"","o":"새 휴대폰입니다.","p":"","k":"새 휴대폰입니다.","w":[]},{"lb":"","o":"옛 휴대폰은 자주 작동하지 않습니다.","p":"","k":"옛 휴대폰은 자주 작동하지 않습니다.","w":[]},{"lb":"","o":"어떤 휴대폰이 작동하지 않습니까?","p":"","k":"어떤 휴대폰이 작동하지 않습니까?","w":[]},{"lb":"","o":"옛 휴대폰입니다.","p":"","k":"옛 휴대폰입니다.","w":[]},{"lb":"","o":"가게에서 많은 휴대폰을 봅니다.","p":"","k":"가게에서 많은 휴대폰을 봅니다.","w":[]},{"lb":"","o":"어디에서 많은 휴대폰을 봅니까?","p":"","k":"어디에서 많은 휴대폰을 봅니까?","w":[]},{"lb":"","o":"가게입니다.","p":"","k":"가게입니다.","w":[]},{"lb":"","o":"작고 반짝이는 것을 고릅니다.","p":"","k":"작고 반짝이는 것을 고릅니다.","w":[]},{"lb":"","o":"어떤 휴대폰을 고릅니까?","p":"","k":"어떤 휴대폰을 고릅니까?","w":[]},{"lb":"","o":"작고 반짝이는 것입니다.","p":"","k":"작고 반짝이는 것입니다.","w":[]},{"lb":"","o":"가격은 삼백 냥입니다.","p":"","k":"가격은 삼백 냥입니다.","w":[]},{"lb":"","o":"가격은 얼마입니까?","p":"","k":"가격은 얼마입니까?","w":[]},{"lb":"","o":"삼백 냥입니다.","p":"","k":"삼백 냥입니다.","w":[]},{"lb":"","o":"옛 사진을 옮깁니다.","p":"","k":"옛 사진을 옮깁니다.","w":[]},{"lb":"","o":"어떤 사진을 옮깁니까?","p":"","k":"어떤 사진을 옮깁니까?","w":[]},{"lb":"","o":"옛 사진입니다.","p":"","k":"옛 사진입니다.","w":[]},{"lb":"","o":"친구 번호를 저장합니다.","p":"","k":"친구 번호를 저장합니다.","w":[]},{"lb":"","o":"누구의 번호를 저장합니까?","p":"","k":"누구의 번호를 저장합니까?","w":[]},{"lb":"","o":"친구 번호입니다.","p":"","k":"친구 번호입니다.","w":[]},{"lb":"","o":"휴대폰이 빨리 작동합니다.","p":"","k":"휴대폰이 빨리 작동합니다.","w":[]},{"lb":"","o":"휴대폰이 어떻게 작동합니까?","p":"","k":"휴대폰이 어떻게 작동합니까?","w":[]},{"lb":"","o":"빨리 작동합니다.","p":"","k":"빨리 작동합니다.","w":[]}],"title":"새 휴대폰","pron":"새 휴대폰","ko":"새 휴대폰"}]}
+{
+ "id": "51c",
+ "num": 51,
+ "kind": "c",
+ "title": "새 휴대폰 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「New phone」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "율리아는 새 휴대폰을 삽니다.",
+     "p": "",
+     "k": "율리아는 새 휴대폰을 삽니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "율리아는 무엇을 삽니까?",
+     "p": "",
+     "k": "율리아는 무엇을 삽니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "새 휴대폰입니다.",
+     "p": "",
+     "k": "새 휴대폰입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "옛 휴대폰은 자주 작동하지 않습니다.",
+     "p": "",
+     "k": "옛 휴대폰은 자주 작동하지 않습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어떤 휴대폰이 작동하지 않습니까?",
+     "p": "",
+     "k": "어떤 휴대폰이 작동하지 않습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "옛 휴대폰입니다.",
+     "p": "",
+     "k": "옛 휴대폰입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가게에서 많은 휴대폰을 봅니다.",
+     "p": "",
+     "k": "가게에서 많은 휴대폰을 봅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어디에서 많은 휴대폰을 봅니까?",
+     "p": "",
+     "k": "어디에서 많은 휴대폰을 봅니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가게입니다.",
+     "p": "",
+     "k": "가게입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "작고 반짝이는 것을 고릅니다.",
+     "p": "",
+     "k": "작고 반짝이는 것을 고릅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어떤 휴대폰을 고릅니까?",
+     "p": "",
+     "k": "어떤 휴대폰을 고릅니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "작고 반짝이는 것입니다.",
+     "p": "",
+     "k": "작고 반짝이는 것입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가격은 삼백 냥입니다.",
+     "p": "",
+     "k": "가격은 삼백 냥입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "가격은 얼마입니까?",
+     "p": "",
+     "k": "가격은 얼마입니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "삼백 냥입니다.",
+     "p": "",
+     "k": "삼백 냥입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "옛 사진을 옮깁니다.",
+     "p": "",
+     "k": "옛 사진을 옮깁니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "어떤 사진을 옮깁니까?",
+     "p": "",
+     "k": "어떤 사진을 옮깁니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "옛 사진입니다.",
+     "p": "",
+     "k": "옛 사진입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구 번호를 저장합니다.",
+     "p": "",
+     "k": "친구 번호를 저장합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "누구의 번호를 저장합니까?",
+     "p": "",
+     "k": "누구의 번호를 저장합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구 번호입니다.",
+     "p": "",
+     "k": "친구 번호입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "휴대폰이 빨리 작동합니다.",
+     "p": "",
+     "k": "휴대폰이 빨리 작동합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "휴대폰이 어떻게 작동합니까?",
+     "p": "",
+     "k": "휴대폰이 어떻게 작동합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "빨리 작동합니다.",
+     "p": "",
+     "k": "빨리 작동합니다.",
+     "w": []
+    }
+   ],
+   "title": "새 휴대폰",
+   "pron": "새 휴대폰",
+   "ko": "새 휴대폰"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin has been looking for a new phone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What has Kevin been looking for?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin has been looking for a new phone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He has looked in many stores in the area where he lives.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Where has he looked?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He has looked in many stores in the area where he lives.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nonetheless, he's been unable to find an affordable one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Has he been able to find an affordable phone?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, he's been unable to find an affordable one.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin has decided to look online instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Where has Kevin decided to look instead?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin has decided to look online instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Even though he doesn't really trust online shopping, he hopes online stores will be more affordable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Does he trust online shopping?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, he doesn't really trust online shopping.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "After searching and scrolling for a few hours, he found a phone that he likes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "How long did he search and scroll online?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A few hours. He found a phone that he liked after searching and scrolling for a few hours.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It's about half the price of the others, so he bought it.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Why did he buy it?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Because it's about half the price of the others.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He hopes it won't break easily, and that it will last a long time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What does he hope won't happen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "He hopes it won't break easily.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin recherchait un nouveau lecteur mp3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Que recherchait Kevin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin recherchait un nouveau lecteur mp3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a regardé dans beaucoup de magasins de la région où il vit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Où a-t-il regardé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il a regardé dans beaucoup de magasins de la région où il vit",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néanmoins, il n'a rien pu trouver à un prix abordable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A-t-il pu en trouver un à prix convenable ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, il n'a rien pu trouver à un prix convenable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin a décidé de regarder en ligne à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Où Kevin a-t-il décidé de chercher à la place?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin a décidé de regarder en ligne à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Même s'ils ne font pas vraiment confiance aux achats sur internet, ils espéraient que les boutiques en ligne afficheraient des prix plus intéressants.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Font-ils confiance aux achats en ligne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, ils ne font pas vraiment confiance aux achats sur internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Après quelques heures de recherche et de navigation sur différents sites, ils ont trouvé un lecteur mp3 qui leur plaisait.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Combien de temps ont-ils cherché et navigué sur différent sites ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quelques heures.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont trouvé un lecteur mp3 qui leur plaisait, après quelques heures de recherche et de navigation sur différents sites.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'était environ moitié moins cher que les autres, alors ils l'ont acheté.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pourquoi l'ont-ils acheté ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Parce que c'était environ moitié moins cher que les autres.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils espèrent que cela ne se cassera pas facilement et fonctionnera longtemps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'espèrent-ils ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils espèrent que cela ne se cassera pas facilement et fonctionnera longtemps.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin is op zoek naar een nieuwe mp3-speler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar is Kevin naar op zoek?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin is op zoek naar een nieuwe mp3-speler.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij heeft in veel winkels in de buurt gezocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar heeft hij gezocht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij heeft in veel winkels in de buurt gezocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar toch heeft hij niets betaalbaars kunnen vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Heeft hij iets betaalbaars kunnen vinden?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, hij heeft niets betaalbaars kunnen vinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin heeft besloten om online te kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar heeft Kevin besloten om te kijken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kevin heeft besloten om online te kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ondanks dat ze online winkelen niet echt vertrouwen, hopen ze dat de online winkels betaalbaarder zullen zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vertrouwen ze online winkelen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, ze vertrouwen online winkelen niet echt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nadat ze een paar uur gezocht en gescrold hadden, vonden ze een mp3-speler die ze wilden hebben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoe lang hebben ze online gezocht en gescrold?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Een paar uur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze vonden een mp3-speler die ze wilden hebben, nadat ze een paar uur gezocht en gescrold hadden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hij kostte ongeveer de helft van de wat de andere kostten, en daarom kochten ze hem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom kochten ze hem?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Omdat hij ongeveer de helft kostte van wat de andere kostten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hopen dat hij niet makkelijk kapot zal gaan en dat hij lang mee zal gaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waar hopen ze op?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hopen dat hij niet makkelijk kapot zal gaan en dat hij lang mee zal gaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Valdemar har kigget efter en ny mp3-afspiller.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Valdemar kigget efter?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Valdemar har kigget efter en ny mp3-afspiller.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han har kigget i mange butikker i det område, hvor han bor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor har han kigget?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han har kigget i mange butikker i det område, hvor han bor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men han har ikke været i stand til at finde én, som han har råd til.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Har han kunnet finde én, som han har råd til?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, han har ikke kunnet finde én, som han har råd til.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Valdemar har i stedet besluttet at kigge på online-udbuddet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvor har Valdemar besluttet at kigge i stedet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Valdemar har i stedet besluttet at kigge på online-udbuddet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Selvom de ikke rigtig har tillid til online-butikker, håber de at online-udbuddet vil være billigere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Har de tillid til online-butikker?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, de har ikke rigtig tillid til online-butikker.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Efter søgning og scrolling i nogle få timer, fandt de en mp3-afspiller, som de kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I hvor lang tid søgte og scrollede de online?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nogle få timer. Efter at have søgt og scrollet i nogle få timer fandt de en mp3-afspiller, som de kunne lide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Den kostede omtrent halvt så meget som de andre; så de købte den.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorfor købte de den?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fordi den kostede omtrent halvt så meget som de andre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De håber, at den ikke let går i stykker og at den vil holde i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad håber de ikke vil ske?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De håber, at den ikke let går i stykker og at den vil holde i lang tid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Iulia telephonium novum emit.",
+     "p": "율리아[강] 텔레포니움[강] 노붐[강] 에미트[강]",
+     "k": "율리아는 새 휴대폰을 삽니다.",
+     "w": [
+      [
+       "Iulia",
+       "율리아[강]",
+       "율리아 (여자 이름)"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Iulia emit?",
+     "p": "크위드[강] 율리아[강] 에미트[강]",
+     "k": "율리아는 무엇을 삽니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Iulia",
+       "율리아[강]",
+       "율리아 (여자 이름)"
+      ],
+      [
+       "emit",
+       "에미트[강]",
+       "산다 (emere의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Telephonium novum.",
+     "p": "텔레포니움[강] 노붐[강]",
+     "k": "새 휴대폰입니다.",
+     "w": [
+      [
+       "Telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "novum",
+       "노붐[강]",
+       "새로운 (중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vetus telephonium saepe non laborat.",
+     "p": "베투스[강] 텔레포니움[강] 세페[강] 논 라보라트[강]",
+     "k": "옛 휴대폰은 자주 작동하지 않습니다.",
+     "w": [
+      [
+       "Vetus",
+       "베투스[강]",
+       "옛"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "saepe",
+       "세페[강]",
+       "자주"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quale telephonium non laborat?",
+     "p": "크발레[강] 텔레포니움[강] 논 라보라트[강]",
+     "k": "어떤 휴대폰이 작동하지 않습니까?",
+     "w": [
+      [
+       "Quale",
+       "크발레[강]",
+       "어떤 (qualis의 중성)"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vetus telephonium.",
+     "p": "베투스[강] 텔레포니움[강]",
+     "k": "옛 휴대폰입니다.",
+     "w": [
+      [
+       "Vetus",
+       "베투스[강]",
+       "옛"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In taberna multa telephonia videt.",
+     "p": "인 타베르나[강] 물타[강] 텔레포니아[강] 비데트[강]",
+     "k": "가게에서 많은 휴대폰을 봅니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "taberna",
+       "타베르나[강]",
+       "가게 (여성)"
+      ],
+      [
+       "multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "telephonia",
+       "텔레포니아[강]",
+       "휴대폰들 (telephonium의 복수)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi multa telephonia videt?",
+     "p": "우비[강] 물타[강] 텔레포니아[강] 비데트[강]",
+     "k": "어디에서 많은 휴대폰을 봅니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "telephonia",
+       "텔레포니아[강]",
+       "휴대폰들 (telephonium의 복수)"
+      ],
+      [
+       "videt",
+       "비데트[강]",
+       "본다 (videre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In taberna.",
+     "p": "인 타베르나[강]",
+     "k": "가게입니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "taberna",
+       "타베르나[강]",
+       "가게 (여성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Parvum et nitidum eligit.",
+     "p": "파르붐[강] 에트 니티둠[강] 엘리기트[강]",
+     "k": "작고 반짝이는 것을 고릅니다.",
+     "w": [
+      [
+       "Parvum",
+       "파르붐[강]",
+       "작은 (중성 주격·대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "nitidum",
+       "니티둠[강]",
+       "깨끗한 (nitidus의 중성)"
+      ],
+      [
+       "eligit",
+       "엘리기트[강]",
+       "고른다 (eligere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quale telephonium eligit?",
+     "p": "크발레[강] 텔레포니움[강] 엘리기트[강]",
+     "k": "어떤 휴대폰을 고릅니까?",
+     "w": [
+      [
+       "Quale",
+       "크발레[강]",
+       "어떤 (qualis의 중성)"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "eligit",
+       "엘리기트[강]",
+       "고른다 (eligere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Parvum et nitidum.",
+     "p": "파르붐[강] 에트 니티둠[강]",
+     "k": "작고 반짝이는 것입니다.",
+     "w": [
+      [
+       "Parvum",
+       "파르붐[강]",
+       "작은 (중성 주격·대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "nitidum",
+       "니티둠[강]",
+       "깨끗한 (nitidus의 중성)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pretium trecentorum nummorum est.",
+     "p": "프레티움[강] 트레켄토룸[강] 누모룸[강] 에스트",
+     "k": "가격은 삼백 냥입니다.",
+     "w": [
+      [
+       "Pretium",
+       "프레티움[강]",
+       "가격 (중성)"
+      ],
+      [
+       "trecentorum",
+       "트레켄토룸[강]",
+       "삼백의 (trecenti의 속격)"
+      ],
+      [
+       "nummorum",
+       "누모룸[강]",
+       "냥의, 동전의 (nummus의 복수 속격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quantum pretium est?",
+     "p": "크반툼[강] 프레티움[강] 에스트",
+     "k": "가격은 얼마입니까?",
+     "w": [
+      [
+       "Quantum",
+       "크반툼[강]",
+       "얼마"
+      ],
+      [
+       "pretium",
+       "프레티움[강]",
+       "가격 (중성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Trecentorum nummorum.",
+     "p": "트레켄토룸[강] 누모룸[강]",
+     "k": "삼백 냥입니다.",
+     "w": [
+      [
+       "Trecentorum",
+       "트레켄토룸[강]",
+       "삼백의 (trecenti의 속격)"
+      ],
+      [
+       "nummorum",
+       "누모룸[강]",
+       "냥의, 동전의 (nummus의 복수 속격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Imagines veteres transfert.",
+     "p": "이마기네스[강] 베테레스[강] 트란스페르트[강]",
+     "k": "옛 사진을 옮깁니다.",
+     "w": [
+      [
+       "Imagines",
+       "이마기네스[강]",
+       "사진들 (imago의 복수)"
+      ],
+      [
+       "veteres",
+       "베테레스[강]",
+       "옛 (vetus의 복수)"
+      ],
+      [
+       "transfert",
+       "트란스페르트[강]",
+       "옮긴다 (transferre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quas imagines transfert?",
+     "p": "크바스[강] 이마기네스[강] 트란스페르트[강]",
+     "k": "어떤 사진을 옮깁니까?",
+     "w": [
+      [
+       "Quas",
+       "크바스[강]",
+       "어떤 (qui의 여성 복수 대격)"
+      ],
+      [
+       "imagines",
+       "이마기네스[강]",
+       "사진들 (imago의 복수)"
+      ],
+      [
+       "transfert",
+       "트란스페르트[강]",
+       "옮긴다 (transferre)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Imagines veteres.",
+     "p": "이마기네스[강] 베테레스[강]",
+     "k": "옛 사진입니다.",
+     "w": [
+      [
+       "Imagines",
+       "이마기네스[강]",
+       "사진들 (imago의 복수)"
+      ],
+      [
+       "veteres",
+       "베테레스[강]",
+       "옛 (vetus의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Numerum amicae servat.",
+     "p": "누메룸[강] 아미케[강] 세르바트[강]",
+     "k": "친구 번호를 저장합니다.",
+     "w": [
+      [
+       "Numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "amicae",
+       "아미케[강]",
+       "친구의 (amica의 속격/여격)"
+      ],
+      [
+       "servat",
+       "세르바트[강]",
+       "지킨다, 저장한다 (servare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cuius numerum servat?",
+     "p": "쿠이우스[강] 누메룸[강] 세르바트[강]",
+     "k": "누구의 번호를 저장합니까?",
+     "w": [
+      [
+       "Cuius",
+       "쿠이우스[강]",
+       "누구의 (속격)"
+      ],
+      [
+       "numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "servat",
+       "세르바트[강]",
+       "지킨다, 저장한다 (servare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Numerum amicae.",
+     "p": "누메룸[강] 아미케[강]",
+     "k": "친구 번호입니다.",
+     "w": [
+      [
+       "Numerum",
+       "누메룸[강]",
+       "번호 (numerus의 대격)"
+      ],
+      [
+       "amicae",
+       "아미케[강]",
+       "친구의 (amica의 속격/여격)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Telephonium celeriter laborat.",
+     "p": "텔레포니움[강] 켈레리테르[강] 라보라트[강]",
+     "k": "휴대폰이 빨리 작동합니다.",
+     "w": [
+      [
+       "Telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "celeriter",
+       "켈레리테르[강]",
+       "빨리"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quomodo telephonium laborat?",
+     "p": "크보모도[강] 텔레포니움[강] 라보라트[강]",
+     "k": "휴대폰이 어떻게 작동합니까?",
+     "w": [
+      [
+       "Quomodo",
+       "크보모도[강]",
+       "어떻게"
+      ],
+      [
+       "telephonium",
+       "텔레포니움[강]",
+       "휴대폰 (중성)"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Celeriter laborat.",
+     "p": "켈레리테르[강] 라보라트[강]",
+     "k": "빨리 작동합니다.",
+     "w": [
+      [
+       "Celeriter",
+       "켈레리테르[강]",
+       "빨리"
+      ],
+      [
+       "laborat",
+       "라보라트[강]",
+       "일한다 (laborare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Telephonium novum",
+   "pron": "텔레포니움 노붐",
+   "ko": "새 휴대폰"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ο Κώστας έψαχνε για ένα καινούριο mp3 player.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για τι έψαχνε ο Κώστας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Κώστας έψαχνε για ένα καινούριο mp3 player.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έψαξε σε πολλά καταστήματα στην περιοχή όπου ζει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πού έψαξε?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έψαξε σε πολλά καταστήματα στην περιοχή όπου ζει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρόλα αυτά, δεν μπόρεσε να βρει ένα προσιτό οικονομικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μπόρεσε να βρει ένα προσιτό οικονομικά?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, δεν μπόρεσε να βρει ένα προσιτό οικονομικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Κώστας αποφάσισε να ψάξει στο διαδίκτυο αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πού αποφάσισε ο Κώστας να ψάξει αντί αυτού?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ο Κώστας αποφάσισε να ψάξει στο διαδίκτυο αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ακόμη και αν δεν εμπιστεύονται πραγματικά τις διαδικτυακές αγορές, ελπίζουν ότι τα διαδικτυακά καταστήματα θα είναι πιο προσιτά οικονομικά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Εμπιστεύονται τις οικονομικές αγορές?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, δεν εμπιστεύονται πραγματικά τις διαδικτυακές αγορές.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αφού έψαξαν για λίγες ώρες, βρήκαν ένα mp3 player που τους άρεσε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για πόσο έψαξαν στο διαδίκτυο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Για λίγες ώρες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Βρήκαν ένα mp3 player που τους άρεσε αφού έψαξαν για λίγες ώρες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είναι περίπου στη μισή τιμή από τα άλλα, και έτσι το αγόρασαν.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Γιατί το αγόρασαν?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Επειδή είναι περίπου στη μισή τιμή από τα άλλα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ελπίζουν ότι δεν θα χαλάσει εύκολα και ότι θα αντέξει για πολύ καιρό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι ελπίζουν ότι δεν θα συμβεί?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

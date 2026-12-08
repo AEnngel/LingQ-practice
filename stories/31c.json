@@ -1,1 +1,2191 @@
-{"id":"31c","num":31,"kind":"c","title":"정아가 식사하러 친구 집에 가요 · 질문과 대답","subtitle":"진술 · 질문 · 답으로 되묻는 판 — 「Rosa amicum ad cenam visitat」 (로사[강] 아미쿰[강] 아드 케남[강] 비시타트[강]) · 정아가 식사하러 친구 집에 가요 × 라틴어·한국어 — 영국 영어 공식 제목 「Rosie Visits Her Friend for Dinner」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Rosa amicum suum ad cenam invitat.","p":"로사[강] 아미쿰[강] 수움[강] 아드 케남[강] 인비타트[강]","k":"로사는 친구를 저녁 식사에 초대합니다.","w":[["Rosa","로사[강]","로사 (여자 이름)"],["amicum","아미쿰[강]","친구를 (amicus의 대격)"],["suum","수움[강]","자신의 (중성)"],["ad","아드","~에게로, ~로"],["cenam","케남[강]","저녁 식사 (cena의 대격)"],["invitat","인비타트[강]","초대한다 (invitare)"]]},{"lb":"","o":"Quem Rosa ad cenam invitat?","p":"크벰[강] 로사[강] 아드 케남[강] 인비타트[강]","k":"로사는 누구를 저녁 식사에 초대합니까?","w":[["Quem","크벰[강]","누구를 (qui의 남성 대격)"],["Rosa","로사[강]","로사 (여자 이름)"],["ad","아드","~에게로, ~로"],["cenam","케남[강]","저녁 식사 (cena의 대격)"],["invitat","인비타트[강]","초대한다 (invitare)"]]},{"lb":"","o":"Amicum suum invitat.","p":"아미쿰[강] 수움[강] 인비타트[강]","k":"자기 친구를 초대합니다.","w":[["Amicum","아미쿰[강]","친구를 (amicus의 대격)"],["suum","수움[강]","자신의 (중성)"],["invitat","인비타트[강]","초대한다 (invitare)"]]},{"lb":"","o":"Amicus eius multos menses eam non vidit.","p":"아미쿠스[강] 에이우스[강] 물토스[강] 멘세스[강] 에암 논 비디트[강]","k":"그녀의 친구는 몇 달 동안 그녀를 보지 못했습니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["eius","에이우스[강]","그의, 그녀의 (속격)"],["multos","물토스[강]","많은 (복수 대격)"],["menses","멘세스[강]","달들 (mensis의 복수)"],["eam","에암","그녀를 (대격)"],["non","논","아니다, ~않다"],["vidit","비디트[강]","보았다 (videre의 완료)"]]},{"lb":"","o":"Cur amicus eam non vidit?","p":"쿠르[강] 아미쿠스[강] 에암 논 비디트[강]","k":"친구는 왜 그녀를 보지 못했습니까?","w":[["Cur","쿠르[강]","왜"],["amicus","아미쿠스[강]","친구 (주격)"],["eam","에암","그녀를 (대격)"],["non","논","아니다, ~않다"],["vidit","비디트[강]","보았다 (videre의 완료)"]]},{"lb":"","o":"Quia longe habitabat.","p":"크위아[강] 론게[강] 하비타바트[강]","k":"왜냐하면 멀리 살았기 때문입니다.","w":[["Quia","크위아[강]","왜냐하면"],["longe","론게[강]","멀리"],["habitabat","하비타바트[강]","살았습니다 (habitare의 미완료)"]]},{"lb":"","o":"Rosa cibum bonum parat.","p":"로사[강] 키붐[강] 보눔[강] 파라트[강]","k":"로사는 맛있는 음식을 준비합니다.","w":[["Rosa","로사[강]","로사 (여자 이름)"],["cibum","키붐[강]","음식 (cibus의 대격)"],["bonum","보눔[강]","좋은, 맛있는 (중성)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Quid Rosa parat?","p":"크위드[강] 로사[강] 파라트[강]","k":"로사는 무엇을 준비합니까?","w":[["Quid","크위드[강]","무엇"],["Rosa","로사[강]","로사 (여자 이름)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Cibum bonum parat.","p":"키붐[강] 보눔[강] 파라트[강]","k":"맛있는 음식을 준비합니다.","w":[["Cibum","키붐[강]","음식 (cibus의 대격)"],["bonum","보눔[강]","좋은, 맛있는 (중성)"],["parat","파라트[강]","준비한다 (parare)"]]},{"lb":"","o":"Primum holera secat.","p":"프리뭄[강] 홀레라[강] 세카트[강]","k":"먼저 그녀는 채소를 썹니다.","w":[["Primum","프리뭄[강]","먼저"],["holera","홀레라[강]","채소 (holus의 복수)"],["secat","세카트[강]","썬다 (secare)"]]},{"lb":"","o":"Quid primum facit?","p":"크위드[강] 프리뭄[강] 파키트[강]","k":"먼저 그녀는 무엇을 합니까?","w":[["Quid","크위드[강]","무엇"],["primum","프리뭄[강]","먼저"],["facit","파키트[강]","한다 (facere)"]]},{"lb":"","o":"Holera secat.","p":"홀레라[강] 세카트[강]","k":"채소를 썹니다.","w":[["Holera","홀레라[강]","채소 (holus의 복수)"],["secat","세카트[강]","썬다 (secare)"]]},{"lb":"","o":"Deinde carnem coquit.","p":"데인데[강] 카르넴[강] 코크위트[강]","k":"그다음 고기를 익힙니다.","w":[["Deinde","데인데[강]","그다음"],["carnem","카르넴[강]","고기 (caro의 대격)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"Ubi carnem coquit?","p":"우비[강] 카르넴[강] 코크위트[강]","k":"그녀는 고기를 어디에서 익힙니까?","w":[["Ubi","우비[강]","어디에서"],["carnem","카르넴[강]","고기 (caro의 대격)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"In patella eam coquit.","p":"인 파텔라[강] 에암 코크위트[강]","k":"팬에 고기를 익힙니다.","w":[["In","인","~안에, ~로"],["patella","파텔라[강]","팬, 접시 (여성)"],["eam","에암","그녀를 (대격)"],["coquit","코크위트[강]","익힌다 (coquere)"]]},{"lb":"","o":"Mensam ornat.","p":"멘삼[강] 오르나트[강]","k":"그녀는 식탁을 꾸밉니다.","w":[["Mensam","멘삼[강]","식탁 (mensa의 대격)"],["ornat","오르나트[강]","꾸민다 (ornare)"]]},{"lb":"","o":"Quid ornat?","p":"크위드[강] 오르나트[강]","k":"그녀는 무엇을 꾸밉니까?","w":[["Quid","크위드[강]","무엇"],["ornat","오르나트[강]","꾸민다 (ornare)"]]},{"lb":"","o":"Mensam ornat.","p":"멘삼[강] 오르나트[강]","k":"식탁을 꾸밉니다.","w":[["Mensam","멘삼[강]","식탁 (mensa의 대격)"],["ornat","오르나트[강]","꾸민다 (ornare)"]]},{"lb":"","o":"Amicus septima hora advenit.","p":"아미쿠스[강] 세프티마[강] 호라[강] 아드베니트[강]","k":"친구는 일곱 시에 도착합니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["septima","세프티마[강]","일곱째의 (septimus의 여성)"],["hora","호라[강]","시, 시간 (탈격)"],["advenit","아드베니트[강]","도착한다 (advenire)"]]},{"lb":"","o":"Quando amicus advenit?","p":"크반도[강] 아미쿠스[강] 아드베니트[강]","k":"친구는 언제 도착합니까?","w":[["Quando","크반도[강]","언제"],["amicus","아미쿠스[강]","친구 (주격)"],["advenit","아드베니트[강]","도착한다 (advenire)"]]},{"lb":"","o":"Septima hora advenit.","p":"세프티마[강] 호라[강] 아드베니트[강]","k":"일곱 시에 도착합니다.","w":[["Septima","세프티마[강]","일곱째의 (septimus의 여성)"],["hora","호라[강]","시, 시간 (탈격)"],["advenit","아드베니트[강]","도착한다 (advenire)"]]},{"lb":"","o":"Una cenant et multa narrant.","p":"우나[강] 케난트[강] 에트 물타[강] 나란트[강]","k":"그들은 함께 저녁을 먹고 많은 이야기를 나눕니다.","w":[["Una","우나[강]","함께"],["cenant","케난트[강]","저녁을 먹는다 (cenare)"],["et","에트","그리고"],["multa","물타[강]","많은 (중성 복수)"],["narrant","나란트[강]","이야기한다 (narrare)"]]},{"lb":"","o":"Quid una faciunt?","p":"크위드[강] 우나[강] 파키운트[강]","k":"그들은 함께 무엇을 합니까?","w":[["Quid","크위드[강]","무엇"],["una","우나[강]","함께"],["faciunt","파키운트[강]","한다 (facere의 복수)"]]},{"lb":"","o":"Cenant et multa narrant.","p":"케난트[강] 에트 물타[강] 나란트[강]","k":"저녁을 먹고 많은 이야기를 나눕니다.","w":[["Cenant","케난트[강]","저녁을 먹는다 (cenare)"],["et","에트","그리고"],["multa","물타[강]","많은 (중성 복수)"],["narrant","나란트[강]","이야기한다 (narrare)"]]},{"lb":"","o":"Amicus se valde laetum esse dicit.","p":"아미쿠스[강] 세 발데[강] 레툼[강] 에세[강] 디키트[강]","k":"친구는 매우 기쁘다고 말합니다.","w":[["Amicus","아미쿠스[강]","친구 (주격)"],["se","세","자신을 (재귀 대격)"],["valde","발데[강]","매우"],["laetum","레툼[강]","기쁜 (laetus의 중성)"],["esse","에세[강]","~이다 (esse의 부정사)"],["dicit","디키트[강]","말한다 (dicere)"]]},{"lb":"","o":"Num amicus laetus est?","p":"눔 아미쿠스[강] 레투스[강] 에스트","k":"친구는 기쁩니까?","w":[["Num","눔","~입니까? (의문사)"],["amicus","아미쿠스[강]","친구 (주격)"],["laetus","레투스[강]","기쁜 (남성)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Ita, valde laetus est.","p":"이타[강] 발데[강] 레투스[강] 에스트","k":"네, 매우 기쁩니다.","w":[["Ita","이타[강]","네, 그렇게"],["valde","발데[강]","매우"],["laetus","레투스[강]","기쁜 (남성)"],["est","에스트","~이다 (esse)"]]}],"title":"Rosa amicum ad cenam visitat","pron":"로사 아미쿰 아드 케남 비시타트","ko":"로사는 저녁 식사에 친구를 방문한다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"로사는 친구를 저녁 식사에 초대합니다.","p":"","k":"로사는 친구를 저녁 식사에 초대합니다.","w":[]},{"lb":"","o":"로사는 누구를 저녁 식사에 초대합니까?","p":"","k":"로사는 누구를 저녁 식사에 초대합니까?","w":[]},{"lb":"","o":"자기 친구를 초대합니다.","p":"","k":"자기 친구를 초대합니다.","w":[]},{"lb":"","o":"그녀의 친구는 몇 달 동안 그녀를 보지 못했습니다.","p":"","k":"그녀의 친구는 몇 달 동안 그녀를 보지 못했습니다.","w":[]},{"lb":"","o":"친구는 왜 그녀를 보지 못했습니까?","p":"","k":"친구는 왜 그녀를 보지 못했습니까?","w":[]},{"lb":"","o":"왜냐하면 멀리 살았기 때문입니다.","p":"","k":"왜냐하면 멀리 살았기 때문입니다.","w":[]},{"lb":"","o":"로사는 맛있는 음식을 준비합니다.","p":"","k":"로사는 맛있는 음식을 준비합니다.","w":[]},{"lb":"","o":"로사는 무엇을 준비합니까?","p":"","k":"로사는 무엇을 준비합니까?","w":[]},{"lb":"","o":"맛있는 음식을 준비합니다.","p":"","k":"맛있는 음식을 준비합니다.","w":[]},{"lb":"","o":"먼저 그녀는 채소를 썹니다.","p":"","k":"먼저 그녀는 채소를 썹니다.","w":[]},{"lb":"","o":"먼저 그녀는 무엇을 합니까?","p":"","k":"먼저 그녀는 무엇을 합니까?","w":[]},{"lb":"","o":"채소를 썹니다.","p":"","k":"채소를 썹니다.","w":[]},{"lb":"","o":"그다음 고기를 익힙니다.","p":"","k":"그다음 고기를 익힙니다.","w":[]},{"lb":"","o":"그녀는 고기를 어디에서 익힙니까?","p":"","k":"그녀는 고기를 어디에서 익힙니까?","w":[]},{"lb":"","o":"팬에 고기를 익힙니다.","p":"","k":"팬에 고기를 익힙니다.","w":[]},{"lb":"","o":"그녀는 식탁을 꾸밉니다.","p":"","k":"그녀는 식탁을 꾸밉니다.","w":[]},{"lb":"","o":"그녀는 무엇을 꾸밉니까?","p":"","k":"그녀는 무엇을 꾸밉니까?","w":[]},{"lb":"","o":"식탁을 꾸밉니다.","p":"","k":"식탁을 꾸밉니다.","w":[]},{"lb":"","o":"친구는 일곱 시에 도착합니다.","p":"","k":"친구는 일곱 시에 도착합니다.","w":[]},{"lb":"","o":"친구는 언제 도착합니까?","p":"","k":"친구는 언제 도착합니까?","w":[]},{"lb":"","o":"일곱 시에 도착합니다.","p":"","k":"일곱 시에 도착합니다.","w":[]},{"lb":"","o":"그들은 함께 저녁을 먹고 많은 이야기를 나눕니다.","p":"","k":"그들은 함께 저녁을 먹고 많은 이야기를 나눕니다.","w":[]},{"lb":"","o":"그들은 함께 무엇을 합니까?","p":"","k":"그들은 함께 무엇을 합니까?","w":[]},{"lb":"","o":"저녁을 먹고 많은 이야기를 나눕니다.","p":"","k":"저녁을 먹고 많은 이야기를 나눕니다.","w":[]},{"lb":"","o":"친구는 매우 기쁘다고 말합니다.","p":"","k":"친구는 매우 기쁘다고 말합니다.","w":[]},{"lb":"","o":"친구는 기쁩니까?","p":"","k":"친구는 기쁩니까?","w":[]},{"lb":"","o":"네, 매우 기쁩니다.","p":"","k":"네, 매우 기쁩니다.","w":[]}],"title":"정아가 식사하러 친구 집에 가요","pron":"정아가 식사하러 친구 집에 가요","ko":"정아가 식사하러 친구 집에 가요"}]}
+{
+ "id": "31c",
+ "num": 31,
+ "kind": "c",
+ "title": "정아가 식사하러 친구 집에 가요 · 질문과 대답",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Rosa amicum ad cenam visitat」 (로사[강] 아미쿰[강] 아드 케남[강] 비시타트[강]) · 정아가 식사하러 친구 집에 가요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·그리스어·헝가리어 — 영국 영어 공식 제목 「Rosie Visits Her Friend for Dinner」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "로사는 친구를 저녁 식사에 초대합니다.",
+     "p": "",
+     "k": "로사는 친구를 저녁 식사에 초대합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "로사는 누구를 저녁 식사에 초대합니까?",
+     "p": "",
+     "k": "로사는 누구를 저녁 식사에 초대합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "자기 친구를 초대합니다.",
+     "p": "",
+     "k": "자기 친구를 초대합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀의 친구는 몇 달 동안 그녀를 보지 못했습니다.",
+     "p": "",
+     "k": "그녀의 친구는 몇 달 동안 그녀를 보지 못했습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구는 왜 그녀를 보지 못했습니까?",
+     "p": "",
+     "k": "친구는 왜 그녀를 보지 못했습니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "왜냐하면 멀리 살았기 때문입니다.",
+     "p": "",
+     "k": "왜냐하면 멀리 살았기 때문입니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "로사는 맛있는 음식을 준비합니다.",
+     "p": "",
+     "k": "로사는 맛있는 음식을 준비합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "로사는 무엇을 준비합니까?",
+     "p": "",
+     "k": "로사는 무엇을 준비합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "맛있는 음식을 준비합니다.",
+     "p": "",
+     "k": "맛있는 음식을 준비합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "먼저 그녀는 채소를 썹니다.",
+     "p": "",
+     "k": "먼저 그녀는 채소를 썹니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "먼저 그녀는 무엇을 합니까?",
+     "p": "",
+     "k": "먼저 그녀는 무엇을 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "채소를 썹니다.",
+     "p": "",
+     "k": "채소를 썹니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그다음 고기를 익힙니다.",
+     "p": "",
+     "k": "그다음 고기를 익힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 고기를 어디에서 익힙니까?",
+     "p": "",
+     "k": "그녀는 고기를 어디에서 익힙니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "팬에 고기를 익힙니다.",
+     "p": "",
+     "k": "팬에 고기를 익힙니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 식탁을 꾸밉니다.",
+     "p": "",
+     "k": "그녀는 식탁을 꾸밉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그녀는 무엇을 꾸밉니까?",
+     "p": "",
+     "k": "그녀는 무엇을 꾸밉니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "식탁을 꾸밉니다.",
+     "p": "",
+     "k": "식탁을 꾸밉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구는 일곱 시에 도착합니다.",
+     "p": "",
+     "k": "친구는 일곱 시에 도착합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구는 언제 도착합니까?",
+     "p": "",
+     "k": "친구는 언제 도착합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "일곱 시에 도착합니다.",
+     "p": "",
+     "k": "일곱 시에 도착합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 함께 저녁을 먹고 많은 이야기를 나눕니다.",
+     "p": "",
+     "k": "그들은 함께 저녁을 먹고 많은 이야기를 나눕니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그들은 함께 무엇을 합니까?",
+     "p": "",
+     "k": "그들은 함께 무엇을 합니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁을 먹고 많은 이야기를 나눕니다.",
+     "p": "",
+     "k": "저녁을 먹고 많은 이야기를 나눕니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구는 매우 기쁘다고 말합니다.",
+     "p": "",
+     "k": "친구는 매우 기쁘다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구는 기쁩니까?",
+     "p": "",
+     "k": "친구는 기쁩니까?",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "네, 매우 기쁩니다.",
+     "p": "",
+     "k": "네, 매우 기쁩니다.",
+     "w": []
+    }
+   ],
+   "title": "정아가 식사하러 친구 집에 가요",
+   "pron": "정아가 식사하러 친구 집에 가요",
+   "ko": "정아가 식사하러 친구 집에 가요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Rosie's friend moved far away.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Does Rosie's friend live close?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Rosie's friend does not live close.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend moved far away.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend had asked Rosie to come for dinner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What had Rosie's friend asked?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend had asked Rosie to come for dinner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie was happy to visit her friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was Rosie happy to visit her friend?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yes, Rosie was happy to visit her friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie bought a train ticket.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What did Rosie buy?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie bought a train ticket.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie traveled to see her friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Where did Rosie travel?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie traveled to see her friend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend is very happy to see her.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is Rosie's friend happy?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yes, Rosie's friend is very happy to see her.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend has been cooking a big dinner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What has Rosie's friend been cooking?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend has been cooking a big dinner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie's friend has been cooking chicken, vegetables, and dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Has Rosie's friend been cooking beef?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Rosie's friend has not been cooking beef.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She has been cooking chicken, vegetables, and dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie is allergic to chicken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Can Rosie eat chicken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Rosie can't eat chicken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She is allergic to chicken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosie only eats the vegetables and dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "What does Rosie eat?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She only eats the vegetables and dessert, not the chicken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "L'amie de Rose a déménagé loin d'ici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que l'amie de Rose habite à proximité ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, l'amie de Rose n'habite pas à proximité.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose a déménagé loin d'ici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose avait demandé à Rose de venir dîner chez elle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que l'amie de Rose avait demandé à Rose ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose avait demandé à Rose de venir dîner chez elle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose était heureuse de rendre visite à son amie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que Rose était heureuse de rendre visite à son amie ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oui, Rose était heureuse de rendre visite à son amie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose a acheté un billet de train.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que Rose a acheté ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose a acheté un billet de train.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose a voyagé pour aller chez son amie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Où Rose a-t-elle voyagé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose a voyagé pour aller chez son amie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose est très contente de la voir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que l'amie de Rose est contente ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oui, l'amie de Rose est très contente de la voir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose avait préparé un grand repas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que l'amie de Rose avait préparé ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose avait préparé un grand repas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amie de Rose avait cuisiné du poulet, des légumes et un dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que l'amie de Rose avait cuisiné du boeuf?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non l'amie de Rose n'avait pas cuisiné de boeuf.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle avait cuisiné du poulet, des légumes et un dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose est allergique au poulet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Est-ce que Rose peut manger du poulet ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non, Rose ne peut pas manger de poulet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle est allergique au poulet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rose ne mange que les légumes et le dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qu'est-ce que mange Rose?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle ne mange que les légumes et le dessert, mais pas le poulet.Histoire trente-deux: Sarah prépare le petit-déjeuner pour sa famille",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "De vriendin van Roos woont ver weg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Woont de vriendin van Roos dichtbij?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, de vriendin van Roos woont niet dichtbij.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos woont ver weg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos heeft haar gevraagd om te blijven eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft de vriendin van Roos gevraagd?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos heeft haar gevraagd om te blijven eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos was blij om haar vriendin te bezoeken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Was Roos blij om haar vriendin te bezoeken?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Roos was blij om haar vriendin te bezoeken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos kocht een treinkaartje.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat kocht Roos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos kocht een treinkaartje.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos reisde om haar vriendin te zien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Waarom reisde Roos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos reisde om haar vriendin te zien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos is erg blij om haar te zien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is de vriendin van Roos blij?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, de vriendin van Roos is erg blij om haar te zien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos heeft een grote maaltijd gekookt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat heeft de vriendin van Roos gekookt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos heeft een grote maaltijd gekookt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De vriendin van Roos heeft kip, groente en een toetje gemaakt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Heeft de vriendin van Roos rundvlees gemaakt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, de vriendin van Roos heeft geen rundvlees gemaakt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze heeft kip, groente en een toetje gemaakt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos is allergisch voor kip.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kan Roos kip eten?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nee, Roos kan geen kip eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze is allergisch voor kip.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Roos eet alleen de groente en het toetje.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wat eet Roos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze eet alleen de groente en het toetje, maar niet de kip.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Rosas ven flyttede langt væk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bor Rosas ven tæt på?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej Rosas ven bor ikke tæt på. Rosas ven flyttede langt væk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosas ven havde inviteret Rosa til middag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad havde Rosas ven spurgt om?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosas ven havde inviteret Rosa til middag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa var glad for at besøge sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Var Rosa glad for at besøge sin ven?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja, Rosa var glad for at besøge sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa købte en togbillet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad købte Rosa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa købte en togbillet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa rejste for at besøge sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvorhen rejste Rosa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa rejste for at besøge sin ven.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosas ven er meget glad for at se hende.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er Rosas ven glad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ja Rosas ven er meget glad for at se hende.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosas ven har lavet en stor middag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad har Rosas ven kokkereret?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosas ven har lavet en stor middag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosas ven har lavet kylling, grøntsager og dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Har Rosas ven lavet bøf?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, Rosas ven har ikke lavet bøf. Hun har lavet kylling, grøntsager og dessert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa er allergisk over for kylling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kan Rosa spise kylling?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nej, Rosa kan ikke spise kylling. Hun er allergisk over for kylling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rosa spiser kun grøntsagerne og desserten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvad spiser Rosa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun spiser kun grøntsagerne og desserten, men ikke kyllingen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Rosa amicum suum ad cenam invitat.",
+     "p": "로사[강] 아미쿰[강] 수움[강] 아드 케남[강] 인비타트[강]",
+     "k": "로사는 친구를 저녁 식사에 초대합니다.",
+     "w": [
+      [
+       "Rosa",
+       "로사[강]",
+       "로사 (여자 이름)"
+      ],
+      [
+       "amicum",
+       "아미쿰[강]",
+       "친구를 (amicus의 대격)"
+      ],
+      [
+       "suum",
+       "수움[강]",
+       "자신의 (중성)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "cenam",
+       "케남[강]",
+       "저녁 식사 (cena의 대격)"
+      ],
+      [
+       "invitat",
+       "인비타트[강]",
+       "초대한다 (invitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quem Rosa ad cenam invitat?",
+     "p": "크벰[강] 로사[강] 아드 케남[강] 인비타트[강]",
+     "k": "로사는 누구를 저녁 식사에 초대합니까?",
+     "w": [
+      [
+       "Quem",
+       "크벰[강]",
+       "누구를 (qui의 남성 대격)"
+      ],
+      [
+       "Rosa",
+       "로사[강]",
+       "로사 (여자 이름)"
+      ],
+      [
+       "ad",
+       "아드",
+       "~에게로, ~로"
+      ],
+      [
+       "cenam",
+       "케남[강]",
+       "저녁 식사 (cena의 대격)"
+      ],
+      [
+       "invitat",
+       "인비타트[강]",
+       "초대한다 (invitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicum suum invitat.",
+     "p": "아미쿰[강] 수움[강] 인비타트[강]",
+     "k": "자기 친구를 초대합니다.",
+     "w": [
+      [
+       "Amicum",
+       "아미쿰[강]",
+       "친구를 (amicus의 대격)"
+      ],
+      [
+       "suum",
+       "수움[강]",
+       "자신의 (중성)"
+      ],
+      [
+       "invitat",
+       "인비타트[강]",
+       "초대한다 (invitare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicus eius multos menses eam non vidit.",
+     "p": "아미쿠스[강] 에이우스[강] 물토스[강] 멘세스[강] 에암 논 비디트[강]",
+     "k": "그녀의 친구는 몇 달 동안 그녀를 보지 못했습니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "eius",
+       "에이우스[강]",
+       "그의, 그녀의 (속격)"
+      ],
+      [
+       "multos",
+       "물토스[강]",
+       "많은 (복수 대격)"
+      ],
+      [
+       "menses",
+       "멘세스[강]",
+       "달들 (mensis의 복수)"
+      ],
+      [
+       "eam",
+       "에암",
+       "그녀를 (대격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "vidit",
+       "비디트[강]",
+       "보았다 (videre의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cur amicus eam non vidit?",
+     "p": "쿠르[강] 아미쿠스[강] 에암 논 비디트[강]",
+     "k": "친구는 왜 그녀를 보지 못했습니까?",
+     "w": [
+      [
+       "Cur",
+       "쿠르[강]",
+       "왜"
+      ],
+      [
+       "amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "eam",
+       "에암",
+       "그녀를 (대격)"
+      ],
+      [
+       "non",
+       "논",
+       "아니다, ~않다"
+      ],
+      [
+       "vidit",
+       "비디트[강]",
+       "보았다 (videre의 완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quia longe habitabat.",
+     "p": "크위아[강] 론게[강] 하비타바트[강]",
+     "k": "왜냐하면 멀리 살았기 때문입니다.",
+     "w": [
+      [
+       "Quia",
+       "크위아[강]",
+       "왜냐하면"
+      ],
+      [
+       "longe",
+       "론게[강]",
+       "멀리"
+      ],
+      [
+       "habitabat",
+       "하비타바트[강]",
+       "살았습니다 (habitare의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Rosa cibum bonum parat.",
+     "p": "로사[강] 키붐[강] 보눔[강] 파라트[강]",
+     "k": "로사는 맛있는 음식을 준비합니다.",
+     "w": [
+      [
+       "Rosa",
+       "로사[강]",
+       "로사 (여자 이름)"
+      ],
+      [
+       "cibum",
+       "키붐[강]",
+       "음식 (cibus의 대격)"
+      ],
+      [
+       "bonum",
+       "보눔[강]",
+       "좋은, 맛있는 (중성)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid Rosa parat?",
+     "p": "크위드[강] 로사[강] 파라트[강]",
+     "k": "로사는 무엇을 준비합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "Rosa",
+       "로사[강]",
+       "로사 (여자 이름)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cibum bonum parat.",
+     "p": "키붐[강] 보눔[강] 파라트[강]",
+     "k": "맛있는 음식을 준비합니다.",
+     "w": [
+      [
+       "Cibum",
+       "키붐[강]",
+       "음식 (cibus의 대격)"
+      ],
+      [
+       "bonum",
+       "보눔[강]",
+       "좋은, 맛있는 (중성)"
+      ],
+      [
+       "parat",
+       "파라트[강]",
+       "준비한다 (parare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Primum holera secat.",
+     "p": "프리뭄[강] 홀레라[강] 세카트[강]",
+     "k": "먼저 그녀는 채소를 썹니다.",
+     "w": [
+      [
+       "Primum",
+       "프리뭄[강]",
+       "먼저"
+      ],
+      [
+       "holera",
+       "홀레라[강]",
+       "채소 (holus의 복수)"
+      ],
+      [
+       "secat",
+       "세카트[강]",
+       "썬다 (secare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid primum facit?",
+     "p": "크위드[강] 프리뭄[강] 파키트[강]",
+     "k": "먼저 그녀는 무엇을 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "primum",
+       "프리뭄[강]",
+       "먼저"
+      ],
+      [
+       "facit",
+       "파키트[강]",
+       "한다 (facere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Holera secat.",
+     "p": "홀레라[강] 세카트[강]",
+     "k": "채소를 썹니다.",
+     "w": [
+      [
+       "Holera",
+       "홀레라[강]",
+       "채소 (holus의 복수)"
+      ],
+      [
+       "secat",
+       "세카트[강]",
+       "썬다 (secare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Deinde carnem coquit.",
+     "p": "데인데[강] 카르넴[강] 코크위트[강]",
+     "k": "그다음 고기를 익힙니다.",
+     "w": [
+      [
+       "Deinde",
+       "데인데[강]",
+       "그다음"
+      ],
+      [
+       "carnem",
+       "카르넴[강]",
+       "고기 (caro의 대격)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ubi carnem coquit?",
+     "p": "우비[강] 카르넴[강] 코크위트[강]",
+     "k": "그녀는 고기를 어디에서 익힙니까?",
+     "w": [
+      [
+       "Ubi",
+       "우비[강]",
+       "어디에서"
+      ],
+      [
+       "carnem",
+       "카르넴[강]",
+       "고기 (caro의 대격)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In patella eam coquit.",
+     "p": "인 파텔라[강] 에암 코크위트[강]",
+     "k": "팬에 고기를 익힙니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "patella",
+       "파텔라[강]",
+       "팬, 접시 (여성)"
+      ],
+      [
+       "eam",
+       "에암",
+       "그녀를 (대격)"
+      ],
+      [
+       "coquit",
+       "코크위트[강]",
+       "익힌다 (coquere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mensam ornat.",
+     "p": "멘삼[강] 오르나트[강]",
+     "k": "그녀는 식탁을 꾸밉니다.",
+     "w": [
+      [
+       "Mensam",
+       "멘삼[강]",
+       "식탁 (mensa의 대격)"
+      ],
+      [
+       "ornat",
+       "오르나트[강]",
+       "꾸민다 (ornare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid ornat?",
+     "p": "크위드[강] 오르나트[강]",
+     "k": "그녀는 무엇을 꾸밉니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "ornat",
+       "오르나트[강]",
+       "꾸민다 (ornare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mensam ornat.",
+     "p": "멘삼[강] 오르나트[강]",
+     "k": "식탁을 꾸밉니다.",
+     "w": [
+      [
+       "Mensam",
+       "멘삼[강]",
+       "식탁 (mensa의 대격)"
+      ],
+      [
+       "ornat",
+       "오르나트[강]",
+       "꾸민다 (ornare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicus septima hora advenit.",
+     "p": "아미쿠스[강] 세프티마[강] 호라[강] 아드베니트[강]",
+     "k": "친구는 일곱 시에 도착합니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "septima",
+       "세프티마[강]",
+       "일곱째의 (septimus의 여성)"
+      ],
+      [
+       "hora",
+       "호라[강]",
+       "시, 시간 (탈격)"
+      ],
+      [
+       "advenit",
+       "아드베니트[강]",
+       "도착한다 (advenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quando amicus advenit?",
+     "p": "크반도[강] 아미쿠스[강] 아드베니트[강]",
+     "k": "친구는 언제 도착합니까?",
+     "w": [
+      [
+       "Quando",
+       "크반도[강]",
+       "언제"
+      ],
+      [
+       "amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "advenit",
+       "아드베니트[강]",
+       "도착한다 (advenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Septima hora advenit.",
+     "p": "세프티마[강] 호라[강] 아드베니트[강]",
+     "k": "일곱 시에 도착합니다.",
+     "w": [
+      [
+       "Septima",
+       "세프티마[강]",
+       "일곱째의 (septimus의 여성)"
+      ],
+      [
+       "hora",
+       "호라[강]",
+       "시, 시간 (탈격)"
+      ],
+      [
+       "advenit",
+       "아드베니트[강]",
+       "도착한다 (advenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Una cenant et multa narrant.",
+     "p": "우나[강] 케난트[강] 에트 물타[강] 나란트[강]",
+     "k": "그들은 함께 저녁을 먹고 많은 이야기를 나눕니다.",
+     "w": [
+      [
+       "Una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "cenant",
+       "케난트[강]",
+       "저녁을 먹는다 (cenare)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "narrant",
+       "나란트[강]",
+       "이야기한다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Quid una faciunt?",
+     "p": "크위드[강] 우나[강] 파키운트[강]",
+     "k": "그들은 함께 무엇을 합니까?",
+     "w": [
+      [
+       "Quid",
+       "크위드[강]",
+       "무엇"
+      ],
+      [
+       "una",
+       "우나[강]",
+       "함께"
+      ],
+      [
+       "faciunt",
+       "파키운트[강]",
+       "한다 (facere의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cenant et multa narrant.",
+     "p": "케난트[강] 에트 물타[강] 나란트[강]",
+     "k": "저녁을 먹고 많은 이야기를 나눕니다.",
+     "w": [
+      [
+       "Cenant",
+       "케난트[강]",
+       "저녁을 먹는다 (cenare)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "multa",
+       "물타[강]",
+       "많은 (중성 복수)"
+      ],
+      [
+       "narrant",
+       "나란트[강]",
+       "이야기한다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amicus se valde laetum esse dicit.",
+     "p": "아미쿠스[강] 세 발데[강] 레툼[강] 에세[강] 디키트[강]",
+     "k": "친구는 매우 기쁘다고 말합니다.",
+     "w": [
+      [
+       "Amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "laetum",
+       "레툼[강]",
+       "기쁜 (laetus의 중성)"
+      ],
+      [
+       "esse",
+       "에세[강]",
+       "~이다 (esse의 부정사)"
+      ],
+      [
+       "dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Num amicus laetus est?",
+     "p": "눔 아미쿠스[강] 레투스[강] 에스트",
+     "k": "친구는 기쁩니까?",
+     "w": [
+      [
+       "Num",
+       "눔",
+       "~입니까? (의문사)"
+      ],
+      [
+       "amicus",
+       "아미쿠스[강]",
+       "친구 (주격)"
+      ],
+      [
+       "laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Ita, valde laetus est.",
+     "p": "이타[강] 발데[강] 레투스[강] 에스트",
+     "k": "네, 매우 기쁩니다.",
+     "w": [
+      [
+       "Ita",
+       "이타[강]",
+       "네, 그렇게"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    }
+   ],
+   "title": "Rosa amicum ad cenam visitat",
+   "pron": "로사 아미쿰 아드 케남 비시타트",
+   "ko": "로사는 저녁 식사에 친구를 방문한다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας μετακόμισε πολύ μακριά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μένει κοντά η φίλη της Ρόζας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, η φίλη της Ρόζας δεν μένει κοντά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας μετακόμισε πολύ μακριά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας ζήτησε από την Ρόζα να έρθει για δείπνο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι ζήτησε η φίλη της Ρόζας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας ζήτησε από την Ρόζα να έρθει για δείπνο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα ήταν χαρούμενη που θα επισκεφθεί τη φίλη της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήταν η Ρόζα χαρούμενη που θα επισκεφθεί τη φίλη της?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, η Ρόζα ήταν χαρούμενη που θα επισκεφθεί τη φίλη της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα αγόρασε ένα εισιτήριο τρένου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι αγόρασε η Ρόζα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα αγόρασε ένα εισιτήριο τρένου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα ταξίδεψε για να δει τη φίλη της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πού ταξίδεψε η Ρόζα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα ταξίδεψε για να δει τη φίλη της.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας είναι πολύ χαρούμενη που την βλέπει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είναι η φίλη της Ρόζας χαρούμενη?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ναι, η φίλη της Ρόζας είναι πολύ χαρούμενη που την βλέπει.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας μαγείρεψε ένα μεγάλο δείπνο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι μαγείρεψε η φίλη της Ρόζας?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας μαγείρεψε ένα μεγάλο δείπνο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η φίλη της Ρόζας μαγείρεψε κοτόπουλο, λαχανικά και επιδόρπιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μαγείρεψε η φίλη της Ρόζας μοσχάρι?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, η φίλη της Ρόζας δεν μαγείρεψε μοσχάρι.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μαγείρεψε κοτόπουλο, λαχανικά και επιδόρπιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα είναι αλλεργική στο κοτόπουλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μπορεί η Ρόζα να φάει κοτόπουλο?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όχι, η Ρόζα δεν μπορεί να φάει κοτόπουλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είναι αλλεργική στο κοτόπουλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Η Ρόζα τρώει μόνο τα λαχανικά και το επιδόρπιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τι τρώει η Ρόζα?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τρώει μόνο τα λαχανικά και το επιδόρπιο, αλλά όχι το κοτόπουλο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Réka barátja messzire költözött. Réka barátja közel lakik? Nem, Réka barátja nem lakik közel. Réka barátja messzire költözött.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka barátja megkérte Rékát, hogy jöjjön át vacsorára. Mit kért Réka barátja? Réka barátja megkérte Rékát, hogy jöjjön át vacsorára.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka boldog volt, hogy meglátogatja a barátját. Boldog volt Réka, hogy meglátogatja a barátját? Igen, Réka boldog volt, hogy meglátogatja a barátját.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka vett egy vonatjegyet. Mit vett Réka? Réka vett egy vonatjegyet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka elutazott, hogy lássa a barátját. Hova utazott Réka? Réka elutazott, hogy lássa a barátját.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka barátja nagyon boldog, hogy látja őt. Boldog Réka barátja? Igen, Réka barátja nagyon boldog, hogy látja őt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka barátja nagy vacsorát főzött. Mit főzött Réka barátja? Réka barátja nagy vacsorát főzött.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka barátja főzött csirkét, zöldségeket és desszertet. Réka barátja marhahúst főzött? Nem, Réka barátja nem főzött marhahúst. Ő főzött csirkét, zöldségeket és desszertet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka allergiás a csirkére. Ehet Réka csirkét? Nem, Réka nem ehet csirkét. Ő allergiás a csirkére.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka csak a zöldségeket és a desszertet eszi. Mit eszik Réka? Ő csak a zöldségeket és a desszertet eszi, de a csirkét nem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

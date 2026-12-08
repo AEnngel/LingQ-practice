@@ -1,1 +1,867 @@
-{"id":"48a","num":48,"kind":"a","title":"대학 아니면 온라인 학위 · 3인칭 본문","subtitle":"3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 라틴어·한국어 — 영국 영어 공식 제목 「University or Online Courses」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Thomas diploma universitatis habere vult.","p":"토마스[강] 디플로마[강] 우니베르시타티스[강] 하베레[강] 불트[강]","k":"토마스는 대학 학위를 갖고 싶어 합니다.","w":[["Thomas","토마스[강]","토마스 (남자 이름)"],["diploma","디플로마[강]","학위 (중성)"],["universitatis","우니베르시타티스[강]","대학의 (universitas의 속격)"],["habere","하베레[강]","가지고 있다 (habere)"],["vult","불트[강]","원한다 (velle)"]]},{"lb":"","o":"Duas vias considerat.","p":"두아스[강] 비아스[강] 콘시데라트[강]","k":"두 가지 길을 생각합니다.","w":[["Duas","두아스[강]","둘 (duo의 여성 대격)"],["vias","비아스[강]","길들 (via의 복수 대격)"],["considerat","콘시데라트[강]","고려한다 (considerare)"]]},{"lb":"","o":"Universitas multam pecuniam petit.","p":"우니베르시타스[강] 물탐[강] 페쿠니암[강] 페티트[강]","k":"대학은 많은 돈을 요구합니다.","w":[["Universitas","우니베르시타스[강]","대학 (여성)"],["multam","물탐[강]","많은 (multus의 여성 대격)"],["pecuniam","페쿠니암[강]","돈 (pecunia의 대격)"],["petit","페티트[강]","주문한다, 요청한다 (petere)"]]},{"lb":"","o":"Cursus interretis minoris pretii est.","p":"쿠르수스[강] 인테레티스[강] 미노리스[강] 프레티이[강] 에스트","k":"온라인 강의는 값이 더 쌉니다.","w":[["Cursus","쿠르수스[강]","강의, 과정 (남성)"],["interretis","인테레티스[강]","인터넷의 (interrete의 속격)"],["minoris","미노리스[강]","더 작은, 더 싼 (minor의 속격)"],["pretii","프레티이[강]","값의 (pretium의 속격)"],["est","에스트","~이다 (esse)"]]},{"lb":"","o":"Sed in universitate amicos invenit.","p":"세드[강] 인 우니베르시타테[강] 아미코스[강] 인베니트[강]","k":"하지만 대학에서는 친구를 만납니다.","w":[["Sed","세드[강]","그러나"],["in","인","~안에, ~로"],["universitate","우니베르시타테[강]","대학 (universitas의 탈격)"],["amicos","아미코스[강]","친구들 (대격)"],["invenit","인베니트[강]","찾는다 (invenire)"]]},{"lb":"","o":"Professores ibi personaliter docent.","p":"프로페소레스[강] 이비[강] 페르소날리테르[강] 도켄트[강]","k":"교수들이 거기서 직접 가르칩니다.","w":[["Professores","프로페소레스[강]","교수들 (professor의 복수)"],["ibi","이비[강]","거기에"],["personaliter","페르소날리테르[강]","직접, 몸소"],["docent","도켄트[강]","가르친다 (docere)"]]},{"lb":"","o":"Domi autem solus studet.","p":"도미[강] 아우템[강] 솔루스[강] 스투데트[강]","k":"집에서는 혼자 공부해야 합니다.","w":[["Domi","도미[강]","집에서"],["autem","아우템[강]","그런데, 한편"],["solus","솔루스[강]","혼자 (남성)"],["studet","스투데트[강]","공부한다 (studere)"]]},{"lb":"","o":"Tandem universitatem eligit.","p":"탄뎀[강] 우니베르시타템[강] 엘리기트[강]","k":"마침내 대학을 고릅니다.","w":[["Tandem","탄뎀[강]","마침내, 결국"],["universitatem","우니베르시타템[강]","대학 (universitas의 대격)"],["eligit","엘리기트[강]","고른다 (eligere)"]]},{"lb":"","o":"Dicit se vitam studentis amare.","p":"디키트[강] 세 비탐[강] 스투덴티스[강] 아마레[강]","k":"학생 생활을 사랑한다고 말합니다.","w":[["Dicit","디키트[강]","말한다 (dicere)"],["se","세","자신을 (재귀 대격)"],["vitam","비탐[강]","삶 (vita의 대격)"],["studentis","스투덴티스[강]","학생의 (studens의 속격)"],["amare","아마레[강]","사랑하다 (amare)"]]},{"lb":"","o":"Cursum interretis postea examinabit.","p":"쿠르숨[강] 인테레티스[강] 포스테아[강] 엑사미나비트[강]","k":"온라인 강의는 나중에 살펴볼 것입니다.","w":[["Cursum","쿠르숨[강]","강의, 과정 (cursus의 대격)"],["interretis","인테레티스[강]","인터넷의 (interrete의 속격)"],["postea","포스테아[강]","그 후에"],["examinabit","엑사미나비트[강]","살펴볼 것이다 (examinare)"]]}],"title":"Universitas an cursus interretis","pron":"우니베르시타스 안 쿠르수스 인테레티스","ko":"대학 아니면 인터넷 과정"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"토마스는 대학 학위를 갖고 싶어 합니다.","p":"","k":"토마스는 대학 학위를 갖고 싶어 합니다.","w":[]},{"lb":"","o":"두 가지 길을 생각합니다.","p":"","k":"두 가지 길을 생각합니다.","w":[]},{"lb":"","o":"대학은 많은 돈을 요구합니다.","p":"","k":"대학은 많은 돈을 요구합니다.","w":[]},{"lb":"","o":"온라인 강의는 값이 더 쌉니다.","p":"","k":"온라인 강의는 값이 더 쌉니다.","w":[]},{"lb":"","o":"하지만 대학에서는 친구를 만납니다.","p":"","k":"하지만 대학에서는 친구를 만납니다.","w":[]},{"lb":"","o":"교수들이 거기서 직접 가르칩니다.","p":"","k":"교수들이 거기서 직접 가르칩니다.","w":[]},{"lb":"","o":"집에서는 혼자 공부해야 합니다.","p":"","k":"집에서는 혼자 공부해야 합니다.","w":[]},{"lb":"","o":"마침내 대학을 고릅니다.","p":"","k":"마침내 대학을 고릅니다.","w":[]},{"lb":"","o":"학생 생활을 사랑한다고 말합니다.","p":"","k":"학생 생활을 사랑한다고 말합니다.","w":[]},{"lb":"","o":"온라인 강의는 나중에 살펴볼 것입니다.","p":"","k":"온라인 강의는 나중에 살펴볼 것입니다.","w":[]}],"title":"대학 아니면 온라인 학위","pron":"대학 아니면 온라인 학위","ko":"대학 아니면 온라인 학위"}]}
+{
+ "id": "48a",
+ "num": 48,
+ "kind": "a",
+ "title": "대학 아니면 온라인 학위 · 3인칭 본문",
+ "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "토마스는 대학 학위를 갖고 싶어 합니다.",
+     "p": "",
+     "k": "토마스는 대학 학위를 갖고 싶어 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "두 가지 길을 생각합니다.",
+     "p": "",
+     "k": "두 가지 길을 생각합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "대학은 많은 돈을 요구합니다.",
+     "p": "",
+     "k": "대학은 많은 돈을 요구합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "온라인 강의는 값이 더 쌉니다.",
+     "p": "",
+     "k": "온라인 강의는 값이 더 쌉니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "하지만 대학에서는 친구를 만납니다.",
+     "p": "",
+     "k": "하지만 대학에서는 친구를 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "교수들이 거기서 직접 가르칩니다.",
+     "p": "",
+     "k": "교수들이 거기서 직접 가르칩니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "집에서는 혼자 공부해야 합니다.",
+     "p": "",
+     "k": "집에서는 혼자 공부해야 합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "마침내 대학을 고릅니다.",
+     "p": "",
+     "k": "마침내 대학을 고릅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "학생 생활을 사랑한다고 말합니다.",
+     "p": "",
+     "k": "학생 생활을 사랑한다고 말합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "온라인 강의는 나중에 살펴볼 것입니다.",
+     "p": "",
+     "k": "온라인 강의는 나중에 살펴볼 것입니다.",
+     "w": []
+    }
+   ],
+   "title": "대학 아니면 온라인 학위",
+   "pron": "대학 아니면 온라인 학위",
+   "ko": "대학 아니면 온라인 학위"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "My parents told me that I have to go to university.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They said that if I get a degree, I will be able to get a good job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "However, my friend recently told me about online courses.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "She said I ought to study my favourite topics online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If I do that, I can save a lot of money.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Now I'm not sure what I should do.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If I go to university, I can get a degree.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "On the other hand, if I study online, I can learn the same material much more cheaply.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I might have to give both of them a try.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If I try both, I should then be able to make up my mind.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Deine Eltern haben dir gesagt, dass du zur Universität gehen sollst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie sagten, dass du einen guten Job findest, wenn du einen Abschluss hast.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allerdings hat deine Freundin dich kürzlich über die online Kurse informiert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sie sagte: \"Du solltest deine Lieblingsthemen online studieren.\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "\"Wenn du das tust, kannst du eine Menge Geld sparen.\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nun bist du dir nicht sicher, was du tun sollst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn du studierst, kannst du einen Abschluss machen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Andererseits, wenn du online lernst, kannst du denselben Unterrichtsstoff für viel weniger Geld lernen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Möglicherweise musst du beides versuchen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn du beides ausprobierst, solltest du dich dann entscheiden können.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Vos parents vous ont dit que vous deviez aller à l'université.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont dit que si vous obtenez un diplôme, vous serez en mesure d'avoir un bon emploi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cependant, votre ami vous a récemment parlé des cours en ligne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Elle a dit : « Tu devrais étudier tes sujets préférés en ligne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En faisant cela, tu pourras économiser beaucoup d'argent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maintenant, vous n'êtes pas sûr de ce que vous devriez faire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si vous allez à l'université, vous pouvez obtenir un diplôme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'un autre côté, si vous étudiez en ligne, vous pouvez apprendre la même chose pour beaucoup moins cher.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vous devriez peut-être essayer les deux.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si vous essayez les deux, vous devriez alors pouvoir vous décider.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Je ouders hebben gezegd dat je naar de universiteit moet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze hebben gezegd dat als je een diploma behaalt, je een goede baan kunt krijgen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Een vriend heeft je echter onlangs verteld over online studeren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ze zei, “Je moet eigenlijk je favoriete onderwerpen online leren.”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "“Als je dat doet, kun je veel geld besparen.”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu weet je niet zeker wat je moet doen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als je naar de universiteit gaat, kun je een diploma behalen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als je aan de andere kant online studeert, kun je veel goedkoper dezelfde stof leren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je moet het misschien beide uitproberen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als je beide hebt uitgeprobeerd, kun je waarschijnlijk wel beslissen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Dine forældre sagde til dig, at du skal gå på universitetet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De sagde, at hvis du får en universitetsuddannelse, vil du være i stand til at få et godt job.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men, for nylig fortalte din veninde dig om online-kurser.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hun sagde: ”Du burde studere dine yndlingsemner online”.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "”Hvis du gør det, kan du spare en masse penge”.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nu er du ikke sikker på, hvad du skal gøre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis du går på universitet, kan du få en universitetsuddannelse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "På den anden side, hvis du studerer online, kan du lære det samme meget billigere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Du må måske give begge muligheder en chance.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis du forsøger begge, skulle du så være i stand til at bestemme dig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Thomas diploma universitatis habere vult.",
+     "p": "토마스[강] 디플로마[강] 우니베르시타티스[강] 하베레[강] 불트[강]",
+     "k": "토마스는 대학 학위를 갖고 싶어 합니다.",
+     "w": [
+      [
+       "Thomas",
+       "토마스[강]",
+       "토마스 (남자 이름)"
+      ],
+      [
+       "diploma",
+       "디플로마[강]",
+       "학위 (중성)"
+      ],
+      [
+       "universitatis",
+       "우니베르시타티스[강]",
+       "대학의 (universitas의 속격)"
+      ],
+      [
+       "habere",
+       "하베레[강]",
+       "가지고 있다 (habere)"
+      ],
+      [
+       "vult",
+       "불트[강]",
+       "원한다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Duas vias considerat.",
+     "p": "두아스[강] 비아스[강] 콘시데라트[강]",
+     "k": "두 가지 길을 생각합니다.",
+     "w": [
+      [
+       "Duas",
+       "두아스[강]",
+       "둘 (duo의 여성 대격)"
+      ],
+      [
+       "vias",
+       "비아스[강]",
+       "길들 (via의 복수 대격)"
+      ],
+      [
+       "considerat",
+       "콘시데라트[강]",
+       "고려한다 (considerare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Universitas multam pecuniam petit.",
+     "p": "우니베르시타스[강] 물탐[강] 페쿠니암[강] 페티트[강]",
+     "k": "대학은 많은 돈을 요구합니다.",
+     "w": [
+      [
+       "Universitas",
+       "우니베르시타스[강]",
+       "대학 (여성)"
+      ],
+      [
+       "multam",
+       "물탐[강]",
+       "많은 (multus의 여성 대격)"
+      ],
+      [
+       "pecuniam",
+       "페쿠니암[강]",
+       "돈 (pecunia의 대격)"
+      ],
+      [
+       "petit",
+       "페티트[강]",
+       "주문한다, 요청한다 (petere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cursus interretis minoris pretii est.",
+     "p": "쿠르수스[강] 인테레티스[강] 미노리스[강] 프레티이[강] 에스트",
+     "k": "온라인 강의는 값이 더 쌉니다.",
+     "w": [
+      [
+       "Cursus",
+       "쿠르수스[강]",
+       "강의, 과정 (남성)"
+      ],
+      [
+       "interretis",
+       "인테레티스[강]",
+       "인터넷의 (interrete의 속격)"
+      ],
+      [
+       "minoris",
+       "미노리스[강]",
+       "더 작은, 더 싼 (minor의 속격)"
+      ],
+      [
+       "pretii",
+       "프레티이[강]",
+       "값의 (pretium의 속격)"
+      ],
+      [
+       "est",
+       "에스트",
+       "~이다 (esse)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed in universitate amicos invenit.",
+     "p": "세드[강] 인 우니베르시타테[강] 아미코스[강] 인베니트[강]",
+     "k": "하지만 대학에서는 친구를 만납니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "universitate",
+       "우니베르시타테[강]",
+       "대학 (universitas의 탈격)"
+      ],
+      [
+       "amicos",
+       "아미코스[강]",
+       "친구들 (대격)"
+      ],
+      [
+       "invenit",
+       "인베니트[강]",
+       "찾는다 (invenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Professores ibi personaliter docent.",
+     "p": "프로페소레스[강] 이비[강] 페르소날리테르[강] 도켄트[강]",
+     "k": "교수들이 거기서 직접 가르칩니다.",
+     "w": [
+      [
+       "Professores",
+       "프로페소레스[강]",
+       "교수들 (professor의 복수)"
+      ],
+      [
+       "ibi",
+       "이비[강]",
+       "거기에"
+      ],
+      [
+       "personaliter",
+       "페르소날리테르[강]",
+       "직접, 몸소"
+      ],
+      [
+       "docent",
+       "도켄트[강]",
+       "가르친다 (docere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Domi autem solus studet.",
+     "p": "도미[강] 아우템[강] 솔루스[강] 스투데트[강]",
+     "k": "집에서는 혼자 공부해야 합니다.",
+     "w": [
+      [
+       "Domi",
+       "도미[강]",
+       "집에서"
+      ],
+      [
+       "autem",
+       "아우템[강]",
+       "그런데, 한편"
+      ],
+      [
+       "solus",
+       "솔루스[강]",
+       "혼자 (남성)"
+      ],
+      [
+       "studet",
+       "스투데트[강]",
+       "공부한다 (studere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Tandem universitatem eligit.",
+     "p": "탄뎀[강] 우니베르시타템[강] 엘리기트[강]",
+     "k": "마침내 대학을 고릅니다.",
+     "w": [
+      [
+       "Tandem",
+       "탄뎀[강]",
+       "마침내, 결국"
+      ],
+      [
+       "universitatem",
+       "우니베르시타템[강]",
+       "대학 (universitas의 대격)"
+      ],
+      [
+       "eligit",
+       "엘리기트[강]",
+       "고른다 (eligere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Dicit se vitam studentis amare.",
+     "p": "디키트[강] 세 비탐[강] 스투덴티스[강] 아마레[강]",
+     "k": "학생 생활을 사랑한다고 말합니다.",
+     "w": [
+      [
+       "Dicit",
+       "디키트[강]",
+       "말한다 (dicere)"
+      ],
+      [
+       "se",
+       "세",
+       "자신을 (재귀 대격)"
+      ],
+      [
+       "vitam",
+       "비탐[강]",
+       "삶 (vita의 대격)"
+      ],
+      [
+       "studentis",
+       "스투덴티스[강]",
+       "학생의 (studens의 속격)"
+      ],
+      [
+       "amare",
+       "아마레[강]",
+       "사랑하다 (amare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cursum interretis postea examinabit.",
+     "p": "쿠르숨[강] 인테레티스[강] 포스테아[강] 엑사미나비트[강]",
+     "k": "온라인 강의는 나중에 살펴볼 것입니다.",
+     "w": [
+      [
+       "Cursum",
+       "쿠르숨[강]",
+       "강의, 과정 (cursus의 대격)"
+      ],
+      [
+       "interretis",
+       "인테레티스[강]",
+       "인터넷의 (interrete의 속격)"
+      ],
+      [
+       "postea",
+       "포스테아[강]",
+       "그 후에"
+      ],
+      [
+       "examinabit",
+       "엑사미나비트[강]",
+       "살펴볼 것이다 (examinare)"
+      ]
+     ]
+    }
+   ],
+   "title": "Universitas an cursus interretis",
+   "pron": "우니베르시타스 안 쿠르수스 인테레티스",
+   "ko": "대학 아니면 인터넷 과정"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Οι γονείς σου σού είπαν ότι πρέπει να πας στο πανεπιστήμιο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είπαν ότι αν πάρεις ένα πτυχίο, θα έχεις τη δυνατότητα να βρεις μια καλή δουλειά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Όμως, η φίλη σου πρόσφατα σου είπε για τα μαθήματα μέσω διαδικτύου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αυτή σου είπε ότι μπορείς να σπουδάσεις τα αγαπημένα σου θέματα μέσω διαδικτύου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν το κάνεις αυτό, μπορείς να εξοικονομήσεις πολλά χρήματα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Τώρα, δεν είσαι σίγουρος τι πρέπει να κάνεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν πας σε πανεπιστήμιο, μπορεί να πάρεις ένα πτυχίο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ωστόσο, αν σπουδάσεις μέσω διαδικτύου, μπορείς να μάθεις την ίδια ύλη πολύ φθηνότερα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ίσως πρέπει να δοκιμάσεις και τα δύο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν δοκιμάσεις και τα δύο, θα έχεις τη δυνατότητα να αποφασίσεις.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

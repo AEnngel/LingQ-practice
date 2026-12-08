@@ -1,1 +1,711 @@
-{"id":"45b","num":45,"kind":"b","title":"준상이가 등산해요 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 라틴어·한국어 — 영국 영어 공식 제목 「Tony Has Been Hiking」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Heri in montes ii.","p":"헤리[강] 인 몬테스[강] 이이[강]","k":"저는 어제 산에 갔습니다.","w":[["Heri","헤리[강]","어제"],["in","인","~안에, ~로"],["montes","몬테스[강]","산들 (mons의 복수)"],["ii","이이[강]","갔다 (ire 완료 1인칭)"]]},{"lb":"","o":"Cum amicis diu ambulavi.","p":"쿰 아미키스[강] 디우[강] 암불라비[강]","k":"친구들과 오래 걸었습니다.","w":[["Cum","쿰","~와 함께"],["amicis","아미키스[강]","친구들과 (복수 여격·탈격)"],["diu","디우[강]","오래"],["ambulavi","암불라비[강]","걸었다 (ambulare 완료 1인칭)"]]},{"lb":"","o":"Via longa et difficilis erat.","p":"비아[강] 론가[강] 에트 디피킬리스[강] 에라트[강]","k":"길은 길고 힘들었습니다.","w":[["Via","비아[강]","길 (여성)"],["longa","론가[강]","긴 (longus의 여성)"],["et","에트","그리고"],["difficilis","디피킬리스[강]","어려운"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"In summo monte consedi.","p":"인 수모[강] 몬테[강] 콘세디[강]","k":"산꼭대기에 앉았습니다.","w":[["In","인","~안에, ~로"],["summo","수모[강]","꼭대기의 (summus)"],["monte","몬테[강]","산 (mons의 탈격)"],["consedi","콘세디[강]","앉았다 (considere 완료 1인칭)"]]},{"lb":"","o":"Pulchram terram vidi.","p":"풀크람[강] 테람[강] 비디[강]","k":"아름다운 땅을 보았습니다.","w":[["Pulchram","풀크람[강]","아름다운 (pulcher의 여성 대격)"],["terram","테람[강]","땅, 나라 (terra의 대격)"],["vidi","비디[강]","보았다 (videre 완료 1인칭)"]]},{"lb":"","o":"Aquam et panem edi.","p":"아크밤[강] 에트 파넴[강] 에디[강]","k":"물과 빵을 먹었습니다.","w":[["Aquam","아크밤[강]","물을 (대격)"],["et","에트","그리고"],["panem","파넴[강]","빵 (panis의 대격)"],["edi","에디[강]","먹었다 (edere 완료 1인칭)"]]},{"lb":"","o":"Caelum serenum erat.","p":"켈룸[강] 세레눔[강] 에라트[강]","k":"하늘은 맑았습니다.","w":[["Caelum","켈룸[강]","하늘 (중성)"],["serenum","세레눔[강]","맑은 (중성)"],["erat","에라트[강]","~이었다 (esse의 미완료)"]]},{"lb":"","o":"Vesperi domum redii.","p":"베스페리[강] 도뭄[강] 레디이[강]","k":"저녁에 집으로 돌아왔습니다.","w":[["Vesperi","베스페리[강]","저녁에"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redii","레디이[강]","돌아왔다 (redire 완료 1인칭)"]]},{"lb":"","o":"Valde fessus eram.","p":"발데[강] 페수스[강] 에람[강]","k":"저는 매우 피곤했습니다.","w":[["Valde","발데[강]","매우"],["fessus","페수스[강]","피곤한 (남성)"],["eram","에람[강]","~였다 (esse 1인칭)"]]},{"lb":"","o":"Sed laetus eram.","p":"세드[강] 레투스[강] 에람[강]","k":"그러나 기뻤습니다.","w":[["Sed","세드[강]","그러나"],["laetus","레투스[강]","기쁜 (남성)"],["eram","에람[강]","~였다 (esse 1인칭)"]]}],"title":"Antonius in montibus ambulavit","pron":"안토니우스 인 몬티부스 암불라비트","ko":"안토니우스는 산길을 걸었다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 어제 산에 갔습니다.","p":"","k":"저는 어제 산에 갔습니다.","w":[]},{"lb":"","o":"친구들과 오래 걸었습니다.","p":"","k":"친구들과 오래 걸었습니다.","w":[]},{"lb":"","o":"길은 길고 힘들었습니다.","p":"","k":"길은 길고 힘들었습니다.","w":[]},{"lb":"","o":"산꼭대기에 앉았습니다.","p":"","k":"산꼭대기에 앉았습니다.","w":[]},{"lb":"","o":"아름다운 땅을 보았습니다.","p":"","k":"아름다운 땅을 보았습니다.","w":[]},{"lb":"","o":"물과 빵을 먹었습니다.","p":"","k":"물과 빵을 먹었습니다.","w":[]},{"lb":"","o":"하늘은 맑았습니다.","p":"","k":"하늘은 맑았습니다.","w":[]},{"lb":"","o":"저녁에 집으로 돌아왔습니다.","p":"","k":"저녁에 집으로 돌아왔습니다.","w":[]},{"lb":"","o":"저는 매우 피곤했습니다.","p":"","k":"저는 매우 피곤했습니다.","w":[]},{"lb":"","o":"그러나 기뻤습니다.","p":"","k":"그러나 기뻤습니다.","w":[]}],"title":"준상이가 등산해요","pron":"준상이가 등산해요","ko":"준상이가 등산해요"}]}
+{
+ "id": "45b",
+ "num": 45,
+ "kind": "b",
+ "title": "준상이가 등산해요 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·프랑스어·네덜란드어·덴마크어·라틴어·그리스어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 어제 산에 갔습니다.",
+     "p": "",
+     "k": "저는 어제 산에 갔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "친구들과 오래 걸었습니다.",
+     "p": "",
+     "k": "친구들과 오래 걸었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "길은 길고 힘들었습니다.",
+     "p": "",
+     "k": "길은 길고 힘들었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "산꼭대기에 앉았습니다.",
+     "p": "",
+     "k": "산꼭대기에 앉았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "아름다운 땅을 보았습니다.",
+     "p": "",
+     "k": "아름다운 땅을 보았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "물과 빵을 먹었습니다.",
+     "p": "",
+     "k": "물과 빵을 먹었습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "하늘은 맑았습니다.",
+     "p": "",
+     "k": "하늘은 맑았습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁에 집으로 돌아왔습니다.",
+     "p": "",
+     "k": "저녁에 집으로 돌아왔습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 매우 피곤했습니다.",
+     "p": "",
+     "k": "저는 매우 피곤했습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "그러나 기뻤습니다.",
+     "p": "",
+     "k": "그러나 기뻤습니다.",
+     "w": []
+    }
+   ],
+   "title": "준상이가 등산해요",
+   "pron": "준상이가 등산해요",
+   "ko": "준상이가 등산해요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I had been hiking in the mountains for three days when I had to stop to look at my map.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I should have been going West, but I didn't recognize anything on the map.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "If I had been going West, I should have come to a lake by then.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I thought I might have been going North instead.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I would have liked to have used my phone map to check, but the hiking brochure had said there would be no reception in the mountains.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I decided to set up camp for the night.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I thought if I got some sleep, I'd be able to figure it out the next day.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "code": "de",
+   "name": "독일어",
+   "native": "Deutsch",
+   "tts": "de-DE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ich war drei Tage lang in den Bergen gewandert, als ich anhalten musste, um einen Blick auf meine Karte zu werfen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich hätte nach Westen gehen sollen, aber ich erkannte nichts auf der Karte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wenn ich nach Westen gegangen wäre, hätte ich inzwischen zu einem See kommen müssen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich dachte, ich wäre stattdessen vielleicht nach Norden gegangen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich hätte gerne meine Handy-Karte verwendet, um nachzuschauen, aber im Wanderprospekt hatte gestanden, es würde dort in den Bergen keinen Empfang geben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich entschied mich, mein Nachtlager aufzuschlagen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ich dachte, wenn ich etwas Schlaf bekäme, würde es mir vielleicht morgen gelingen, es herauszufinden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Je randonnais dans les montagnes depuis trois jours quand j'ai dû m'arrêter pour regarder ma carte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais dû aller vers l'ouest, mais je ne reconnaissais rien sur la carte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si j'avais été vers l'ouest, je serais arrivé à un lac à présent.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je pensais que j'avais peut-être été vers le nord à la place.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'aurais aimé utiliser mon téléphone pour vérifier, mais la brochure de randonnée disait qu'il n'y avait pas de réseau dans les montagnes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai décidé de monter mon camp pour la nuit.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Peut-être que si je dors bien, je serai capable de résoudre le problème demain.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik wandelde al drie dagen in de bergen toen ik moest stoppen om naar mijn plattegrond te kijken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had naar het westen moeten lopen, maar ik herkende niks op de plattegrond.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Als ik naar het westen was gelopen, was ik onderhand een meer tegengekomen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik dacht dat ik in plaats daarvan naar het noorden was gelopen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik had graag een plattegrond op mijn telefoon willen gebruiken om het te checken, maar in de brochure stond dat er in de bergen geen bereik zou zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik besloot om te overnachten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Misschien kon ik het morgen uitvogelen, nadat ik wat had geslapen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jeg havde vandret i bjergene i tre dage, da jeg måtte stoppe for at kigge på mit kort.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg skulle have gået mod vest; men jeg genkendte ikke noget på kortet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvis jeg havde gået mod vest, skulle jeg nu være kommet til en sø.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg tænkte, at jeg måske var gået mod nord i stedet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville gerne have tjekket på mobiltelefonens kort; men vandrebrochuren sagde, at der ikke ville være dækning i bjergene.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg besluttede at campere for natten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Måske vil jeg i morgen, efter noget søvn, være i stand til at finde ud af det.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Heri in montes ii.",
+     "p": "헤리[강] 인 몬테스[강] 이이[강]",
+     "k": "저는 어제 산에 갔습니다.",
+     "w": [
+      [
+       "Heri",
+       "헤리[강]",
+       "어제"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "montes",
+       "몬테스[강]",
+       "산들 (mons의 복수)"
+      ],
+      [
+       "ii",
+       "이이[강]",
+       "갔다 (ire 완료 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cum amicis diu ambulavi.",
+     "p": "쿰 아미키스[강] 디우[강] 암불라비[강]",
+     "k": "친구들과 오래 걸었습니다.",
+     "w": [
+      [
+       "Cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "amicis",
+       "아미키스[강]",
+       "친구들과 (복수 여격·탈격)"
+      ],
+      [
+       "diu",
+       "디우[강]",
+       "오래"
+      ],
+      [
+       "ambulavi",
+       "암불라비[강]",
+       "걸었다 (ambulare 완료 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Via longa et difficilis erat.",
+     "p": "비아[강] 론가[강] 에트 디피킬리스[강] 에라트[강]",
+     "k": "길은 길고 힘들었습니다.",
+     "w": [
+      [
+       "Via",
+       "비아[강]",
+       "길 (여성)"
+      ],
+      [
+       "longa",
+       "론가[강]",
+       "긴 (longus의 여성)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "difficilis",
+       "디피킬리스[강]",
+       "어려운"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "In summo monte consedi.",
+     "p": "인 수모[강] 몬테[강] 콘세디[강]",
+     "k": "산꼭대기에 앉았습니다.",
+     "w": [
+      [
+       "In",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "summo",
+       "수모[강]",
+       "꼭대기의 (summus)"
+      ],
+      [
+       "monte",
+       "몬테[강]",
+       "산 (mons의 탈격)"
+      ],
+      [
+       "consedi",
+       "콘세디[강]",
+       "앉았다 (considere 완료 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pulchram terram vidi.",
+     "p": "풀크람[강] 테람[강] 비디[강]",
+     "k": "아름다운 땅을 보았습니다.",
+     "w": [
+      [
+       "Pulchram",
+       "풀크람[강]",
+       "아름다운 (pulcher의 여성 대격)"
+      ],
+      [
+       "terram",
+       "테람[강]",
+       "땅, 나라 (terra의 대격)"
+      ],
+      [
+       "vidi",
+       "비디[강]",
+       "보았다 (videre 완료 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Aquam et panem edi.",
+     "p": "아크밤[강] 에트 파넴[강] 에디[강]",
+     "k": "물과 빵을 먹었습니다.",
+     "w": [
+      [
+       "Aquam",
+       "아크밤[강]",
+       "물을 (대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "panem",
+       "파넴[강]",
+       "빵 (panis의 대격)"
+      ],
+      [
+       "edi",
+       "에디[강]",
+       "먹었다 (edere 완료 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Caelum serenum erat.",
+     "p": "켈룸[강] 세레눔[강] 에라트[강]",
+     "k": "하늘은 맑았습니다.",
+     "w": [
+      [
+       "Caelum",
+       "켈룸[강]",
+       "하늘 (중성)"
+      ],
+      [
+       "serenum",
+       "세레눔[강]",
+       "맑은 (중성)"
+      ],
+      [
+       "erat",
+       "에라트[강]",
+       "~이었다 (esse의 미완료)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Vesperi domum redii.",
+     "p": "베스페리[강] 도뭄[강] 레디이[강]",
+     "k": "저녁에 집으로 돌아왔습니다.",
+     "w": [
+      [
+       "Vesperi",
+       "베스페리[강]",
+       "저녁에"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redii",
+       "레디이[강]",
+       "돌아왔다 (redire 완료 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Valde fessus eram.",
+     "p": "발데[강] 페수스[강] 에람[강]",
+     "k": "저는 매우 피곤했습니다.",
+     "w": [
+      [
+       "Valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "fessus",
+       "페수스[강]",
+       "피곤한 (남성)"
+      ],
+      [
+       "eram",
+       "에람[강]",
+       "~였다 (esse 1인칭)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Sed laetus eram.",
+     "p": "세드[강] 레투스[강] 에람[강]",
+     "k": "그러나 기뻤습니다.",
+     "w": [
+      [
+       "Sed",
+       "세드[강]",
+       "그러나"
+      ],
+      [
+       "laetus",
+       "레투스[강]",
+       "기쁜 (남성)"
+      ],
+      [
+       "eram",
+       "에람[강]",
+       "~였다 (esse 1인칭)"
+      ]
+     ]
+    }
+   ],
+   "title": "Antonius in montibus ambulavit",
+   "pron": "안토니우스 인 몬티부스 암불라비트",
+   "ko": "안토니우스는 산길을 걸었다"
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Είχα πάει για πεζοπορία στα βουνά για τρεις ημέρες όταν έπρεπε να σταματήσω για να κοιτάξω τον χάρτη μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να πηγαίνω δυτικά, αλλά δεν αναγνώριζα τίποτε στον χάρτη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αν πήγαινα δυτικά, θα είχα φτάσει σε μια λίμνη έως τότε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Σκέφτηκα ότι ίσως πήγαινα βόρεια αντί αυτού.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Θα μου άρεσε να χρησιμοποιήσω τον χάρτη του τηλεφώνου μου για να ελέγξω, αλλά το φυλλάδιο της πεζοπορίας είχε πει ότι δεν θα υπήρχε λήψη στα βουνά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφάσισα να κατασκηνώσω για τη νύχτα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ίσως αν κοιμηθώ, να έχω τη δυνατότητα να βρω λύση αύριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}

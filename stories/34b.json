@@ -1,1 +1,966 @@
-{"id":"34b","num":34,"kind":"b","title":"지석이가 친구들과 저녁을 먹어요 · 1인칭 본문","subtitle":"1인칭으로 다시 쓴 이야기 — 「Thomas cum amicis cenat」 (토마스[강] 쿰 아미키스[강] 케나트[강]) · 지석이가 친구들과 저녁을 먹어요 × 라틴어·한국어 — 영국 영어 공식 제목 「Tom Has Dinner With His Friends」","langs":[{"no":16,"code":"la","name":"고전 라틴어","native":"Latina · 직접 작성","tts":"la","sents":[{"lb":"","o":"Cum amicis meis cenare volo.","p":"쿰 아미키스[강] 메이스[강] 케나레[강] 볼로[강]","k":"저는 친구들과 저녁을 먹고 싶습니다.","w":[["Cum","쿰","~와 함께"],["amicis","아미키스[강]","친구들과 (복수 여격·탈격)"],["meis","메이스[강]","나의 (복수 여격·탈격)"],["cenare","케나레[강]","저녁을 먹다 (cenare)"],["volo","볼로[강]","원합니다 (velle)"]]},{"lb":"","o":"Amici mei popinam bonam sciunt.","p":"아미키[강] 메이[강] 포피남[강] 보남[강] 스키운트[강]","k":"제 친구들은 좋은 식당을 압니다.","w":[["Amici","아미키[강]","친구의 (속격)"],["mei","메이[강]","나의 (속격)"],["popinam","포피남[강]","식당 (popina의 대격)"],["bonam","보남[강]","좋은 (bonus의 여성 대격)"],["sciunt","스키운트[강]","안다 (scire의 복수)"]]},{"lb":"","o":"Septima hora in popina convenimus.","p":"세프티마[강] 호라[강] 인 포피나[강] 콘베니무스[강]","k":"우리는 일곱 시에 식당에서 만납니다.","w":[["Septima","세프티마[강]","일곱째의 (septimus의 여성)"],["hora","호라[강]","시, 시간 (탈격)"],["in","인","~안에, ~로"],["popina","포피나[강]","식당 (여성)"],["convenimus","콘베니무스[강]","만납니다 (convenire)"]]},{"lb":"","o":"Mensam pro quinque personis rogamus.","p":"멘삼[강] 프로[강] 크윈크베[강] 페르소니스[강] 로가무스[강]","k":"우리는 다섯 명 자리를 요청합니다.","w":[["Mensam","멘삼[강]","식탁 (mensa의 대격)"],["pro","프로[강]","~을 위해"],["quinque","크윈크베[강]","다섯"],["personis","페르소니스[강]","사람들 (persona의 복수 여격·탈격)"],["rogamus","로가무스[강]","요청합니다 (rogare)"]]},{"lb":"","o":"Carnem et vinum peto.","p":"카르넴[강] 에트 비눔[강] 페토[강]","k":"저는 고기와 와인을 주문합니다.","w":[["Carnem","카르넴[강]","고기 (caro의 대격)"],["et","에트","그리고"],["vinum","비눔[강]","와인 (중성)"],["peto","페토[강]","주문합니다 (petere)"]]},{"lb":"","o":"Amici mei pisces et holera petunt.","p":"아미키[강] 메이[강] 피스케스[강] 에트 홀레라[강] 페툰트[강]","k":"제 친구들은 생선과 채소를 주문합니다.","w":[["Amici","아미키[강]","친구의 (속격)"],["mei","메이[강]","나의 (속격)"],["pisces","피스케스[강]","생선들 (piscis의 복수)"],["et","에트","그리고"],["holera","홀레라[강]","채소 (holus의 복수)"],["petunt","페툰트[강]","주문한다 (petere의 복수)"]]},{"lb":"","o":"Cibus mihi valde placet.","p":"키부스[강] 미히[강] 발데[강] 플라케트[강]","k":"음식이 제 입에 아주 맞습니다.","w":[["Cibus","키부스[강]","음식 (주격)"],["mihi","미히[강]","나에게 (여격)"],["valde","발데[강]","매우"],["placet","플라케트[강]","마음에 든다 (placere)"]]},{"lb":"","o":"Post cenam de operibus et familiis narramus.","p":"포스트[강] 케남[강] 데 오페리부스[강] 에트 파밀리이스[강] 나라무스[강]","k":"저녁 후에 우리는 일과 가족에 대해 이야기합니다.","w":[["Post","포스트[강]","~후에"],["cenam","케남[강]","저녁 식사 (cena의 대격)"],["de","데","~에 관하여"],["operibus","오페리부스[강]","일들 (opus의 복수 여격·탈격)"],["et","에트","그리고"],["familiis","파밀리이스[강]","가족들 (familia의 복수 탈격)"],["narramus","나라무스[강]","이야기합니다 (narrare)"]]},{"lb":"","o":"Pecuniam solvo.","p":"페쿠니암[강] 솔보[강]","k":"제가 돈을 냅니다.","w":[["Pecuniam","페쿠니암[강]","돈 (pecunia의 대격)"],["solvo","솔보[강]","지불합니다 (solvere)"]]},{"lb":"","o":"Laeti domum redimus.","p":"레티[강] 도뭄[강] 레디무스[강]","k":"우리는 기쁘게 집으로 돌아갑니다.","w":[["Laeti","레티[강]","기쁜 (laetus의 복수)"],["domum","도뭄[강]","집으로 (domus의 대격)"],["redimus","레디무스[강]","돌아갑니다 (redire의 복수)"]]}],"title":"Thomas cum amicis cenat","pron":"토마스 쿰 아미키스 케나트","ko":"토마스는 친구들과 저녁을 먹는다"},{"no":1,"code":"ko","name":"한국어","native":"한국어 / Korean","tts":"ko-KR","sents":[{"lb":"","o":"저는 친구들과 저녁을 먹고 싶습니다.","p":"","k":"저는 친구들과 저녁을 먹고 싶습니다.","w":[]},{"lb":"","o":"제 친구들은 좋은 식당을 압니다.","p":"","k":"제 친구들은 좋은 식당을 압니다.","w":[]},{"lb":"","o":"우리는 일곱 시에 식당에서 만납니다.","p":"","k":"우리는 일곱 시에 식당에서 만납니다.","w":[]},{"lb":"","o":"우리는 다섯 명 자리를 요청합니다.","p":"","k":"우리는 다섯 명 자리를 요청합니다.","w":[]},{"lb":"","o":"저는 고기와 와인을 주문합니다.","p":"","k":"저는 고기와 와인을 주문합니다.","w":[]},{"lb":"","o":"제 친구들은 생선과 채소를 주문합니다.","p":"","k":"제 친구들은 생선과 채소를 주문합니다.","w":[]},{"lb":"","o":"음식이 제 입에 아주 맞습니다.","p":"","k":"음식이 제 입에 아주 맞습니다.","w":[]},{"lb":"","o":"저녁 후에 우리는 일과 가족에 대해 이야기합니다.","p":"","k":"저녁 후에 우리는 일과 가족에 대해 이야기합니다.","w":[]},{"lb":"","o":"제가 돈을 냅니다.","p":"","k":"제가 돈을 냅니다.","w":[]},{"lb":"","o":"우리는 기쁘게 집으로 돌아갑니다.","p":"","k":"우리는 기쁘게 집으로 돌아갑니다.","w":[]}],"title":"지석이가 친구들과 저녁을 먹어요","pron":"지석이가 친구들과 저녁을 먹어요","ko":"지석이가 친구들과 저녁을 먹어요"}]}
+{
+ "id": "34b",
+ "num": 34,
+ "kind": "b",
+ "title": "지석이가 친구들과 저녁을 먹어요 · 1인칭 본문",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Thomas cum amicis cenat」 (토마스[강] 쿰 아미키스[강] 케나트[강]) · 지석이가 친구들과 저녁을 먹어요 × 한국어·영어(RP)·프랑스어·네덜란드어·덴마크어·라틴어·북경어·그리스어·헝가리어 — 영국 영어 공식 제목 「Tom Has Dinner With His Friends」",
+ "langs": [
+  {
+   "no": 1,
+   "code": "ko",
+   "name": "한국어",
+   "native": "한국어 / Korean",
+   "tts": "ko-KR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "저는 친구들과 저녁을 먹고 싶습니다.",
+     "p": "",
+     "k": "저는 친구들과 저녁을 먹고 싶습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제 친구들은 좋은 식당을 압니다.",
+     "p": "",
+     "k": "제 친구들은 좋은 식당을 압니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 일곱 시에 식당에서 만납니다.",
+     "p": "",
+     "k": "우리는 일곱 시에 식당에서 만납니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 다섯 명 자리를 요청합니다.",
+     "p": "",
+     "k": "우리는 다섯 명 자리를 요청합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저는 고기와 와인을 주문합니다.",
+     "p": "",
+     "k": "저는 고기와 와인을 주문합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제 친구들은 생선과 채소를 주문합니다.",
+     "p": "",
+     "k": "제 친구들은 생선과 채소를 주문합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "음식이 제 입에 아주 맞습니다.",
+     "p": "",
+     "k": "음식이 제 입에 아주 맞습니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "저녁 후에 우리는 일과 가족에 대해 이야기합니다.",
+     "p": "",
+     "k": "저녁 후에 우리는 일과 가족에 대해 이야기합니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "제가 돈을 냅니다.",
+     "p": "",
+     "k": "제가 돈을 냅니다.",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "우리는 기쁘게 집으로 돌아갑니다.",
+     "p": "",
+     "k": "우리는 기쁘게 집으로 돌아갑니다.",
+     "w": []
+    }
+   ],
+   "title": "지석이가 친구들과 저녁을 먹어요",
+   "pron": "지석이가 친구들과 저녁을 먹어요",
+   "ko": "지석이가 친구들과 저녁을 먹어요"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Recently, I have been going for dinner with my friends a lot.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We have been deciding on restaurants together.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I have always liked Italian food the best.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "But my friends have always liked Thai food more than Italian food.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I recently decided to have Thai food for the first time.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My friends and I arrived at the restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "My friends like spicy food more than I do.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "They ordered some spicy Thai food.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I ordered a salad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "It was less spicy than my friends' food.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Récemment, je suis beaucoup allé dîner avec mes amis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nous avons dû choisir le restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai toujours préféré la cuisine italienne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mais mes amis ont toujours préféré la cuisine thaïlandaise à la cuisine italienne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai décidé de goûter la cuisine thaïlandaise pour la première fois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mes amis et moi sommes arrivés au restaurant.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mes amis aiment plus la nourriture épicée que moi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ils ont commandé des plats thaïlandais épicés.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'ai commandé une salade.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "C'était moins épicé que les plats de mes amis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ik ga de laatste tijd veel uit eten met mijn vrienden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "We hebben restaurants overwogen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik heb Italiaans eten altijd het lekkerst gevonden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Maar mijn vrienden hebben Thais eten altijd lekkerder gevonden dan Italiaans eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik heb besloten om voor het eerst Thais te eten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn vrienden en ik komen bij het restaurant aan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mijn vrienden houden meer van pittig eten dan ik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dus bestellen zij wat pittige Thaise gerechten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik heb een salade besteld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deze is minder pittig dan de gerechten van mijn vrienden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jeg har taget til middag med mine venner meget for nylig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vi har besluttet os for restauranter.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg har altid bedst kunnet lide italiensk mad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Men mine venner har altid bedre kunnet lide thai mad frem for italiensk mad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg har besluttet mig for at få thai mad for første gang.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mine venner og jeg ankom til restauranten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mine venner kan bedre lide stærk mad end mig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De bestiller noget stærkt thai mad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg har bestilt en salat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Det er mindre stærkt end mine venners mad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "code": "la",
+   "name": "고전 라틴어",
+   "native": "Latina · 직접 작성",
+   "tts": "la",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Cum amicis meis cenare volo.",
+     "p": "쿰 아미키스[강] 메이스[강] 케나레[강] 볼로[강]",
+     "k": "저는 친구들과 저녁을 먹고 싶습니다.",
+     "w": [
+      [
+       "Cum",
+       "쿰",
+       "~와 함께"
+      ],
+      [
+       "amicis",
+       "아미키스[강]",
+       "친구들과 (복수 여격·탈격)"
+      ],
+      [
+       "meis",
+       "메이스[강]",
+       "나의 (복수 여격·탈격)"
+      ],
+      [
+       "cenare",
+       "케나레[강]",
+       "저녁을 먹다 (cenare)"
+      ],
+      [
+       "volo",
+       "볼로[강]",
+       "원합니다 (velle)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amici mei popinam bonam sciunt.",
+     "p": "아미키[강] 메이[강] 포피남[강] 보남[강] 스키운트[강]",
+     "k": "제 친구들은 좋은 식당을 압니다.",
+     "w": [
+      [
+       "Amici",
+       "아미키[강]",
+       "친구의 (속격)"
+      ],
+      [
+       "mei",
+       "메이[강]",
+       "나의 (속격)"
+      ],
+      [
+       "popinam",
+       "포피남[강]",
+       "식당 (popina의 대격)"
+      ],
+      [
+       "bonam",
+       "보남[강]",
+       "좋은 (bonus의 여성 대격)"
+      ],
+      [
+       "sciunt",
+       "스키운트[강]",
+       "안다 (scire의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Septima hora in popina convenimus.",
+     "p": "세프티마[강] 호라[강] 인 포피나[강] 콘베니무스[강]",
+     "k": "우리는 일곱 시에 식당에서 만납니다.",
+     "w": [
+      [
+       "Septima",
+       "세프티마[강]",
+       "일곱째의 (septimus의 여성)"
+      ],
+      [
+       "hora",
+       "호라[강]",
+       "시, 시간 (탈격)"
+      ],
+      [
+       "in",
+       "인",
+       "~안에, ~로"
+      ],
+      [
+       "popina",
+       "포피나[강]",
+       "식당 (여성)"
+      ],
+      [
+       "convenimus",
+       "콘베니무스[강]",
+       "만납니다 (convenire)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Mensam pro quinque personis rogamus.",
+     "p": "멘삼[강] 프로[강] 크윈크베[강] 페르소니스[강] 로가무스[강]",
+     "k": "우리는 다섯 명 자리를 요청합니다.",
+     "w": [
+      [
+       "Mensam",
+       "멘삼[강]",
+       "식탁 (mensa의 대격)"
+      ],
+      [
+       "pro",
+       "프로[강]",
+       "~을 위해"
+      ],
+      [
+       "quinque",
+       "크윈크베[강]",
+       "다섯"
+      ],
+      [
+       "personis",
+       "페르소니스[강]",
+       "사람들 (persona의 복수 여격·탈격)"
+      ],
+      [
+       "rogamus",
+       "로가무스[강]",
+       "요청합니다 (rogare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Carnem et vinum peto.",
+     "p": "카르넴[강] 에트 비눔[강] 페토[강]",
+     "k": "저는 고기와 와인을 주문합니다.",
+     "w": [
+      [
+       "Carnem",
+       "카르넴[강]",
+       "고기 (caro의 대격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "vinum",
+       "비눔[강]",
+       "와인 (중성)"
+      ],
+      [
+       "peto",
+       "페토[강]",
+       "주문합니다 (petere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Amici mei pisces et holera petunt.",
+     "p": "아미키[강] 메이[강] 피스케스[강] 에트 홀레라[강] 페툰트[강]",
+     "k": "제 친구들은 생선과 채소를 주문합니다.",
+     "w": [
+      [
+       "Amici",
+       "아미키[강]",
+       "친구의 (속격)"
+      ],
+      [
+       "mei",
+       "메이[강]",
+       "나의 (속격)"
+      ],
+      [
+       "pisces",
+       "피스케스[강]",
+       "생선들 (piscis의 복수)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "holera",
+       "홀레라[강]",
+       "채소 (holus의 복수)"
+      ],
+      [
+       "petunt",
+       "페툰트[강]",
+       "주문한다 (petere의 복수)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Cibus mihi valde placet.",
+     "p": "키부스[강] 미히[강] 발데[강] 플라케트[강]",
+     "k": "음식이 제 입에 아주 맞습니다.",
+     "w": [
+      [
+       "Cibus",
+       "키부스[강]",
+       "음식 (주격)"
+      ],
+      [
+       "mihi",
+       "미히[강]",
+       "나에게 (여격)"
+      ],
+      [
+       "valde",
+       "발데[강]",
+       "매우"
+      ],
+      [
+       "placet",
+       "플라케트[강]",
+       "마음에 든다 (placere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Post cenam de operibus et familiis narramus.",
+     "p": "포스트[강] 케남[강] 데 오페리부스[강] 에트 파밀리이스[강] 나라무스[강]",
+     "k": "저녁 후에 우리는 일과 가족에 대해 이야기합니다.",
+     "w": [
+      [
+       "Post",
+       "포스트[강]",
+       "~후에"
+      ],
+      [
+       "cenam",
+       "케남[강]",
+       "저녁 식사 (cena의 대격)"
+      ],
+      [
+       "de",
+       "데",
+       "~에 관하여"
+      ],
+      [
+       "operibus",
+       "오페리부스[강]",
+       "일들 (opus의 복수 여격·탈격)"
+      ],
+      [
+       "et",
+       "에트",
+       "그리고"
+      ],
+      [
+       "familiis",
+       "파밀리이스[강]",
+       "가족들 (familia의 복수 탈격)"
+      ],
+      [
+       "narramus",
+       "나라무스[강]",
+       "이야기합니다 (narrare)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Pecuniam solvo.",
+     "p": "페쿠니암[강] 솔보[강]",
+     "k": "제가 돈을 냅니다.",
+     "w": [
+      [
+       "Pecuniam",
+       "페쿠니암[강]",
+       "돈 (pecunia의 대격)"
+      ],
+      [
+       "solvo",
+       "솔보[강]",
+       "지불합니다 (solvere)"
+      ]
+     ]
+    },
+    {
+     "lb": "",
+     "o": "Laeti domum redimus.",
+     "p": "레티[강] 도뭄[강] 레디무스[강]",
+     "k": "우리는 기쁘게 집으로 돌아갑니다.",
+     "w": [
+      [
+       "Laeti",
+       "레티[강]",
+       "기쁜 (laetus의 복수)"
+      ],
+      [
+       "domum",
+       "도뭄[강]",
+       "집으로 (domus의 대격)"
+      ],
+      [
+       "redimus",
+       "레디무스[강]",
+       "돌아갑니다 (redire의 복수)"
+      ]
+     ]
+    }
+   ],
+   "title": "Thomas cum amicis cenat",
+   "pron": "토마스 쿰 아미키스 케나트",
+   "ko": "토마스는 친구들과 저녁을 먹는다"
+  },
+  {
+   "no": 18,
+   "code": "zh",
+   "name": "중국어 보통화",
+   "native": "普通话",
+   "tts": "zh-CN",
+   "sents": [
+    {
+     "lb": "",
+     "o": "最近 我 经常 和 朋友们 一起 去 吃 晚饭 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我们 正 决定 去 哪 家 餐厅 吃饭 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 一直 最 喜欢 意大利 菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但 我 的 朋友们 喜欢 泰国菜 胜过 意大利 菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 决定了 尝试 一下 泰餐 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 和 朋友们 去了 餐馆 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 的 朋友们 比 我 更 喜欢 辣 的 食物 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以 他们 点了 一些 辣 的 泰国菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 点了 一份 沙拉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "和 我 朋友 们 的 菜 比 它 不 辣 些 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Τελευταία πήγαινα για δείπνο με τους φίλους μου συχνά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφασίζαμε σε ποια εστιατόρια θα πάμε.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Εμένα πάντα μου άρεσε περισσότερο το Ιταλικό φαγητό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αλλά στους φίλους μου πάντα άρεσε το Ταϋλανδέζικο περισσότερο από το Ιταλικό φαγητό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Αποφάσισα να φάω Ταϋλανδέζικο φαγητό για πρώτη φορά.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Οι φίλοι μου κι εγώ φθάσαμε στο εστιατόριο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Στους φίλους μου αρέσει το πικάντικο φαγητό περισσότερο από όσο αρέσει σε εμένα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρήγγειλαν πικάντικο Ταϋλανδέζικο φαγητό.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Παρήγγειλα μια σαλάτα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Είναι λιγότερο πικάντικη από το φαγητό των φίλων μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mostanában sokat járok vacsorázni a barátaimmal.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kiválasztunk éttermeket.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Én mindig az olasz ételeket szerettem a legjobban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De a barátaim a thai ételeket mindig jobban szerették, mint az olasz ételeket.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy döntöttem, hogy most először eszek thai ételt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A barátaimmal megérkezünk az étterembe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A barátaim jobban szeretik a fűszeres ételeket, mint én.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ők valamilyen fűszeres thai ételt rendelnek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Én egy salátát rendeltem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ez kevésbé fűszeres, mint a barátaim étele.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  }
+ ]
+}
