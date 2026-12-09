@@ -1431,6 +1431,7 @@ function buildFlash(){
       var plain=cleanAnswer(word);
       if(plain.length<2) continue;
       if(String(w[2]||'').indexOf('이름')>=0||String(w[2]||'').indexOf('원문 표기')>=0) continue; /* 고유명사 제외 */
+      if(nameish(w[1],w[2])) continue;
       seen[key2]=1;
       out.push({word:word,pron:w[1]||'',mean:w[2]||'',sent:sents[i].o,k:sents[i].k||'',si:i});
       if(out.length>=20) return out;
@@ -1480,6 +1481,15 @@ function flashShuffle(){ FC.list=FC.list.concat(); FC.list=shuffle(FC.list,Math.
 
 /* ── 문법 디코더 ── */
 function stripTags(s){ return String(s||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(); }
+/* 고유명사·음차 단어 거르기: 뜻이 발음 표기 그대로이거나 '이름'이 들어간 경우 */
+function nameish(pron,mean){
+  if(String(mean||'').indexOf('이름')>=0) return true;
+  if(String(mean||'').indexOf('원문 표기')>=0) return true;
+  var p=String(pron||'').replace(/\[[^\]]*\]/g,'').replace(/[\s·]/g,'');
+  var m=String(mean||'').replace(/[\s·()]/g,'');
+  if(p&&m&&p===m) return true;
+  return false;
+}
 function grammarCautions(part){
   var kw=['주의','틀리','혼동','실수','오류','헷갈','자주'], out=[];
   (part.blocks||[]).forEach(function(b){
@@ -1594,7 +1604,7 @@ function buildTest(){
   idxs=shuffle(idxs,Math.floor(Math.random()*1e6));
   var items=[];
   var usedW={}, usedM={};
-  function isName(m){ return String(m||'').indexOf('이름')>=0; }
+  function isName(m,p){ return String(m||'').indexOf('이름')>=0 || nameish(p,m); }
   function uniqPool(correct,arr,seed){
     var seen={}; seen[String(correct)]=1; var out=[];
     var sh=shuffle(arr,seed);
@@ -1617,7 +1627,7 @@ function buildTest(){
     }else if(kind===1){
       var ws=(s.w||[]).filter(function(w){
         var pl=cleanAnswer(w[0]); var cjk2=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(pl);
-        return w[2]&&!isName(w[2])&&pl.length>=(cjk2?2:3)&&!usedW[String(w[0]).toLowerCase()];
+        return w[2]&&!isName(w[2],w[1])&&pl.length>=(cjk2?2:3)&&!usedW[String(w[0]).toLowerCase()];
       });
       if(!ws.length) continue;
       var w=ws[Math.floor(Math.random()*ws.length)];
@@ -1630,7 +1640,7 @@ function buildTest(){
     }else{
       var ws2=(s.w||[]).filter(function(x){
         var pl=cleanAnswer(x[0]); var cjk3=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(pl);
-        return x[0]&&String(s.o).indexOf(x[0])>=0&&pl.length>=(cjk3?2:3)&&!usedW[String(x[0]).toLowerCase()]&&!isName(x[2]);
+        return x[0]&&String(s.o).indexOf(x[0])>=0&&pl.length>=(cjk3?2:3)&&!usedW[String(x[0]).toLowerCase()]&&!isName(x[2],x[1]);
       });
       if(!ws2.length) continue;
       var w2=ws2[Math.floor(Math.random()*ws2.length)];
