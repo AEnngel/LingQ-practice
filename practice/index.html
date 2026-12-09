@@ -400,6 +400,12 @@
       <div class="hint" id="tHint">① 3분: 오늘 쓸 표현을 소리 내어 읽으며 입을 풉니다. (예시 문장을 따라 말해 보세요)</div>
     </div>
 
+    <div class="card" style="margin-top:9px;padding:10px 12px">
+      <div style="font-size:.87rem;font-weight:900">🗣️ 실제 대화 모드 — AI와 통화·채팅</div>
+      <p class="hint" style="margin-top:3px">규칙을 복사해 AI에게 붙여 넣으면, 같은 20분 진행(3분·12분·5분)으로 대화하면서 말이 막혀도 끼어들지 않고 기다리고, 끝나고 제일 어색했던 3문장만 고쳐 줍니다. 상황극을 골라 두면 그 상황과 역할도 함께 전달됩니다.</p>
+      <div class="row-wrap"><button class="btn primary" type="button" data-act="copyrules">📋 규칙 복사</button></div>
+    </div>
+
     <h2 class="sec-title">🎭 상황극 주제 <span class="sub" id="rpSub">— 하나를 고르세요</span></h2>
     <div class="grid" id="rpGrid"></div>
     <div id="rpDetail"></div>
@@ -669,8 +675,12 @@ function getPlayer(){
   player.preload='auto';
   player.setAttribute('playsinline','');
   player.setAttribute('webkit-playsinline','');
+  player.style.cssText='position:fixed;left:-10px;top:-10px;width:1px;height:1px;opacity:0;pointer-events:none';
+  if(document.body) document.body.appendChild(player);
   return player;
 }
+/* 첫 손가락 접촉에서 오디오를 한 번 열어 둔다 (삼성 인터넷·iOS 자동재생 정책) */
+document.addEventListener('touchstart',function(){ var a=getPlayer(); try{ a.load(); }catch(e){} },{once:true,passive:true});
 function stopAudio(){ playerToken++; if(player){ try{ player.pause(); }catch(e){} } }
 function playUrl(url,rate,onEnd,onErr){
   if(!url){ if(onErr) onErr(); return; }
@@ -1159,10 +1169,12 @@ function phaseEnd(){
   }
 }
 function talkNext(){
+  var was= talk.running;
   clearInterval(talk.timer); talk.timer=null; talk.running=false;
   if(talk.phase<PHASES.length-1){ talk.phase++; } else { talk.phase=0; }
   talk.left=PHASES[talk.phase].sec;
   renderTalkTimer(); toast(PHASES[talk.phase].title);
+  if(was) talkStart();
 }
 function talkReset(){
   clearInterval(talk.timer); talk.timer=null; talk.running=false;
@@ -1220,7 +1232,7 @@ function renderCardDetail(){
     }
     var h='<div class="card rpcard"><h3>'+c.e+' '+esc(c.t)+' <span class="tag">'+c.num+'b · 1인칭 표현</span></h3>';
     h+='<div class="scene">'+esc(c.scene)+'</div>';
-    h+='<div class="roles"><span>나 · '+esc(c.roles[0])+'</span><span>상대 · '+esc(c.roles[1])+'</span></div>';
+    h+='<div class="roles"><span>내 역할 · '+esc(c.roles[0])+'</span><span>상대 · '+esc(c.roles[1])+'</span></div>';
     h+='<ul>'+c.ms.map(function(m){ return '<li>'+esc(m)+'</li>'; }).join('')+'</ul>';
     h+='<div class="exlist">';
     (lb.sents||[]).slice(0,6).forEach(function(s){
@@ -1418,6 +1430,7 @@ function buildFlash(){
       if(seen[key2]) continue;
       var plain=cleanAnswer(word);
       if(plain.length<2) continue;
+      if(String(w[2]||'').indexOf('이름')>=0||String(w[2]||'').indexOf('원문 표기')>=0) continue; /* 고유명사 제외 */
       seen[key2]=1;
       out.push({word:word,pron:w[1]||'',mean:w[2]||'',sent:sents[i].o,k:sents[i].k||'',si:i});
       if(out.length>=20) return out;
@@ -1428,9 +1441,10 @@ function buildFlash(){
 function cardTip(c){
   var t=[];
   if(c.pron&&c.pron.indexOf('[강]')>=0) t.push('[강] 표시 음절을 세게');
+  if(c.pron&&c.pron.indexOf('[장]')>=0) t.push('[장] 표시는 길게');
   var cjk=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(c.word);
-  t.push((cjk?'글자 ':'철자 ')+ (cjk?c.word.length:cleanAnswer(c.word).length) + (cjk?'자':'개'));
-  if(c.k) t.push('뜻: '+c.k);
+  t.push((cjk?'글자 ':'철자 ')+(cjk?c.word.length:cleanAnswer(c.word).length)+(cjk?'자':'개'));
+  if(c.mean) t.push('뜻 '+c.mean);
   return t.join(' · ');
 }
 function renderFlash(){
@@ -1469,9 +1483,11 @@ function stripTags(s){ return String(s||'').replace(/<[^>]+>/g,' ').replace(/\s+
 function grammarCautions(part){
   var kw=['주의','틀리','혼동','실수','오류','헷갈','자주'], out=[];
   (part.blocks||[]).forEach(function(b){
+    if(b.t==='h') return; /* 제목줄은 제외 */
     var txt=b.t==='l'?(b.x||[]).join(' '):(b.x||'');
     if(typeof txt!=='string') return;
     var plain=stripTags(txt);
+    if(plain.length<12) return;
     for(var i=0;i<kw.length;i++){
       if(plain.indexOf(kw[i])>=0){
         if(out.indexOf(plain)<0) out.push(plain.length>170?plain.slice(0,170)+'…':plain);
@@ -1481,7 +1497,7 @@ function grammarCautions(part){
   });
   if(out.length<3){
     (part.blocks||[]).forEach(function(b){
-      if(b.t==='n'&&b.x){ var p=stripTags(b.x); if(out.indexOf(p)<0) out.push(p.length>170?p.slice(0,170)+'…':p); }
+      if(b.t==='n'&&b.x){ var p=stripTags(b.x); if(p.length>3&&out.indexOf(p)<0) out.push(p.length>170?p.slice(0,170)+'…':p); }
     });
   }
   return out.slice(0,3);
@@ -1576,32 +1592,52 @@ function buildTest(){
   var sents=sentences(); if(!sents.length) return [];
   var idxs=[]; for(var i=0;i<sents.length;i++) idxs.push(i);
   idxs=shuffle(idxs,Math.floor(Math.random()*1e6));
-  var items=[], n=0;
+  var items=[];
+  var usedW={}, usedM={};
+  function isName(m){ return String(m||'').indexOf('이름')>=0; }
+  function uniqPool(correct,arr,seed){
+    var seen={}; seen[String(correct)]=1; var out=[];
+    var sh=shuffle(arr,seed);
+    for(var i=0;i<sh.length&&out.length<3;i++){
+      var v=sh[i]; if(v==null||v==='') continue;
+      var k=String(v); if(seen[k]) continue; seen[k]=1; out.push(v);
+    }
+    return out;
+  }
   for(var z=0;z<idxs.length&&items.length<10;z++){
     var s=sents[idxs[z]]; if(!s||!s.o) continue;
     var kind=items.length%3;
     if(kind===0){
+      if(!s.k) continue;
       var others=[]; sents.forEach(function(t,ti){ if(ti!==idxs[z]&&t.k) others.push(t.k); });
-      var opts=[s.k].concat(shuffle(others,idxs[z]+7).slice(0,3));
-      if(opts.length<2) continue;
-      items.push({q:'「'+s.o+'」 의 뜻은?',sub:s.p?('발음 · '+s.p):'',opts:shuffle(opts,idxs[z]+3),ans:0});
-      var it=items[items.length-1]; it.ans=it.opts.indexOf(s.k);
+      var opts=[s.k].concat(uniqPool(s.k,others,idxs[z]+7));
+      if(opts.length<3) continue;
+      var sh0=shuffle(opts,idxs[z]+3);
+      items.push({q:'「'+s.o+'」 의 뜻은?',sub:s.p?('발음 · '+s.p):'',opts:sh0,ans:sh0.indexOf(s.k)});
     }else if(kind===1){
-      var ws=(s.w||[]).filter(function(w){ return w[2]&&cleanAnswer(w[0]).length>1; });
+      var ws=(s.w||[]).filter(function(w){
+        var pl=cleanAnswer(w[0]); var cjk2=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(pl);
+        return w[2]&&!isName(w[2])&&pl.length>=(cjk2?2:3)&&!usedW[String(w[0]).toLowerCase()];
+      });
       if(!ws.length) continue;
       var w=ws[Math.floor(Math.random()*ws.length)];
-      var pool=[]; sents.forEach(function(t){ (t.w||[]).forEach(function(x){ if(x[2]&&x[2]!==w[2]) pool.push(x[2]); }); });
-      var o2=[w[2]].concat(shuffle(pool,idxs[z]+11).slice(0,3));
-      if(o2.length<2) continue;
+      usedW[String(w[0]).toLowerCase()]=1;
+      var pool=[]; sents.forEach(function(t){ (t.w||[]).forEach(function(x){ if(x[2]) pool.push(x[2]); }); });
+      var o2=[w[2]].concat(uniqPool(w[2],pool,idxs[z]+11));
+      if(o2.length<3) continue;
       var sh2=shuffle(o2,idxs[z]+5);
       items.push({q:'단어 「'+w[0]+'」 의 뜻은?',sub:w[1]?('발음 · '+w[1]):'',opts:sh2,ans:sh2.indexOf(w[2])});
     }else{
-      var ws2=(s.w||[]).filter(function(x){ return x[0]&&String(s.o).indexOf(x[0])>=0&&cleanAnswer(x[0]).length>1; });
+      var ws2=(s.w||[]).filter(function(x){
+        var pl=cleanAnswer(x[0]); var cjk3=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(pl);
+        return x[0]&&String(s.o).indexOf(x[0])>=0&&pl.length>=(cjk3?2:3)&&!usedW[String(x[0]).toLowerCase()]&&!isName(x[2]);
+      });
       if(!ws2.length) continue;
       var w2=ws2[Math.floor(Math.random()*ws2.length)];
-      var pool2=[]; sents.forEach(function(t){ (t.w||[]).forEach(function(x){ if(x[0]&&x[0]!==w2[0]&&cleanAnswer(x[0]).length>1&&String(s.o).indexOf(x[0])<0) pool2.push(x[0]); }); });
-      var o3=[w2[0]].concat(shuffle(pool2,idxs[z]+13).slice(0,3));
-      if(o3.length<2) continue;
+      usedW[String(w2[0]).toLowerCase()]=1;
+      var pool2=[]; sents.forEach(function(t){ (t.w||[]).forEach(function(x){ if(x[0]&&String(s.o).indexOf(x[0])<0) pool2.push(x[0]); }); });
+      var o3=[w2[0]].concat(uniqPool(w2[0],pool2,idxs[z]+13));
+      if(o3.length<3) continue;
       var sh3=shuffle(o3,idxs[z]+9);
       var qtxt=String(s.o).replace(w2[0],'______');
       items.push({q:qtxt,sub:s.k?('뜻 · '+s.k):'',opts:sh3,ans:sh3.indexOf(w2[0])});
