@@ -144,7 +144,9 @@
     border: 1px solid #ddd6fe; border-radius: 6px; padding: 1px 6px; vertical-align: 3px; margin-left: 6px; }
   .hidden-blur { filter: blur(5px); cursor: pointer; user-select: none; }
   .tag-stress { color: var(--stress); font-weight: 700; font-size: 0.85em; }
-  .tag-tone { color: var(--tone); font-weight: 700; font-size: 0.85em; }
+  .tag-tone { display: inline-block; color: var(--tone); background: #ecfdf5; border: 1px solid #a7f3d0;
+    border-radius: 6px; padding: 0 4px; margin: 0 1px; font-weight: 800; font-size: 0.78em;
+    line-height: 1.55; letter-spacing: -.01em; vertical-align: 1px; white-space: nowrap; }
   /* 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
   .pron-stress { color: #7c3aed; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.9rem; }
@@ -573,9 +575,13 @@ function stressToken(tok) {
 function stressHtml(s) {
   return esc(String(s == null ? '' : s)).replace(/[^\s<>\[\]&()（）]*(?:\[(?:강·장|[강장])\][^\s<>\[\]&()（）]*)+/g, stressToken);
 }
+/* 피치·성조 태그 — [높평] 한 개는 물론 [낮꺾·올림]처럼 ·로 이어 붙인 묶음까지 한 배지로
+   (verbs/assets/site.js의 TAG_TONE_RE와 같은 규칙) */
+var TONE_TAG = '(?:높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)';
+var TAG_TONE_RE = new RegExp('\\[(' + TONE_TAG + '(?:·' + TONE_TAG + ')*)\\]', 'g');
 function formatTags(str) {
   return stressHtml(str)
-    .replace(/\[(높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)\]/g, '<span class="tag-tone">[$1]</span>');
+    .replace(TAG_TONE_RE, '<span class="tag-tone">[$1]</span>');
 }
 function makeNaturalPron(str) {
   var s = String(str);

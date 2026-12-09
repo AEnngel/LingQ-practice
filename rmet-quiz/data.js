@@ -76,7 +76,7 @@ window.RMET_DATA = {
     "w": "accūsātōrius / accūsātōria / accūsātōrium",
     "p": "아쿠[장]사[강]토리우스 / 아쿠[장]사[강]토리아 / 아쿠[장]사[강]토리움",
     "noun": "accūsātiō [여]",
-    "np": "아쿠사[장]티오[장]"
+    "np": "아쿠[강]사티오[장]"
    },
    "it": {
     "w": "accusatorio / accusatoria",
@@ -104,9 +104,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "anklagend",
-    "p": "안[강]클라겐트",
+    "p": "[강]안클라겐트",
     "noun": "die Anklage [여]",
-    "np": "디 안[강]클라거"
+    "np": "디 [강]안클라거"
    },
    "ex": "She gave him an accusing look."
   },
@@ -152,9 +152,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "zuneigungsvoll",
-    "p": "추[강]나이궁스f폴",
+    "p": "[강]추나이궁스f폴",
     "noun": "die Zuneigung [여]",
-    "np": "디 추[강]나이궁"
+    "np": "디 [강]추나이궁"
    },
    "ex": "He smiled in an affectionate way."
   },
@@ -182,7 +182,7 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "horrorizado / horrorizada",
-    "p": "오호리자[강]두 / 오호리자[강]다",
+    "p": "오호리[강]자두 / 오호리[강]자다",
     "noun": "o horror [남]",
     "np": "오 오[강]호르"
    },
@@ -194,7 +194,7 @@ window.RMET_DATA = {
    },
    "es": {
     "w": "horrorizado / horrorizada",
-    "p": "오로리사[강]도 / 오로리사[강]다",
+    "p": "오로리[강]사도 / 오로리[강]사다",
     "noun": "el horror [남]",
     "np": "엘 오[강]로르"
    },
@@ -218,7 +218,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "perterritus / perterrita / perterritum",
-    "p": "페르테[강]리투스 / 페르테[강]리타 / 페르테[강]리툼",
+    "p": "페르[강]테리투스 / 페르[강]테리타 / 페르[강]테리툼",
     "noun": "formīdō [여]",
     "np": "f포르[강]미도[장]"
    },
@@ -268,7 +268,7 @@ window.RMET_DATA = {
     "w": "oblectātus / oblectāta / oblectātum",
     "p": "옵렉[강]타투스 / 옵렉[강]타타 / 옵렉[강]타툼",
     "noun": "oblectātiō [여]",
-    "np": "옵렉타[장]티오"
+    "np": "옵렉[강]타티오"
    },
    "it": {
     "w": "divertito / divertita",
@@ -362,9 +362,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "exspectāns (남·여·중) / exspectantis (속격)",
-    "p": "엑스[강]펙탄스 / 엑스펙[강]탄티스",
+    "p": "엑스펙[강]탄스 / 엑스펙[강]탄티스",
     "noun": "exspectātiō [여]",
-    "np": "엑스펙타[장]티오"
+    "np": "엑스펙[강]타티오"
    },
    "it": {
     "w": "in attesa",
@@ -410,7 +410,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "exspectātiō [여]",
-    "p": "엑스펙타[장]티오[장]",
+    "p": "엑스펙[강]타티오[장]",
     "noun": "동사형 exspectāre",
     "np": "엑스펙[강]타[장]레"
    },
@@ -458,9 +458,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "sollicitus / sollicita / sollicitum",
-    "p": "솔리[강]키투스 / 솔리[강]키타 / 솔리[강]키툼",
+    "p": "솔[강]리키투스 / 솔[강]리키타 / 솔[강]리키툼",
     "noun": "sollicitūdō [여]",
-    "np": "솔리키[장]투도[장]"
+    "np": "솔리키[강]투도[장]"
    },
    "it": {
     "w": "ansioso / ansiosa",
@@ -700,7 +700,7 @@ window.RMET_DATA = {
     "w": "perturbātus / perturbāta / perturbātum",
     "p": "페르투르[강]바투스 / 페르투르[강]바타 / 페르투르[강]바툼",
     "noun": "perturbātiō [여]",
-    "np": "페르투르바[장]티오"
+    "np": "페르투르[강]바티오"
    },
    "it": {
     "w": "sconcertato / sconcertata",
@@ -746,7 +746,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "taediōsus / taediōsa / taediōsum",
-    "p": "타에디[장]오수스 / 타에디[장]오사 / 타에디[장]오숨",
+    "p": "타에디[강]오수스 / 타에디[강]오사 / 타에디[강]오숨",
     "noun": "taedium [중]",
     "np": "[강]타에디움"
    },
@@ -796,7 +796,7 @@ window.RMET_DATA = {
     "w": "cautus / cauta / cautum",
     "p": "[강]카우투스 / [강]카우타 / [강]카우툼",
     "noun": "cautēla [여]",
-    "np": "카우[장]텔라"
+    "np": "카우[강]텔라"
    },
    "it": {
     "w": "cauteloso / cautelosa",
@@ -824,7 +824,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "vorsichtig",
-    "p": "f포어[강]지히티히",
+    "p": "[강]f포어지히티히",
     "noun": "die Vorsicht [여]",
     "np": "디 [강]f포어지히트"
    },
@@ -842,9 +842,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "cōnsōlāns (남·여·중) / cōnsōlantis (속격)",
-    "p": "콘[장]소[강]란스 / 콘소[강]란티스",
+    "p": "콘[장][강]소란스 / 콘소[강]란티스",
     "noun": "cōnsōlātiō [여]",
-    "np": "콘소라[장]티오"
+    "np": "콘소[강]라티오"
    },
    "it": {
     "w": "confortante",
@@ -872,7 +872,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "tröstend",
-    "p": "트뢰[강]스텐트",
+    "p": "[강]트뢰스텐트",
     "noun": "der Trost [남]",
     "np": "데어 트로스트"
    },
@@ -890,9 +890,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "sollicitus / sollicita / sollicitum",
-    "p": "솔리[강]키투스 / 솔리[강]키타 / 솔리[강]키툼",
+    "p": "솔[강]리키투스 / 솔[강]리키타 / 솔[강]리키툼",
     "noun": "cūra [여]",
-    "np": "[장]쿠라"
+    "np": "[강]쿠라"
    },
    "it": {
     "w": "preoccupato / preoccupata",
@@ -940,7 +940,7 @@ window.RMET_DATA = {
     "w": "cōnfīdēns (남·여·중) / cōnfīdentis (속격)",
     "p": "콘[강]피[장]덴스 / 콘f피[강]덴티스",
     "noun": "cōnfīdentia [여]",
-    "np": "콘f피덴[장]티아"
+    "np": "콘[강]f피덴티아"
    },
    "it": {
     "w": "sicuro di sé / sicura di sé",
@@ -986,9 +986,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "cōnfūsus / cōnfūsa / cōnfūsum",
-    "p": "콘[장]f푸[강]수스 / 콘[장]f푸[강]사 / 콘[장]f푸[강]숨",
+    "p": "콘[장][강]f푸수스 / 콘[장][강]f푸사 / 콘[장][강]f푸숨",
     "noun": "cōnfūsiō [여]",
-    "np": "콘f푸[장]시오"
+    "np": "콘[강]f푸시오"
    },
    "it": {
     "w": "confuso / confusa",
@@ -1034,9 +1034,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "contemplātīvus / contemplātīva / contemplātīvum",
-    "p": "콘템플라[장]티우스 / 콘템플라[장]티와 / 콘템플라[장]티움",
+    "p": "콘템플라[장][강]티우스 / 콘템플라[장][강]티와 / 콘템플라[장][강]티움",
     "noun": "contemplātiō [여]",
-    "np": "콘템플라[장]티오"
+    "np": "콘템플[강]라티오"
    },
    "it": {
     "w": "contemplativo / contemplativa",
@@ -1064,9 +1064,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "nachdenklich",
-    "p": "나흐[강]덴클리히",
+    "p": "[강]나흐덴클리히",
     "noun": "die Nachdenklichkeit [여]",
-    "np": "디 나흐[강]덴클리히카이트"
+    "np": "디 [강]나흐덴클리히카이트"
    },
    "ex": "He sat in a contemplative mood."
   },
@@ -1114,7 +1114,7 @@ window.RMET_DATA = {
     "w": "zufrieden",
     "p": "추[강]f프리덴",
     "noun": "die Zufriedenheit [여]",
-    "np": "디 추f프리[강]덴하이트"
+    "np": "디 추[강]f프리덴하이트"
    },
    "ex": "The cat let out a contented sigh."
   },
@@ -1132,7 +1132,7 @@ window.RMET_DATA = {
     "w": "persuāsus / persuāsa / persuāsum",
     "p": "페르수[장]아[강]수스 / 페르수[장]아[강]사 / 페르수[장]아[강]숨",
     "noun": "persuāsiō [여]",
-    "np": "페르수아[장]시오"
+    "np": "페르수[강]아시오"
    },
    "it": {
     "w": "convinto / convinta",
@@ -1178,9 +1178,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "cūriōsus / cūriōsa / cūriōsum",
-    "p": "쿠[장]리오[강]수스 / 쿠[장]리오[강]사 / 쿠[장]리오[강]숨",
+    "p": "쿠[장]리[강]오수스 / 쿠[장]리[강]오사 / 쿠[장]리[강]오숨",
     "noun": "cūriōsitās [여]",
-    "np": "쿠리오시[장]타스"
+    "np": "쿠리[강]오시[장]타스"
    },
    "it": {
     "w": "curioso / curiosa",
@@ -1226,7 +1226,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "dēcīsus / dēcīsa / dēcīsum",
-    "p": "데키[장]수스 / 데키[장]사 / 데키[장]숨",
+    "p": "데[강]키수스 / 데[강]키사 / 데[강]키숨",
     "noun": "cōnstantia [여]",
     "np": "콘[강]스탄티아"
    },
@@ -1274,9 +1274,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "contumāx (남·여·중) / contumācis (속격)",
-    "p": "[강]콘투막스 / 콘투[강]마키스",
+    "p": "콘투[강]막스 / 콘투[강]마키스",
     "noun": "contumācia [여]",
-    "np": "콘투[장]마키아"
+    "np": "콘투[강]마키아"
    },
    "it": {
     "w": "sfidante",
@@ -1418,9 +1418,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "dēiectus / dēiecta / dēiectum",
-    "p": "데[장]이에크투스 / 데[장]이에크타 / 데[장]이에크툼",
+    "p": "데[장][강]이에크투스 / 데[장][강]이에크타 / 데[장][강]이에크툼",
     "noun": "dēspērātiō [여]",
-    "np": "데스페[장]라티오"
+    "np": "데스페[강]라티오"
    },
    "it": {
     "w": "abbattuto / abbattuta",
@@ -1468,7 +1468,7 @@ window.RMET_DATA = {
     "w": "frūstrātus / frūstrāta / frūstrātum",
     "p": "f프루[장]스[강]트라투스 / f프루[장]스[강]트라타 / f프루[장]스[강]트라툼",
     "noun": "frūstrātiō [여]",
-    "np": "f프루스트라[장]티오"
+    "np": "f프루스트[강]라티오"
    },
    "it": {
     "w": "deluso / delusa",
@@ -1514,9 +1514,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "dēmissus / dēmissa / dēmissum",
-    "p": "데[장]미수스 / 데[장]미사 / 데[장]미숨",
+    "p": "데[장][강]미수스 / 데[장][강]미사 / 데[장][강]미숨",
     "noun": "dēmissiō [여]",
-    "np": "데미[장]시오"
+    "np": "데[강]미시오"
    },
    "it": {
     "w": "sconfortato / sconfortata",
@@ -1564,7 +1564,7 @@ window.RMET_DATA = {
     "w": "diffīdēns (남·여·중) / diffīdentis (속격)",
     "p": "디[강]피[장]덴스 / 디f피[강]덴티스",
     "noun": "diffīdentia [여]",
-    "np": "디f피덴[장]티아"
+    "np": "디[강]f피덴티아"
    },
    "it": {
     "w": "diffidente",
@@ -1610,9 +1610,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "domināns (남·여·중) / dominantis (속격)",
-    "p": "[강]도미난스 / 도미[강]난티스",
+    "p": "도미[강]난스 / 도미[강]난티스",
     "noun": "dominātiō [여]",
-    "np": "도미나[장]티오"
+    "np": "도미[강]나티오"
    },
    "it": {
     "w": "dominante",
@@ -1660,7 +1660,7 @@ window.RMET_DATA = {
     "w": "dubius / dubia / dubium",
     "p": "[강]두비우스 / [강]두비아 / [강]두비움",
     "noun": "dubitātiō [여]",
-    "np": "두비타[장]티오"
+    "np": "두비[강]타티오"
    },
    "it": {
     "w": "dubbioso / dubbiosa",
@@ -1706,7 +1706,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "ērubēscēns (남·여·중) / ērubēscentis (속격)",
-    "p": "에루[강]베[장]스켄스 / 에루베[강]스켄티스",
+    "p": "에루베[장][강]스켄스 / 에루베[강]스켄티스",
     "noun": "rubor [남]",
     "np": "[강]루보르"
    },
@@ -1754,9 +1754,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "cohortāns (남·여·중) / cohortantis (속격)",
-    "p": "코[강]호르탄스 / 코호르[강]탄티스",
+    "p": "코호르[강]탄스 / 코호르[강]탄티스",
     "noun": "cohortātiō [여]",
-    "np": "코호르타[장]티오"
+    "np": "코호르[강]타티오"
    },
    "it": {
     "w": "incoraggiante",
@@ -1804,7 +1804,7 @@ window.RMET_DATA = {
     "w": "excitātus / excitāta / excitātum",
     "p": "엑스키[강]타투스 / 엑스키[강]타타 / 엑스키[강]타툼",
     "noun": "excitātiō [여]",
-    "np": "엑스키타[장]티오"
+    "np": "엑스키[강]타티오"
    },
    "it": {
     "w": "eccitato / eccitata",
@@ -1832,9 +1832,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "aufgeregt",
-    "p": "아우f프게[강]레크트",
+    "p": "[강]아우f프게레크트",
     "noun": "die Aufregung [여]",
-    "np": "디 아우f프[강]레궁"
+    "np": "디 [강]아우f프레궁"
    },
    "ex": "The students were excited for the trip."
   },
@@ -1850,7 +1850,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "somniāns (남·여·중) / somniantis (속격)",
-    "p": "[강]솜니안스 / 솜니[강]안티스",
+    "p": "솜니[강]안스 / 솜니[강]안티스",
     "noun": "somnium [중]",
     "np": "[강]솜니움"
    },
@@ -1898,9 +1898,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "lascīvus / lascīva / lascīvum",
-    "p": "라스키[장]우스 / 라스키[장]와 / 라스키[장]움",
+    "p": "라스[강]키우스 / 라스[강]키와 / 라스[강]키움",
     "noun": "lascīvia [여]",
-    "np": "라스키[장]비아"
+    "np": "라스[강]키비아"
    },
    "it": {
     "w": "flirtante",
@@ -1928,7 +1928,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "flirtend",
-    "p": "f플리어[강]텐트",
+    "p": "[강]f플리어텐트",
     "noun": "das Flirten [중]",
     "np": "다스 [강]플리어텐"
    },
@@ -1948,7 +1948,7 @@ window.RMET_DATA = {
     "w": "turbātus / turbāta / turbātum",
     "p": "투르[강]바투스 / 투르[강]바타 / 투르[강]바툼",
     "noun": "turbātiō [여]",
-    "np": "투르바[장]티오"
+    "np": "투르[강]바티오"
    },
    "it": {
     "w": "confuso / confusa",
@@ -1994,9 +1994,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "amīcus / amīca / amīcum",
-    "p": "아미[장]쿠스 / 아미[장]카 / 아미[장]쿰",
+    "p": "아[강]미쿠스 / 아[강]미카 / 아[강]미쿰",
     "noun": "amīcitia [여]",
-    "np": "아미키[장]티아"
+    "np": "아미[강]키티아"
    },
    "it": {
     "w": "amichevole",
@@ -2042,9 +2042,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "grātus / grāta / grātum",
-    "p": "그라[장]투스 / 그라[장]타 / 그라[장]툼",
+    "p": "[강]그라투스 / [강]그라타 / [강]그라툼",
     "noun": "grātia [여]",
-    "np": "그라[장]티아"
+    "np": "[강]그라티아"
    },
    "it": {
     "w": "grato / grata",
@@ -2138,7 +2138,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "perhorrēscēns (남·여·중) / perhorrēscentis (속격)",
-    "p": "페르호[강]레[장]스켄스 / 페르호레[강]스켄티스",
+    "p": "페르호[장]레[강]스켄스 / 페르호레[강]스켄티스",
     "noun": "horror [남]",
     "np": "[강]호로르"
    },
@@ -2150,7 +2150,7 @@ window.RMET_DATA = {
    },
    "pt": {
     "w": "horrorizado / horrorizada",
-    "p": "오호리자[강]두 / 오호리자[강]다",
+    "p": "오호리[강]자두 / 오호리[강]자다",
     "noun": "o horror [남]",
     "np": "오 오[강]호르"
    },
@@ -2162,7 +2162,7 @@ window.RMET_DATA = {
    },
    "es": {
     "w": "horrorizado / horrorizada",
-    "p": "오로리사[강]도 / 오로리사[강]다",
+    "p": "오로리[강]사도 / 오로리[강]사다",
     "noun": "el horror [남]",
     "np": "엘 오[강]로르"
    },
@@ -2188,7 +2188,7 @@ window.RMET_DATA = {
     "w": "hostīlis (남·여) / hostīle (중)",
     "p": "호스[강]티[장]리스 / 호스[강]티[장]리레",
     "noun": "hostīlitās [여]",
-    "np": "호스티리[장]타스"
+    "np": "호스[강]티리[장]타스"
    },
    "it": {
     "w": "ostile",
@@ -2234,9 +2234,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "impatiēns (남·여·중) / impatientis (속격)",
-    "p": "[강]임파티엔스 / 임파티[강]엔티스",
+    "p": "임파티[강]엔스 / 임파티[강]엔티스",
     "noun": "impatientia [여]",
-    "np": "임파티[장]엔티아"
+    "np": "임파티[강]엔티아"
    },
    "it": {
     "w": "impaziente",
@@ -2282,9 +2282,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "implōrāns (남·여·중) / implōrantis (속격)",
-    "p": "임[강]플로[장]란스 / 임플로[강]란티스",
+    "p": "임플로[장][강]란스 / 임플로[강]란티스",
     "noun": "supplicātiō [여]",
-    "np": "숩플리카[장]티오"
+    "np": "숩플리[강]카티오"
    },
    "it": {
     "w": "implorante",
@@ -2330,9 +2330,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "incrēdulus / incrēdula / incrēdulum",
-    "p": "인크레[장]둘루스 / 인크레[장]둘라 / 인크레[장]둘룸",
+    "p": "인[강]크레둘루스 / 인[강]크레둘라 / 인[강]크레둘룸",
     "noun": "incrēdulitās [여]",
-    "np": "인크레둘리[장]타스"
+    "np": "인[강]크레둘리[장]타스"
    },
    "it": {
     "w": "incredulo / incredula",
@@ -2380,7 +2380,7 @@ window.RMET_DATA = {
     "w": "incertus / incerta / incertum",
     "p": "인[강]케르투스 / 인[강]케르타 / 인[강]케르툼",
     "noun": "incertitūdō [여]",
-    "np": "인케르티[장]투도"
+    "np": "인케르티[강]투도"
    },
    "it": {
     "w": "indeciso / indecisa",
@@ -2426,9 +2426,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "indifferēns (남·여·중) / indifferentis (속격)",
-    "p": "인[강]디페렌스 / 인디f페[강]렌티스",
+    "p": "인디페[강]렌스 / 인디f페[강]렌티스",
     "noun": "indifferēntia [여]",
-    "np": "인디f페렌[장]티아"
+    "np": "인디f페[강]렌티아"
    },
    "it": {
     "w": "indifferente",
@@ -2522,7 +2522,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "studiōsus / studiōsa / studiōsum",
-    "p": "스투디오[강]수스 / 스투디오[강]사 / 스투디오[강]숨",
+    "p": "스투디[강]오수스 / 스투디[강]오사 / 스투디[강]오숨",
     "noun": "studium [중]",
     "np": "[강]스투디움"
    },
@@ -2570,9 +2570,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "irrītātus / irrītāta / irrītātum",
-    "p": "이리[장]타투스 / 이리[장]타타 / 이리[장]타툼",
+    "p": "이리[장][강]타투스 / 이리[장][강]타타 / 이리[장][강]타툼",
     "noun": "irrītātiō [여]",
-    "np": "이리타[장]티오"
+    "np": "이리[강]타티오"
    },
    "it": {
     "w": "irritato / irritata",
@@ -2666,7 +2666,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "nervōsus / nervōsa / nervōsum",
-    "p": "네르보[장]수스 / 네르보[장]사 / 네르보[장]숨",
+    "p": "네르[강]보수스 / 네르[강]보사 / 네르[강]보숨",
     "noun": "timor [남]",
     "np": "[강]티모르"
    },
@@ -2714,7 +2714,7 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "pavidus / pavida / pavidum",
-    "p": "파[강]비두스 / 파[강]비다 / 파[강]비둠",
+    "p": "[강]파비두스 / [강]파비다 / [강]파비둠",
     "noun": "pavor [남]",
     "np": "파[강]보르"
    },
@@ -2764,7 +2764,7 @@ window.RMET_DATA = {
     "w": "cōgitābundus / cōgitābunda / cōgitābundum",
     "p": "코기타[강]분두스 / 코기타[강]분다 / 코기타[강]분둠",
     "noun": "cōgitātiō [여]",
-    "np": "코기타[장]티오"
+    "np": "코기[강]타티오"
    },
    "it": {
     "w": "pensoso / pensosa",
@@ -2792,9 +2792,9 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "nachdenklich",
-    "p": "나흐[강]덴클리히",
+    "p": "[강]나흐덴클리히",
     "noun": "das Nachdenken [중]",
-    "np": "다스 나흐[강]덴켄"
+    "np": "다스 [강]나흐덴켄"
    },
    "ex": "She had a quiet, pensive expression."
   },
@@ -2810,9 +2810,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "iocōsus / iocōsa / iocōsum",
-    "p": "요코[장]수스 / 요코[장]사 / 요코[장]숨",
+    "p": "요[강]코수스 / 요[강]코사 / 요[강]코숨",
     "noun": "lūdus [남]",
-    "np": "[장]루두스"
+    "np": "[강]루두스"
    },
    "it": {
     "w": "giocoso / giocosa",
@@ -2860,7 +2860,7 @@ window.RMET_DATA = {
     "w": "occupātus / occupāta / occupātum",
     "p": "오쿠[강]파투스 / 오쿠[강]파타 / 오쿠[강]파툼",
     "noun": "occupātiō [여]",
-    "np": "오쿠파[장]티오"
+    "np": "오쿠[강]파티오"
    },
    "it": {
     "w": "preoccupato / preoccupata",
@@ -2908,7 +2908,7 @@ window.RMET_DATA = {
     "w": "perplexus / perplexa / perplexum",
     "p": "페르[강]플렉수스 / 페르[강]플렉사 / 페르[강]플렉숨",
     "noun": "perplexitās [여]",
-    "np": "페르플렉시[장]타스"
+    "np": "페르[강]플렉시[장]타스"
    },
    "it": {
     "w": "perplesso / perplessa",
@@ -2956,7 +2956,7 @@ window.RMET_DATA = {
     "w": "sēdāns (남·여·중) / sēdantis (속격)",
     "p": "세[장][강]단스 / 세[강]단티스",
     "noun": "sōlācium [중]",
-    "np": "소[장]라키움"
+    "np": "소[강]라키움"
    },
    "it": {
     "w": "rassicurante",
@@ -3004,7 +3004,7 @@ window.RMET_DATA = {
     "w": "meditābundus / meditābunda / meditābundum",
     "p": "메디타[강]분두스 / 메디타[강]분다 / 메디타[강]분둠",
     "noun": "meditātiō [여]",
-    "np": "메디타[장]티오"
+    "np": "메디[강]타티오"
    },
    "it": {
     "w": "riflessivo / riflessiva",
@@ -3050,9 +3050,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "paenitēns (남·여·중) / paenitentis (속격)",
-    "p": "[강]파이니텐스 / 파이니[강]텐티스",
+    "p": "파이니[강]텐스 / 파이니[강]텐티스",
     "noun": "paenitentia [여]",
-    "np": "파이니[장]텐티아"
+    "np": "파이니[강]텐티아"
    },
    "it": {
     "w": "pieno di rimpianti / piena di rimpianti",
@@ -3100,7 +3100,7 @@ window.RMET_DATA = {
     "w": "remissus / remissa / remissum",
     "p": "레[강]미수스 / 레[강]미사 / 레[강]미숨",
     "noun": "remissiō [여]",
-    "np": "레미[장]시오"
+    "np": "레[강]미시오"
    },
    "it": {
     "w": "rilassato / rilassata",
@@ -3148,7 +3148,7 @@ window.RMET_DATA = {
     "w": "levātus / levāta / levātum",
     "p": "레[강]바투스 / 레[강]바타 / 레[강]바툼",
     "noun": "levāmentum [중]",
-    "np": "레바[장]멘툼"
+    "np": "레[강]바멘툼"
    },
    "it": {
     "w": "sollevato / sollevata",
@@ -3196,7 +3196,7 @@ window.RMET_DATA = {
     "w": "mordāx (남·여·중) / mordācis (속격)",
     "p": "모르[강]닥스 / 모르[강]다키스",
     "noun": "mordācitās [여]",
-    "np": "모르다[장]키타스"
+    "np": "모르[강]다키타스"
    },
    "it": {
     "w": "sarcastico / sarcastica",
@@ -3290,9 +3290,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "sērius / sēria / sērium",
-    "p": "세[장]리우스 / 세[장]리아 / 세[장]리움",
+    "p": "[강]세리우스 / [강]세리아 / [강]세리움",
     "noun": "gravitās [여]",
-    "np": "그라비[장]타스"
+    "np": "[강]그라비[장]타스"
    },
    "it": {
     "w": "serio / seria",
@@ -3338,9 +3338,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "verēcundus / verēcunda / verēcundum",
-    "p": "베레[장]쿤두스 / 베레[장]쿤다 / 베레[장]쿤둠",
+    "p": "베[강]레[장]쿤두스 / 베[강]레[장]쿤다 / 베[강]레[장]쿤둠",
     "noun": "verēcundia [여]",
-    "np": "베레[장]쿤디아"
+    "np": "베레[강]쿤디아"
    },
    "it": {
     "w": "timido / timida",
@@ -3484,7 +3484,7 @@ window.RMET_DATA = {
     "w": "cūnctāns (남·여·중) / cūnctantis (속격)",
     "p": "쿤[강]탄스 / 쿤[강]탄티스",
     "noun": "cūnctātiō [여]",
-    "np": "쿤타[장]티오"
+    "np": "쿤[강]타티오"
    },
    "it": {
     "w": "tentativo / tentativa",
@@ -3512,7 +3512,7 @@ window.RMET_DATA = {
    },
    "de": {
     "w": "zögernd",
-    "p": "초[강]거른트",
+    "p": "[강]초거른트",
     "noun": "der Versuch [남]",
     "np": "데어 f페어[강]주흐"
    },
@@ -3530,19 +3530,19 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "perterritus / perterrita / perterritum",
-    "p": "페르테[강]리투스 / 페르테[강]리타 / 페르테[강]리툼",
+    "p": "페르[강]테리투스 / 페르[강]테리타 / 페르[강]테리툼",
     "noun": "terror [남]",
     "np": "[강]테로르"
    },
    "it": {
     "w": "terrorizzato / terrorizzata",
-    "p": "테로리자[강]토 / 테로리자[강]타",
+    "p": "테로리[강]자토 / 테로리[강]자타",
     "noun": "il terrore [남]",
     "np": "일 테[강]로레"
    },
    "pt": {
     "w": "aterrorizado / aterrorizada",
-    "p": "아테호리자[강]두 / 아테호리자[강]다",
+    "p": "아테호리[강]자두 / 아테호리[강]자다",
     "noun": "o terror [남]",
     "np": "우 테[강]호르"
    },
@@ -3554,7 +3554,7 @@ window.RMET_DATA = {
    },
    "es": {
     "w": "aterrorizado / aterrorizada",
-    "p": "아테로리사[강]도 / 아테로리사[강]다",
+    "p": "아테로리[강]사도 / 아테로리[강]사다",
     "noun": "el terror [남]",
     "np": "엘 테[강]로르"
    },
@@ -3580,7 +3580,7 @@ window.RMET_DATA = {
     "w": "cōgitābundus / cōgitābunda / cōgitābundum",
     "p": "코기타[강]분두스 / 코기타[강]분다 / 코기타[강]분둠",
     "noun": "cōgitātiō [여]",
-    "np": "코기타[장]티오"
+    "np": "코기[강]타티오"
    },
    "it": {
     "w": "pensieroso / pensierosa",
@@ -3770,9 +3770,9 @@ window.RMET_DATA = {
    },
    "la": {
     "w": "sollicitus / sollicita / sollicitum",
-    "p": "솔리[강]키투스 / 솔리[강]키타 / 솔리[강]키툼",
+    "p": "솔[강]리키투스 / 솔[강]리키타 / 솔[강]리키툼",
     "noun": "sollicitūdō [여]",
-    "np": "솔리키[장]투도[장]"
+    "np": "솔리키[강]투도[장]"
    },
    "it": {
     "w": "preoccupato / preoccupata",
