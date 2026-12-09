@@ -111,7 +111,9 @@ function stressMarkHtml(s) {
 }
 /* 피치·성조 태그 — 루트 index.html의 formatTags와 같은 초록 배지로 그린다.
    [평판]·[첫높]·[중높]·[끝높]·[높평]·[올림]·[낮꺾]·[내림]·[경성]·[높상]·[중평]·[낮내]·[낮상]·[낮평] */
-var TAG_TONE_RE = /\[(높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)\]/g;
+var TONE_TAG = '(?:높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)';
+/* [높평] 한 개, [낮꺾·올림]처럼 ·로 이어 붙인 묶음까지 배지로 */
+var TAG_TONE_RE = new RegExp('\\[(' + TONE_TAG + '(?:·' + TONE_TAG + ')*)\\]', 'g');
 function formatTags(s) {
   return stressMarkHtml(s).replace(TAG_TONE_RE, '<span class="tag-tone">[$1]</span>');
 }
