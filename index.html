@@ -710,7 +710,7 @@ function applyStory(data, wantLang, sentIdx) {
   lsSet('lq12_names', LANGNAMES);
   var meta = MANIFEST.filter(function (m) { return m.id === data.id; })[0] || {};
   document.getElementById('story-chip').textContent = data.id + ' · ' + (meta.langs || data.langs.length) + '개 언어 · ' + (meta.words || 0).toLocaleString() + '단어';
-  document.getElementById('story-meta').textContent = data.subtitle || '';
+  document.getElementById('story-meta').innerHTML = formatTags(data.subtitle || '');
   document.getElementById('story-select').value = data.id;
   var codes = data.langs.map(function (l) { return l.code; });
   curLangCode = (wantLang && codes.indexOf(wantLang) !== -1) ? wantLang : (codes.indexOf('en') !== -1 ? 'en' : codes[0]);
