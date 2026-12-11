@@ -159,8 +159,11 @@ function toast(msg, ms) {
 
 /* ------------------------------------------------------------------ 음성 */
 /* 저장소 루트 audio/<언어>/<텍스트해시>.mp3 — index.json({"hashes":{"cy":[...]}})을 조회한다.
-   미니스토리 화면(index.html)과 같은 해시 규칙(tools/gen_audio.py)을 쓴다. */
+   미니스토리 화면(index.html)과 같은 해시 규칙(tools/gen_audio.py)을 쓴다.
+   2호(LingQ-PRactice_Plus)로 옮긴 음원은 index.json 의 "plus"/"plus_base" 를 본다(1호 index.html audioUrlFor 와 같은 순서). */
 const AUDIO_BASE = '../audio/';
+/* 2호 저장소 audio/ 기본 주소 — index.json 의 plus_base 가 있으면 그 값으로 덮어쓴다 */
+const PLUS_AUDIO_BASE = 'https://aenngel.github.io/LingQ-PRactice_Plus/audio/';
 /* 옛 26lang-quiz 쪽 음원(ga·cy)도 함께 본다 — 루트에 없을 때만 */
 const QUIZ_AUDIO_DIR = { 'ga': 'ga', 'cy': 'cy' };
 const QUIZ_AUDIO_BASE = '../26lang-quiz/audio/';
@@ -196,7 +199,7 @@ function hashText(s) {
 }
 const baseCode = c => String(c || '').toLowerCase().split('-')[0];
 const MP3 = (() => {
-  let man = null, loading = null;
+  let man = null, loading = null, plusMan = null, plusBase = PLUS_AUDIO_BASE;
   const quizMan = {};
   const el = (typeof Audio === 'function') ? new Audio() : null;
   let tok = 0, curEl = null;
@@ -209,9 +212,12 @@ const MP3 = (() => {
       .then(r => r.ok ? r.json() : null)
       .then(j => {
         man = {};
+        plusMan = {};
+        if (j && j.plus_base) plusBase = j.plus_base;
         if (j && j.hashes) for (const c in j.hashes) { if (j.hashes.hasOwnProperty(c)) man[c] = new Set(j.hashes[c] || []); }
+        if (j && j.plus) for (const c in j.plus) { if (j.plus.hasOwnProperty(c)) plusMan[c] = new Set(j.plus[c] || []); }
       })
-      .catch(() => { man = {}; });
+      .catch(() => { man = {}; plusMan = {}; });
     return loading;
   }
   function quizHas(dir, key) {
@@ -232,6 +238,9 @@ const MP3 = (() => {
     if (man) {
       const set = man[dir];
       if (set && set.has(key)) return AUDIO_BASE + dir + '/' + key + '.mp3';
+      /* 1호에 없으면 2호로 옮긴 음원(la·de·nl·ko·da·el 등) */
+      const pset = plusMan && plusMan[dir];
+      if (pset && pset.has(key)) return plusBase + dir + '/' + key + '.mp3';
     }
     if (QUIZ_AUDIO_DIR[dir] && quizHas(dir, key)) return QUIZ_AUDIO_BASE + QUIZ_AUDIO_DIR[dir] + '/' + key + '.mp3';
     return null;
