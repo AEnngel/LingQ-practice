@@ -702,6 +702,10 @@ function stressMarkHtml(s) {
 var TONE_TAG = '(?:높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)';
 /* [높평] 한 개, [낮꺾·올림]처럼 ·로 이어 붙인 묶음까지 배지로 */
 var TAG_TONE_RE = new RegExp('\\[(' + TONE_TAG + '(?:·' + TONE_TAG + ')*)\\]', 'g');
+/* 성조·피치 태그(중국어·광둥어·일본어)는 초록 배지로, [강]은 보라 밑줄로 그린다. */
+function pronHtml(s){
+  return stressMarkHtml(s).replace(TAG_TONE_RE,'<span class="tag-tone">[$1]</span>');
+}
 
 
 /* ════════════════════════════════════════════════════════════
