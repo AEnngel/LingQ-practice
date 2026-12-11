@@ -57,11 +57,15 @@
   .o{font-size:1.18rem;font-weight:700;line-height:1.5;letter-spacing:-.01em;word-break:break-word}
   .o .fc{color:#2563eb}
   .p{font-size:.86rem;color:#0f766e;margin-top:4px;word-break:break-word}
+  .pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .tag-tone{display:inline-block;color:#059669;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:5px;
+    padding:0 3px;margin:0 1px;font-size:.8em;font-weight:800;line-height:1.5;letter-spacing:-.01em;vertical-align:1px;white-space:nowrap}
   .k{font-size:.88rem;color:#334155;margin-top:3px}
   .wrow{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
   .wchip{border:1px solid #e7edf6;background:#f8fafc;border-radius:8px;padding:3px 7px;font-size:.74rem;color:#334155;line-height:1.35}
   .wchip b{color:#0f172a}
   .wchip span{color:#0f766e}
+  .wchip span.tag-tone{color:#059669;background:#ecfdf5;border-color:#a7f3d0}
   /* ── 소리 · 속도 ── */
   .row-wrap{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
   .btn{border:1px solid var(--border);background:#fff;border-radius:10px;padding:9px 11px;font-family:inherit;
@@ -591,6 +595,114 @@ var toastTimer=null;
 function toast(msg){ var t=$('toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove('on');},2200); }
 function fmt(t){ var m=Math.floor(t/60), s=t%60; return (m<10?'0':'')+m+':'+(s<10?'0':'')+s; }
 function fetchJSON(url){ return fetch(url,{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; }); }
+/* ── 발음 표기(강세·장음·성조) — 동사 변화·구동사 화면(verbs/assets/site.js)과 같은 규칙 ──
+   `[강]`은 강세 음절 앞에 적혀 있고, 화면에는 그 음절에 보라색 굵은 밑줄로만 보인다.
+   `[장]`은 그 음절 뒤 '-'. 성조·피치 태그([높평]·[낮꺾·올림] 등)는 초록 배지. */
+var STRESS_AT = {
+  '제네트':1, '존고러오라러':1, '터나르':1, '키뉴치터니':1, '메그프로발':1, '이좀라저':1, '우탄':1, '터란':1,
+  '이겐':1, '샤라너크':1, '에베데트':1, '엘셰타르':1, '죌드셰그오스타이':1, '죌드셰게트':1, '메그네지':1, '퍼저스토반':1,
+  '베귈':1, '볼트보르':1, '인카브':1, '피자트':1, '세크레녜벤':1, '버러미트':1, '어미트':1, '펠베헤트':1,
+  '소크냐':1, '세크레니벤':1, '메레그':1, '나드라고트':1, '버러미옌':1, '나드라그':1, '아기나크':1, '비셸리':1,
+  '메레게':1, '소크냐반':1, '쉬레테슈너피':1, '부리야버':1, '멘니':1, '부리버':1, '이데게시':1, '세레티':1,
+  '엘메지':1, '메지':1, '에쥐슈트':1, '냐크란초트':1, '냐크란츠':1, '어런':1, '머치커':1, '냐크란촌':1,
+  '리러':1, '메그베시':1, '레메리':1, '레카낙':1, '테체니':1, '미클로시':1, '민덴':1, '레겔':1,
+  '코란':1, '이시크':1, '에지':1, '테아트':1, '어즈':1, '어우토야발':1, '돌고즈니':1, '문카여':1,
+  '케즈되디크':1, '서카치':1, '벤데게크':1, '쇼크':1, '퀴뢴뵈죄':1, '오르사그보울':1, '버라차고시크':1, '볼도그':1,
+  '어미코르':1, '베세르게트':1, '벤데게켈':1, '어코르':1, '어널머시':1, '이로더이':1, '문카야트':1, '이즈걸머사브':1,
+  '세레트':1, '바샤롤니':1, '베셀게트니':1, '터랄니':1, '볼티':1, '이슈콜라반':1, '페테르네크':1, '케베시':1,
+  '미팅에크':1, '뢰비드':1, '쉬네테케트':1, '메헤트':1, '하재':1, '레겔리트':1, '벤데게크네크':1, '니엘베트':1,
+  '베세르네크':1, '버라차고시':1, '엠베렐':1, '투드':1, '터라르코즈니':1, '유디트낙':1, '사미토게프':1, '케페르뉴트':1,
+  '사미토게페헤즈':1, '페케테':1, '베시':1, '케스펜젤':1, '호스날':1, '케스펜스트':1, '너됴니':1, '어조크':1,
+  '프로발':1, '어우토여':1, '인둘':1, '버인둘':1, '네지':1, '볼토크':1, '야르토크':1, '케슈테크':1,
+  '되은퇴트':1, '부스알':1, '레메르테':1, '케시크':1, '어코르트':1, '케슈니':1, '엘쇠':1, '레기':1,
+  '텐니':1, '죄버레':1, '이덴':1, '엘쾰트외즈니':1, '릴러':1, '치푀트':1, '어커르':1, '벤니':1,
+  '치노시':1, '치푀':1, '치푀볼트번':1, '펠프로바알':1, '엘뢰쇠르':1, '피로시':1, '케녤메시':1, '네지벤외트에제르':1,
+  '포린트':1, '레테시':1, '볼트보올':1, '문카보올':1, '문커헤예엔':1, '어우토파얀':1, '마르크칼':1, '허러드니':1,
+  '어우토파여':1, '투주폴트':1, '메르게시':1, '어우토야반':1, '민디그':1, '주폴트':1, '민덴놉':1, '모토르케레크파르트':1,
+  '헤예트':1, '프로바여':1, '베인디터니':1, '어우토야트':1, '이지':1, '메네트렌데트':1, '바로시':1, '부소크':1,
+  '러슈어크':1, '폰토션':1, '자르너크':1, '우지':1, '호지':1, '엘케슈니':1, '문카볼':1, '켈레크':1,
+  '이소크':1, '어우토믈':1, '메제크':1, '문캄':1, '버조크':1, '투도크':1, '베세르게테크':1, '보레':1,
+  '기리':1, '그와이흐':1, '코기드':1, '부이티':1, '흘루글리드':1, '글레디드':1, '시아라드':1, '이에이호에드':1,
+  '기베일가르':1, '하피스':1, '버라트야트':1, '어바웃':2, '어바우트':2, '어겐':2, '어나더':2, '어너더':2,
+  '비코즈':2, '컴퓨터':2, '컴퓨터즈':2, '디사이드':2, '디사이디드':2, '디사이즈':2, '익사이티드':2, '익사이팅':2,
+  '익스펜시브':3, '익스펙팅':3, '어프레이드':3, '어슬립':2, '어레인지':2, '어레인지즈':2, '캐퍼티어리어':3, '일렉트로닉':4,
+  '일렉트로닉스':4, '인스테드':3, '릴레이티드':2, '릴랙스':2, '투데이':2, '투게더':2, '투모로':2, '버케이션':3,
+  '베지터블':2, '유니버시티':3, '프러페셔널':3, '프리페어링':3, '어클록':2, '어클락':2, '비포':2, '비f포':2,
+  '이그잼즈':3, '프러스트레이티드':5, '피아노':2, '티비':2, '알렉스의':1
+};
+function pronUnits(t) {
+  var u = [], i = 0;
+  while (i < t.length) {
+    var c = t.charAt(i);
+    if ((c === 'v' || c === 'f') && /[가-힣]/.test(t.charAt(i + 1))) { u.push([i, i + 2]); i += 2; }
+    else if (/[가-힣]/.test(c)) { u.push([i, i + 1]); i += 1; }
+    else i += 1;
+  }
+  return u;
+}
+function stressToken(tok) {
+  var base = '', marks = [], i = 0;
+  while (i < tok.length) {
+    if (tok.charAt(i) === '[') {
+      var e = tok.indexOf(']', i);
+      if (e > i) {
+        var tag = tok.slice(i, e + 1);
+        if (tag === '[강]' || tag === '[장]' || tag === '[강·장]') { marks.push({ t: tag, at: base.length }); i = e + 1; continue; }
+      }
+    }
+    base += tok.charAt(i); i += 1;
+  }
+  var units = pronUnits(base);
+  if (!units.length) return base;
+  var idx = -1, longs = {}, a, b;
+  var comb = null, mk = null, stressCount = 0;
+  for (a = 0; a < marks.length; a++) {
+    if (marks[a].t === '[강·장]' && !comb) comb = marks[a];
+    if (marks[a].t === '[강]') { stressCount += 1; if (!mk) mk = marks[a]; }
+  }
+  if (comb) {
+    for (a = 0; a < units.length; a++) if (units[a][1] <= comb.at) idx = a;
+  } else if (mk) {
+    var key = String(base).replace(/[^가-힣vVfF]/g, '');
+    var hit = STRESS_AT[base];
+    if (hit == null) hit = STRESS_AT[key];
+    if (hit != null && hit > 0) idx = Math.min(hit, units.length) - 1;
+    else if (stressCount > 1) idx = 0;
+    else {
+      idx = -1;
+      for (a = 0; a < units.length; a++) if (units[a][0] === mk.at) { idx = a; break; }
+      if (idx < 0) idx = 0;
+    }
+  }
+  for (a = 0; a < marks.length; a++) {
+    if (marks[a].t !== '[장]' && marks[a].t !== '[강·장]') continue;
+    var last = -1, next = -1;
+    for (b = 0; b < units.length; b++) {
+      if (units[b][1] <= marks[a].at) last = b;
+      else if (next < 0 && units[b][0] >= marks[a].at) next = b;
+    }
+    if (last >= 0) longs[last] = 1;
+    else if (next >= 0) longs[next] = 1;
+  }
+  var out = '', prev = 0;
+  for (a = 0; a < units.length; a++) {
+    out += base.slice(prev, units[a][0]);
+    var txt = base.slice(units[a][0], units[a][1]);
+    out += (a === idx) ? '<span class="pron-stress">' + txt + '</span>' : txt;
+    prev = units[a][1];
+    if (longs[a]) out += '-';
+  }
+  return out + base.slice(prev);
+}
+function stressMarkHtml(s) {
+  return esc(String(s == null ? '' : s)).replace(/[^\s<>\[\]&()（）]*(?:\[(?:강·장|[강장])\][^\s<>\[\]&()（）]*)+/g, stressToken);
+}
+/* 피치·성조 태그 — 루트 index.html의 formatTags와 같은 초록 배지로 그린다.
+   [평판]·[첫높]·[중높]·[끝높]·[높평]·[올림]·[낮꺾]·[내림]·[경성]·[높상]·[중평]·[낮내]·[낮상]·[낮평] */
+var TONE_TAG = '(?:높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)';
+/* [높평] 한 개, [낮꺾·올림]처럼 ·로 이어 붙인 묶음까지 배지로 */
+var TAG_TONE_RE = new RegExp('\\[(' + TONE_TAG + '(?:·' + TONE_TAG + ')*)\\]', 'g');
+
 
 /* ════════════════════════════════════════════════════════════
    2. 데이터
@@ -873,7 +985,7 @@ function renderShadow(){
   meta.innerHTML=metaBits();
   var showP=store.showP!==false, showK=store.showK!==false;
   var h='<div class="o">'+esc(s.o)+'</div>';
-  if(s.p&&showP) h+='<div class="p">발음 · '+esc(s.p)+'</div>';
+  if(s.p&&showP) h+='<div class="p">발음 · '+pronHtml(s.p)+'</div>';
   if(s.k&&showK) h+='<div class="k">뜻 · '+esc(s.k)+'</div>';
   h+='<div class="row-wrap" style="margin-top:8px">'+
      '<button class="btn ghost" type="button" data-act="togP">'+(showP?'발음 숨기기':'발음 보기')+'</button>'+
@@ -881,7 +993,7 @@ function renderShadow(){
   if(s.w&&s.w.length){
     h+='<div class="wrow">'+s.w.map(function(w){
       var pron=(w[1]||''), mean=(w[2]||'');
-      return '<span class="wchip"><b>'+esc(w[0])+'</b>'+(pron?' <span>'+esc(pron)+'</span>':'')+(mean?' · '+esc(mean):'')+'</span>';
+      return '<span class="wchip"><b>'+esc(w[0])+'</b>'+(pron?' <span>'+pronHtml(pron)+'</span>':'')+(mean?' · '+esc(mean):'')+'</span>';
     }).join('')+'</div>';
   }
   body.innerHTML=h;
@@ -972,7 +1084,7 @@ function doGrade(){
     h+='</div>';
   }
   h+='<div class="lbl">원문</div><div style="font-size:.95rem;font-weight:700">'+esc(s.o)+'</div>';
-  if(s.p) h+='<div class="p">발음 · '+esc(s.p)+'</div>';
+  if(s.p) h+='<div class="p">발음 · '+pronHtml(s.p)+'</div>';
   if(s.k) h+='<div class="k">뜻 · '+esc(s.k)+'</div>';
   h+='</div>';
   $('dc-grade').innerHTML=h;
@@ -982,7 +1094,7 @@ function revealAnswer(showAll){
   var s=curSent(); if(!s) return;
   var h='<div class="grade" style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a">'+
     '<div class="lbl" style="margin-top:0">정답</div><div style="font-size:1rem;font-weight:800">'+esc(s.o)+'</div>'+
-    (s.p?'<div class="p">발음 · '+esc(s.p)+'</div>':'')+
+    (s.p?'<div class="p">발음 · '+pronHtml(s.p)+'</div>':'')+
     (s.k?'<div class="k">뜻 · '+esc(s.k)+'</div>':'')+'</div>';
   $('dc-grade').innerHTML=h;
   dict.answered=true;
@@ -999,7 +1111,7 @@ function showHint(){
   $('dc-grade').innerHTML='<div class="grade" style="background:#f8fafc;border:1px solid #e2e8f0;color:#334155">'+
     '<div class="lbl" style="margin-top:0">힌트 (글자 수 · 앞 글자)</div>'+
     '<div style="font-size:.95rem;font-weight:800;letter-spacing:.02em">'+mask+'</div>'+
-    (s.p?'<div class="p">발음 · '+esc(s.p)+'</div>':'')+
+    (s.p?'<div class="p">발음 · '+pronHtml(s.p)+'</div>':'')+
     (s.k?'<div class="k">뜻 · '+esc(s.k)+'</div>':'')+'</div>';
 }
 
@@ -1044,14 +1156,14 @@ function renderCloze(newSeed){
   var after=idx>=0?txt.slice(idx+String(word).length):'';
   var shown=cloze.answered?('<b style="color:#1d4ed8">'+esc(word)+'</b>'):('<span class="blank">?</span>');
   var h='<div class="o">'+esc(before)+(idx>=0?shown:' <span class="blank">?</span>')+esc(after)+'</div>';
-  if(s.p){ h+='<div class="p">발음 · '+esc(s.p)+'</div>'; }
+  if(s.p){ h+='<div class="p">발음 · '+pronHtml(s.p)+'</div>'; }
   if(s.k&&cloze.answered){ h+='<div class="k">뜻 · '+esc(s.k)+'</div>'; }
   body.innerHTML=h;
   var acts=$('cz-actions'), fb=$('cz-feedback');
   acts.innerHTML=''; fb.innerHTML='';
   if(cloze.answered){
     fb.innerHTML='<div class="grade '+(cloze.lastOk?'ok':'ng')+'" style="margin-top:9px"><div class="mk">'+(cloze.lastOk?'✅ 정답! ':'✏️ 조금 달라요 — ')+'<b>'+esc(word)+'</b></div>'+
-      (cloze.pron?'<div class="p">발음 · '+esc(cloze.pron)+'</div>':'')+
+      (cloze.pron?'<div class="p">발음 · '+pronHtml(cloze.pron)+'</div>':'')+
       (cloze.mean?'<div class="k">뜻 · '+esc(cloze.mean)+'</div>':'')+
       (s.k?'<div class="k" style="color:#64748b">문장 뜻 · '+esc(s.k)+'</div>':'')+'</div>';
     acts.innerHTML='<button class="btn primary" type="button" data-act="next">다음 문장 →</button>'+
@@ -1111,7 +1223,7 @@ function clozeHint(){
   fb.innerHTML='<div class="grade" style="background:#f8fafc;border:1px solid #e2e8f0;color:#334155">'+
     '<div class="lbl" style="margin-top:0">힌트</div>'+
     '<div style="font-size:.95rem;font-weight:800">'+esc(w[0])+'· · · ('+w.length+'글자)</div>'+
-    (cloze.pron?'<div class="p">발음 · '+esc(cloze.pron)+'</div>':'')+
+    (cloze.pron?'<div class="p">발음 · '+pronHtml(cloze.pron)+'</div>':'')+
     (cloze.mean?'<div class="k">뜻 · '+esc(cloze.mean)+'</div>':'')+'</div>';
 }
 
@@ -1238,7 +1350,7 @@ function renderCardDetail(){
     (lb.sents||[]).slice(0,6).forEach(function(s){
       var url=audioUrlFor(s.o,code);
       h+='<div class="ex"><button class="play" type="button" data-act="explay" data-url="'+esc(url||'')+'">'+(url?'🔊':'🔇')+'</button>'+
-        '<div class="tx"><div class="to">'+esc(s.o)+'</div>'+(s.p?'<div class="tp">'+esc(s.p)+'</div>':'')+
+        '<div class="tx"><div class="to">'+esc(s.o)+'</div>'+(s.p?'<div class="tp">'+pronHtml(s.p)+'</div>':'')+
         (s.k?'<div class="tk">'+esc(s.k)+'</div>':'')+'</div></div>';
     });
     h+='</div>';
@@ -1248,7 +1360,7 @@ function renderCardDetail(){
       qs.forEach(function(s){
         var url=audioUrlFor(s.o,code);
         h+='<div class="ex"><button class="play" type="button" data-act="explay" data-url="'+esc(url||'')+'">'+(url?'🔊':'🔇')+'</button>'+
-          '<div class="tx"><div class="to">'+esc(s.o)+'</div>'+(s.p?'<div class="tp">'+esc(s.p)+'</div>':'')+
+          '<div class="tx"><div class="to">'+esc(s.o)+'</div>'+(s.p?'<div class="tp">'+pronHtml(s.p)+'</div>':'')+
           (s.k?'<div class="tk">'+esc(s.k)+'</div>':'')+'</div></div>';
       });
       h+='</div>';
@@ -1441,8 +1553,8 @@ function buildFlash(){
 }
 function cardTip(c){
   var t=[];
-  if(c.pron&&c.pron.indexOf('[강]')>=0) t.push('[강] 표시 음절을 세게');
-  if(c.pron&&c.pron.indexOf('[장]')>=0) t.push('[장] 표시는 길게');
+  if(c.pron&&/[\[][^\]]*강[^\]]*[\]]/.test(c.pron)) t.push('보라색 밑줄 음절을 세게');
+  if(c.pron&&/[\[]장[\]]/.test(c.pron)) t.push("' - ' 는 길게");
   var cjk=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(c.word);
   t.push((cjk?'글자 ':'철자 ')+(cjk?c.word.length:cleanAnswer(c.word).length)+(cjk?'자':'개'));
   if(c.mean) t.push('뜻 '+c.mean);
@@ -1457,7 +1569,7 @@ function renderFlash(){
   var c=FC.list[FC.i];
   if(!c){ $('fcWord').textContent='단어가 없어요'; return; }
   $('fcWord').textContent=c.word;
-  $('fcPron').textContent=c.pron?('발음 · '+c.pron):'';
+  $('fcPron').innerHTML=c.pron?('발음 · '+pronHtml(c.pron)):'';
   $('fcMean').textContent=c.mean||'(뜻 없음)';
   $('fcEx').innerHTML=(c.sent?'<b>예문</b> · '+esc(c.sent):'')+(c.k?'<br><span style="color:#64748b">'+esc(c.k)+'</span>':'');
   $('fcTip').textContent=cardTip(c);
@@ -1523,7 +1635,7 @@ function renderGrammarBlocks(part){
     }else if(b.t==='l'){
       h+='<ul>'+(b.x||[]).map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';
     }else if(b.t==='ex'){
-      h+='<div class="exp">'+b.x+(b.p?'<div class="pk">'+b.p+'</div>':'')+(b.k?'<div class="kk">'+b.k+'</div>':'')+'</div>';
+      h+='<div class="exp">'+b.x+(b.p?'<div class="pk">'+pronHtml(b.p)+'</div>':'')+(b.k?'<div class="kk">'+b.k+'</div>':'')+'</div>';
     }else if(b.t==='n'){
       h+='<div class="nt">💡 '+(b.x||'')+'</div>';
     }else if(b.x){
@@ -1586,7 +1698,7 @@ function renderTest(force){
     '<span class="tag">'+(curStory?esc(curStory.id):'')+'</span><span class="tag">10문항</span>';
   var h='';
   TS.items.forEach(function(it,i){
-    h+='<div class="q" id="q'+i+'"><div class="qn">'+(i+1)+' / '+TS.items.length+'</div><div class="qt">'+esc(it.q)+(it.sub?'<div style="font-size:.8rem;color:#64748b;font-weight:600;margin-top:2px">'+esc(it.sub)+'</div>':'')+'</div><div class="qo">';
+    h+='<div class="q" id="q'+i+'"><div class="qn">'+(i+1)+' / '+TS.items.length+'</div><div class="qt">'+esc(it.q)+(it.sub?'<div style="font-size:.8rem;color:#64748b;font-weight:600;margin-top:2px">'+pronHtml(it.sub)+'</div>':'')+'</div><div class="qo">';
     it.opts.forEach(function(o,j){
       var sel=TS.picks[i]===j;
       h+='<label class="'+(sel?'sel':'')+'" data-act="tspick" data-i="'+i+'" data-j="'+j+'"><input type="radio" name="q'+i+'"'+(sel?' checked':'')+'><span>'+esc(o)+'</span></label>';
@@ -1697,7 +1809,7 @@ function renderRead(){
   s.forEach(function(x,i){
     var u=audioUrlFor(x.o,store.lang);
     h+='<div class="para"><div class="para-head"><div class="n2">'+(i+1)+'</div><div style="flex:1 1 auto;min-width:0">'+
-      '<div class="po">'+esc(x.o)+'</div>'+(RD.showP&&x.p?'<div class="pp">'+esc(x.p)+'</div>':'')+
+      '<div class="po">'+esc(x.o)+'</div>'+(RD.showP&&x.p?'<div class="pp">'+pronHtml(x.p)+'</div>':'')+
       (RD.showK&&x.k?'<div class="pk2">'+esc(x.k)+'</div>':'')+'</div>'+
       '<button class="btn ghost pbtn" type="button" data-act="rdplay" data-i="'+i+'" style="min-height:34px;padding:0 9px">'+(u?'🔊':'🔇')+'</button></div></div>';
   });
@@ -1723,11 +1835,11 @@ function renderRead(){
     if(!pairs.length){ qbox.innerHTML='<div class="hint">질문을 찾지 못했어요.</div>'; return; }
     qbox.innerHTML=pairs.map(function(p,i){
       return '<div class="para"><div class="po" style="font-size:.95rem">Q'+(i+1)+'. '+esc(p.q.o)+'</div>'+
-        (p.q.p?'<div class="pp">'+esc(p.q.p)+'</div>':'')+
+        (p.q.p?'<div class="pp">'+pronHtml(p.q.p)+'</div>':'')+
         '<div style="margin-top:5px"><button class="btn ghost" type="button" data-act="rdans" data-i="'+i+'" style="min-height:34px">답 보기</button>'+
         '<button class="btn ghost" type="button" data-act="rdqplay" data-i="'+i+'" style="min-height:34px;margin-left:5px">🔊 질문</button></div>'+
         '<div id="rda'+i+'" style="display:none;margin-top:5px;font-size:.88rem;font-weight:700;color:#065f46">'+(p.a?esc(p.a.o):'(답 없음)')+
-        (p.a&&p.a.p?'<div class="pp">'+esc(p.a.p)+'</div>':'')+(p.a&&p.a.k?'<div class="pk2">'+esc(p.a.k)+'</div>':'')+'</div></div>';
+        (p.a&&p.a.p?'<div class="pp">'+pronHtml(p.a.p)+'</div>':'')+(p.a&&p.a.k?'<div class="pk2">'+esc(p.a.k)+'</div>':'')+'</div></div>';
     }).join('');
   });
 }
