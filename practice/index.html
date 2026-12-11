@@ -1558,7 +1558,7 @@ function buildFlash(){
 function cardTip(c){
   var t=[];
   if(c.pron&&/[\[][^\]]*강[^\]]*[\]]/.test(c.pron)) t.push('보라색 밑줄 음절을 세게');
-  if(c.pron&&/[\[]장[\]]/.test(c.pron)) t.push("' - ' 는 길게");
+  if(c.pron&&/[\[]장[\]]/.test(c.pron)) t.push("'-'는 길게");
   var cjk=/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(c.word);
   t.push((cjk?'글자 ':'철자 ')+(cjk?c.word.length:cleanAnswer(c.word).length)+(cjk?'자':'개'));
   if(c.mean) t.push('뜻 '+c.mean);
