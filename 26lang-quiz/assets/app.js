@@ -1876,11 +1876,13 @@ function bindSayList(says) {
 
 /* ---- 공부하기: 가이드 안 검색 ---- */
 const BLOCK_NAME = { h: '제목', p: '설명', l: '목록', tb: '표', ex: '예문', n: '참고' };
+/* 검색·요약에 쓰는 글자에서는 강세·장음 태그를 뺀다([강]·[장]이 화면에 새지 않게) */
+function noStress(s) { return String(s == null ? '' : s).replace(/\[(?:강·장|강|장)\]/g, ''); }
 function studyBlockText(b) {
-  if (b.t === 'h' || b.t === 'p' || b.t === 'n') return plainText(b.x);
+  if (b.t === 'h' || b.t === 'p' || b.t === 'n') return noStress(plainText(b.x));
   if (b.t === 'l') return (b.x || []).map(plainText).join(' · ');
   if (b.t === 'tb') return [].concat(b.h || [], ...(b.r || []).map(r => r)).map(plainText).join(' · ');
-  if (b.t === 'ex') return [b.x, b.p, b.k, b.n].filter(Boolean).map(plainText).join(' · ');
+  if (b.t === 'ex') return noStress([b.x, b.p, b.k, b.n].filter(Boolean).map(plainText).join(' · '));
   return '';
 }
 function studySearch(parts, ql) {
@@ -1938,7 +1940,7 @@ async function renderStudyView(sIdx, s) {
     says.push({ t: plainText(b.x), c: code, n });
     return `<div class="sex">
       <div class="sex-t">${rich(b.x)}${spkBtn('s' + n)}</div>
-      ${b.p ? `<div class="sex-p">${esc(b.p)}</div>` : ''}
+      ${b.p ? `<div class="sex-p">${stressHtml(b.p)}</div>` : ''}
       ${b.k ? `<div class="sex-k">${esc(b.k)}</div>` : ''}
       ${b.n ? `<div class="sex-n">${esc(b.n)}</div>` : ''}
     </div>`;
