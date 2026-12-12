@@ -2913,7 +2913,7 @@ async function renderLibrary() {
       return (f.title + ' ' + f.sub + ' ' + f.badge + ' ' + f.kw).toLowerCase().includes(q);
     });
     const listHtml = list.length ? list.map(f => `<div class="libitem">
-      <div class="libthumb">${f.cat === 'vocab' ? esc(f.label.replace('권', '')) + '<br>권' : f.cat === 'grammar' ? 'G' : f.cat === 'verbs' ? 'V' + esc(f.label.replace('권', '')) : 'K'}</div>
+      <div class="libthumb">${f.cat === 'vocab' ? esc(f.label.replace('권', '')) + '<br>권' : f.cat === 'grammar' ? 'G' : f.cat === 'verbs' ? 'V' + esc(f.label.replace('권', '')) : f.cat === 'story' ? esc(f.label) : 'K'}</div>
       <div class="libbody">
         <div class="libtitle">${esc(f.title)}</div>
         <div class="libsub">${esc(f.sub)}</div>
