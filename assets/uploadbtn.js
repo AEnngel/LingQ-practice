@@ -1,8 +1,9 @@
 /* ============================================================================
    📤 파일 올리기 — 상단 바 단추와 안내 팝업 (1·2·3호 공통)
    - 단추는 연습장 화면을 벗어나지 않고, 안내 팝업만 띄운다.
-   - 팝업의 [🔒 파일 올리러 가기 →] 는 비공개 저장소 AEnngel/- 의 inbox 업로드 화면을
+   - 팝업의 [🔒 파일 올리러 가기 →] 는 비공개 저장소 AEnngel/- 의 inbox 폴더 화면을
      새 탭으로 열 뿐, 이 스크립트가 저장소에 무언가를 쓰지는 않는다.
+     (업로드 화면 /upload/ 는 휴대폰에서 열리지 않아 폴더 화면 /tree/ 로 안내한다.)
    - HTML 에 단추(.gnav-upload)가 이미 있으면 그것을 쓰고, 없으면 만들어 붙인다.
    ========================================================================== */
 (function () {
@@ -10,7 +11,7 @@
   if (window.__uploadBtn) return;
   window.__uploadBtn = 1;
 
-  var UP_URL = 'https://github.com/AEnngel/-/upload/main/inbox';
+  var UP_URL = 'https://github.com/AEnngel/-/tree/main/inbox';
 
   /* ---------------------------------------------------------- 상단 바 단추 */
   var nav = document.querySelector('nav.gnav');
@@ -42,7 +43,7 @@
         '자두살구복숭아가 확인해서 처리해요.</p>' +
       '<span class="up-lock">🔒 외부에 보이지 않는 비공개 공간</span>' +
       '<ol class="up-steps">' +
-        '<li><span class="n">1</span><span>아래 <b>파일 올리러 가기</b>를 누르면 GitHub 파일 올리기 화면이 열려요.</span></li>' +
+        '<li><span class="n">1</span><span>아래 <b>파일 올리러 가기</b>를 누르면 GitHub의 비공개 <b>inbox</b> 폴더가 열려요. 폴더에서 <b>Add file</b> → <b>Upload files</b>를 누르세요.</span></li>' +
         '<li><span class="n">2</span><span>원문·대본 <b>.txt</b> 파일을 창에 끌어다 놓거나 <b>choose your files</b>로 고르세요.</span></li>' +
         '<li><span class="n">3</span><span>맨 아래 초록색 <b>Commit changes</b>를 누르면 올라가요.</span></li>' +
       '</ol>' +
