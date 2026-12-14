@@ -5936,8 +5936,8 @@
     },
     {
      "lb": "",
-     "o": "Folk kan lese på telefone sine, nettbrettne sine, eller på dedikerte e-boklesere som Kindle, hvis de ønsker det.",
-     "p": "포크[강] 칸[강] 레세[강] 포 텔레[강]f오네 시[강]네 네트브레트[강]네 시[강]네 엘[강]레르 포 데디케[강]르테 에-보크[강]레세레 솜 킨[강]들 v이스[강] 디 윈스[강]케르 데",
+     "o": "Folk kan lese på telefonene sine, nettbrettene sine, eller på dedikerte e-boklesere som Kindle, hvis de ønsker det.",
+     "p": "포크[강] 칸[강] 레세[강] 포 텔레[강]f오네네 시[강]네 네트브레[강]테네 시[강]네 엘[강]레르 포 데디케[강]르테 에-보크[강]레세레 솜 킨[강]들 v이스[강] 디 윈스[강]케르 데",
      "k": "사람들은 원하면 자기 휴대폰, 태블릿, 또는 킨들 같은 전용 전자책 리더로 읽을 수 있다.",
      "w": [
       [
@@ -5961,9 +5961,9 @@
        "~에, ~위에"
       ],
       [
-       "telefone",
-       "텔레[강]f오네",
-       "휴대폰 (telefon, 원문 표기)"
+       "telefonene",
+       "텔레[강]f오네네",
+       "휴대폰들 (telefon 복수 정관형)"
       ],
       [
        "sine",
@@ -5971,9 +5971,9 @@
        "자기의 (복수)"
       ],
       [
-       "nettbrettne",
-       "네트브레트[강]네",
-       "태블릿들 (nettbrett, 원문 표기)"
+       "nettbrettene",
+       "네트브레[강]테네",
+       "태블릿들 (nettbrett 복수 정관형)"
       ],
       [
        "sine",
