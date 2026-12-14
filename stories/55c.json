@@ -11916,8 +11916,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Sylwia i Grzegorz chcieliby kupić nowy dom, ponieważ ich dzieci są już prawie dorosłe.",
-     "p": "예덴[강] 실비아[강] 이 그제고시[강] 흐치에리비[강] 쿠피치[강] 노비[강] 돔 포니에바시[강] 이흐[강] 지에치[강] 송 유시[강] 프라비에[강] 도로스왜[강]",
+     "o": "Sylwia i Grzegorz chcieliby kupić nowy dom, ponieważ ich dzieci są już prawie dorosłe.",
+     "p": "실비아[강] 이 그제고시[강] 흐치에리비[강] 쿠피치[강] 노비[강] 돔 포니에바시[강] 이흐[강] 지에치[강] 송 유시[강] 프라비에[강] 도로스왜[강]",
      "k": "실비아와 그제고시는 아이들이 이제 거의 다 컸기 때문에 새 집을 사고 싶어 합니다.",
      "w": [
       [
@@ -12120,8 +12120,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Oszczędzali pieniądze przez wiele lat, aby móc kupić nowy dom.",
-     "p": "드바[강] 오시치엥자리[강] 피에니온제[강] 프셰즈[강] 비엘레[강] 라트[강] 아비[강] 무츠[강] 쿠피치[강] 노비[강] 돔",
+     "o": "Oszczędzali pieniądze przez wiele lat, aby móc kupić nowy dom.",
+     "p": "오시치엥자리[강] 피에니온제[강] 프셰즈[강] 비엘레[강] 라트[강] 아비[강] 무츠[강] 쿠피치[강] 노비[강] 돔",
      "k": "그들은 새 집을 살 수 있도록 여러 해 동안 돈을 모았습니다.",
      "w": [
       [
@@ -12259,8 +12259,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Jeśli chcielibyśmy kupić dom jednorodzinny, musielibyśmy mieszkać daleko od miasta.",
-     "p": "트시[강] 예실리[강] 흐치에리비시미[강] 쿠피치[강] 돔 예드노로진니[강] 무시에리비시미[강] 미에시카치[강] 달레코[강] 오드[강] 미아스타[강]",
+     "o": "Jeśli chcielibyśmy kupić dom jednorodzinny, musielibyśmy mieszkać daleko od miasta.",
+     "p": "예실리[강] 흐치에리비시미[강] 쿠피치[강] 돔 예드노로진니[강] 무시에리비시미[강] 미에시카치[강] 달레코[강] 오드[강] 미아스타[강]",
      "k": "단독주택을 사려면 도시에서 멀리 살아야 했습니다.",
      "w": [
       [
@@ -12428,8 +12428,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Przejrzeli listę mieszkań, ale były one zbyt małe lub w dzielnicy, która im się nie podobała.",
-     "p": "치테리[강] 프시에이지에리[강] 리스테[강] 미에슈칸[강] 알레[강] 브위[강] 오네[강] 즈비트[강] 마웨[강] 룹 브 지엘니치[강] 크투라[강] 임 시엥[강] 니에[강] 포도바와[강]",
+     "o": "Przejrzeli listę mieszkań, ale były one zbyt małe lub w dzielnicy, która im się nie podobała.",
+     "p": "프시에이지에리[강] 리스테[강] 미에슈칸[강] 알레[강] 브위[강] 오네[강] 즈비트[강] 마웨[강] 룹 브 지엘니치[강] 크투라[강] 임 시엥[강] 니에[강] 포도바와[강]",
      "k": "그들은 아파트 목록을 살펴보았지만, 너무 작거나 마음에 들지 않는 동네에 있었습니다.",
      "w": [
       [
@@ -12672,8 +12672,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Chcieliśmy kupić nowy dom, ponieważ dwójka naszych dzieci była już dorosła.",
-     "p": "피엔치[강] 흐치에리시미[강] 쿠피치[강] 노비[강] 돔 포니에바시[강] 드부이카[강] 나시흐[강] 지에치[강] 브우아[강] 유시[강] 도로스와[강]",
+     "o": "Chcieliśmy kupić nowy dom, ponieważ dwójka naszych dzieci była już dorosła.",
+     "p": "흐치에리시미[강] 쿠피치[강] 노비[강] 돔 포니에바시[강] 드부이카[강] 나시흐[강] 지에치[강] 브우아[강] 유시[강] 도로스와[강]",
      "k": "우리는 아이 둘이 이미 다 컸기 때문에 새 집을 사고 싶었습니다.",
      "w": [
       [
@@ -12821,8 +12821,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Wpadliśmy na pomysł, że moglibyśmy wynająć dom.",
-     "p": "세시치[강] 프파들리시미[강] 나 포미스우[강] 제 모글리비시미[강] 비나용치[강] 돔",
+     "o": "Wpadliśmy na pomysł, że moglibyśmy wynająć dom.",
+     "p": "프파들리시미[강] 나 포미스우[강] 제 모글리비시미[강] 비나용치[강] 돔",
      "k": "우리는 집을 세내 볼 수도 있겠다고 생각했습니다.",
      "w": [
       [
@@ -12935,8 +12935,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Po dłuższym zastanowieniu zdecydowaliśmy, że chcemy mieć swój własny dom.",
-     "p": "시에뎀[강] 포 드우시심[강] 자스타노비에니우[강] 즈데치도바리시미[강] 제 흐체미[강] 미에치[강] 스부이[강] 브와스니[강] 돔",
+     "o": "Po dłuższym zastanowieniu zdecydowaliśmy, że chcemy mieć swój własny dom.",
+     "p": "포 드우시심[강] 자스타노비에니우[강] 즈데치도바리시미[강] 제 흐체미[강] 미에치[강] 스부이[강] 브와스니[강] 돔",
      "k": "오래 고민한 끝에 우리는 자기 집을 갖고 싶다고 결정했습니다.",
      "w": [
       [
@@ -13094,8 +13094,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: W końcu zdecydowaliśmy, że przeprowadzimy się do mniejszego miasta.",
-     "p": "오시엠[강] 브 콘추[강] 즈데치도바리시미[강] 제 프시에프로바지미[강] 시엥[강] 도 므니에이시에고[강] 미아스타[강]",
+     "o": "W końcu zdecydowaliśmy, że przeprowadzimy się do mniejszego miasta.",
+     "p": "브 콘추[강] 즈데치도바리시미[강] 제 프시에프로바지미[강] 시엥[강] 도 므니에이시에고[강] 미아스타[강]",
      "k": "결국 우리는 더 작은 도시로 이사하기로 했습니다.",
      "w": [
       [

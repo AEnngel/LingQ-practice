@@ -11128,8 +11128,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Moi rodzice powiedzieli mi, że muszę iść na studia.",
-     "p": "예덴[강] 모이[강] 로치체[강] 포비에지에리[강] 미 제 무셰[강] 이시치[강] 나 스투디아[강]",
+     "o": "Moi rodzice powiedzieli mi, że muszę iść na studia.",
+     "p": "모이[강] 로치체[강] 포비에지에리[강] 미 제 무셰[강] 이시치[강] 나 스투디아[강]",
      "k": "부모님은 내가 대학에 가야 한다고 말씀하셨습니다.",
      "w": [
       [
@@ -11262,8 +11262,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Moi rodzice powiedzieli mi, że jeśli ukończę studia, będę mógł dostać dobrą pracę.",
-     "p": "드바[강] 모이[강] 로치체[강] 포비에지에리[강] 미 제 예실리[강] 우코니치엥[강] 스투디아[강] 벵데[강] 무구우[강] 도스타치[강] 도브롱[강] 프라쳉[강]",
+     "o": "Moi rodzice powiedzieli mi, że jeśli ukończę studia, będę mógł dostać dobrą pracę.",
+     "p": "모이[강] 로치체[강] 포비에지에리[강] 미 제 예실리[강] 우코니치엥[강] 스투디아[강] 벵데[강] 무구우[강] 도스타치[강] 도브롱[강] 프라쳉[강]",
      "k": "부모님은 내가 대학을 마치면 좋은 일자리를 얻을 수 있다고 말씀하셨습니다.",
      "w": [
       [
@@ -11471,8 +11471,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Jednak, ostatnio moja znajoma powiedziała mi o kursach, które można zrobić online.",
-     "p": "트시[강] 예드나크[강] 오스타트니오[강] 모야[강] 즈나요마[강] 포비에지아와[강] 미 오 쿠르사흐[강] 크투레[강] 모지나[강] 즈로비치[강] 온라인[강]",
+     "o": "Jednak, ostatnio moja znajoma powiedziała mi o kursach, które można zrobić online.",
+     "p": "예드나크[강] 오스타트니오[강] 모야[강] 즈나요마[강] 포비에지아와[강] 미 오 쿠르사흐[강] 크투레[강] 모지나[강] 즈로비치[강] 온라인[강]",
      "k": "그런데 최근에 아는 사람이 온라인으로 들을 수 있는 강좌에 대해 알려 주었습니다.",
      "w": [
       [
@@ -11640,8 +11640,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Moja znajoma powiedziała mi, że mógłbym studiować moje ulubione przedmioty online.",
-     "p": "치테리[강] 모야[강] 즈나요마[강] 포비에지아와[강] 미 제 무구우빔[강] 스투디오바치[강] 모예[강] 우루비오네[강] 프시에드미오티[강] 온라인[강]",
+     "o": "Moja znajoma powiedziała mi, że mógłbym studiować moje ulubione przedmioty online.",
+     "p": "모야[강] 즈나요마[강] 포비에지아와[강] 미 제 무구우빔[강] 스투디오바치[강] 모예[강] 우루비오네[강] 프시에드미오티[강] 온라인[강]",
      "k": "내 아는 사람은 내가 좋아하는 과목을 온라인으로 공부할 수 있다고 말했습니다.",
      "w": [
       [
@@ -11799,8 +11799,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Jeśli pójdziesz na studia, otrzymasz stopień naukowy.",
-     "p": "피엔치[강] 예실리[강] 푸이지에시[강] 나 스투디아[강] 오트시마시[강] 스토피에니[강] 나우코비[강]",
+     "o": "Jeśli pójdziesz na studia, otrzymasz stopień naukowy.",
+     "p": "예실리[강] 푸이지에시[강] 나 스투디아[강] 오트시마시[강] 스토피에니[강] 나우코비[강]",
      "k": "대학에 가면 학위를 받게 된다.",
      "w": [
       [
@@ -11923,8 +11923,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Jeśli będziesz studiował online, nauczysz się tego samego i za mniejsze pieniądze.",
-     "p": "세시치[강] 예실리[강] 벵지에시[강] 스투디오바우[강] 온라인[강] 나우치시[강] 시엥[강] 테고[강] 사메고[강] 이 자 므니에이시에[강] 피에니온제[강]",
+     "o": "Jeśli będziesz studiował online, nauczysz się tego samego i za mniejsze pieniądze.",
+     "p": "예실리[강] 벵지에시[강] 스투디오바우[강] 온라인[강] 나우치시[강] 시엥[강] 테고[강] 사메고[강] 이 자 므니에이시에[강] 피에니온제[강]",
      "k": "온라인으로 공부하면 같은 것을 더 적은 돈으로 배우게 됩니다.",
      "w": [
       [
@@ -12117,8 +12117,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Może powinieneś spróbować i jednego, i drugiego.",
-     "p": "시에뎀[강] 모제[강] 포비니에네시[강] 스프루보바치[강] 이 예드네고[강] 이 드루기에고[강]",
+     "o": "Może powinieneś spróbować i jednego, i drugiego.",
+     "p": "모제[강] 포비니에네시[강] 스프루보바치[강] 이 예드네고[강] 이 드루기에고[강]",
      "k": "어쩌면 둘 다 해 보는 것이 좋겠다.",
      "w": [
       [
@@ -12226,8 +12226,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Jeśli spróbujesz i jednego, i drugiego, wtedy będziesz wiedział co ci bardziej odpowiada.",
-     "p": "오시엠[강] 예실리[강] 스프루부예시[강] 이 예드네고[강] 이 드루기에고[강] 브테디[강] 벵지에시[강] 비에지아우[강] 초 치 바르지에이[강] 오트포비아다[강]",
+     "o": "Jeśli spróbujesz i jednego, i drugiego, wtedy będziesz wiedział co ci bardziej odpowiada.",
+     "p": "예실리[강] 스프루부예시[강] 이 예드네고[강] 이 드루기에고[강] 브테디[강] 벵지에시[강] 비에지아우[강] 초 치 바르지에이[강] 오트포비아다[강]",
      "k": "둘 다 해 보면 무엇이 너에게 더 맞는지 알게 될 것입니다.",
      "w": [
       [

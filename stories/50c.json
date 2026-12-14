@@ -7428,8 +7428,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Marcin układa swój plan zajęć na studiach.",
-     "p": "예덴[강] 마르친[강] 우크와다[강] 스부이[강] 플란[강] 자엥치[강] 나 스투디아흐[강]",
+     "o": "Marcin układa swój plan zajęć na studiach.",
+     "p": "마르친[강] 우크와다[강] 스부이[강] 플란[강] 자엥치[강] 나 스투디아흐[강]",
      "k": "마르친은 대학 수강 계획을 짭니다.",
      "w": [
       [
@@ -7537,8 +7537,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Ma on zamiar ukończyć studia na koniec tego roku.",
-     "p": "드바[강] 마 온 자미아르[강] 우코니치치[강] 스투디아[강] 나 코니에츠[강] 테고[강] 로쿠[강]",
+     "o": "Ma on zamiar ukończyć studia na koniec tego roku.",
+     "p": "마 온 자미아르[강] 우코니치치[강] 스투디아[강] 나 코니에츠[강] 테고[강] 로쿠[강]",
      "k": "그는 올해 말에 대학을 마칠 생각입니다.",
      "w": [
       [
@@ -7681,8 +7681,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Dlatego też, Marcin musi wybrać odpowiednią liczbę zajęć.",
-     "p": "트시[강] 들라테고[강] 테시[강] 마르친[강] 무시[강] 브이브라치[강] 오트포비에드니옹[강] 리치벵[강] 자엥치[강]",
+     "o": "Dlatego też, Marcin musi wybrać odpowiednią liczbę zajęć.",
+     "p": "들라테고[강] 테시[강] 마르친[강] 무시[강] 브이브라치[강] 오트포비에드니옹[강] 리치벵[강] 자엥치[강]",
      "k": "그래서 마르친은 알맞은 수의 수업을 골라야 합니다.",
      "w": [
       [
@@ -7800,8 +7800,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Jedne z zajęć, które wybrał to socjologia.",
-     "p": "치테리[강] 예드네[강] 즈 자엥치[강] 크투레[강] 브브라우[강] 토 소츠요로기아[강]",
+     "o": "Jedne z zajęć, które wybrał to socjologia.",
+     "p": "예드네[강] 즈 자엥치[강] 크투레[강] 브브라우[강] 토 소츠요로기아[강]",
      "k": "그가 고른 수업 중 하나는 사회학입니다.",
      "w": [
       [
@@ -7914,8 +7914,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Wszyscy studiują na kierunku humanistycznym.",
-     "p": "피엔치[강] 프시시치[강] 스투디우용[강] 나 키에룬쿠[강] 후마니스티치님[강]",
+     "o": "Wszyscy studiują na kierunku humanistycznym.",
+     "p": "프시시치[강] 스투디우용[강] 나 키에룬쿠[강] 후마니스티치님[강]",
      "k": "모두가 인문 계열에서 공부합니다.",
      "w": [
       [
@@ -8018,8 +8018,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Studenci muszą uczęszczać na zajęcia z socjologii, by móc ukończyć studia.",
-     "p": "세시치[강] 스투덴치[강] 무시옹[강] 우치엥시치아치[강] 나 자엥치아[강] 즈 소츠요로기이[강] 브이[강] 무츠[강] 우코니치치[강] 스투디아[강]",
+     "o": "Studenci muszą uczęszczać na zajęcia z socjologii, by móc ukończyć studia.",
+     "p": "스투덴치[강] 무시옹[강] 우치엥시치아치[강] 나 자엥치아[강] 즈 소츠요로기이[강] 브이[강] 무츠[강] 우코니치치[강] 스투디아[강]",
      "k": "학생들은 대학을 마치기 위해 사회학 수업에 나가야 합니다.",
      "w": [
       [
@@ -8192,8 +8192,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Studenci nie wiedzą, dlaczego te zajęcia są obowiązkowe.",
-     "p": "시에뎀[강] 스투덴치[강] 니에[강] 비에종[강] 들라체고[강] 테 자엥치아[강] 송 오보비옹스코베[강]",
+     "o": "Studenci nie wiedzą, dlaczego te zajęcia są obowiązkowe.",
+     "p": "스투덴치[강] 니에[강] 비에종[강] 들라체고[강] 테 자엥치아[강] 송 오보비옹스코베[강]",
      "k": "학생들은 왜 이 수업이 필수인지 모릅니다.",
      "w": [
       [
@@ -8336,8 +8336,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Studenci mają nadzieję, że socjologia nie będzie zbyt nudna.",
-     "p": "오시엠[강] 스투덴치[강] 마용[강] 나지에이엥[강] 제 소츠요로기아[강] 니에[강] 벵지에[강] 즈비트[강] 누드나[강]",
+     "o": "Studenci mają nadzieję, że socjologia nie będzie zbyt nudna.",
+     "p": "스투덴치[강] 마용[강] 나지에이엥[강] 제 소츠요로기아[강] 니에[강] 벵지에[강] 즈비트[강] 누드나[강]",
      "k": "학생들은 사회학이 너무 지루하지 않기를 바랍니다.",
      "w": [
       [

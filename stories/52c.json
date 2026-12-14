@@ -9925,8 +9925,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Jej wnuczka urodziła niedawno dziecko!",
-     "p": "예덴[강] 예이[강] 브누치카[강] 우로지와[강] 니에다브노[강] 지에츠코[강]",
+     "o": "Jej wnuczka urodziła niedawno dziecko!",
+     "p": "예이[강] 브누치카[강] 우로지와[강] 니에다브노[강] 지에츠코[강]",
      "k": "그녀의 손녀가 최근에 아기를 낳았습니다!",
      "w": [
       [
@@ -10019,8 +10019,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Przyniosła dziś swojego synka do ich domu.",
-     "p": "드바[강] 프시니오스와[강] 지시[강] 스보예고[강] 신카[강] 도 이흐[강] 도무[강]",
+     "o": "Przyniosła dziś swojego synka do ich domu.",
+     "p": "프시니오스와[강] 지시[강] 스보예고[강] 신카[강] 도 이흐[강] 도무[강]",
      "k": "그녀는 오늘 아들을 그들의 집으로 데려왔습니다.",
      "w": [
       [
@@ -10143,8 +10143,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Przyniosła dziś swojego synka do ich domu, aby mogli go zobaczyć po raz pierwszy.",
-     "p": "트시[강] 프시니오스와[강] 지시[강] 스보예고[강] 신카[강] 도 이흐[강] 도무[강] 아비[강] 모글리[강] 고 조바치치[강] 포 라즈[강] 피에르프시[강]",
+     "o": "Przyniosła dziś swojego synka do ich domu, aby mogli go zobaczyć po raz pierwszy.",
+     "p": "프시니오스와[강] 지시[강] 스보예고[강] 신카[강] 도 이흐[강] 도무[강] 아비[강] 모글리[강] 고 조바치치[강] 포 라즈[강] 피에르프시[강]",
      "k": "그녀는 그들이 처음으로 아기를 볼 수 있도록 오늘 아들을 그들의 집으로 데려왔습니다.",
      "w": [
       [
@@ -10337,8 +10337,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Ona zapomniała jak małe mogą być noworodki.",
-     "p": "치테리[강] 오나[강] 자폼니아와[강] 야크[강] 마웨[강] 모공[강] 브치[강] 노보로트키[강]",
+     "o": "Ona zapomniała jak małe mogą być noworodki.",
+     "p": "오나[강] 자폼니아와[강] 야크[강] 마웨[강] 모공[강] 브치[강] 노보로트키[강]",
      "k": "그녀는 신생아가 얼마나 작은지 잊고 있었습니다.",
      "w": [
       [
@@ -10451,8 +10451,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Wnuczek mało co płakał podczas odwiedzin.",
-     "p": "피엔치[강] 브누치에크[강] 마우오[강] 초 프와카우[강] 포드차스[강] 오드비에진[강]",
+     "o": "Wnuczek mało co płakał podczas odwiedzin.",
+     "p": "브누치에크[강] 마우오[강] 초 프와카우[강] 포드차스[강] 오드비에진[강]",
      "k": "아기는 방문 동안 거의 울지 않았습니다.",
      "w": [
       [
@@ -10570,8 +10570,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Każdy zmieniał się po kolei, by go potrzymać.",
-     "p": "세시치[강] 카지디[강] 즈미에니아우[강] 시엥[강] 포 코레이[강] 브이[강] 고 포트시마치[강]",
+     "o": "Każdy zmieniał się po kolei, by go potrzymać.",
+     "p": "카지디[강] 즈미에니아우[강] 시엥[강] 포 코레이[강] 브이[강] 고 포트시마치[강]",
      "k": "모두가 차례로 아기를 안아 보았습니다.",
      "w": [
       [
@@ -10719,8 +10719,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Oni nawet pomogli zmienić mu pieluchę.",
-     "p": "시에뎀[강] 오니[강] 나베트[강] 포모글리[강] 즈미에니치[강] 무 피에루헹[강]",
+     "o": "Oni nawet pomogli zmienić mu pieluchę.",
+     "p": "오니[강] 나베트[강] 포모글리[강] 즈미에니치[강] 무 피에루헹[강]",
      "k": "그들은 심지어 기저귀를 갈아 주기까지 도왔습니다.",
      "w": [
       [
@@ -10828,8 +10828,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Wcale nie tęsknią za zmienianiem pieluch.",
-     "p": "오시엠[강] 브찰레[강] 니에[강] 텡스크니옹[강] 자 즈미에니아니엠[강] 피에루흐[강]",
+     "o": "Wcale nie tęsknią za zmienianiem pieluch.",
+     "p": "브찰레[강] 니에[강] 텡스크니옹[강] 자 즈미에니아니엠[강] 피에루흐[강]",
      "k": "그들은 기저귀 가는 일을 전혀 그리워하지 않습니다.",
      "w": [
       [

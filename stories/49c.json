@@ -10123,8 +10123,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Od dwóch godzin próbuję zasnąć.",
-     "p": "예덴[강] 오드[강] 드부흐[강] 고진[강] 프루부예[강] 자스농치[강]",
+     "o": "Od dwóch godzin próbuję zasnąć.",
+     "p": "오드[강] 드부흐[강] 고진[강] 프루부예[강] 자스농치[강]",
      "k": "두 시간째 나는 잠들려고 애쓰고 있습니다.",
      "w": [
       [
@@ -10222,8 +10222,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Nie mogę zmrużyć oka.",
-     "p": "드바[강] 니에[강] 모겡[강] 즘루지치[강] 오카[강]",
+     "o": "Nie mogę zmrużyć oka.",
+     "p": "니에[강] 모겡[강] 즘루지치[강] 오카[강]",
      "k": "나는 눈을 붙일 수가 없습니다.",
      "w": [
       [
@@ -10306,8 +10306,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Cały czas myślę o tym co się dziś wydarzyło.",
-     "p": "트시[강] 차위[강] 차스[강] 미슬렝[강] 오 팀 초 시엥[강] 지시[강] 비다지워[강]",
+     "o": "Cały czas myślę o tym co się dziś wydarzyło.",
+     "p": "차위[강] 차스[강] 미슬렝[강] 오 팀 초 시엥[강] 지시[강] 비다지워[강]",
      "k": "나는 계속 오늘 있었던 일을 생각합니다.",
      "w": [
       [
@@ -10450,8 +10450,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Zastanawiam się cały czas czy dobrze mi poszło.",
-     "p": "치테리[강] 자스타나비암[강] 시엥[강] 차위[강] 차스[강] 치 도브제[강] 미 포시워[강]",
+     "o": "Zastanawiam się cały czas czy dobrze mi poszło.",
+     "p": "자스타나비암[강] 시엥[강] 차위[강] 차스[강] 치 도브제[강] 미 포시워[강]",
      "k": "나는 계속 내가 잘했는지 생각하고 있습니다.",
      "w": [
       [
@@ -10589,8 +10589,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Zastanawiałeś się czy będziesz w stanie dogadać się ze współpracownikami.",
-     "p": "피엔치[강] 자스타나비아왜시[강] 시엥[강] 치 벵지에시[강] 브 스타니에[강] 도가다치[강] 시엥[강] 제 프스푸우프라초브니카미[강]",
+     "o": "Zastanawiałeś się czy będziesz w stanie dogadać się ze współpracownikami.",
+     "p": "자스타나비아왜시[강] 시엥[강] 치 벵지에시[강] 브 스타니에[강] 도가다치[강] 시엥[강] 제 프스푸우프라초브니카미[강]",
      "k": "너는 동료들과 잘 지낼 수 있을지 고민했습니다.",
      "w": [
       [
@@ -10733,8 +10733,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Podczas rekrutacji, powiedziano ci, że masz bardzo dobre kwalifikacje.",
-     "p": "세시치[강] 포드차스[강] 레크루타츠이[강] 포비에지아노[강] 치 제 마시[강] 바르조[강] 도브레[강] 크바리피카츠예[강]",
+     "o": "Podczas rekrutacji, powiedziano ci, że masz bardzo dobre kwalifikacje.",
+     "p": "포드차스[강] 레크루타츠이[강] 포비에지아노[강] 치 제 마시[강] 바르조[강] 도브레[강] 크바리피카츠예[강]",
      "k": "채용 과정에서 너는 자질이 아주 좋다는 말을 들었다.",
      "w": [
       [
@@ -10887,8 +10887,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Wydawało ci się, że pierwszy dzień w pracy powinien być o wiele łatwiejszy.",
-     "p": "시에뎀[강] 비다바워[강] 치 시엥[강] 제 피에르프시[강] 젠 브 프라치[강] 포비니엔[강] 브치[강] 오 비엘레[강] 와트비에이시[강]",
+     "o": "Wydawało ci się, że pierwszy dzień w pracy powinien być o wiele łatwiejszy.",
+     "p": "비다바워[강] 치 시엥[강] 제 피에르프시[강] 젠 브 프라치[강] 포비니엔[강] 브치[강] 오 비엘레[강] 와트비에이시[강]",
      "k": "너는 첫 출근일이 훨씬 수월해야 한다고 생각했습니다.",
      "w": [
       [
@@ -11076,8 +11076,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Pomyślałeś, że powinieneś zapisać w notatniku, jak się czujesz.",
-     "p": "오시엠[강] 포미시라왜시[강] 제 포비니에네시[강] 자피사치[강] 브 노타트니쿠[강] 야크[강] 시엥[강] 치우예시[강]",
+     "o": "Pomyślałeś, że powinieneś zapisać w notatniku, jak się czujesz.",
+     "p": "포미시라왜시[강] 제 포비니에네시[강] 자피사치[강] 브 노타트니쿠[강] 야크[강] 시엥[강] 치우예시[강]",
      "k": "너는 수첩에 지금 기분을 적어 두어야겠다고 생각했습니다.",
      "w": [
       [

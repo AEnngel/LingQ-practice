@@ -9889,8 +9889,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Małgorzata jest menagerem od spraw marketingu w firmie produkcyjnej.",
-     "p": "예덴[강] 마우고지아타[강] 예스트[강] 메나게렘[강] 오드[강] 스프라프[강] 마르케틴구[강] 브 피르미에[강] 프로두크치이네이[강]",
+     "o": "Małgorzata jest menagerem od spraw marketingu w firmie produkcyjnej.",
+     "p": "마우고지아타[강] 예스트[강] 메나게렘[강] 오드[강] 스프라프[강] 마르케틴구[강] 브 피르미에[강] 프로두크치이네이[강]",
      "k": "마우고자타는 제조 회사의 마케팅 매니저입니다.",
      "w": [
       [
@@ -10018,8 +10018,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Jest przekonana, że jest to odpowiedni czas by rozbudować firmę i otworzyć oddziały za granicą.",
-     "p": "드바[강] 예스트[강] 프시에코나나[강] 제 예스트[강] 토 오트포비에드니[강] 차스[강] 브이[강] 로즈부도바치[강] 피르멩[강] 이 오트보지치[강] 오드지아위[강] 자 그라니총[강]",
+     "o": "Jest przekonana, że jest to odpowiedni czas by rozbudować firmę i otworzyć oddziały za granicą.",
+     "p": "예스트[강] 프시에코나나[강] 제 예스트[강] 토 오트포비에드니[강] 차스[강] 브이[강] 로즈부도바치[강] 피르멩[강] 이 오트보지치[강] 오드지아위[강] 자 그라니총[강]",
      "k": "그녀는 회사를 확장하고 해외 지점을 열 적기라고 확신합니다.",
      "w": [
       [
@@ -10222,8 +10222,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Poszczególne kraje zagraniczne mają znakomitych dostawców części.",
-     "p": "트시[강] 포시치에굴네[강] 크라예[강] 자그라니치네[강] 마용[강] 즈나코미티흐[강] 도스타프추프[강] 치엥시치[강]",
+     "o": "Poszczególne kraje zagraniczne mają znakomitych dostawców części.",
+     "p": "포시치에굴네[강] 크라예[강] 자그라니치네[강] 마용[강] 즈나코미티흐[강] 도스타프추프[강] 치엥시치[강]",
      "k": "각 해외 국가들은 훌륭한 부품 공급업체를 가지고 있습니다.",
      "w": [
       [
@@ -10346,8 +10346,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Otworzenie oddziałów za granicą spowoduje wzrost sprzedaży i zredukowanie kosztów w tym samym czasie.",
-     "p": "치테리[강] 오트보지에니에[강] 오드지아우프[강] 자 그라니총[강] 스포보두예[강] 브즈로스트[강] 스프시에다지[강] 이 즈레두코바니에[강] 코시투프[강] 브 팀 사밈[강] 차시에[강]",
+     "o": "Otworzenie oddziałów za granicą spowoduje wzrost sprzedaży i zredukowanie kosztów w tym samym czasie.",
+     "p": "오트보지에니에[강] 오드지아우프[강] 자 그라니총[강] 스포보두예[강] 브즈로스트[강] 스프시에다지[강] 이 즈레두코바니에[강] 코시투프[강] 브 팀 사밈[강] 차시에[강]",
      "k": "해외 지점을 열면 매출이 늘고 동시에 비용이 줄어듭니다.",
      "w": [
       [
@@ -10540,8 +10540,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Wiedziałam, że musiałam znaleźć pracowników z lokalnym doświadczeniem, którzy byliby mi w stanie pomóc.",
-     "p": "피엔치[강] 비에지아왐[강] 제 무시아왐[강] 즈날레시치[강] 프라초브니쿠프[강] 즈 로칼님[강] 도시비아트치에니엠[강] 크투지[강] 비리비[강] 미 브 스타니에[강] 포무츠[강]",
+     "o": "Wiedziałam, że musiałam znaleźć pracowników z lokalnym doświadczeniem, którzy byliby mi w stanie pomóc.",
+     "p": "비에지아왐[강] 제 무시아왐[강] 즈날레시치[강] 프라초브니쿠프[강] 즈 로칼님[강] 도시비아트치에니엠[강] 크투지[강] 비리비[강] 미 브 스타니에[강] 포무츠[강]",
      "k": "나는 나를 도와줄 현지 경험이 있는 직원을 찾아야 한다는 것을 알고 있었습니다.",
      "w": [
       [
@@ -10709,8 +10709,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Odwiedziłam większość ważnych zagranicznych rynków.",
-     "p": "세시치[강] 오드비에지왐[강] 비엥크쇼시치[강] 바지니흐[강] 자그라니치니흐[강] 린쿠프[강]",
+     "o": "Odwiedziłam większość ważnych zagranicznych rynków.",
+     "p": "오드비에지왐[강] 비엥크쇼시치[강] 바지니흐[강] 자그라니치니흐[강] 린쿠프[강]",
      "k": "나는 주요 해외 시장 대부분을 방문했습니다.",
      "w": [
       [
@@ -10818,8 +10818,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Zdecydowałam się zapytać zagranicznych klientów o radę.",
-     "p": "시에뎀[강] 스데치도바왐[강] 시엥[강] 자피타치[강] 자그라니치니흐[강] 클리엔투프[강] 오 라뎅[강]",
+     "o": "Zdecydowałam się zapytać zagranicznych klientów o radę.",
+     "p": "스데치도바왐[강] 시엥[강] 자피타치[강] 자그라니치니흐[강] 클리엔투프[강] 오 라뎅[강]",
      "k": "나는 해외 고객들에게 조언을 구하기로 했습니다.",
      "w": [
       [
@@ -10947,8 +10947,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Zajęłoby mi to dużo czasu by zbadać zagraniczny rynek.",
-     "p": "오시엠[강] 자옝워비[강] 미 토 두조[강] 차수[강] 브이[강] 즈바다치[강] 자그라니치니[강] 리네크[강]",
+     "o": "Zajęłoby mi to dużo czasu by zbadać zagraniczny rynek.",
+     "p": "자옝워비[강] 미 토 두조[강] 차수[강] 브이[강] 즈바다치[강] 자그라니치니[강] 리네크[강]",
      "k": "해외 시장을 조사하는 데 많은 시간이 걸릴 것입니다.",
      "w": [
       [

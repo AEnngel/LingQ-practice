@@ -10363,8 +10363,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Joasia niedawno zaczęła nową pracę.",
-     "p": "예덴[강] 조아시아[강] 니에다브노[강] 자첸와[강] 노봉[강] 프라쳉[강]",
+     "o": "Joasia niedawno zaczęła nową pracę.",
+     "p": "조아시아[강] 니에다브노[강] 자첸와[강] 노봉[강] 프라쳉[강]",
      "k": "요아샤는 최근에 새 일을 시작했습니다.",
      "w": [
       [
@@ -10462,8 +10462,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Joasia bardzo lubi swoją nową pracę.",
-     "p": "드바[강] 조아시아[강] 바르조[강] 루비[강] 스보용[강] 노봉[강] 프라쳉[강]",
+     "o": "Joasia bardzo lubi swoją nową pracę.",
+     "p": "조아시아[강] 바르조[강] 루비[강] 스보용[강] 노봉[강] 프라쳉[강]",
      "k": "요아샤는 자기 새 일을 아주 좋아합니다.",
      "w": [
       [
@@ -10581,8 +10581,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: Joasia miewa ostatnio trochę problemów ze swoim szefem.",
-     "p": "트시[강] 조아시아[강] 미에바[강] 오스타트니오[강] 트로헹[강] 프로블레무프[강] 제 스보임[강] 셰펨[강]",
+     "o": "Joasia miewa ostatnio trochę problemów ze swoim szefem.",
+     "p": "조아시아[강] 미에바[강] 오스타트니오[강] 트로헹[강] 프로블레무프[강] 제 스보임[강] 셰펨[강]",
      "k": "요아샤는 요즘 상사와 조금 문제가 있습니다.",
      "w": [
       [
@@ -10715,8 +10715,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Gdy Joasia próbuje się odezwać podczas spotkań, szef nie pozwala jej nic powiedzieć.",
-     "p": "치테리[강] 그디[강] 조아시아[강] 프루부예[강] 시엥[강] 오데즈바치[강] 포드차스[강] 스폿카인[강] 셰프[강] 니에[강] 포즈바라[강] 예이[강] 니츠[강] 포비에지에치[강]",
+     "o": "Gdy Joasia próbuje się odezwać podczas spotkań, szef nie pozwala jej nic powiedzieć.",
+     "p": "그디[강] 조아시아[강] 프루부예[강] 시엥[강] 오데즈바치[강] 포드차스[강] 스폿카인[강] 셰프[강] 니에[강] 포즈바라[강] 예이[강] 니츠[강] 포비에지에치[강]",
      "k": "회의 중에 요아샤가 말을 꺼내려 하면 상사는 그녀에게 아무 말도 하지 못하게 합니다.",
      "w": [
       [
@@ -10894,8 +10894,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Chciałabym, żeby szef dał mi szansę, bym mogła się wypowiedzieć.",
-     "p": "피엔치[강] 흐치아와빔[강] 제비[강] 셰프[강] 다우[강] 미 시안셍[강] 빔 모그와[강] 시엥[강] 비포비에지에치[강]",
+     "o": "Chciałabym, żeby szef dał mi szansę, bym mogła się wypowiedzieć.",
+     "p": "흐치아와빔[강] 제비[강] 셰프[강] 다우[강] 미 시안셍[강] 빔 모그와[강] 시엥[강] 비포비에지에치[강]",
      "k": "나는 상사가 내게 의견을 말할 기회를 주기를 바랍니다.",
      "w": [
       [
@@ -11033,8 +11033,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Chciałabym, aby szef szanował moje zdanie.",
-     "p": "세시치[강] 흐치아와빔[강] 아비[강] 셰프[강] 시아노바우[강] 모예[강] 즈다니에[강]",
+     "o": "Chciałabym, aby szef szanował moje zdanie.",
+     "p": "흐치아와빔[강] 아비[강] 셰프[강] 시아노바우[강] 모예[강] 즈다니에[강]",
      "k": "나는 상사가 내 생각을 존중해 주기를 바랍니다.",
      "w": [
       [
@@ -11132,8 +11132,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Miałam nadzieję, że uda mi się rozwiązać ten problem.",
-     "p": "시에뎀[강] 미아왐[강] 나지에이엥[강] 제 우다[강] 미 시엥[강] 로즈비옹자치[강] 텐 프로블렘[강]",
+     "o": "Miałam nadzieję, że uda mi się rozwiązać ten problem.",
+     "p": "미아왐[강] 나지에이엥[강] 제 우다[강] 미 시엥[강] 로즈비옹자치[강] 텐 프로블렘[강]",
      "k": "나는 이 문제를 해결할 수 있기를 바랐습니다.",
      "w": [
       [
@@ -11266,8 +11266,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Mogłabym ponownie zacząć szukać nowej pracy, ale wydawało mi się, że lepiej byłoby zatrzymać obecną pracę.",
-     "p": "오시엠[강] 모그와빔[강] 포노브니에[강] 자치옹치[강] 슈카치[강] 노베이[강] 프라치[강] 알레[강] 비다바워[강] 미 시엥[강] 제 레피에이[강] 비워비[강] 자트시마치[강] 오베츠농[강] 프라쳉[강]",
+     "o": "Mogłabym ponownie zacząć szukać nowej pracy, ale wydawało mi się, że lepiej byłoby zatrzymać obecną pracę.",
+     "p": "모그와빔[강] 포노브니에[강] 자치옹치[강] 슈카치[강] 노베이[강] 프라치[강] 알레[강] 비다바워[강] 미 시엥[강] 제 레피에이[강] 비워비[강] 자트시마치[강] 오베츠농[강] 프라쳉[강]",
      "k": "다시 새 일자리를 찾을 수도 있었지만, 지금 일을 유지하는 편이 낫다고 생각했습니다.",
      "w": [
       [

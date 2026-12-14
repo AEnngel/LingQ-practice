@@ -9188,8 +9188,8 @@
    "sents": [
     {
      "lb": "",
-     "o": "Jeden: Marysia nie może wydostać się z parku.",
-     "p": "예덴[강] 마리시아[강] 니에[강] 모제[강] 비도스타치[강] 시엥[강] 즈 파르쿠[강]",
+     "o": "Marysia nie może wydostać się z parku.",
+     "p": "마리시아[강] 니에[강] 모제[강] 비도스타치[강] 시엥[강] 즈 파르쿠[강]",
      "k": "마리샤는 공원에서 빠져나갈 수 없습니다.",
      "w": [
       [
@@ -9312,8 +9312,8 @@
     },
     {
      "lb": "",
-     "o": "Dwa: Przyszła tam na festiwal muzyczny.",
-     "p": "드바[강] 프시시와[강] 탐 나 페스티발[강] 무지치니[강]",
+     "o": "Przyszła tam na festiwal muzyczny.",
+     "p": "프시시와[강] 탐 나 페스티발[강] 무지치니[강]",
      "k": "그녀는 음악 축제에 오려고 거기 갔습니다.",
      "w": [
       [
@@ -9406,8 +9406,8 @@
     },
     {
      "lb": "",
-     "o": "Trzy: O tej porze, nie chodzą już żadne autobusy.",
-     "p": "트시[강] 오 테이[강] 포지에[강] 니에[강] 호종[강] 유시[강] 지아드네[강] 아우토부시[강]",
+     "o": "O tej porze, nie chodzą już żadne autobusy.",
+     "p": "오 테이[강] 포지에[강] 니에[강] 호종[강] 유시[강] 지아드네[강] 아우토부시[강]",
      "k": "이 시간에는 버스가 더 이상 다니지 않습니다.",
      "w": [
       [
@@ -9535,8 +9535,8 @@
     },
     {
      "lb": "",
-     "o": "Cztery: Setki ludzi próbuje wydostać się z parku w tym samym czasie.",
-     "p": "치테리[강] 세트키[강] 루지[강] 프루부예[강] 비도스타치[강] 시엥[강] 즈 파르쿠[강] 브 팀 사밈[강] 차시에[강]",
+     "o": "Setki ludzi próbuje wydostać się z parku w tym samym czasie.",
+     "p": "세트키[강] 루지[강] 프루부예[강] 비도스타치[강] 시엥[강] 즈 파르쿠[강] 브 팀 사밈[강] 차시에[강]",
      "k": "수백 명의 사람이 동시에 공원을 빠져나가려 합니다.",
      "w": [
       [
@@ -9724,8 +9724,8 @@
     },
     {
      "lb": "",
-     "o": "Pięć: Marysia i Paweł zamówili Ubera ze swojego telefonu.",
-     "p": "피엔치[강] 마리시아[강] 이 파베우[강] 자무비우리[강] 우베라[강] 제 스보예고[강] 테레포누[강]",
+     "o": "Marysia i Paweł zamówili Ubera ze swojego telefonu.",
+     "p": "마리시아[강] 이 파베우[강] 자무비우리[강] 우베라[강] 제 스보예고[강] 테레포누[강]",
      "k": "마리샤와 파베우는 휴대폰으로 우버를 불렀습니다.",
      "w": [
       [
@@ -9853,8 +9853,8 @@
     },
     {
      "lb": "",
-     "o": "Sześć: Nigdy wcześniej nie używali Ubera, mają nadzieję, że jest to bezpieczne.",
-     "p": "세시치[강] 니그디[강] 브체시니에이[강] 니에[강] 우지바리[강] 우베라[강] 마용[강] 나지에이엥[강] 제 예스트[강] 토 베스피에치네[강]",
+     "o": "Nigdy wcześniej nie używali Ubera, mają nadzieję, że jest to bezpieczne.",
+     "p": "니그디[강] 브체시니에이[강] 니에[강] 우지바리[강] 우베라[강] 마용[강] 나지에이엥[강] 제 예스트[강] 토 베스피에치네[강]",
      "k": "그들은 우버를 써 본 적이 없어서 안전하기를 바랍니다.",
      "w": [
       [
@@ -9997,8 +9997,8 @@
     },
     {
      "lb": "",
-     "o": "Siedem: Marysia i Paweł widzą w aplikacji nadjeżdżający samochód.",
-     "p": "시에뎀[강] 마리시아[강] 이 파베우[강] 비종[강] 브 아플리카츠이[강] 나드예지지아용치[강] 사모후트[강]",
+     "o": "Marysia i Paweł widzą w aplikacji nadjeżdżający samochód.",
+     "p": "마리시아[강] 이 파베우[강] 비종[강] 브 아플리카츠이[강] 나드예지지아용치[강] 사모후트[강]",
      "k": "마리샤와 파베우는 앱에서 다가오는 차를 봅니다.",
      "w": [
       [
@@ -10126,8 +10126,8 @@
     },
     {
      "lb": "",
-     "o": "Osiem: Następnym razem wyjdą z festiwalu zanim autobusy przestaną chodzić.",
-     "p": "오시엠[강] 나스텡프님[강] 라젬[강] 비이동[강] 즈 페스티바루[강] 자님[강] 아우토부시[강] 프시에스타농[강] 호지치[강]",
+     "o": "Następnym razem wyjdą z festiwalu zanim autobusy przestaną chodzić.",
+     "p": "나스텡프님[강] 라젬[강] 비이동[강] 즈 페스티바루[강] 자님[강] 아우토부시[강] 프시에스타농[강] 호지치[강]",
      "k": "다음에는 버스가 끊기기 전에 축제에서 나갈 것입니다.",
      "w": [
       [
