@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "c",
  "title": "외식을 즐기는 용식이와 은주 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -14432,6 +14432,183 @@
        "운전자 (kierowca의 조격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Is maith le Seán agus Bairbre gloine nó dhó fíona a bheith acu lena mbéile nuair a itheann siad amuigh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad gloine fíona a thaitníonn leo lena mbéile agus iad ag ithe amuigh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is maith leo gloine nó dhó fíona a bheith acu lena mbéile agus iad ag ithe amuigh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ar an ábhar sin, tá sé tábhachtach dóibh smaoineamh ar conas a rachaidh siad abhaile tar éis dinnéir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhfuil sé tábhachtach do Sheán agus Bairbre smaoineamh air?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sé tábhachtach dóibh smaoineamh ar conas a rachaidh siad abhaile tar éis dinnéir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is gnách go dtiomáineann siad a gcarr chuig an mbialann, nó chuig áit a gcairde, toisc go bhfuil sé róchostasach tacsai a ghlacadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth nach nglacann siad tacsai?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Toisc go bhfuil sé róchostasach tacsai a ghlacadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "De ghnáth socraíonn siad roimh an am cé a thiomáinfidh abhaile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a shocraíonn siad roimh an am?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "De ghnáth socraíonn siad roimh an am cé a thiomáinfidh abhaile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Uaireanta, bhíodh a fhios againn go mbeadh sé deacair diúltú deoch leis na haíonna eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An gceapaimis go mbeadh sé éasca nó deacair diúltú deoch a dhéanamh leis na haíonna eile?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí a fhios agat go mbeadh sé deacair diúltú deoch leis na haíonna eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Sna cásanna sin, bhí orainn socrú eile a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí le déanamh againn sna cásanna sin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí ort socruithe eile a dhéanamh sna cásanna sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí sé úsáideach dom cairde a bheith agam nár ól ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad iad na cineálacha cairde a raibh sé úsáideach dom a bheith agam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí sé úsáideach duit cairde a bheith agat nár ól ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí éileamh i gcónaí ar dhaoine den sórt sin mar thiománaithe ainmnithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén t-éileamh a bhí ar dhaoine dá leithéid i gcónaí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí éileamh i gcónaí ar dhaoine den sórt sin mar thiománaithe ainmnithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

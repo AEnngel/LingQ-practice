@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "b",
  "title": "레슬링 대회 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -5391,6 +5391,85 @@
        "대회 (zawody의 복수 처격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá Fionnuala agus a cara ar fhoireann coraíochta le timpeall cúig bliana déag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dúirt a gcóitseálaí leo inniu go bhfuil comórtas ar bun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé ag iarraidh orthu dul sa choraíocht i rang meáchain níos ísle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar thoradh air sin, beidh ar Fhionnuala agus a cara a n-aiste bia a athrú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Beidh orthu freisin tosú ag dul go dtí an t-ionad aclaíochta níos mó.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thaitin coraíocht leis na cailíní i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin féin, tá sé tar éis éirí níos deacra mar tá siad tar éis éirí níos sine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níl an oiread sin ama acu agus a bhíodh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agus ní chailleann siad meáchan chomh héasca agus a chaillfeadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin féin, gheobhaidh Fionnuala agus a cara bealach le dul sa choraíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

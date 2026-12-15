@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "a",
  "title": "종이책 아니면 전자책 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -9797,6 +9797,106 @@
        "전자책 (ebook의 처격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ba ghnách le Máire leabhair pháipéir a léamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar feadh na coda is mó dá saol ní raibh an coincheap leabhar leictreonach ann fiú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Priontáladh gach ábhar léitheoireachta ar pháipéar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin féin, anois tá bealaí eile le léamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le blianta beaga anuas, tá níos mó agus níos mó daoine tar éis tosú ag léamh leabhar ar na gléasanna soghluaiste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is féidir le daoine léamh ar a ngutháin, ar a dtáibléid leictreonacha, nó ar léitheoirí tiomnaithe ríomhleabhair mar Kindle, más mian leo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is fearr le Máire áis na léitheoireachta ar ghléas soghluaiste, mar bíonn a cuid ábhar léitheoireachta léi i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Faigheann sí amach go mbíonn r-leabhair thar a bheith áisiúil agus í ag taisteal, mar go mbíonn sé deacair leabhair a iompar ina bagáiste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sí in ann aon leabhar a theastaíonn uaithi a ordú ar an idirlíon freisin, gan fógra faoi láthair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is fearr lena fear céile Seoirse, áfach, leabhar páipéir traidisiúnta a choinneáil ina lámha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is eispéireas léitheoireachta níos compordaí agus níos taitneamhaí é.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is maith le Seoirse freisin am a chaitheamh i siopaí leabhar agus leabharlanna, díreach ag féachaint cad iad na cineálacha leabhar atá ar fáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bíonn claonadh ag Seoirse leabhair a cheannach, ach ní dhéanann Máire ach ainmneacha na leabhar suimiúil a nótáil, ionas gur féidir léi an leagan ríomhleabhar a ordú ar líne agus é a léamh ar a gléas iniompartha.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

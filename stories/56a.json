@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "a",
  "title": "영업부장 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -6403,6 +6403,78 @@
        "성공할 것이다 (powiedzie się)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Is bainisteoir margaíochta í Mairéad ar chomhlacht déantúsaíochta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sí lán cinnte gurb é anois an t-am is fearr dá comhlacht a leathnú thar lear ós rud é go bhfuil an t-éileamh ar tháirgí a comhlachta i margaí eachtracha ag méadú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní hamháin go bhfuil onnmhairí ag fás, ach tá soláthraithe páirteanna den scoth i dtíortha iasachta áirithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dá bhrí sin, d'fhéadfadh leathnú thar lear sciar den mhargadh a mhéadú agus costais a laghdú ag an am céanna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Teastóidh pleanáil chúramach le haon aistriú thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ós rud é go bhfuil na coinníollacha i ngach tír iasachta difriúil, is cinnte go mbeidh uirthi daoine a bhfuil saineolas áitiúil acu a aimsiú chun cabhrú léi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thug Mairéad cuairt ar an gcuid is mó de na margaí tábhachtacha thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níl sí ag iarraidh bogadh mícheart a dhéanamh agus mar sin socraíonn sí comhairle a iarraidh ar a custaiméirí reatha thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tógfaidh sé tamall uirthi an taighde riachtanach a dhéanamh chun a chinntiú go gcuirfear an plean leathnaithe nua i gcrích go rathúil.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

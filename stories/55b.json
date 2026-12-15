@@ -3,7 +3,7 @@
  "num": 55,
  "kind": "b",
  "title": "새로운 집 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「A New Home」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「A New Home」",
  "langs": [
   {
    "no": 1,
@@ -8191,6 +8191,85 @@
        "가족의 (rodzinny의 조격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí fonn orainn teach nua a cheannach mar bhí ár mbeirt linbh tar éis éirí níos sine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an drochuair, bhí sé éirithe deacair teach nua a cheannach toisc go raibh costas na dtithíochta tar éis ardú níos tapúla ná ár n-ioncam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chun a bheith in ann teach nua a cheannach, bhí airgead á shábháil againn le blianta anuas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dá mba mhian linn teach aon teaghlach a cheannach bheadh orainn cónaí i bhfad ón gcathair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chiallódh sé seo comaitéireacht fhada chuig ár bpoist don bheirt againn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'fhéachamar ar árasáin ach bhí siad seo róbheag nó i gcomharsanachtaí nár thaitin linn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thuigeamar, cé gur oibrigh an bheirt againn go crua agus nár chaitheamar airgead go míchruinn, nach rabhamar in ann an teach a theastaigh uainn a íoc.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cheapamar, ag pointe amháin, teach a fháil ar cíos, ach bhraithomar i ndáiríre gurbh fhearr linn ár dteach féin a bheith againn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar deireadh, shocraigh muid bogadh go baile níos lú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mhothaíomar go bhféadfaimis saol níos simplí a chaitheamh ann agus taitneamh a bhaint as saol teaghlaigh níos fearr.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "c",
  "title": "레슬링 대회 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -11107,6 +11107,183 @@
        "대회 (zawody의 복수 처격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Fionnuala ar fhoireann coraíochta le timpeall cúig bliana déag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé chomh fada is atá Fionnuala ar fhoireann coraíochta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá Fionnuala ar fhoireann coraíochta le timpeall cúig bliana déag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Inniu, dúirt a cóitseálaí léi go bhfuil comórtas ar bun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bheidh comórtas ann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá comórtas ag teacht go luath.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá sé ag iarraidh uirthi dul sa choraíocht i rang meáchain níos ísle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Conas atá sé ag iarraidh uirthi dul sa choraíocht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sé ag iarraidh uirthi dul sa choraíocht i rang meáchain níos ísle.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mar thoradh air sin, beidh ar Fhionnuala a haiste bia a athrú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a chaithfidh Fionnuala a dhéanamh dá bharr?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Beidh uirthi a haiste bia a athrú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Thaitin coraíocht leis na cailíní i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh dúil ag na cailíní i gcónaí ag coraíocht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí, thaitin coraíocht leis na cailíní i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá sé éirithe níos deacra mar tá siad tar éis éirí níos sine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén uair a thosaigh sé a bheith níos deacra?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sé tar éis éirí níos deacra mar tá siad tar éis dul in aois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní bhíonn an oiread ama acu agus a bhíodh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An mbíonn níos mó ama acu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní bhíonn, ní bhíonn an oiread sin ama acu agus a bhíodh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mar sin féin, gheobhaidh Fionnuala agus a cara bealach le dul sa choraíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfaighidh Fionnuala agus a cara bealach le dul sa choraíocht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Gheobhaidh, mar sin féin, gheobhaidh Fionnuala agus a cara bealach le dul sa choraíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

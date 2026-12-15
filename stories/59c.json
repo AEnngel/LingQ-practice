@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "c",
  "title": "종이책 아니면 전자책 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -13492,6 +13492,183 @@
        "관심 있는 (여성)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Ar feadh na coda is mó dá saol ní raibh an coincheap maidir le leabhar leictreonach ann, fiú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén coincheap nach raibh ann, fiú, ar feadh na coda is mó dá saol?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh an coincheap leabhar leictreonach ann, fiú, ar feadh na coda is mó dá saol.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Le blianta beaga anuas, tá níos mó agus níos mó daoine tar éis tosú ag léamh leabhar ar ghléasanna soghluaiste.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a thosaigh daoine ag léamh leabhar ar ghléasanna móibíleacha?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá daoine tosaithe ag léamh leabhar ar ghléasanna móibíleacha le blianta beaga anuas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Faigheann sí amach go mbíonn ríomhleabhair an-áisiúil agus í ag taisteal.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bhíonn ríomhleabhair thar a bheith áisiúil do Mháire?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Faigheann sí amach go mbíonn ríomhleabhair an-áisiúil agus í ag taisteal.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bíonn sí in ann aon leabhar a theastaíonn uaithi a ordú, láithreach, tríd an Idirlíon freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad is féidir léi a ordú láithreach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bíonn Máire in ann leabhar ar bith a theastaíonn uaithi a ordú láithreach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is fearr le m'fhear céile Seoirse, áfach, leabhair pháipéir thraidisiúnta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An fearr le m'fhear céile Seoirse ríomhleabhair nó leabhair pháipéir thraidisiúnta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is fearr leis leabhair pháipéir thraidisiúnta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Caitheann Seoirse an iomarca ama i siopaí leabhar agus leabharlanna, díreach ag féachaint cad iad na cineálacha leabhar atá ar fáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad am a chaitheann Seoirse i siopaí leabhar agus leabharlanna?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Caitheann sé an iomarca ama i siopaí leabhar agus leabharlanna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Seans go gceannódh sé leabhar sa siopa tar éis brabhsáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a d'fhéadfadh Seoirse leabhar a cheannach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Seans go gceannódh sé leabhar sa siopa tar éis brabhsáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mar sin féin, is fearr liom gan ach ainmneacha na leabhar suimiúil a scríobh síos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad is fearr liom a dhéanamh i siopaí leabhar agus leabharlanna?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is fearr leat ach amháin ainmneacha na leabhar suimiúil a scríobh síos.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

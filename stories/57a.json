@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "a",
  "title": "교통 체증에 갇힌 철수 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "3인칭 본문 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -7919,6 +7919,78 @@
        "환경 (środowisko의 생격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Is fuath le Liam a bheith sáinnithe sa trácht, go háirithe agus é ag comaitéireacht chuig agus ón obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is dóigh leis gur bealach amháin chun trácht a laghdú ná carr a roinnt le duine eile, mar go gciallódh sé sin níos lú carranna ar an mbóthar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cuireadh tús le carr-roinnt cúpla scór bliain ó shin ach chuir go leor daoine ina haghaidh go príomhúil, toisc gur thaitin a bpríobháideacht leo agus iad ag tiomáint.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'fhéadfadh go mbeadh imní ar roinnt daoine freisin faoi cé chomh sábháilte agus a bheadh sé dá dtaistealóidís i ngluaisteáin á dtiomáint ag strainséirí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I roinnt cathracha, tá lánaí speisialta carr-roinnte ar na mórbhealaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní féidir ach gluaisteáin le beirt, triúr nó níos mó tiomáint sna lánaí sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is féidir le carr-roinnt cabhrú leat dul ag obair níos tapúla, ach éilíonn sé ar dhaoine cuid dá nósanna a athrú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le blianta beaga anuas tá méadú tagtha ar an gcarr-roinnt, toisc go leanann an trácht ag dul in olcas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is féidir le carr-roinnt am agus airgead a shábháil ar chomaitéirí, ach b'fhéidir níos tábhachtaí fós, tá sé go maith don timpeallacht.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

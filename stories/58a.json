@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "a",
  "title": "외식을 즐기는 용식이와 은주 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "3인칭 본문 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -9042,6 +9042,99 @@
        "도시들 (miasto의 복수 처격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Baineann Seán agus Bairbre taitneamh as dul amach le haghaidh dinnéir le cairde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is maith leo gloine nó dhó fíona a bheith acu lena mbéile agus iad ag ithe amuigh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an ábhar sin, tá sé tábhachtach dóibh smaoineamh ar conas a rachaidh siad abhaile tar éis an dinnéir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is gnách go dtiomáineann siad a gcarr chuig an mbialann, nó chuig áit a gcairde, toisc go bhfuil sé róchostasach tacsai a ghlacadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De ghnáth socraíonn siad roimh an am cé atá chun tiomáint abhaile, mar ní féidir leis an té a thiomáineann abhaile aon fhíon a bheith aige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uaireanta, tá a fhios acu go mbíonn sé deacair diúltú deoch leis na haíonna eile, mar shampla má tá cairde ag ceiliúradh ócáide cosúil le lá breithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sna cásanna sin, caithfidh siad socrú eile a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réiteach amháin is ea dul in éineacht le cairde eile a chónaíonn in aice láimhe, agus beidh ar dhuine acu aontú gan ól.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé úsáideach i gcónaí cairde a bheith agat nach n-ólann ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bíonn éileamh i gcónaí ar dhaoine den sórt sin mar thiománaithe ainmnithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is é an cás is fearr ar fad ná nuair a bhíonn an chóisir dhinnéir laistigh d'achar siúlóide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an drochuair, ní minic a bhíonn sé sin i gcathracha móra.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

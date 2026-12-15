@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "b",
  "title": "외식을 즐기는 용식이와 은주 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -9936,6 +9936,106 @@
        "도시들 (miasto의 복수 처격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhainimis taitneamh as dul amach le haghaidh dinnéir le cairde nuair a bhíodh cónaí orainn sa chathair mhór.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhainimis taitneamh as gloine nó dhó fíona a bheith lenár mbéile nuair a d'ithimis amuigh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an ábhar sin, bhíodh orainn smaoineamh ar conas a bhíomar chun teacht abhaile tar éis dinnéir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thiomáinimis ár gcarr go dtí an bhialann, nó chuig áit ár gcairde de ghnáth, toisc go raibh sé róchostasach tacsai a ghlacadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Shocraimis i gcónaí roimh an am cé a bhí chun tiomáint abhaile, mar ní bhíodh aon fhíon ag an té a thiomáineadh abhaile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uaireanta, bhíodh a fhios againn go mbeadh sé deacair diúltú deoch leis na haíonna eile, mar shampla dá mbeadh cairde ag ceiliúradh ócáide cosúil le lá breithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sna cásanna sin, bhíodh orainn socrú eile a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réiteach amháin a bhíodh ann ná dul in éineacht le cairde eile a bhíodh ina gcónaí in aice láimhe, agus bheadh ar dhuine acu aontú gan ól.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhíodh sé úsáideach cairde a bheith agam nár ól ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí éileamh i gcónaí ar dhaoine den sórt sin mar thiománaithe ainmnithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba é an cás ab fhearr ar fad ná nuair a bhí an chóisir dhinnéir laistigh d'achar siúlóide.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an drochuair, níor tharla sé sin go minic i gcathracha móra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin, bhogamar go baile beag agus caithfimid níos mó ama lenár gcomharsana.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

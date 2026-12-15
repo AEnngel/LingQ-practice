@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "c",
  "title": "비가 올지도 모르겠다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -14584,6 +14584,183 @@
        "두고 가다, 남겨 두다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Ceapaim gurbh fhéidir go mbeadh sé ag cur báistí inniu, mar tá scamaill dhorcha sa spéir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth a gceapaim go mbeadh sé ag cur báistí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ceapann tú go mbeadh sé ag cur báistí mar tá scamaill dhorcha sa spéir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "B'fhearr dom mo scáth fearthainne a thabhairt liom, ó d'éirigh mé fliuch báite inné.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth gurbh fhearr dom mo scáth fearthainne a thógáil?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ba chóir duit do scáth fearthainne a ghlacadh mar bhí tú báite inné.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is minic a bhíonn leisce orm scáth fearthainne a thabhairt liom, nuair ba cheart dom.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An mbím cinnte i gcónaí scáth fearthainne a thabhairt liom?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní bhíonn; uaireanta bíonn drogall ort scáth fearthainne a thabhairt leat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is é is cúis leis seo ná go bhfuil a fhios agam gur minic a fhághaim mo scáth fearthainne i mo dhiaidh áit éigin nuair a thugaim ceann liom.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dhéanaim go minic le mo scáth fearthainne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is minic a fhágainn tú do scáth fearthainne taobh thiar áit éigin nuair a thugann tú ceann leat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ar aon nós, ba chosúil d'Áine, aon uair nár thóg sí a scáth fearthainne, go mbeadh sé ag cur báistí agus go n-éireodh sí fliuch sa deireadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a tharlódh d'Áine nuair a bheadh sé ag cur báistí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bheadh sé ag cur báistí agus bheadh sí fliuch sa deireadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "An lá eile, mar shampla, shíl sí nach mbeadh sé ag cur báistí, cé go raibh sé ráite sa réamhaisnéis go raibh seans fiche faoin gcéad ann go mbeadh báisteach ann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén seans faoin gcéad báistí a dúirt an réamhaisnéis a bhí ann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt an réamhnaisnéis go raibh seans fiche faoin gcéad de bháisteach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Shíl sí léi féin go raibh uirthi a bheith níos cúramái.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí Áine le bheith?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí sí ag dul a bheith níos cúramaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí uirthi a bheith níos cúramaí faoi scáth fearthainne a thógáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí ar Áine a bheith níos cúramaí faoi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí uirthi a bheith níos cúramaí faoi scáth fearthainne a thógáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

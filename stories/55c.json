@@ -3,7 +3,7 @@
  "num": 55,
  "kind": "c",
  "title": "새로운 집 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「A New Home」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「A New Home」",
  "langs": [
   {
    "no": 1,
@@ -13225,6 +13225,183 @@
        "도시 (속격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Saile agus Seoirse ag iarraidh teach nua a cheannach mar tá a mbeirt linbh ag dul in aois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth a bhfuil Saile agus Seoirse ag iarraidh teach nua a cheannach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá siad ag iarraidh teach nua a cheannach mar tá a gcuid leanaí ag dul in aois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá siad ag sábháil airgid le blianta fada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá fhad atá Saile agus Seoirse ag sábháil airgid?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá siad ag sábháil airgid le blianta fada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Más mian leo teach aon teaghlach a cheannach, bheadh orthu cónaí i bhfad ón gcathair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a tharlódh dá gceannóidís teach aon teaghlach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bheadh orthu cónaí i bhfad ón gcathair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "D'fhéach siad ar árasáin ach bhí siad seo róbheag nó i gcomharsanachtaí nár thaitin leo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth nach dtaitníonn na hárasáin a d'fhéach siad orthu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní thaitníonn leo na hárasáin ar bhreathnaigh siad orthu mar go raibh siad róbheag nó i gcomharsanachtaí nár thaitin leo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí fonn orainn teach nua a cheannach mar bhí ár mbeirt linbh tar éis éirí níos sine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí uainn a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí fonn oraibh teach nua a cheannach mar bhí bhur mbeirt linbh tar éis dul in aois.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Cheapamar, ag pointe amháin, teach a fháil ar cíos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a smaoiníomar air ag pointe amháin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí smaoineamh agaibh, ag pointe amháin, ar theach a fháil ar cíos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mhothaíomar i ndáiríre gurbh fhearr linn ár dteach féin a bheith againn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhraith sibh ab fhearr a bheith againn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Mhothaigh sibh gurbh fhearr libh bhur dteach féin a bheith agaibh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ar deireadh bheartaíomar bogadh go baile níos lú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a rinneamar cinneadh ar deireadh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chinn sibh ar deireadh bogadh go baile níos lú.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

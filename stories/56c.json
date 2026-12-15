@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "c",
  "title": "영업부장 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -11113,6 +11113,183 @@
        "시장"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Is bainisteoir margaíochta í Mairéad do chomhlacht déantúsaíochta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad é post Mhairéad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is bainisteoir margaíochta do chomhlacht déantúsaíochta é post Mhairéad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá sí lán cinnte gurb é anois an t-am is fearr dá cuideachta leathnú thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhfuil Mairéad cinnte de?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sí cinnte gurb é anois an t-am is fearr dá cuideachta leathnú thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá soláthraithe páirteanna den scoth i dtíortha iasachta áirithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá bhfuil soláthraithe páirteanna den scoth?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá soláthraithe páirteanna den scoth i dtíortha iasachta áirithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "D'fhéadfadh leathnú thar lear sciar den mhargadh a mhéadú agus costais a laghdú ag an am céanna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dhéanfadh leathnú thar lear?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "D'fhéadfaí sciar den mhargadh a mhéadú agus costais a laghdú ag an am céanna de bharr leathnú thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí a fhios agam go mbeadh orm teacht ar dhaoine le saineolas áitiúil chun cabhrú liom.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé a raibh a fhios agam go mbeadh orm teacht orthu chun cabhrú liom?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí a fhios agat go mbeadh ort teacht ar dhaoine le saineolas áitiúil chun cabhrú leat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí cuairt tugtha agam ar an gcuid is mó de na margaí tábhachtacha thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh cuairt tugtha agam ar na margaí tábhachtacha thar lear ar fad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh, thug mé cuairt ar an gcuid is mó de na margaí thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Chinn mé comhairle a iarraidh ar mo chustaiméirí reatha thar lear.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a d'iarr mé ar mo chustaiméirí reatha thar lear?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "D'iarr tú comhairle orthu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí tamall i gceist orm an taighde riachtanach a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh am beag gairid i gceist orm an taighde riachtanach a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh, bhí tamall i gceist ort an taighde a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

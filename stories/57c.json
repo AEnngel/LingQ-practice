@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "c",
  "title": "교통 체증에 갇힌 철수 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -14628,6 +14628,183 @@
        "사람들 (osoba의 복수 생격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Is fuath le Liam a bheith sáinnithe sa trácht, go háirithe agus é ag comaitéireacht chuig agus ón obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain is fuath le Liam trácht go háirithe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is fuath leis trácht go háirithe agus é ag comaitéireacht chuig agus ón obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ceapann sé gur bealach amháin chun trácht a laghdú ná carr a roinnt le duine eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad é bealach amháin a cheapann Liam a laghdóidh trácht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is dóigh leis gur bealach amháin chun trácht a laghdú ná carr a roinnt le duine eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dá roinnfí gluaisteán le duine eile bheadh níos lú carranna ar an mbóthar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An mbeadh níos mó nó níos lú carranna ar an mbóthar i gceist le carr a roinnt le duine éigin eile?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bheadh níos lú carranna ar an mbóthar má roinntear carr le duine eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Cuireadh tús leis an gcarr-roinnt den chéad uair cúpla bliain roimhe sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Ar thosaigh an carr-roinnt anuraidh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níor thosaigh, cuireadh tús le carr-roinnt den chéad uair cúpla bliain roimhe sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí imní orm freisin faoi cé chomh sábháilte agus a bheadh sé má thaistealaím i ngluaisteáin a bhí á dtiomáint ag strainséirí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Conas a mhothaigh mé faoi thaisteal i gcarranna á dtiomáint ag strainséirí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí mé beagán buartha faoi thaisteal i gcarranna á dtiomáint ag strainséirí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "I roinnt cathracha, bhí lánaí speisialta carr-roinnte cheana féin ar na mórbhealaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí i roinnt cathracha cheana féin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí lánaí speisialta carr-roinnte i roinnt cathracha ar na mórbhealaí cheana féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní raibh ach gluaisteáin le beirt, triúr nó níos mó in ann tiomáint sna lánaí sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad duine a chaithfidh a bheith sna gluaisteáin sna lánaí sin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Caithfidh beirt, triúr nó níos mó a bheith sna gluaisteáin a bhíonn ag tiomáint sna lánaí sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Le blianta beaga anuas tá méadú tagtha ar líon na carr-roinnte, mar tá an trácht ag dul in olcas i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth a bhfuil méadú tagtha ar an gcarr-roinnt le blianta beaga anuas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sí méadaithe mar tá an trácht ag dul in olcas i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
