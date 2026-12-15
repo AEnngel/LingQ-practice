@@ -816,90 +816,90 @@
    "num": 28,
    "kind": "a",
    "title": "새로운 나라에 가는 서현이 · 3인칭 본문",
-   "subtitle": "3인칭 본문 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어 — 영국 영어 공식 제목 「Stella in a New Country」",
-   "langs": 2,
-   "sents": 20,
-   "words": 45
+   "subtitle": "3인칭 본문 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Stella in a New Country」",
+   "langs": 3,
+   "sents": 30,
+   "words": 126
   },
   {
    "id": "28b",
    "num": 28,
    "kind": "b",
    "title": "새로운 나라에 가는 서현이 · 1인칭 본문",
-   "subtitle": "1인칭으로 다시 쓴 이야기 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어 — 영국 영어 공식 제목 「Stella in a New Country」",
-   "langs": 2,
-   "sents": 20,
-   "words": 42
+   "subtitle": "1인칭으로 다시 쓴 이야기 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Stella in a New Country」",
+   "langs": 3,
+   "sents": 31,
+   "words": 130
   },
   {
    "id": "28c",
    "num": 28,
    "kind": "c",
    "title": "새로운 나라에 가는 서현이 · 질문과 대답",
-   "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어 — 영국 영어 공식 제목 「Stella in a New Country」",
-   "langs": 2,
-   "sents": 54,
-   "words": 102
+   "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Stella in a New Country」",
+   "langs": 3,
+   "sents": 84,
+   "words": 327
   },
   {
    "id": "29a",
    "num": 29,
    "kind": "a",
    "title": "준기와 요리 · 3인칭 본문",
-   "subtitle": "3인칭 본문 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어 — 영국 영어 공식 제목 「Layne and Cooking」",
-   "langs": 2,
-   "sents": 20,
-   "words": 42
+   "subtitle": "3인칭 본문 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Layne and Cooking」",
+   "langs": 3,
+   "sents": 30,
+   "words": 119
   },
   {
    "id": "29b",
    "num": 29,
    "kind": "b",
    "title": "준기와 요리 · 1인칭 본문",
-   "subtitle": "1인칭으로 다시 쓴 이야기 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어 — 영국 영어 공식 제목 「Layne and Cooking」",
-   "langs": 2,
-   "sents": 20,
-   "words": 39
+   "subtitle": "1인칭으로 다시 쓴 이야기 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Layne and Cooking」",
+   "langs": 3,
+   "sents": 31,
+   "words": 119
   },
   {
    "id": "29c",
    "num": 29,
    "kind": "c",
    "title": "준기와 요리 · 질문과 대답",
-   "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어 — 영국 영어 공식 제목 「Layne and Cooking」",
-   "langs": 2,
-   "sents": 54,
-   "words": 85
+   "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Layne and Cooking」",
+   "langs": 3,
+   "sents": 84,
+   "words": 289
   },
   {
    "id": "30a",
    "num": 30,
    "kind": "a",
    "title": "재영이가 토요일에 하는 일 · 3인칭 본문",
-   "subtitle": "3인칭 본문 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어 — 영국 영어 공식 제목 「James on Saturdays」",
-   "langs": 2,
-   "sents": 20,
-   "words": 43
+   "subtitle": "3인칭 본문 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「James on Saturdays」",
+   "langs": 3,
+   "sents": 30,
+   "words": 147
   },
   {
    "id": "30b",
    "num": 30,
    "kind": "b",
    "title": "재영이가 토요일에 하는 일 · 1인칭 본문",
-   "subtitle": "1인칭으로 다시 쓴 이야기 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어 — 영국 영어 공식 제목 「James on Saturdays」",
-   "langs": 2,
-   "sents": 20,
-   "words": 41
+   "subtitle": "1인칭으로 다시 쓴 이야기 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「James on Saturdays」",
+   "langs": 3,
+   "sents": 31,
+   "words": 150
   },
   {
    "id": "30c",
    "num": 30,
    "kind": "c",
    "title": "재영이가 토요일에 하는 일 · 질문과 대답",
-   "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어 — 영국 영어 공식 제목 「James on Saturdays」",
-   "langs": 2,
-   "sents": 54,
-   "words": 96
+   "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「James on Saturdays」",
+   "langs": 3,
+   "sents": 85,
+   "words": 340
   },
   {
    "id": "31a",
@@ -4104,17 +4104,17 @@
    ],
    "28": [
     "Stella in einem neuen Land",
-    "",
-    "새 나라에 있는 스텔라"
+    "스텔라 인 아인넴 노이엔 란트",
+    "새 나라에 간 스텔라"
    ],
    "29": [
     "Lukas und das Kochen",
-    "",
+    "루[강]카스 운트 다스 코[강]헨",
     "루카스와 요리"
    ],
    "30": [
     "Jan samstags",
-    "",
+    "얀 잠[강]스탁스",
     "토요일의 얀"
    ],
    "31": [
