@@ -3,7 +3,7 @@
  "num": 35,
  "kind": "c",
  "title": "코코라는 이름을 가진 강아지 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어·민남어 — 영국 영어 공식 제목 「A Dog Called Max」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Canis cui nomen Max」 (카니스[강] 쿠이[강] 노멘[강] 막스[강]) · 코코라는 이름을 가진 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어·민남어 — 영국 영어 공식 제목 「A Dog Called Max」",
  "langs": [
   {
    "no": 1,
@@ -8760,6 +8760,179 @@
        "자주"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Hundur sem heitir Máni",
+   "pron": "",
+   "ko": "마우니라는 이름의 개",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Sonurinn hafði aldrei átt hund áður.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað hafði sonurinn aldrei átt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sonurinn hafði aldrei átt hund áður.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Svo fékk hann hund sem heitir Máni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað heitir hundurinn?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hundurinn heitir Máni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Máni var lítill, sætur hundur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Var Máni stór hundur?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, Máni var ekki stór hundur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann var lítill hundur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Mána hafði fundist gaman að hlaupa og leika sér þegar að hann var hvolpur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað hafði Mána fundist gaman að gera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mána hafði fundist gaman að hlaupa og leika sér þegar að hann var hvolpur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Máni og sonurinn eiga alltaf eftir að leika sér saman.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á sonurinn eftir að leika við Mána?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Já, sonurinn og Máni eiga alltaf eftir að leika sér saman.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Máni á líklega eftir að skíta sig mikið út.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað á Máni eftir að gera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Máni á líklega eftir að skíta sig mikið út.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Sonurinn á oft eftir að þrífa Mána.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á mamma sonarins oft eftir að þrífa Mána?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, það á hún ekki eftir að gera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sonurinn á oft eftir að þrífa Mána.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

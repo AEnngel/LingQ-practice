@@ -3,7 +3,7 @@
  "num": 33,
  "kind": "a",
  "title": "영호가 대학교에서 수업을 들어요 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Ericus in schola universitatis erat」 (에리쿠스[강] 인 스콜라[강] 우니베르시타티스[강] 에라트[강]) · 영호가 대학교에서 수업을 들어요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어·민남어 — 영국 영어 공식 제목 「Eric Was in Class at University」",
+ "subtitle": "3인칭 본문 — 「Ericus in schola universitatis erat」 (에리쿠스[강] 인 스콜라[강] 우니베르시타티스[강] 에라트[강]) · 영호가 대학교에서 수업을 들어요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어·민남어 — 영국 영어 공식 제목 「Eric Was in Class at University」",
  "langs": [
   {
    "no": 1,
@@ -4122,6 +4122,88 @@
        "또한"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Eiríkur var í tíma í háskólanum",
+   "pron": "",
+   "ko": "에이리퀴르는 대학 수업에 있었다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Eiríkur var í tíma í háskólanum í síðustu viku.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hafði verið að hlusta á prófessorinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En Eiríkur hafði gleymt kennslubókinni sinni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Svo fyrirlesturinn ruglaði hann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eiríkur bað annan bekkjarfélaga um hjálp.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hafði beðið um að fá að líta í kennslubók bekkjarfélagans.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bekkjarfélagi Eiríks hafði sagt að Eiríkur mætti líta í kennslubókina hans.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eiríkur hafði sagt „þakka þér fyrir“ og hafði litið í kennslubókina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hafði reynt að taka glósur úr fyrirlestrinum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En þá rann upp fyrir Eiríki að hann hafði líka gleymt penna.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

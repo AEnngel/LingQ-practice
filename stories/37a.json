@@ -3,7 +3,7 @@
  "num": 37,
  "kind": "a",
  "title": "지원이의 스케줄 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Adam's Schedule」",
  "langs": [
   {
    "no": 1,
@@ -3918,6 +3918,88 @@
        "오래"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Adam hafði verið mjög stressaður",
+   "pron": "",
+   "ko": "아담은 몹시 스트레스를 받았다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adam hafði verið mjög stressaður áður en hann mætti í vinnuna í dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hafði verið með mjög þétta dagskrá þessa vikuna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á mánudeginum hafði hann þurft að hringja í marga viðskiptavini",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "áður en hann fór á fund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Svo hafði hann þurft að fara á aðra skrifstofu",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "áður en hann fór í hádegismat með yfirmanninum sínum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á föstudeginum hafði hann þurft að vera með kynningu",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "áður en að hann vann frameftir um kvöldið.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þennan morgun er þó dagskráin léttari.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hefur ekki haft létta dagskrá í langan tíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

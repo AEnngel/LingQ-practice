@@ -3,7 +3,7 @@
  "num": 39,
  "kind": "b",
  "title": "희준이가 가장 좋아하는 가수 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
  "langs": [
   {
    "no": 1,
@@ -4641,6 +4641,88 @@
        "표, 티켓"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Uppáhalds söngvari Andrésar",
+   "pron": "",
+   "ko": "안드레스가 가장 좋아하는 가수",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Uppáhalds söngvarinn minn mun halda tónleika í næsta mánuði.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vin minn mun langa að fara á tónleikana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég mun kaupa miða á morgun til að ég geti líka farið á tónleikana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég mun byrja að leita að miðum á netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En ég er viss um að það verða bara fáeinir miðar eftir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margir miðar munu þegar verða seldir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á morgun mun ég velja besta sætismiðann sem eftir er.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sætið verður sennilega aðeins of langt frá sviðinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En ég held að það verði nógu gott.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég verð bara glaður að ég fékk miða.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

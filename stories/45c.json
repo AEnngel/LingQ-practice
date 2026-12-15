@@ -3,7 +3,7 @@
  "num": 45,
  "kind": "c",
  "title": "준상이가 등산해요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
  "langs": [
   {
    "no": 1,
@@ -11868,6 +11868,186 @@
        "내일"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Toni er búinn að vera á gönguferð",
+   "pron": "",
+   "ko": "토니는 도보 여행을 해 왔다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Toni hefur verið í fjallgöngu í þrjá daga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve lengi hefur Toni verið á göngu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toni hefur verið á göngu í fjöllunum í þrjá daga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Hann hefur þurft að stoppa og skoða kortið sitt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af hverju hefur hann þurft að stoppa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hefur þurft að stoppa til að skoða kortið sitt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Hann hefði átt að vera að fara í vestur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Í hvaða átt hefði hann átt að vera að fara?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hefði átt að vera að fara í vestur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Ef hann hefði verið að fara í vestur, hefði hann komið að stöðuvatni nú þegar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað hefði átt að gerast ef hann hefði verið að fara í vestur?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hefði átt að koma að stöðuvatni ef hann hefði verið að fara í vestur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Ég hélt ég hefði getað verið að fara í norður í staðinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Í hvaða átt hélst þú að þú hefðir getað verið að fara?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég hélt ég hefði getað verið að fara í norður í staðinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Ég hefði viljað nota kortið í símanum mínum til að gá, en göngubæklingurinn hafði sagt að það myndi ekki vera neitt samband uppi í fjöllunum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af hverju gast þú ekki notað kortið í símanum þínum?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af því að göngubæklingurinn hafði sagt að það myndi ekki vera neitt samband.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Ég ákvað að tjalda fyrir nóttina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað ákvaðst þú að gera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég ákvað að tjalda fyrir nóttina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Kannski ef ég næði að sofa, gæti ég áttað mig á þessu á morgun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ef þú næðir að sofa, hvenær myndir þú geta áttað þig á þessu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ef ég næði að sofa, myndi ég geta áttað mig á þessu á morgun.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

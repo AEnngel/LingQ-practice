@@ -3,7 +3,7 @@
  "num": 43,
  "kind": "c",
  "title": "주영이의 일정 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Ben and His Schedule」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Ben and His Schedule」",
  "langs": [
   {
    "no": 1,
@@ -9028,6 +9028,186 @@
        "친구들"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Benni skoðar stundatöfluna sína",
+   "pron": "",
+   "ko": "베니는 자기 시간표를 살펴본다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Benni er að skoða stundatöfluna sína.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað er Benni að skoða?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Benni er að skoða stundatöfluna sína.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Allir kennslutímarnir hans eru níutíu mínútna langir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve langir eru allir kennslutímarnir hans?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allir tímarnir hans eru níutíu mínútna langir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Benni hefur ekki mikinn lausan tíma á kvöldin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve mikinn lausan tíma hefur Benni á kvöldin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Benni hefur ekki mikinn lausan tíma á kvöldin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Benni er ekki í neinum kennslutímum um helgar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Er Benni í kennslutímum um helgar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, Benni er ekki í neinum kennslutímum um helgar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Stundataflan hans var mjög þétt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve þétt var stundataflan hans?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stundataflan hans var mjög þétt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Allir virkir dagar hjá Benna voru fullir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve margir virkir dagar hjá Benna voru fullir?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allir virkir dagar hjá Benna voru fullir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Benni hafði ekki neinn lausan tíma á mánudögum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve mikinn tíma hafði Benni á mánudögum?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Benni hafði engan lausan tíma á mánudögum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Benni gæti haft smá tíma til að hitta vini sína.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hafði Benni einhvern tíma til að hitta vini sína?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Já, Benni gæti haft smá tíma til að hitta vini sína.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

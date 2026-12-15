@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "b",
  "title": "새 강아지 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -4267,6 +4267,95 @@
        "그 개"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Eyrún kaupir nýjan hund",
+   "pron": "",
+   "ko": "에이룬은 새 개를 산다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Systir mín vildi kaupa sér nýjan hund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún var að skoða hunda í gæludýrabúð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún spurði afgreiðslumanninn nokkurra spurninga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún spurði: „Hverskonar hundur er vinalegastur?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Afgreiðslumaðurinn sagði: „Þessi“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Og afgreiðslumaðurinn benti á minnsta hundinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Systir mín spurði: „Hvaða hundur er klárastur?“",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Afgreiðslumaðurinn benti aftur á sama hundinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Systur minni þótti sá hundur vera bestur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún ákvað að kaupa hann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún vonaði að hinum gæludýrunum hennar myndi líka við nýja hundinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

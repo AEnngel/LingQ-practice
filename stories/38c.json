@@ -3,7 +3,7 @@
  "num": 38,
  "kind": "c",
  "title": "지현이와 유민이가 가장 좋아하는 배우 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
  "langs": [
   {
    "no": 1,
@@ -11426,6 +11426,193 @@
        "학교 (정형)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Uppáhalds leikarar Sögu og Jennýjar",
+   "pron": "",
+   "ko": "사가와 예니가 가장 좋아하는 배우들",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Jenný og Saga höfðu verið vinkonur síðan á menntaskólaárunum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvenær höfðu Jenný og Saga verið vinkonur?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þær höfðu verið vinkonur síðan á menntaskólaárunum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Þær höfðu vanalega horft á myndir og hlustað á tónlist saman.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað höfðu þær vanalega gert saman?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þær höfðu vanalega horft á myndir og hlustað á tónlist.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Uppáhalds leikarinn hennar Sögu hafði verið hávaxinn og myndarlegur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvernig hafði uppáhalds leikarinn hennar Sögu litið út?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uppáhalds leikarinn hennar hafði verið hávaxinn og myndarlegur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Uppáhalds leikarinn hennar Sögu hafði verið mjög vinsæll af að því hann hafði leikið í mörgum myndum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve vinsæll hafði uppáhalds leikarinn hennar Sögu verið?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hafði verið mjög vinsæll.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann hafði verið í mörgum myndum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Jennýju finnst uppáhalds leikarinn sinn vera myndarlegastur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvaða leikari finnst Jennýju vera myndarlegastur?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jennýju finnst uppáhalds leikarinn sinn vera myndarlegastur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Sögu mun áfram finnast uppáhalds leikarinn sinn myndarlegri en uppáhald Jennýjar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvaða leikari mun Sögu áfram finnast vera myndarlegri en uppáhald Jennýjar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sögu mun áfram finnast uppáhalds leikarinn sinn vera myndarlegri en uppáhald Jennýjar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Saga og Jenný eiga eftir að halda áfram að tala um uppáhalds leikarana sína á hverjum degi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve oft munu Saga og Jenný halda áfram að tala um uppáhalds leikarana sína?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þær eiga eftir að halda áfram að tala um uppáhalds leikarana sína á hverjum degi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Þær á alltaf eftir að langa að hitta einhvern frægan einhvern tímann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað á þær alltaf eftir að langa einhvern tímann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þær á alltaf eftir að langa að hitta einhvern frægan einhvern tímann.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

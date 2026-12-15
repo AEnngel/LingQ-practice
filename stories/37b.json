@@ -3,7 +3,7 @@
  "num": 37,
  "kind": "b",
  "title": "지원이의 스케줄 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Adam's Schedule」",
  "langs": [
   {
    "no": 1,
@@ -3778,6 +3778,88 @@
        "오래"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Adam hafði verið mjög stressaður",
+   "pron": "",
+   "ko": "아담은 몹시 스트레스를 받았다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ég er mjög stressaður núna þar sem ég er að fara að mæta í vinnuna í dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég á eftir að vera með mjög þétta dagskrá þessa vikuna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Í dag mun ég hringja í marga viðskiptavini",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "jafnframt því að sitja fund.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Svo þarf ég að fara á aðra skrifstofu",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "áður en ég fer í hádegismat með yfirmanninum mínum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á föstudaginn þarf ég að vera með kynningu",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "áður en ég vinn frameftir um kvöldið.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þennan morgun vildi ég óska þess að dagskráin mín væri léttari.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég hef ekki haft létta dagskrá í langan tíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
