@@ -3,7 +3,7 @@
  "num": 47,
  "kind": "c",
  "title": "다미는 직장에서 문제를 겪어요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Jesica problema in officina habet」 (제시카[강] 프로블레마[강] 인 오피키나[강] 하베트[강]) · 다미는 직장에서 문제를 겪어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Jessica Has a Problem at Work」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Jesica problema in officina habet」 (제시카[강] 프로블레마[강] 인 오피키나[강] 하베트[강]) · 다미는 직장에서 문제를 겪어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Jessica Has a Problem at Work」",
  "langs": [
   {
    "no": 1,
@@ -11447,6 +11447,183 @@
        "일을"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Thosaigh Síle post nua le déanaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a rinne Síle le déanaí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Thosaigh Síle post nua le déanaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá sí ag baint an-taitnimh as an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfuil sí ag baint sult as an obair?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá, tá sí ag baint an-taitnimh as an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí roinnt fadhbanna aici lena bainisteoir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé leis a raibh fadhbanna aici?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí roinnt fadhbanna aici lena bainisteoir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Le linn cruinnithe, má dhéanann sí iarracht rud éigin a rá, ní ligfidh an bainisteoir di labhairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a tharlaíonn le linn cruinnithe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Le linn cruinnithe, má dhéanann sí iarracht rud éigin a rá, ní ligfidh an bainisteoir di labhairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ba mhian léi go dtabharfadh sé níos mó seans di labhairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a theastaigh uaithi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ba mhian léi go dtabharfadh sé níos mó seans di labhairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ba mhaith léi é dá mbeadh níos mó suime aige faoina tuairimí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a cheapann Síle?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ba mhaith léi é dá mbeadh níos mó suime aige faoina tuairimí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí súil ag Síle go mbeadh sí in ann an fhadhb seo a réiteach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad leis a raibh súil aici?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí súil aici go mbeadh sí in ann an fhadhb seo a réiteach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "D'fhéadfadh sí post nua a lorg arís, ach ar an iomlán, shíl sí go mbeadh sé níos fearr dá bhfanfadh sí leis an gceann seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth nár lorg Síle post nua?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Mar gheall ar an iomlán shíl sí go mbeadh sé níos fearr dá bhfanfadh sí leis an gceann seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

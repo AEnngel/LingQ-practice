@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "c",
  "title": "새 휴대폰 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·러시아어·그리스어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·그리스어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -12310,6 +12310,190 @@
        "쓸모가 있었다, 작동했다 (służyć의 남성 과거)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá guthán nua á lorg ag Caoimhín.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá á lorg ag Caoimhín?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá guthán nua á lorg ag Caoimhín.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "D'fhéach sé i go leor siopaí sa cheantar ina bhfuil sé ina chónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá raibh sé ag féachaint?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "D'fhéach sé i go leor siopaí sa cheantar ina bhfuil sé ina chónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mar sin féin, ní raibh sé in ann teacht ar cheann acmhainneach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh sé in ann teacht ar cheann acmhainneach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh, ní raibh sé in ann teacht ar aon cheann acmhainneach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá socraithe ag Caoimhín breathnú ar líne ina ionad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá háit a bhfuil cinneadh déanta ag Caoimhín breathnú ina ionad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chinn Caoimhín breathnú ar líne ina ionad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Cé nach bhfuil muinín aige as siopadóireacht ar líne i ndáiríre, tá súil aige go mbeidh siopaí ar líne níos acmhainní.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfuil muinín aige as siopadóireacht ar líne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níl, níl muinín aige as siopadóireacht ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tar éis cuardach agus scrolláil ar feadh cúpla uair an chloig, fuair sé guthán gur mhaith leis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá fhad a rinne sé cuardach agus scrolláil ar líne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Cúpla uair an chloig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Fuair sé guthán a thaitin leis tar éis cuardach agus scrolláil ar feadh cúpla uair an chloig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Tá sé thart ar leath phraghas na gceann eile, mar sin cheannaigh sé é.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Cén fáth ar cheannaigh sé é?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Toisc go bhfuil sé thart ar leath phraghas na gceann eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Tá súil aige nach mbriseadh sé go héasca, agus go mairfidh sé tamall maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Cad atá súil aige nach dtarlóidh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá súil aige nach mbriseadh sé go héasca, agus go mairfidh sé tamall maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

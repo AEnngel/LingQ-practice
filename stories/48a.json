@@ -3,7 +3,7 @@
  "num": 48,
  "kind": "a",
  "title": "대학 아니면 온라인 학위 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
  "langs": [
   {
    "no": 1,
@@ -5651,6 +5651,85 @@
        "대답한다 (odpowiadać)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Dúirt mo thuismitheoirí liom go bhfuil orm dul chuig an ollscoil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dúirt siad má fhaighim céim, beidh mé in ann post maith a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dúirt cara liom le déanaí, áfach, faoi chúrsaí ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dúirt sí gur chóir dom staidéar a dhéanamh ar na hábhair is fearr liom ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Má dhéanaim é sin, is féidir liom a lán airgid a shábháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Anois níl mé cinnte cad ba cheart dom a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Má théim ar an ollscoil, is féidir liom céim a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an láimh eile, má dhéanaim staidéar ar líne, is féidir liom an t-ábhar céanna a fhoghlaim i bhfad níos saoire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Seans go mbeidh orm triail a bhaint as an dá rud.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Má bhainim triail as an dá rud, ba cheart go mbeinn in ann m'intinn a dhéanamh suas.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

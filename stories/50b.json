@@ -3,7 +3,7 @@
  "num": 50,
  "kind": "b",
  "title": "대학 시간표 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
  "langs": [
   {
    "no": 1,
@@ -4285,6 +4285,57 @@
        "지루한 (여성형)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá a sceidil ollscoile á n-eagrú ag na mic léinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé i gceist acu céim a bhaint amach ag deireadh na bliana seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin, caithfidh siad an líon cuí ranganna a roghnú chun freastal ar riachtanais a gcéimeanna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rang amháin atá roghnaithe acu ná an tSocheolaíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is sa Daonnachtaí is mó atá na mic léinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin féin, cé gur rang eolaíochta í an tSocheolaíocht, caithfidh na mic léinn í a ghlacadh chun riachtanais na céime a chomhlíonadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

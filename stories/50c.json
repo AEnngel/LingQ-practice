@@ -3,7 +3,7 @@
  "num": 50,
  "kind": "c",
  "title": "대학 시간표 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
  "langs": [
   {
    "no": 1,
@@ -9601,6 +9601,141 @@
        "지루한 (여성형)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Mícheál ag eagrú a sceidil ollscoile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá á eagrú ag Mícheál?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá a sceideal ollscoile á eagrú ag Mícheál.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá sé ar intinn aige céim a bhaint amach ag deireadh na bliana seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bhfuil sé ar intinn aige céim a bhaint amach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sé ar intinn aige céim a bhaint amach ag deireadh na bliana seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dá bhrí sin, caithfidh sé an líon cuí ranganna a roghnú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad rang a chaithfidh sé a roghnú?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Caithfidh sé an líon cuí ranganna a roghnú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Rang amháin atá roghnaithe aige ná Socheolaíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad é rang amháin atá roghnaithe aige?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Rang amháin atá roghnaithe aige ná Socheolaíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá na mic léinn ag déanamh staidéir ar na Daonnachtaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá á dhéanamh ag na mic léinn mar phríomhábhar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá na mic léinn ag déanamh staidéir ar na Daonnachtaí mar phríomhábhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Caithfidh na mic léinn an tSocheolaíocht a dhéanamh chun riachtanais na céime a chomhlíonadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth a gcaithfidh na mic léinn an tSocheolaíocht a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Caithfidh na mic léinn an tSocheolaíocht a dhéanamh chun riachtanais na céime a chomhlíonadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

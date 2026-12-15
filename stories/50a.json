@@ -3,7 +3,7 @@
  "num": 50,
  "kind": "a",
  "title": "대학 시간표 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
+ "subtitle": "3인칭 본문 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University Schedule」",
  "langs": [
   {
    "no": 1,
@@ -4440,6 +4440,71 @@
        "지루한 (여성형)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá Mícheál ag eagrú a sceidil ollscoile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé ar intinn aige céim a bhaint amach ag deireadh na bliana seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin, caithfidh sé an líon cuí ranganna a roghnú chun freastal ar na riachtanais dá chéim.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rang amháin atá roghnaithe ag roinnt acu ná Socheolaíocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá Daonnachtaí á ndéanamh ag na mic léinn mar phríomhábhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin féin, cé gur rang eolaíochta í an tSocheolaíocht, caithfidh Mícheál í a ghlacadh chun riachtanais na céime a chomhlíonadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níl sé cinnte cén fáth go bhfuil gá leis seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá súil aige nach mbeidh an rang Socheolaíochta ró-leadránach.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 48,
  "kind": "c",
  "title": "대학 아니면 온라인 학위 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「University or Online Courses」",
  "langs": [
   {
    "no": 1,
@@ -12422,6 +12422,183 @@
        "대답한다 (odpowiadać)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Dúirt mo thuismitheoirí liom go bhfuil orm dul go dtí an ollscoil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dúirt mo thuismitheoirí liom?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt do thuismitheoirí leat go gcaithfidh tú dul chuig an ollscoil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dúirt siad má fhaighim céim, beidh mé in ann post maith a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dúirt siad go mbeinn in ann a fháil?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt siad má fhaigheann tú céim, beidh tú in ann post maith a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mar sin féin, d'inis cara liom faoi chúrsaí ar líne le déanaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dúirt mo chara liom?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "D'inis do chara duit faoi chúrsaí ar líne le déanaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dúirt sí gur chóir dom staidéar a dhéanamh ar na hábhair is fearr liom ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dúirt sí gur cheart dom a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt sí gur chóir duit staidéar a dhéanamh ar na hábhair is fearr leat ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Má théann tú chuig an ollscoil, is féidir leat céim a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad is féidir leat a dhéanamh má théann tú chuig an ollscoil?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Má théim chuig an ollscoil, is féidir liom céim a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Má dhéanann tú staidéar ar líne, is féidir leat an t-ábhar céanna a fhoghlaim i bhfad níos saoire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén áit gur féidir leat an t-ábhar céanna a fhoghlaim i bhfad níos saoire?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Má dhéanaim staidéar ar líne, is féidir liom an t-ábhar céanna a fhoghlaim níos saoire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Seans go mbeidh ort triail a bhaint as an dá rud.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bheadh le déanamh agat?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Seans go mbeidh orm triail a bhaint as an bpéire acu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Má dhéanann tú iarracht ar an dá cheann, ba cheart go mbeifeá in ann d'intinn a dhéanamh suas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a tharlódh dá mbainfeá triail as an dá cheann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Má bhainim triail as an dá cheann, ba cheart go mbeinn in ann m'intinn a dhéanamh suas.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "b",
  "title": "새 휴대폰 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·러시아어·그리스어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·그리스어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -4796,6 +4796,64 @@
        "쓸모가 있었다, 작동했다 (służyć의 남성 과거)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá mo mhac ag lorg guthán nua.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chuardaigh sé i go leor siopaí sa cheantar ina bhfuil cónaí orainn, ach mar sin féin ní raibh sé in ann ceann acmhainneach a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chinn sé breathnú ar líne ina ionad sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cé nach bhfuil muinín aige as siopadóireacht ar líne i ndáiríre, bhí sé ag súil go mbeadh na siopaí ar líne níos acmhainní.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tar éis cuardach agus scrolláil ar feadh cúpla uair an chloig, fuair sé guthán a thaitin leis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí sé thart ar leath phraghas na gceann eile, mar sin cheannaigh sé é.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá súil agam go mairfidh sé i bhfad dó.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

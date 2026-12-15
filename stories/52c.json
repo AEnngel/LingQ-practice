@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "c",
  "title": "손녀의 아이 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -10934,6 +10934,183 @@
        "기저귀들 (pielucha의 복수 생격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá a gariníon chéile i ndiaidh leanbh a bhreith!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé atá i ndiaidh leanbh a bhreith?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is í a gariníon chéile atá i ndiaidh leanbh a bhreith!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Thug sí a leanbh go dtí a teach inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cár thug sí a leanbh mac?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Thug sí a leanbh go dtí an teach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Thug sí a leanbh go dtí an teach inniu ionas go bhféadfaidís aithne a chur air.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth ar thug sí a mac beag ann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Mar sin, d'fhéadfaidís aithne a chur air.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí dearmad déanta aici cé chomh beag is a d'fhéadfadh leanaí a bheith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad air a rinne sí dearmad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí dearmad déanta aici cé chomh beag is a d'fhéadfadh leanaí a bheith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Níor chaoin sé mórán agus é ar cuairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Ar chaoin sé mórán agus é ar cuairt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níor chaoin, ní mórán a chaoin sé agus é ar cuairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Thóg siad sealanna á iompar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh duine amháin á iompar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh. Rinne siad sealanna á iompar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chuidigh siad fiú a chlúidín a athrú uair amháin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad eile ar chuidigh siad leis?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chuidigh siad fiú a chlúidín a athrú uair amháin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní chromaíonn siad uathu clúidín a n-iníne a athrú ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad nach gcronaíonn siad uathu ar chor ar bith?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní chromaíonn siad uathu clúidín a n-iníne a athrú ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

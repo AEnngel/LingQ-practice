@@ -3,7 +3,7 @@
  "num": 46,
  "kind": "c",
  "title": "성민이는 프레젠테이션이 떨려요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
  "langs": [
   {
    "no": 1,
@@ -11627,6 +11627,183 @@
        "승진"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Beidh Bairbre ag eitilt go Baile Átha Cliath anocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bheidh Bairbre ag dul ar eitilt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Beidh Bairbre ar eitilt go Baile Átha Cliath anocht.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá cur i láthair díolacháin tábhachtach aici le tabhairt ann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bheidh á dhéanamh aici ansin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá cur i láthair díolacháin tábhachtach aici le tabhairt ann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá sí an-neirbhíseach faoi, mar is é seo an chéad uair a bheidh sí ag labhairt os comhair lucht éisteachta mór.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth a bhfuil sí an-neirbhíseach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Toisc gurb é seo an chéad uair aici ag labhairt os comhair lucht éisteachta mór.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dúirt a bainisteoir léi go bhfuil sé an-tábhachtach go ndéanfadh sí jab maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dúirt a bainisteoir léi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt a bainisteoir léi go bhfuil sé an-tábhachtach go ndéanfadh sí jab maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dúirt sé go mbraitheann rath an táirge nua uirthi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dúirt sé?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt sé go mbraitheann rath an táirge nua uirthise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá imní uirthi go mbrisfear as a post í má dhéanann sí botún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá sí buartha faoi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá imní uirthi go mbrisfear as a post í má dhéanann sí botún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Mar sin féin, tá sí ag iarraidh smaoineamh go dearfach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Conas atá sí ag iarraidh smaoineamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá sí ag iarraidh smaoineamh go dearfach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "B'fhéidir má éiríonn léi go maith, go bhfaighidh sí ardú céime ina ionad sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a tharlódh má éiríonn go maith le Bairbre?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "B'fhéidir má éiríonn le Bairbre go maith, go bhfaighidh sí ardú céime ina ionad sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

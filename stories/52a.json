@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "a",
  "title": "손녀의 아이 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·그리스어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -4901,6 +4901,64 @@
        "기저귀들 (pielucha의 복수 생격)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí leanbh ag mo ghariníon chéile!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thug sí a leanbh mic go dtí ár dteach inniu ionas go bhféadfaimis aithne a chur air.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí dearmad déanta agam cé chomh beag is a d'fhéadfadh leanaí a bheith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí méara agus ladhracha bídeacha aige, agus níor chaoin sé mórán agus é ar cuairt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ghlacamar sealanna á iompar, agus chabhraigh mé fiú a chlúidín a athrú uair amháin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ag an bpointe sin, bhraith mé sásta a bheith i mo bhean níos sine le leanaí fásta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní chronaím uaim athrú clúidín m'iníne ar chor ar bith.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 49,
  "kind": "b",
  "title": "잠을 자고 싶어요 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
  "langs": [
   {
    "no": 1,
@@ -5293,6 +5293,85 @@
        "잠들다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí mé ag iarraidh dul a chodladh ar feadh dhá uair an chloig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach ní raibh mé in ann mo shúile a dhúnadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag smaoineamh faoin lá sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba é mo chéad lá ag an bpost nua.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lean mé orm ag smaoineamh an ndearna mé jab maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag smaoineamh an raibh mé in ann réiteach le mo chomhoibrithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dúirt an t-earcaitheoir go raibh mé an-cháilithe don phost.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dá mbeadh sé sin fíor, ba cheart go mbeadh an chéad lá ar an bpost níos éasca.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Shíl mé gur cheart dom cuid de na mothúcháin seo a scríobh síos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mhothaigh mé dá ndéanfainn, b'fhéidir go mbeinn in ann codladh a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

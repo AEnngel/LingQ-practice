@@ -3,7 +3,7 @@
  "num": 49,
  "kind": "c",
  "title": "잠을 자고 싶어요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·그리스어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
  "langs": [
   {
    "no": 1,
@@ -11202,6 +11202,183 @@
        "너는 느낀다 (czuć się의 2인칭)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá mé ag iarraidh dul a chodladh ar feadh dhá uair an chloig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá fhad atá tú ag iarraidh dul a chodladh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá mé ag iarraidh dul a chodladh ar feadh dhá uair an chloig.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní raibh mé in ann mo shúile a dhúnadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad nach raibh tú in ann a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh mé in ann mo shúile a dhúnadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí mé ag smaoineamh faoi inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí tú ag smaoineamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí mé ag smaoineamh faoi inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bím ag smaoineamh an ndearna mé jab maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a dhéanann tú ag smaoineamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Coinním ag smaoineamh an ndearna mé jab maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá tú ag smaoineamh an féidir leat réiteach le do chomhoibrithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé leis a bhfuil tú ag smaoineamh faoi réiteach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá mé ag smaoineamh an féidir liom réiteach le mo chomhoibrithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dúirt an t-earcaitheoir go raibh tú an-cháilithe don phost.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé a dúirt go raibh tú thar a bheith cáilithe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dúirt an t-earcaitheoir go raibh mé thar a bheith cáilithe don phost.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Braitheann tú gur chóir go mbeadh an chéad lá níos éasca.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Conas a mhothaíonn tú faoin gcéad lá?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Braithim gur chóir go mbeadh an chéad lá níos éasca.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Shíl tú gur cheart duit cuid de na mothúcháin seo a scríobh síos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a cheap tú ba cheart duit a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Shíl mé gur cheart dom cuid de na mothúcháin seo a scríobh síos.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
