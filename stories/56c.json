@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "c",
  "title": "영업부장 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -10234,6 +10234,186 @@
        "조사"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Margrét tekur viðskiptavörðun",
+   "pron": "",
+   "ko": "마르그레트는 사업 결정을 내린다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1.Margrét er markaðsstjóri hjá framleiðslufyrirtæki.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hver er vinnan hennar Margrétar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vinnan hennar Margrétar er að vera markaðsstjóri hjá framleiðslufyrirtæki.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2.Hún er sannfærð um að núna sé besti tíminn fyrir fyrirtækið að auka umsvifin til útlanda.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Um hvað er Margrét sannfærð?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún er sannfærð um að núna sé besti tíminn fyrir fyrirtækið að auka umsvifin til útlanda.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3.Í vissum löndum erlendis eru framúrskarandi varahlutasalar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvar eru framúrskarandi varahlutasalar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Í vissum löndum erlendis eru framúrskarandi varahlutasalar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4.Að auka umsvifin til útlanda myndi auka markaðshlutdeild og minnka kostnað á sama tíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað myndi það gera að auka umsvifin til útlanda?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Að auka umsvifin til útlanda myndi auka markaðshlutdeild og minnka kostnað á sama tíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5.Ég vissi að ég myndi þurfa að finna fólk með staðbundna sérþekkingu til að hjálpa mér.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hverja vissi ég að ég myndi þurfa að finna til að hjálpa mér?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég vissi að ég myndi þurfa að finna fólk með staðbundna sérþekkingu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6.Ég hafði heimsótt flesta af mikilvægustu erlendu mörkuðunum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hafði ég heimsótt alla af mikilvægustu erlendu mörkuðunum?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, ég hafði heimsótt flesta af mikilvægustu erlendu mörkuðunum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7.Ég ákvað að biðja þáverandi viðskiptavini mína í útlöndum um ráð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Um hvað bað ég þáverandi viðskiptavini mína í útlöndum?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég bað þá um ráð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8.Það átti eftir að taka mig sinn tíma að gera nauðsynlegu rannsóknirnar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Átti það eftir að taka mig stuttan tíma að gera nauðsynlegu rannsóknirnar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, það átti eftir að taka mig sinn tíma að gera nauðsynlegu rannsóknirnar.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

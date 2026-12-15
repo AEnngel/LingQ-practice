@@ -3,7 +3,7 @@
  "num": 54,
  "kind": "a",
  "title": "공원에 있는 지원이 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Mariah At The Park」",
+ "subtitle": "3인칭 본문 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아이슬란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Mariah At The Park」",
  "langs": [
   {
    "no": 1,
@@ -4433,6 +4433,81 @@
        "가다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "María er föst í almenningsgarðinum",
+   "pron": "",
+   "ko": "마리아는 공원에 갇혀 있다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Hún hafði farið á sumartónlistarhátíð þar,",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "en henni hafði lokið seinna en hún hafði búist við.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Núna eru rúturnar hættar að ganga",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "og mörg hundruð manns eru að reyna að fara þaðan í einu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "María er búin að panta Uber bílstjóra gegnum símann sinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún hefur aldrei áður notað Uber og vonar að það sé öruggt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún er að fylgjast með bílnum nálgast á skjánum á símanum sínum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann virðist hreyfast mjög hægt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Næst mun hún fara áður en rúturnar hætta að ganga.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

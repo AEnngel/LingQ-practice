@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "a",
  "title": "영업부장 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -5814,6 +5814,88 @@
        "성공적인"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Margrét tekur viðskiptavörðun",
+   "pron": "",
+   "ko": "마르그레트는 사업 결정을 내린다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Margrét er markaðsstjóri hjá framleiðslufyrirtæki.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún er sannfærð um að núna sé besti tíminn fyrir fyrirtækið að auka umsvif fyrirtækisins til útlanda",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "úr því eftirspurn eftir vörum þess fer vaxandi á erlendum mörkuðum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Útflutningur er ekki bara að aukast heldur eru líka framúrskarandi varahlutasalar í vissum erlendum löndum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Að stækka fyrirtækið til útlanda gæti þannig aukið markaðshlutdeild og minnkað kostnað á sama tíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sérhver útrás til útlanda mun krefjast vandlegrar skipulagningar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úr því aðstæður í hverju erlendu landi eru ólíkar, mun hún sannarlega þurfa að finna fólk með staðbundna sérþekkingu til að hjálpa henni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margrét hefur heimsótt flesta af mikilvægustu mörkuðunum í útlöndum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún vill ekki taka feilspor og ákveður því að biðja núverandi viðskiptavini sína í útlöndum um ráð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Það mun taka hana sinn tíma að gera nauðsynlegu rannsóknirnar til að ganga úr skugga um að nýja útrásarplaninu ljúki á árangursríkan hátt.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

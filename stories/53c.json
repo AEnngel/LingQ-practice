@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "c",
  "title": "레슬링 대회 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아이슬란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -10278,6 +10278,186 @@
        "경기하다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Kendra undirbýr sig fyrir glímukeppni.",
+   "pron": "",
+   "ko": "켄드라는 레슬링 대회를 준비한다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Kendra hefur verið í glímuliði í um það bil fimmtán ár.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve lengi er Kendra búin að vera í glímuliði?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kendra er búin að vera í glímuliði í um það bil fimmtán ár.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Í dag sagði þjálfarinn hennar henni að það yrði keppni á næstunni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvenær er keppnin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún verður á næstunni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Hann vill að hún keppi í lægri þyngdarflokki.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvernig vill hann að hún keppi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann vill að hún keppi í lægri þyngdarflokki.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Þar af leiðandi mun Kendra þurfa að breyta mataræðinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað mun Kendra þar af leiðandi þurfa að gera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún mun þurfa að breyta mataræðinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Stelpunum hefur alltaf þótt frábært að glíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hefur stelpunum alltaf þótt frábært að glíma?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Já, stelpunum hefur alltaf þótt frábært að glíma.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Það hefur orðið erfiðara eftir því sem þær hafa elst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Síðan hvenær hefur það orðið erfiðara?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Það hefur orðið erfiðara eftir því sem þær hafa elst.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Þær hafa ekki eins mikinn tíma og þær höfðu áður.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Höfðu þær meiri tíma áður?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Já, þær hafa ekki eins mikinn tíma og þær höfðu áður.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Engu að síður munu Kendra og vinkona hennar finna leið til að keppa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Munu Kendra og vinkona hennar finna leið til að keppa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Já, engu að síður munu Kendra og vinkona hennar finna leið til að keppa.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

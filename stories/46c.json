@@ -3,7 +3,7 @@
  "num": 46,
  "kind": "c",
  "title": "성민이는 프레젠테이션이 떨려요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lina de oratione sua timet」 (리나[강] 데 오라티오네[강] 수아[강] 티메트[강]) · 성민이는 프레젠테이션이 떨려요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Lin Is Nervous About Her Presentation」",
  "langs": [
   {
    "no": 1,
@@ -10873,6 +10873,200 @@
        "대신에"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Lína er stressuð vegna kynningarinnar sinnar",
+   "pron": "",
+   "ko": "리나는 자기 발표 때문에 긴장한다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Lína er að fara með flugi til L.A.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "í kvöld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvenær er Lína að fara í flug?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lína er að fara með flugi til L.A.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "í kvöld.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Hún er með mikilvæga sölukynningu þar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað er hún að fara að gera þar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún er með mikilvæga sölukynningu þar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Hún er mjög stressuð vegna hennar, af því að þetta verður fyrsta skiptið sem hún talar fyrir stórum áhorfendahópi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af hverju er hún mjög stressuð?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af því að þetta verður fyrsta skiptið sem hún talar fyrir stórum áhorfendahópi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Yfirmaður hennar sagði henni að það sé mjög mikilvægt að hún standi sig vel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað sagði yfirmaður hennar henni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yfirmaður hennar sagði henni að sé mjög mikilvægt að hún standi sig vel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Hann sagði að velgengni nýju vörunnar væri undir mér komin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað sagði hann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann sagði að velgengni nýju vörunnar væri undir mér komin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Ég hef áhyggjur af því að ég verði rekin ef ég geri mistök.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hverju hefur þú áhyggjur af?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég hef áhyggjur af því að ég verði rekin ef ég geri mistök.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Samt sem áður er ég að reyna að hugsa jákvætt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvernig ertu að reyna að hugsa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég er að reyna að hugsa jákvætt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Kannski, ef mér gengur vel, fæ ég stöðuhækkun í staðinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað gæti gerst ef mér gengur vel?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kannski, ef mér gengur vel, fæ ég stöðuhækkun í staðinn.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

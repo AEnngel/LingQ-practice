@@ -3,7 +3,7 @@
  "num": 48,
  "kind": "a",
  "title": "대학 아니면 온라인 학위 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "subtitle": "3인칭 본문 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「University or Online Courses」",
  "langs": [
   {
    "no": 1,
@@ -5283,6 +5283,88 @@
        "나를, 나에게"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "Háskóli eða netkúrsar",
+   "pron": "",
+   "ko": "대학 아니면 인터넷 강의",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Foreldrar mínir sögðu mér að ég yrði að fara í háskóla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þau sögðu að ef ég fæ gráðu, mun ég geta fengið góða vinnu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hins vegar sagði vinkona mín mér nýlega frá kúrsum á netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hún sagði að ég ætti að læra uppáhalds fögin mín á netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ef ég gerði það, get ég sparað mikinn pening.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Núna er ég ekki viss með hvað ég ætti að gera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ef ég fer í háskóla, get ég fengið gráðu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Á hinn bóginn, ef ég læri á netinu, get ég lært sama efnið á mikið ódýrari hátt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég gæti orðið að prófa hvort tveggja.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ef ég prófa hvort tveggja, þá ætti ég að geta ákveðið mig.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 54,
  "kind": "c",
  "title": "공원에 있는 지원이 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Mariah At The Park」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria in horto publico」 (마리아[강] 인 호르토[강] 푸블리코[강]) · 공원에 있는 지원이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아이슬란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Mariah At The Park」",
  "langs": [
   {
    "no": 1,
@@ -9533,6 +9533,186 @@
        "가다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "María er föst í almenningsgarðinum",
+   "pron": "",
+   "ko": "마리아는 공원에 갇혀 있다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) María er föst í almenningsgarðinum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvar er María föst?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "María er föst í almenningsgarðinum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Hún hafði farið á sumartónlistarhátíð þar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af hverju var hún þar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Af því hún hafði farið á sumartónlistarhátíð þar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Nú eru rúturnar hættar að ganga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ganga rúturnar ennþá?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, rúturnar eru hættar að ganga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Mörg hundruð manns eru að reyna að fara þaðan í einu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað eru margir að reyna að fara þaðan í einu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Það eru hundruðir manns að reyna að fara þaðan í einu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) María og Páll eru búin að panta Uber bílstjóra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað eru María og Páll búin að panta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þau eru búin að panta Uber bílstjóra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Þau hafa aldrei notað Uber áður og vona að það sé öruggt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hafa þau notað Uber áður?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei, þau hafa aldrei notað Uber áður.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Þau eru að fylgjast með bílnum nálgast á skjánum á símanum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvernig fylgjast þau með bílnum nálgast?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þau eru að fylgjast með bílnum nálgast á skjánum á símanum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Næst munu þau fara áður en rúturnar hætta að ganga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað eiga þau eftir að gera í næsta skipti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Í næsta skipti munu þau fara áður en rúturnar hætta að ganga.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

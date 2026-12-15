@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "b",
  "title": "종이책 아니면 전자책 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -8798,6 +8798,137 @@
        "더 나은"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": "María nýtur þess að lesa",
+   "pron": "",
+   "ko": "마리아는 읽기를 즐긴다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Í mörg ár las ég bara bækur á pappírsformi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mestallt líf mitt var hugmyndin um rafræna bók ekki einu sinni til.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allt lesefni var prentað á pappír.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Engu að síður uppgötvaði ég fyrir nokkrum árum nýjar leiðir til að lesa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég tók eftir að fleiri og fleiri voru byrjaðir að lesa í snjalltækjum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég sá fólk lesa í símunum sínum, spjaldtölvum, eða á sérhönnuðum rafbókalesurum eins og á Kindlinum (Kindle).",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég verð að segja að núna er ég meira fyrir þægindin við það að lesa í snjalltækjum, af því ég er alltaf með lesefnið mitt með mér.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mér hafa þótt rafbækur sérstaklega hentugar þegar ég ferðast, því það að ferðast um með bækurnar í farangrinum mínum getur verið óþægilegt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Það sem meira er, get ég pantað hvaða bók sem er, á svipstundu, gegnum internetið.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Georg maðurinn minn vill hins vegar frekar hefðbundnar pappírsbækur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann segir að honum finnist þær gefa þægilegri og ánægjulegri lestrarupplifun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann er bara gamaldags í mínum huga.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Georg eyðir of miklum tíma í bókabúðum og á bókasöfnum, bara til að sjá hvers kyns bækur eru í boði.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann gæti keypt bók í búðinni eftir að skima.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aftur á móti vil ég heldur bara skrifa niður nöfnin á áhugaverðum bókum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Svo get ég pantað rafbókarútgáfuna á netinu og lesið hana í snjalltækinu mínu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mikið betra!",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
