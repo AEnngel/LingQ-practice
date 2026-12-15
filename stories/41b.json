@@ -3,7 +3,7 @@
  "num": 41,
  "kind": "b",
  "title": "식당에 간 상현 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
  "langs": [
   {
    "no": 1,
@@ -1036,6 +1036,60 @@
    "title": "Ich war in einem Restaurant",
    "pron": "이히 바-어 인 아이[강]넴 레스토랑[강]",
    "ko": "나는 식당에 있었다"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Allen e suo amico al ristorante",
+   "pron": "",
+   "ko": "앨런과 그의 친구, 식당에서",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ero al ristorante con il mio amico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È la prima volta che entriamo in quel ristorante e stavamo decidendo cosa mangiare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Volevo ordinare 3 piatti diversi dal momento che volevo provare i nuovi piatti sul menu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma se avessi ordinato molto cibo, avrei dovuto pagare più del mio amico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il mio amico non era molto affamato, quindi il mio amico ha ordinato pochi piccoli piatti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Così ho deciso anche io di prendere pochi piccoli piatti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

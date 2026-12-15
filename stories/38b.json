@@ -3,7 +3,7 @@
  "num": 38,
  "kind": "b",
  "title": "지현이와 유민이가 가장 좋아하는 배우 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
  "langs": [
   {
    "no": 1,
@@ -1115,6 +1115,88 @@
    "title": "Sascha und Jennifers Lieblingsschauspieler",
    "pron": "자샤 운트 예니퍼스 리프링스샤우슈피러",
    "ko": "자샤와 제니퍼가 가장 좋아하는 배우들"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Sasha e Jen",
+   "pron": "",
+   "ko": "사샤와 젠",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Jen e io siamo amiche alle scuole superiori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di solito guardiamo film e ascoltiamo la musica insieme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il mio attore preferito, ora, è alto e bello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Continuerà a essere in molti film e sarà sempre popolare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Anche l'attore preferito di Jen è popolare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E pensa che sia l'attore più bello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non sono d'accordo con Jen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Continuerò a pensare che il mio attore preferito sia più bello di quello di Jen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Continueremo a parlare di questo ogni giorno a scuola.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vorremo sempre incontrare una persona famosa, un giorno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

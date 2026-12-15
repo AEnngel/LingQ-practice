@@ -3,7 +3,7 @@
  "num": 39,
  "kind": "a",
  "title": "희준이가 가장 좋아하는 가수 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
+ "subtitle": "3인칭 본문 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
  "langs": [
   {
    "no": 1,
@@ -1019,6 +1019,88 @@
    "title": "Adrians Lieblingssänger",
    "pron": "아드리안스[강] 리-플링스쟁어[강]",
    "ko": "아드리안이 가장 좋아하는 가수"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Adrian e la sua cantante preferita",
+   "pron": "",
+   "ko": "아드리안과 그가 가장 좋아하는 여가수",
+   "sents": [
+    {
+     "lb": "",
+     "o": "La cantante preferita di Adrian era in concerto il mese scorso.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian voleva andare al concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe dovuto acquistare i biglietti così sarebbe potuto andare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Iniziò a cercare i biglietti online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma c'erano rimasti solo pochi biglietti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Molti biglietti erano già stati venduti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian aveva quasi preso il posto migliore rimasto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma il posto era un po' troppo lontano dal palco.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian decise che non era buono abbastanza.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Decise di provare di nuovo la prossima volta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

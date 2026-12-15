@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "c",
  "title": "새 강아지 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -2610,6 +2610,186 @@
    "title": "Erikas neuer Hund",
    "pron": "에리[강]카스 노이[강]어 훙트",
    "ko": "에리카의 새 강아지"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Erika sta comprando un cane",
+   "pron": "",
+   "ko": "에리카는 개를 사고 있다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erika vuole comprare un nuovo cane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa vuole comprare, Erika?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika vuole comprare un nuovo cane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il negoziante dice che il cane più piccolo è quello più amichevole.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qual è il più amichevole?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il negoziante dice che il cane più piccolo è quello più amichevole.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika pensa che il cane più piccolo, il più amichevole e il più intelligente sia il migliore.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika quale pensa che sia il migliore?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika pensa che il cane più piccolo, il più amichevole e il più intelligente sia il migliore.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika spera che gli altri suoi animali apprezzeranno il nuovo cane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa spera Erika?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika spera che gli altri suoi animali apprezzeranno il nuovo cane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stava guardando i cani in un negozio di animali.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove stava guardando i cani?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stava guardando i cani in un negozio di animali.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Domandò al negoziante, “ Che genere di cane è il più amichevole?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa domandò al negoziante?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Domandò al negoziante “Che genere di cane è il più amichevole?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il cane più piccolo è anche il più intelligente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qual è il più intelligente?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il cane più piccolo è anche il più intelligente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La sorella decise di comprare quello che le piaceva di più.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quale cane decise di comprare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Decise di comprare quello che le piaceva di più.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

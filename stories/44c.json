@@ -3,7 +3,7 @@
  "num": 44,
  "kind": "c",
  "title": "상준이는 혼자 삽니다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
  "langs": [
   {
    "no": 1,
@@ -2425,6 +2425,193 @@
        "가다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "La mattinata di Martin",
+   "pron": "",
+   "ko": "마르틴의 아침",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin vive da solo in un piccolo appartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin vive con qualcuno?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Martin non vive con qualcuno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vive da solo in un piccolo appartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin non ha mai tempo per pulire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin ha mai tempo per pulire?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Martin non ha mai tempo per pulire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin sta cercando di vestirsi per andare a lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa sta cercando di fare Martin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin sta cercando di vestirsi per andare a lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin ha solo un po' di tempo prima di iniziare a lavorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto tempo ha martin prima di iniziare a lavorare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin ha solo un po' di tempo prima di iniziare a lavorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin doveva fare tutti i lavori di casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanti lavori di casa doveva fare Martin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin doveva fare tutti i lavori di casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il bucato e i piatti di Martin erano sempre sporchi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa era sempre sporco?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il bucato e i piatti di Martin erano sempre sporchi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin non aveva alcun calzino pulito da indossare per andare al lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa non aveva Martin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin non aveva alcun calzino pulito da indossare per andare al lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin pensava di andare al negozio prima di iniziare a lavorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando pensava di andare al negozio, Martin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin pensava di andare al negozio prima di iniziare a lavorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 43,
  "kind": "b",
  "title": "주영이의 일정 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
  "langs": [
   {
    "no": 1,
@@ -921,6 +921,67 @@
        "정해진, 반드시"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Ben e suo calendario scolastico",
+   "pron": "",
+   "ko": "벤과 그의 학교 시간표",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Stavo guardando il mio calendario scolastico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avevo un programma molto fitto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutte le mie lezioni duravano 90 minuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutti i giorni della settimana erano pieni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non avevo molto tempo libero la sera, e non avevo tempo libero i lunedì.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Però non avevo lezioni nei fine settimana, quindi avrei avuto un po' di tempo libero per i miei amici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sebbene avessi ancora un po' di tempo per me stesso, la maggior parte del mio tempo sarebbe stato per studiare.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

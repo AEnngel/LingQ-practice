@@ -3,7 +3,7 @@
  "num": 48,
  "kind": "c",
  "title": "대학 아니면 온라인 학위 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University or Online Courses」",
  "langs": [
   {
    "no": 1,
@@ -2904,6 +2904,186 @@
        "~할 수 있다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Devo andare all'università?",
+   "pron": "",
+   "ko": "대학에 가야 하나요?",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I miei genitori mi hanno detto di andare all'università.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa ti hanno detto i tuoi genitori?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I miei genitori mi hanno detto di andare all'università.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi hanno detto che se prendo la laurea sarò in grado di ottenere un buon lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa ti hanno detto che sarai in grado di ottenere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi hanno detto che se prendo la laurea sarò in grado di ottenere un buon lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuttavia, la mia amica mi ha recentemente parlato dei corsi online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di cosa ti ha parlato la tua amica?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La mia amica mi ha recentemente parlato dei corsi online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha detto che dovrei studiare le mie materie preferite online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa ha detto che dovrai fare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha detto che dovrei studiare le mie materie preferite online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se vai all'università puoi prendere la laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa puoi fare se vai all'università?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se vai all'università puoi prendere la laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se studi online, puoi imparare le stesse materie a buon mercato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove puoi imparare le stesse materie per molto meno?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se studi online, puoi imparare le stesse materie a buon mercato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potresti dover provare entrambi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa potresti dover provare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potrei dover provare entrambi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se provi entrambi, allora dovresti essere in grado di prendere una decisione.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa potrebbe succedere se provi entrambi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se provi entrambi, allora dovresti essere in grado di prendere una decisione.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

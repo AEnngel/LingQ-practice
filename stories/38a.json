@@ -3,7 +3,7 @@
  "num": 38,
  "kind": "a",
  "title": "지현이와 유민이가 가장 좋아하는 배우 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "subtitle": "3인칭 본문 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
  "langs": [
   {
    "no": 1,
@@ -1175,6 +1175,88 @@
    "title": "Sascha und Jennifers Lieblingsschauspieler",
    "pron": "자샤 운트 예니퍼스 리프링스샤우슈피러",
    "ko": "자샤와 제니퍼가 가장 좋아하는 배우들"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Sasha e Jen",
+   "pron": "",
+   "ko": "사샤와 젠",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sasha e Jen sono state amiche durante le scuole superiori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Solitamente guardavano film e ascoltavano la musica insieme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'attore preferito di Sasha, allora, doveva essere alto e bello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era stato in molti film ed era stato molto popolare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'attore preferito di Jen era stato anche molto popolare a quei tempi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E Jen pensava che fosse l'attore più bello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sasha non era d'accordo con Jen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lei pensava che il suo attore preferito fosse molto più bello di quello di Jen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ogni giorno a scuola, Sasha e Jen avevano parlato di questo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Un giorno, loro volevano incontrare una persona famosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

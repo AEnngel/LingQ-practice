@@ -3,7 +3,7 @@
  "num": 44,
  "kind": "a",
  "title": "상준이는 혼자 삽니다 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "subtitle": "3인칭 본문 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
  "langs": [
   {
    "no": 1,
@@ -1197,6 +1197,88 @@
        "빨다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "La mattinata di Martin",
+   "pron": "",
+   "ko": "마르틴의 아침",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martin vive da solo in un piccolo appartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deve fare tutti i lavori di casa da solo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma lavora molto e non ha mai tempo di pulire.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il suo bucato e i suoi piatti sono sempre sporchi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oggi sta cercando di vestirsi per andare al lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma non ha alcun calzino pulito.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha solo un po' di tempo prima che inizi a lavorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potrebbe provare a lavarli.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si rende conto che se andasse in un negozio prima di andare al lavoro potrebbe comprare dei nuovi calzini.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Invece, decide di provare a lavare tutti i suoi vestiti, oggi, dopo il lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

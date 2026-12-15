@@ -3,7 +3,7 @@
  "num": 40,
  "kind": "c",
  "title": "지수는 가족이 많아요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
  "langs": [
   {
    "no": 1,
@@ -2439,6 +2439,186 @@
    "title": "Sharons Familie",
    "pron": "섀런스[강] f파밀리[강]에",
    "ko": "샤론의 가족"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Sharon e la sua famiglia",
+   "pron": "",
+   "ko": "샤론과 그녀의 가족",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sharon ha molte persone nella sua famiglia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharon ha una grande famiglia?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sì, Sharon ha molte persone nella sua famiglia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharon ha un fratello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanti Fratelli ha Sharon?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lei ha un fratello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il fratello di Sharon è più grande di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chi è più grande, Sharon o suo fratello?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il fratello di Sharon è più grande di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il fratello di Sharon è più chiassoso di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chi è più chiassoso, Sharon o suo fratello?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il fratello di Sharon è più chiassoso di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La sorella di Sharon è più giovane di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chi è più giovane, Sharon o sua sorella?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La sorella di Sharon è più giovane di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La sorella di Sharon è più estroversa di Sharon, così le piace parlare alle persone più di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A chi piace parlare di più alle persone, a Sharon o a sua sorella?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La sorella di Sharon è più estroversa di Sharon, così le piace parlare alle persone più di lei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharon ha molti cugini più grandi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharon ha pochi cugini?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Sharon ha molti cugini più grandi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il fratello e la sorella di Sharon abitano più vicino dei suoi cugini.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chi vive più vicino, I cugini di Sharon o suo fratello e sua sorella?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il fratello e la sorella di Sharon abitano più vicino dei suoi cugini.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

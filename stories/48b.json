@@ -3,7 +3,7 @@
  "num": 48,
  "kind": "b",
  "title": "대학 아니면 온라인 학위 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University or Online Courses」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Universitas an cursus interretis」 (우니베르시타스[강] 안 쿠르수스[강] 인테레티스[강]) · 대학 아니면 온라인 학위 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University or Online Courses」",
  "langs": [
   {
    "no": 1,
@@ -1332,6 +1332,88 @@
        "~할 수 있다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Devo andare all'università?",
+   "pron": "",
+   "ko": "대학에 가야 하나요?",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I tuoi genitori ti hanno detto che devi andare all'università.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hanno detto che se prendi una laurea sarai in grado di ottenere un buon lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuttavia, la tua amica recentemente ti ha parlato dei corsi online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha detto, “Dovrai studiare le tue materie preferite online.”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "“Se lo fai, potresti risparmiare molti soldi.”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ora, tu non sei sicuro di cosa fare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se vai all'università puoi prendere una laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dall'altra parte, se studi online, puoi imparare le stesse materie per molto meno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potresti dover provare entrambi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se provi entrambi potresti essere in grado di prendere una decisione.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

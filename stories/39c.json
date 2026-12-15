@@ -3,7 +3,7 @@
  "num": 39,
  "kind": "c",
  "title": "희준이가 가장 좋아하는 가수 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Cantor dilectus Adriani」 (칸토르[강] 딜레크투스[강] 아드리아니[강]) · 희준이가 가장 좋아하는 가수 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adrian's Favourite Singer」",
  "langs": [
   {
    "no": 1,
@@ -2559,6 +2559,186 @@
    "title": "Adrians Lieblingssänger",
    "pron": "아드리안스[강] 리-플링스쟁어[강]",
    "ko": "아드리안이 가장 좋아하는 가수"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Adrian e la sua cantante preferita",
+   "pron": "",
+   "ko": "아드리안과 그가 가장 좋아하는 여가수",
+   "sents": [
+    {
+     "lb": "",
+     "o": "La cantante preferita di Adrian era in concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chi era in concerto?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La cantante preferita di Adrian era in concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian voleva andare al concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove voleva andare Adrian?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian voleva andare al concerto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian avrebbe dovuto comprare i biglietti per poter andare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa avrebbe dovuto fare Adrian?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe dovuto comprare i biglietti per poter andare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Iniziò a cercare i biglietti online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove ha iniziato a cercare i biglietti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Iniziò a cercare i biglietti online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ci saranno solo alcuni biglietti rimasti, perché molti biglietti saranno già venduti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanti biglietti saranno rimasti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ci saranno solo alcuni biglietti rimasti, molti biglietti sono già stati venduti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian sceglierà i migliori posti rimasti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quali posti sceglierà Adrian?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sceglierà i migliori posti rimasti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I posti saranno probabilmente un po' lontani dal palco.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove saranno i posti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I posti saranno probabilmente un po' lontani dal palco.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Adrian pensa che i biglietti saranno abbastanza buoni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa pensa Adrian dei biglietti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensa che i biglietti saranno abbastanza buoni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

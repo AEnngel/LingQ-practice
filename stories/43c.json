@@ -3,7 +3,7 @@
  "num": 43,
  "kind": "c",
  "title": "주영이의 일정 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
  "langs": [
   {
    "no": 1,
@@ -2309,6 +2309,186 @@
        "만나다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Ben e suo calendario scolastico",
+   "pron": "",
+   "ko": "벤과 그의 학교 시간표",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ben sta guardando il suo calendario scolastico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa sta guardando Ben?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben sta guardando il suo calendario scolastico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutte le sue lezioni durano novanta minuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto durano le sue lezioni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutte le sue lezioni durano novanta minuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben non ha molto tempo libero la sera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto tempo libero ha Ben la sera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben non ha molto tempo libero la sera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben non ha lezioni nei weekend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben ha qualche lezione nei weekend?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Ben non ha lezioni nei weekend.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il suo calendario era molto fitto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto era fitto il suo calendario?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il suo calendario era molto fitto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutti i giorni della settimana di Ben erano fitti di lezioni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanti giorni della settimana di Ben erano fitti di lezioni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutti i giorni della settimana di Ben erano fitti di lezioni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben non aveva alcun tempo libero i lunedì.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto tempo libero aveva Ben i lunedì?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben non aveva alcun tempo libero i lunedì.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben poteva avere un po' di tempo per vedere i suoi amici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ben aveva un po' di tempo per vedere i suoi amici?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sì, Ben poteva avere un po' di tempo per vedere i suoi amici.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

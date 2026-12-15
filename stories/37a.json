@@ -3,7 +3,7 @@
  "num": 37,
  "kind": "a",
  "title": "지원이의 스케줄 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adam's Schedule」",
  "langs": [
   {
    "no": 1,
@@ -1027,6 +1027,67 @@
    "title": "Adams Zeitplan",
    "pron": "아담스 차이트플란",
    "ko": "아담의 일정표"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Adam e sua giornata di lavoro",
+   "pron": "",
+   "ko": "아담과 그의 업무일",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Oggi Adam si sentiva molto stressato prima di tornare a casa da lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha avuto una settimana molto impegnativa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lunedì ha dovuto chiamare molti clienti prima di andare a una riunione.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Poi, è dovuto andare in un altro ufficio prima di andare a pranzo con il suo capo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Venerdì ha dovuto fare una presentazione prima di lavorare fino a tardi la sera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Questa mattina, però, il suo programma è più leggero.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non ha avuto un programma leggero da molto tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

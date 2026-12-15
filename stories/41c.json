@@ -3,7 +3,7 @@
  "num": 41,
  "kind": "c",
  "title": "식당에 간 상현 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Allenus in popina cenat」 (알레누스[강] 인 포피나[강] 케나트[강]) · 식당에 간 상현 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Allen at a Restaurant」",
  "langs": [
   {
    "no": 1,
@@ -2665,6 +2665,193 @@
    "title": "Allen im Restaurant",
    "pron": "앨런[강] 임 레스토랑[강]",
    "ko": "식당에 있는 앨런"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Allen e suo amico al ristorante",
+   "pron": "",
+   "ko": "앨런과 그의 친구, 식당에서",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Allen è al ristorante con il suo amico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Con chi è al ristorante, Allen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen è al ristorante con il suo amico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen e il suo amico stanno decidendo cosa mangiare al ristorante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa stanno facendo Allen e il suo amico?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stanno decidendo cosa mangiare al ristorante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amico di Allen non era molto affamato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amico di Allen era molto affamato?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, non lo era.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amico di Allen non era molto affamato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amico di Allen ha ordinato solo pochi piccoli piatti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto cibo ha ordinato l'amico di Allen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'amico di Allen ha ordinato solo pochi piccoli piatti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era la prima volta che Allen e il suo amico andarono al ristorante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen e il suo amico erano mai andati al ristorante prima d'ora?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, era la loro prima volta in quel ristorante.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen voleva ordinare tre piatti di cibo diversi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto cibo voleva ordinare Allen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allen voleva ordinare tre piatti di cibo diversi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se Allen avesse ordinato molto cibo, avrebbe dovuto pagare più del suo amico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa sarebbe accaduto se Allen avesse ordinato molto cibo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe dovuto pagare più del suo amico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Anche Allen decise di prendere pochi piccoli piatti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa ha deciso di fare Allen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Anche Allen decise di prendere pochi piccoli piatti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

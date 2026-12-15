@@ -3,7 +3,7 @@
  "num": 40,
  "kind": "b",
  "title": "지수는 가족이 많아요 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
  "langs": [
   {
    "no": 1,
@@ -1012,6 +1012,88 @@
    "title": "Sharon erzählt",
    "pron": "섀런[강] 에어쳇[강]",
    "ko": "샤론이 이야기한다"
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Sharon e la sua famiglia",
+   "pron": "",
+   "ko": "샤론과 그녀의 가족",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ho molte persone nella mia famiglia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho un fratello, una sorella e molti cugini.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mio fratello è più grande di me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È più chiassoso e divertente di me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mia sorella è più giovane di me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mia sorella è anche più bassa ed estroversa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A mia sorella piace parlare alle persone molto più di me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sebbene abbia molti cugini più grandi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non li conosco molto bene.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Loro vivono molto più lontano di mio fratello e mia sorella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,
