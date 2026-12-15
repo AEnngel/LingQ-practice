@@ -3,7 +3,7 @@
  "num": 50,
  "kind": "a",
  "title": "대학 시간표 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University Schedule」",
+ "subtitle": "3인칭 본문 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University Schedule」",
  "langs": [
   {
    "no": 1,
@@ -1030,6 +1030,74 @@
    "title": null,
    "pron": null,
    "ko": null
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Marta ha estado organizando su horario",
+   "pron": "",
+   "ko": "마르타는 자기 시간표를 짜고 있다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Marta ha estado organizando su horario universitario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tiene la intención de graduarse a finales de este año.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por lo tanto, tiene que seleccionar el número apropiado de clases con el fin de cumplir con los requisitos para su título.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una clase que ha seleccionado es Sociología.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marta se está especializando en Humanidades.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sin embargo, a pesar de que Sociología es una clase de ciencias, Marta debe matricularse para cumplir con los requisitos de grado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No está segura de por qué esto es necesario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Espera que la clase de sociología no sea demasiado aburrida.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

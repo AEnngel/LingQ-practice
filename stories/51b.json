@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "b",
  "title": "새 휴대폰 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -1172,6 +1172,67 @@
    "title": null,
    "pron": null,
    "ko": null
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Un nuevo reproductor de MP3",
+   "pron": "",
+   "ko": "새 MP3 플레이어",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mis hijos han estado buscando un nuevo reproductor de MP3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han buscado en muchas tiendas en el área donde vivimos, pero, sin embargo, no han podido encontrar uno asequible.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Decidieron buscar en línea en su lugar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aunque realmente no confío en las compras en línea, esperaba que las tiendas en línea fueran más asequibles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Después de buscar y desplazarse durante unas horas, encontraron un reproductor de MP3 que les gustó.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Está aproximadamente a la mitad del precio de los demás, así que lo compraron.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Espero que les dure mucho tiempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

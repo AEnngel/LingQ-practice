@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "c",
  "title": "비가 올지도 모르겠다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -3339,6 +3339,186 @@
        "가져가기"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Creo que hoy podría llover",
+   "pron": "",
+   "ko": "오늘 비가 올 것 같다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Creo que hoy podría llover, porque hay nubes oscuras en el cielo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Por qué creo que podría llover?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Crees que podría llover porque hay nubes oscuras en el cielo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mejor me llevo mi paraguas, ya que ayer me empapé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Por qué mejor me llevo el paraguas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deberías llevar tu paraguas porque te empapaste ayer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A menudo dudo en llevar un paraguas conmigo, cuando debería.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Siempre estoy seguro de llevar un paraguas conmigo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, a veces dudas de llevar un paraguas contigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esto es porque sé que a menudo dejo mi paraguas en algún lugar cuando llevo uno conmigo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué hago a menudo con mi paraguas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A menudo dejas tu paraguas en algún lugar cuando te llevas uno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En cualquier caso, a Ana le pareció que cada vez que no tomaba su paraguas, llovería y terminaría mojándose.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué le pasaría a Ana cuando lloviera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Llovería y ella terminaría empapadose.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El otro día, por ejemplo, pensó que no llovería, a pesar de que el pronóstico indicaba que había una probabilidad de lluvia del veinte por ciento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué porcentaje de probabilidad de lluvia había dicho el pronóstico que había?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El pronóstico había dicho que había un veinte por ciento de posibilidades de lluvia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensó para sí misma que tendría que ser más cuidadosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué iba a tener que ser Ana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tendría que ser más cuidadosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tendría que tener más cuidado al coger un paraguas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿De qué iba a tener Ana que tener más cuidado?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tendría que tener más cuidado al coger un paraguas.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

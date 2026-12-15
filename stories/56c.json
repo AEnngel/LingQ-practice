@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "c",
  "title": "영업부장 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -2909,6 +2909,186 @@
        "가졌다 (haben의 과거)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Una gerente de marketing",
+   "pron": "",
+   "ko": "한 마케팅 매니저",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Margarita es gerente de marketing de una empresa de fabricación.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuál es el trabajo de Margarita?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margarita es gerente de marketing para una empresa de fabricación.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Está convencida de que ahora es el mejor momento para que su empresa se expanda en el extranjero.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿De qué está convencida Margarita?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Está convencida de que ahora es el mejor momento para que su empresa se expanda en el extranjero.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hay excelentes proveedores de piezas en ciertos países extranjeros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Dónde hay excelentes proveedores de piezas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hay excelentes proveedores de piezas en ciertos países extranjeros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La expansión en el extranjero podría aumentar la participación en el mercado y reducir los gastos al mismo tiempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué haría expandirse en el extranjero?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La expansión en el extranjero podría aumentar la participación en el mercado y reducir los gastos al mismo tiempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sabía que necesitaría encontrar personas con experiencia local para ayudarme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿A quién sabía que necesitaría encontrar para ayudarme?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sabía que necesitaría encontrar personas con experiencia local.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Había visitado la mayoría de los mercados extranjeros importantes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Había visitado todos los mercados extranjeros importantes?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, había visitado la mayoría de los mercados extranjeros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Decidí pedir consejo a mis clientes extranjeros existentes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué les pedí a mis clientes extranjeros existentes?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Les pedí consejo a mis clientes extranjeros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Me iba a llevar un tiempo hacer la investigación necesaria.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Me iba a llevar poco tiempo hacer la investigación necesaria?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, me iba a llevar un tiempo hacer investigación.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

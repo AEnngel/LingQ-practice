@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "c",
  "title": "손녀의 아이 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -2511,6 +2511,179 @@
        "바꾸다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Una mujer se ha convertido en abuela",
+   "pron": "",
+   "ko": "한 여자가 할머니가 되었다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "¿Quién acaba de tener un bebé?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¡Su nieta acaba de tener un bebé!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella trajo a su hijo a su casa hoy.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Dónde trajo a su hijo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella trajo a su bebé a su casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella trajo a su bebé a su casa hoy para que pudieran conocerlo por primera vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Por qué trajo a su bebé?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Para que pudieran conocerlo por primera vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Había olvidado lo pequeños que podían ser los bebés.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué había olvidado ella?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Había olvidado lo pequeños que podían ser los bebés.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No lloró mucho mientras estaba de visita.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Lloraba mucho mientras estaba de visita?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, no lloró mucho mientras estaba de visita.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se turnaban para sujetarlo y cogerlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Lo llevó solo una persona?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, nos turnamos para sujetarlo y cogerlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Incluso le ayudaron a cambiarle el pañal una vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Con qué más ayudaron?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Incluso ayudaron a cambiarle el pañal una vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No echan de menos cambiar el pañal de su hija en absoluto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué no echan de menos en absoluto?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No echan de menos cambiar el pañal de su hija en absoluto.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

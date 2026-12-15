@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "b",
  "title": "영업부장 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -1711,6 +1711,81 @@
        "~할 수 있었다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Una gerente de marketing",
+   "pron": "",
+   "ko": "한 마케팅 매니저",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Fui gerente de marketing de una empresa de fabricación, hace unos años.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Estaba convencida de que era hora de que nuestra empresa se expandiera en el extranjero, dado que la demanda crecía para los productos de nuestra empresa en los mercados extranjeros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No solo aumentaron las exportaciones, sino que también hubo excelentes proveedores de piezas en ciertos países extranjeros.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por lo tanto, expandirse en el extranjero podría aumentar la participación en el mercado y reducir los gastos al mismo tiempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cualquier movimiento en el extranjero requeriría una planificación cuidadosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como las condiciones en cada país extranjero eran diferentes, sabía que necesitaría encontrar personas con experiencia local para ayudarme.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Había visitado la mayoría de los mercados extranjeros importantes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No quería hacer un movimiento equivocado y, por lo tanto, decidí pedir consejo a mis clientes extranjeros existentes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Me iba a llevar un tiempo hacer la investigación necesaria para asegurarme de que el nuevo plan de expansión se completara con éxito.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

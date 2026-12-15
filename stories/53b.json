@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "b",
  "title": "레슬링 대회 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -1262,6 +1262,88 @@
        "(경기에) 나서다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Una competencia de lucha libre",
+   "pron": "",
+   "ko": "레슬링 대회",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kendra y su amiga han estado en un equipo de lucha libre durante unos quince años.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoy, su entrenador les dijo que se avecina una competición.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Él quiere que compitan en una clase de menor peso.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Como resultado, Kendra y su amiga tendrán que cambiar su dieta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "También tendrán que comenzar a ir más al gimnasio.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Las chicas siempre han amado la lucha libre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sin embargo, se ha vuelto más difícil a medida que envejecen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No tienen tanto tiempo como solían hacerlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Y no pierden peso tan fácilmente como solían hacerlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No obstante, Kendra y su amiga encontrarán la manera de competir.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

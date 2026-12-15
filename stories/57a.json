@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "a",
  "title": "교통 체증에 갇힌 철수 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "3인칭 본문 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -1831,6 +1831,81 @@
        "아끼다, 보호한다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Atrapado en el tráfico",
+   "pron": "",
+   "ko": "교통 체증에 갇히다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Guillermo odia estar atrapado en el tráfico, especialmente cuando viaja hacia y desde el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Él piensa que una forma de reducir el tráfico es compartir un automóvil con otra persona, ya que eso significaría menos automóviles en la carretera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El viaje compartido en automóvil comenzó por primera vez hace unas décadas, pero muchas personas se resistieron principalmente porque les gustaba su privacidad mientras conducían.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Algunas personas también podrían haber estado preocupadas por lo seguro que sería si viajaran en automóviles conducidos por extraños.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En algunas ciudades, hay carriles especiales para viajes compartidos en la carretera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Solo los automóviles con dos, tres o más personas pueden conducir en esos carriles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Compartir el viaje en automóvil puede ayudar a llegar más rápido al trabajo, sin embargo, requiere que las personas cambien algunos de sus hábitos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En los últimos años, el uso compartido del automóvil ha crecido, porque el tráfico ha seguido empeorando.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El uso compartido del automóvil puede ahorrar dinero y tiempo a los viajeros, pero quizás aún más importante, es bueno para el medio ambiente.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

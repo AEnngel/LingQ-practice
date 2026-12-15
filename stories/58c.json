@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "c",
  "title": "외식을 즐기는 용식이와 은주 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -3454,6 +3454,186 @@
        "물었다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Samuel y Bea",
+   "pron": "",
+   "ko": "사무엘과 베아",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Samuel y Bea disfrutan de una copa o dos de vino con su comida cuando comen fuera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuántas copas de vino disfrutan con su comida cuando comen fuera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Disfrutan de una copa o dos de vino con su comida cuando comen fuera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por esa razón, es importante que piensen en cómo van a volver a casa después de la cena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿En qué es importante que piensen Samuel y Bea?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Es importante que piensen en cómo van a volver a casa después de la cena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalmente conducen su automóvil hasta el restaurante, o hasta casa de sus amigos, porque es demasiado caro coger un taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Por qué no cogen un taxi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Porque es demasiado caro coger un taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Generalmente deciden con anticipación quién conducirá hasta casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué deciden con anticipación?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por lo general, deciden con anticipación quién conducirá hasta casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Algunas veces sabíamos que sería difícil negarse a beber con los otros invitados.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Pensamos que sería fácil o difícil negarse a beber con los otros invitados?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sabíamos que sería difícil negarse a beber con los otros invitados.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En esos casos, tuvimos que hacer otros arreglos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué tuvimos que hacer en esos casos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuvimos que hacer otros arreglos en esos casos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Me pareció útil tener amigos que no bebieran en absoluto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué tipo de amigos me pareció útil tener?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Me pareció útil tener amigos que no bebieran en absoluto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dichas personas siempre tuvieron demanda como conductores designados.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cómo siempre se exigía a esas personas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dichas personas siempre tuvieron demanda como conductores designados.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

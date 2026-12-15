@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "a",
  "title": "외식을 즐기는 용식이와 은주 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "3인칭 본문 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -2164,6 +2164,102 @@
        "경우"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Samuel y Bea",
+   "pron": "",
+   "ko": "사무엘과 베아",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Samuel y Bea disfrutan salir a cenar con amigos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Disfrutan de una copa o dos de vino con su comida cuando comen fuera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por esa razón, es importante que piensen en cómo van a llegar a casa después de la cena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Usualmente conducen su automóvil hasta el restaurante, o la casa de sus amigos, porque es demasiado caro coger un taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por lo general, deciden con anticipación quién va a conducir hasta casa, ya que la persona que conduce hasta casa no puede haber tomado nada de vino.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A veces saben que será difícil negarse a beber con los otros invitados, por ejemplo, si los amigos celebran un evento como un cumpleaños.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En esos casos, tienen que hacer otros arreglos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una solución es ir con otros amigos que viven cerca, uno de los cuales tendrá que aceptar no beber.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Siempre es útil tener amigos que simplemente no beben en absoluto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dichas personas siempre tienen demanda como conductores designados.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La mejor situación de todas es cuando la cena está a poca distancia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Desafortunadamente, ese no suele ser el caso en las grandes ciudades.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

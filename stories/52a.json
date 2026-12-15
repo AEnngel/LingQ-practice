@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "a",
  "title": "손녀의 아이 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -1114,6 +1114,74 @@
        "바꾸다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Una mujer se ha convertido en abuela",
+   "pron": "",
+   "ko": "한 여자가 할머니가 되었다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "¡Mi nieta acaba de tener un bebé!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella trajo a su hijo a nuestra casa hoy para poder conocerlo por primera vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Había olvidado lo pequeños que podían ser los bebés.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenía pequeños dedos de manos y pies, y no lloró mucho mientras estaba de visita.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nos turnamos para sujetarlo y cogerlo, e incluso ayudé a cambiarle el pañal una vez.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En ese momento, me sentí feliz de ser una mujer mayor con hijos adultos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No echo de menos cambiar el pañal de mi hija en absoluto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ahora la misma historia contada de manera diferente.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

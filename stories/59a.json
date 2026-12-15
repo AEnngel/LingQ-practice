@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "a",
  "title": "종이책 아니면 전자책 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -2260,6 +2260,109 @@
        "~할 수 있다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "María solía leer solo libros de papel",
+   "pron": "",
+   "ko": "마리아는 종이책만 읽곤 했다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "María solía leer solo libros de papel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Durante la mayor parte de su vida, la idea de un libro electrónico ni siquiera existía.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todos los materiales de lectura solían estar impresos en papel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sin embargo, ahora hay otras formas de leer.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En los últimos años, cada vez más personas han comenzado a leer libros en dispositivos móviles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Las personas pueden leer en sus teléfonos, sus tabletas electrónicas o en lectores de libros electrónicos como Kindle, si así lo desean.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "María prefiere la conveniencia de leer en un dispositivo móvil, porque siempre lleva consigo su material de lectura.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella encuentra que los libros electrónicos son especialmente útiles cuando viaja, ya que llevar libros en su equipaje puede ser un inconveniente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "También puede pedir cualquier libro que quiera, en cualquier momento, a través de internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sin embargo, su esposo Jorge prefiere tener en sus manos un libro tradicional de papel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Simplemente le resulta una experiencia de lectura más cómoda y agradable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A Jorge también le gusta pasar tiempo en librerías y bibliotecas, solo para ver qué hay tipos de libros disponibles.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jorge tiende a comprar libros, pero María solo toma nota de los nombres de libros interesantes, para que pueda pedir la versión del libro electrónico en línea y leerla en su dispositivo portátil.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

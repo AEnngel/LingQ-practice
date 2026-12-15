@@ -3,7 +3,7 @@
  "num": 55,
  "kind": "c",
  "title": "새로운 집 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Home」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Home」",
  "langs": [
   {
    "no": 1,
@@ -3172,6 +3172,186 @@
        "이사하다 (이끌다)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Una pareja que quiere comprar una casa",
+   "pron": "",
+   "ko": "집을 사고 싶어 하는 부부",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Salomé y Jorge quieren comprar una nueva casa porque sus dos hijos están creciendo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Por qué Salomé y Jorge quieren comprar una nueva casa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quieren comprar una nueva casa porque sus hijos están creciendo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han estado ahorrando dinero por muchos años.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuánto tiempo llevan Salomé y Jorge ahorrando dinero?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Han estado ahorrando dinero por muchos años.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si quieren comprar una casa unifamiliar, tendrían que vivir lejos de la ciudad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué pasaría si fueran a comprar una casa unifamiliar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tendrían que vivir lejos de la ciudad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miraron apartamentos, pero estos eran demasiado pequeños o en vecindarios que no les gustaban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Por qué no les gustan los apartamentos que vieron?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No les gustan los apartamentos que vieron porque eran demasiado pequeños o en vecindarios que no les gustaban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Queríamos comprar una casa nueva porque nuestros dos hijos habían crecido.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué habíamos querido hacer?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vosotros queríais comprar una casa nueva porque vuestros dos hijos habían crecido.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Habíamos pensado, en un momento, alquilar una casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿En qué habíamos pensado en un momento?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vosotros habíais pensado, en un momento, alquilar una casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Realmente sentimos que preferíamos ser dueños de nuestra propia casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué sentimos que preferimos tener?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sentisteis que preferíais ser dueños de vuestra propia casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finalmente decidimos mudarnos a una ciudad más pequeña.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué decidimos finalmente?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Finalmente decidisteis mudaros a una ciudad más pequeña.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
