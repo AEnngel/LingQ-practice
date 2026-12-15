@@ -3,7 +3,7 @@
  "num": 45,
  "kind": "c",
  "title": "준상이가 등산해요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
  "langs": [
   {
    "no": 1,
@@ -19567,6 +19567,186 @@
     {
      "lb": "",
      "o": "おそらく私はもし少し睡眠を取れば、明日には解決策を得られるでしょう。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Bendegúz három napja kirándul a hegyekben",
+   "pron": "—",
+   "ko": "벤데구즈는 사흘째 산에서 하이킹 중이다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bendegúz három napja kirándul a hegyekben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mennyi ideje kirándul Bendegúz a hegyekben?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bendegúz három napja kirándul a hegyekben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meg kellett állnia, hogy megnézze a térképét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miért kellett megállnia?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meg kellett állnia, hogy megnézze a térképét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nyugat felé kellett volna mennie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Milyen irányba kellett volna mennie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nyugat felé kellett volna mennie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha nyugat felé ment volna, mostanra már egy tóhoz kellett volna érkeznie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Minek kellett volna történnie, ha nyugat felé ment volna?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egy tóhoz kellett volna érkeznie, ha nyugat felé ment volna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt gondoltam, hogy helyette észak felé mehettem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit gondoltál, milyen irányba lehet hogy mehettél?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt gondoltam, hogy helyette észak felé mehettem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Szerettem volna használni a térképet a telefonomon, hogy megnézzem, de a túra prospektus azt mondta, hogy nem lesz térerő a hegyekben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miért nem tudtad használni a térképet a telefonodon?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mert a túra prospektus azt mondta, hogy nem lesz térerő a hegyekben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy döntöttem, hogy éjszakára tábort verek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hogy döntöttél, mit csinálsz?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy döntöttem, éjszakára tábort verek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Talán, ha aludnék egyet, holnap rá tudnék jönni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha aludnál egyet, mikor tudnál rájönni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha aludnék egyet, holnap rá tudnék jönni.",
      "p": "—",
      "k": "—",
      "w": []

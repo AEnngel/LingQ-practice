@@ -3,7 +3,7 @@
  "num": 43,
  "kind": "c",
  "title": "주영이의 일정 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Ben and His Schedule」",
  "langs": [
   {
    "no": 1,
@@ -15597,6 +15597,186 @@
     {
      "lb": "",
      "o": "ベンは友達に会う時間はすこしだけあるはずでした。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Botond az iskolai beosztását nézi",
+   "pron": "—",
+   "ko": "보톤드는 학교 시간표를 본다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Botond az iskolai beosztását nézi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit néz Botond?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botond az iskolai beosztását nézi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az összes órája kilencven perc hosszú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Milyen hosszú az összes órája?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az összes órája kilencven perc hosszú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak nincs sok szabadideje esténként.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mennyi szabadideje van Botondnak esténként?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak nincs sok szabadideje esténként.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak nincs órája hétvégenként.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak van órája hétvégenként?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem, Botondnak nincs órája hétvégenként.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A beosztása nagyon zsúfolt volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Milyen zsúfolt volt a beosztása?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A beosztása nagyon zsúfolt volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hétköznap Botond összes napja tele volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hétköznap Botond hány napja volt tele?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hétköznap Botond összes napja tele volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak nem volt semmi szabadideje hétfőnként.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mennyi szabadideje volt Botondnak hétfőnként?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak nem volt semmi szabadideje hétfőnként.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak lehetett egy kis ideje, hogy találkozzon a barátaival.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Botondnak volt ideje, hogy találkozzon a barátaival?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Igen, Botondnak lehetett egy kis ideje, hogy találkozzon a barátaival.",
      "p": "—",
      "k": "—",
      "w": []

@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "c",
  "title": "새 강아지 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -16674,6 +16674,179 @@
     {
      "lb": "",
      "o": "妹は彼女が一番好きだった犬を飼うことにしました。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Réka új kutyát akar venni",
+   "pron": "—",
+   "ko": "레카는 새 개를 사고 싶어 한다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Réka új kutyát akar venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit akar venni Réka?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka új kutyát akar venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az eladó azt mondja, hogy a legkisebb kutya a legbarátságosabb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Melyik a legbarátságosabb?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az eladó azt mondja, hogy a legkisebb kutya a legbarátságosabb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka azt gondolja, hogy a legkisebb, legbarátságosabb, legokosabb kutya a legjobb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit gondol Réka, melyik a legjobb?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka azt gondolja, hogy a legkisebb, legbarátságosabb és a legokosabb kutya a legjobb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka azt reméli, hogy a többi háziállata kedvelni fogja az új kutyát.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit remél Réka?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt reméli, hogy a többi háziállata kedvelni fogja az új kutyát.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kutyákat nézett egy állatkereskedésben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hol nézett kutyákat?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egy állatkereskedésben nézett kutyákat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt kérdezte az eladótól, hogy „Melyik kutya a legbarátságosabb?” Mit kérdezett az eladótól?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt kérdezte az eladótól, hogy „Melyik kutya a legbarátságosabb?”",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A legkisebb kutya a legokosabb is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Melyik a legokosabb?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A legkisebb kutya a legokosabb is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A nővérem úgy döntött, hogy azt a kutyát veszi meg, amelyik neki a legjobban tetszik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hogyan döntött, melyik kutyát veszi meg?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy döntött, hogy azt veszi meg, amelyik neki a legjobban tetszik.",
      "p": "—",
      "k": "—",
      "w": []

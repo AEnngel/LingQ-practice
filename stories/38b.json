@@ -3,7 +3,7 @@
  "num": 38,
  "kind": "b",
  "title": "지현이와 유민이가 가장 좋아하는 배우 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Actores dilecti Sasae et Jenniae」 (아크토레스[강] 딜레크티[강] 사세[강] 에트 제니에[강]) · 지현이와 유민이가 가장 좋아하는 배우 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Sasha and Jen's Favourite Actors」",
  "langs": [
   {
    "no": 1,
@@ -8019,6 +8019,88 @@
     {
      "lb": "",
      "o": "私達はいつも、いつか有名な人に会いたいと思っています。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Kati és Nóri barátok voltak középiskola alatt",
+   "pron": "—",
+   "ko": "커티와 노리는 고등학교 때 친구였다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Nóri és én barátok vagyunk a középiskolában.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Általában együtt nézünk filmeket és együtt hallgatunk zenét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A kedvenc színészem most magas és jóképű.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ő továbbra is sok filmben fog szerepelni, és mindig nagyon népszerű marad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nóri kedvenc színésze is nagyon népszerű.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "És ő azt gondolja, hogy ő a leghelyesebb színész.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Én nem értek egyet Nórival.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Továbbra is azt gondolom, hogy az én kedvenc színészem helyesebb, mint Nórié.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Továbbra is erről fogunk beszélni az iskolában minden nap.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mindig találkozni akarunk majd egy híres emberrel egy nap.",
      "p": "—",
      "k": "—",
      "w": []

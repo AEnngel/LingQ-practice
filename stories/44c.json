@@ -3,7 +3,7 @@
  "num": 44,
  "kind": "c",
  "title": "상준이는 혼자 삽니다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Martin Lives Alone」",
  "langs": [
   {
    "no": 1,
@@ -16415,6 +16415,193 @@
     {
      "lb": "",
      "o": "マーティンは仕事前にお店に行こうと思いました。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Zsolt egyedül él egy kis lakásban",
+   "pron": "—",
+   "ko": "졸트는 작은 집에서 혼자 산다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Zsolt egyedül él egy kis lakásban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt él valakivel?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem, Zsolt nem él senkivel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egyedül él egy kis lakásban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsoltnak soha nincs ideje takarítani.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Van Zsoltnak ideje takarítani?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem, Zsoltnak soha nincs ideje takarítani.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt próbál felöltözni a munkába.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit próbál Zsolt csinálni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt próbál felöltözni a munkába.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsoltnak csak egy kis ideje van, mielőtt a munka elkezdődik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mennyi ideje van Zsoltnak, mielőtt a munka elkezdődik?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Csak kis ideje van, mielőtt a munka elkezdődik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsoltnak kellett csinálnia minden házimunkát.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mennyi házimunkát kell Zsoltnak csinálnia?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsoltnak minden házimunkát meg kellett csinálnia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt szennyese és edényei mindig piszkosak voltak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mik voltak mindig piszkosak?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt szennyese és edényei voltak mindig piszkosak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsoltnak nem volt tiszta zoknija amit a munkába felvesz.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mije nem volt Zsoltnak?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem volt tiszta zoknija amit a munkába felvesz.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt arra gondolt, hogy bemegy az üzletbe mielőtt a munka elkezdődik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit gondolt Zsolt, mikor megy az üzletbe?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Zsolt azt gondolta, hogy bemegy a üzletbe mielőtt a munka elkezdődik.",
      "p": "—",
      "k": "—",
      "w": []

@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "a",
  "title": "새 강아지 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "3인칭 본문 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -7216,6 +7216,74 @@
     {
      "lb": "",
      "o": "彼女はすでに飼っているそのほかのペットたちも新しい犬が好きになることを願っています。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Réka új kutyát akar venni",
+   "pron": "—",
+   "ko": "레카는 새 개를 사고 싶어 한다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Réka új kutyát akar venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kutyákat néz egy állatkereskedésben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Feltesz néhány kérdést az eladónak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt kérdezi, „Melyik kutya a legbarátságosabb?” Az eladó azt mondja, „Az ott” És rámutat a legkisebb kutyára.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka azt kérdezi, „Melyik kutya a legokosabb?” Az eladó rámutat megint ugyanarra a kutyára.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Réka azt gondolja, hogy az a kutya a legjobb.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy dönt, hogy megveszi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt reméli, hogy a többi háziállata kedvelni fogja az új kutyát.",
      "p": "—",
      "k": "—",
      "w": []

@@ -3,7 +3,7 @@
  "num": 45,
  "kind": "a",
  "title": "준상이가 등산해요 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
+ "subtitle": "3인칭 본문 — 「Antonius in montibus ambulavit」 (안토니우스[강] 인 몬티부스[강] 암불라비트[강]) · 준상이가 등산해요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·북경어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Tony Has Been Hiking」",
  "langs": [
   {
    "no": 1,
@@ -7989,6 +7989,74 @@
     {
      "lb": "",
      "o": "おそらく彼はもし少し睡眠を取れば、明日には解決策を得られるでしょう。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Bendegúz három napja kirándul a hegyekben",
+   "pron": "—",
+   "ko": "벤데구즈는 사흘째 산에서 하이킹 중이다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bendegúz három napja kirándul a hegyekben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meg kellett állnia, hogy megnézze a térképét.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nyugat felé kellett volna mennie, de semmit sem ismer fel a térképen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha nyugat felé ment volna, mostanra már egy tóhoz kellett volna érkeznie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt gondolja, hogy helyette észak felé mehetett.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Szeretné használni a térképet a telefonján, hogy megnézze, de a túra prospektus azt mondta, hogy nem lesz térerő a hegyekben.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bendegúz úgy dönt, hogy éjszakára tábort vert.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Talán, ha alszik egyet, holnap rá tud jönni.",
      "p": "—",
      "k": "—",
      "w": []
