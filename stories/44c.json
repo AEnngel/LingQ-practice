@@ -10327,6 +10327,193 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Cónaíonn Maolra ina aonar in árasán beag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfuil Maolra ina chónaí le duine éigin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níl, ní chónaíonn Maolra le haon duine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Cónaíonn sé ina aonar in árasán beag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní bhíonn am ar bith ag Maolra glanadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An mbíonn am ag Maolra glanadh riamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní bhíonn, níl am ar bith ag Maolra glanadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá Maolra ag iarraidh gléasadh chun oibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá Maolra a iarraidh a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá Maolra ag iarraidh a bheith gléasta don obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Níl ach beagán ama ag Maolra sula dtosaíonn an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá mhéad am atá ag Maolra sula dtosaíonn an obair?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níl ach beagán ama aige sula dtosaíonn an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí ar Mhaolra an obair tí ar fad a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad obair tí a bhí le déanamh ag Maolra?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí ar Mhaolra an obair tí ar fad a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí éadaí agus miasa Mhaolra salach i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí salach i gcónaí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí éadaí agus miasa Mhaolra salach i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní raibh aon stocaí glana ag Maolra le caitheamh chun oibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad nach raibh ag Maolra?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh aon stocaí glana aige le caitheamh chun oibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Cheap Maolra dul go dtí an siopa sular thosaigh an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a smaoinigh Maolra a dhul go dtí an siopa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Cheap Maolra dul go dtí an siopa sular thosaigh an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Cónaíonn Maolra ina Aonar",
+   "pron": "",
+   "ko": "멜라는 혼자 산다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

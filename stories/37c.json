@@ -11810,6 +11810,186 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Bhí Cormac faoi bhrú mór sular tháinig sé ag obair inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Conas a mhothaigh Cormac sular tháinig sé ag obair?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí Cormac faoi bhrú sular tháinig sé ag obair inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí air go leor cliant a ghlaoch Dé Luain.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí le déanamh aige Dé Luain?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí air go leor cliant a ghlaoch Dé Luain.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí air dul chuig cruinniú tar éis dó glaoch ar na cliaint.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhí le déanamh aige tar éis dó na cliaint a ghlaoch?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí air dul chuig cruinniú tar éis dó na cliaint a ghlaoch.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ansin, bhí ar Chormac dul chuig oifig eile roimh lón.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bhí ar Chormac dul chuig oifig eile?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí air dul chuig oifig eile roimh lón.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Beidh sé ag dul go dtí lón lena bhainisteoir tar éis dó dul chuig oifig eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bheidh sé ag dul ag lón lena shaoiste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Beidh sé ag dul go dtí lón lena bhainisteoir tar éis dó dul chuig oifig eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Beidh Cormac ag déanamh cur i láthair Dé hAoine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cathain a bheidh cur i láthair á dhéanamh ag Cormac?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Beidh Cormac ag déanamh cur i láthair Dé hAoine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Beidh Cormac ag obair go mall tráthnóna Dé hAoine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad eile a bheidh á dhéanamh aige Dé hAoine?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Beidh Cormac ag obair go mall tráthnóna Dé hAoine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Níl sceideal éadrom ag Cormac le fada an lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad nach raibh ag Cormac le fada an lá?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níl sceideal éadrom ag Cormac le fada an lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Bhí Cormac faoi bhrú mór",
+   "pron": "",
+   "ko": "코르막은 큰 압박을 받았다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

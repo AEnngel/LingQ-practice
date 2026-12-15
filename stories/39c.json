@@ -10563,6 +10563,193 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Bhí ceolchoirm ag an amhránaí is fearr le hAodán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé aige a raibh ceolchoirm?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí ceolchoirm ag an amhránaí is fearr le hAodán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí Aodán ag iarraidh dul chuig an gceolchoirm.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá raibh Aodán ag iarraidh dul?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí Aodán ag iarraidh dul chuig an gceolchoirm.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bheadh ar Aodán ticéad a cheannach ionas go bhféadfadh sé dul.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bheadh ar Aodán a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bheadh air ticéad a cheannach ionas go bhféadfadh sé dul.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Thosaigh sé ag lorg ticéad ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cár thosaigh sé ag lorg ticéad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Thosaigh sé ag cuardach ticéad ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní bheidh ach cúpla ticéad fágtha mar beidh go leor ticéad díolta cheana féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad ticéad a bheidh fágtha?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní bheidh ach cúpla ticéad fágtha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Beidh go leor ticéad díolta cheana féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Roghnóidh Aodán an ticéad suíocháin is fearr atá fágtha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén ticéad suíocháin a roghnóidh Aodán?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Roghnóidh Aodán an ticéad suíocháin is fearr atá fágtha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is dócha go mbeidh an suíochán beagán rófhada ón stáitse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá mbeidh an suíochán?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is dócha go mbeidh an suíochán beagán rófhada ón stáitse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ceapann Aodán go mbeidh an ticéad maith go leor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Conas a mhothaíonn Aodán faoin ticéad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ceapann sé go mbeidh an ticéad maith go leor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "An t-Amhránaí is Fearr le hAodán",
+   "pron": "",
+   "ko": "아단이 가장 좋아하는 가수"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

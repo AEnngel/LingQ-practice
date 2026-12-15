@@ -10571,6 +10571,186 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Eithne ag iarraidh madra nua a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá Eithne a iarraidh a cheannach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá Eithne ag iarraidh madra nua a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Deir cléireach an tsiopa gurb é an madra is lú an ceann is cairdiúla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén madra é an madra is cairdiúla?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Deir cléireach an tsiopa gurb é an madra is lú an ceann is cairdiúla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is dóigh le hEithne gurb é an madra is lú, is cairdiúla, is cliste an ceann is fearr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén ceann a cheapann Eithne is fearr?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Measann Eithne gurb é an madra is lú, is cairdiúla, is cliste an ceann is fearr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá súil ag Eithne go dtaitneoidh an madra nua lena peataí eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá súil ag Eithne leis?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá súil aici go dtaitneoidh an madra nua lena peataí eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí sí ag féachaint ar mhadraí i siopa peataí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá raibh sí ag féachaint ar mhadraí?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí sí ag féachaint ar mhadraí i siopa peataí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "D'fhiafraigh sí den chléireach siopa, 'Cén cineál madra is cairdiúla?'",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a d'iarr sí ar chléireach an tsiopa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "D'fhiafraigh sí de chléireach an tsiopa, 'Cén cineál madra is cairdiúla?'",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Is é an madra is lú an ceann is cliste freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé acu an madra is cliste?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Is é an madra is lú an ceann is cliste freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Chinn Eithne an ceann ab fhearr léi a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén madra a chinn sí a cheannach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chinn sí an ceann ab fhearr léi a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Ceannaíonn Eithne Madra Nua",
+   "pron": "",
+   "ko": "에트나는 새 개를 산다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

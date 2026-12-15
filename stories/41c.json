@@ -11233,6 +11233,186 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Aengus ag an mbialann lena chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé leis a bhfuil Aengus sa bhialann?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá Aengus sa bhialann lena chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá Aengus agus a chara ag socrú cad a íosfaidh siad sa bhialann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá á dhéanamh ag Aengus agus a chara?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá siad ag socrú cad a íosfaidh siad sa bhialann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní raibh an-ocras ar chara Aengus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh an-ocras ar chara Aengus?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh, ní raibh an-ocras ar chara Aengus.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní ordaíonn cara Aengus ach cúpla mias bheag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad bia a ordaíonn cara Aengus?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní ordaíonn cara Aengus ach cúpla mias bheag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ba é seo an chéad uair a chuaigh Aengus agus a chara chuig an mbialann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh Aengus agus a chara sa bhialann roimhe seo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh, ba é an chéad uair a bhí siad inti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí Aengus ag iarraidh trí mhias éagsúil a ordú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad bia a bhí Aengus ag iarraidh a ordú?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Theastaigh ó Aengus trí mhias éagsúil a ordú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dá n-ordódh Aengus go leor bia, bheadh air níos mó a íoc ná a chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a tharlódh dá mbeadh go leor bia ordaithe ag Aengus?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bheadh air níos mó a íoc ná a chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Chinn Aengus gan ach cúpla mias bheag a fháil freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a chinn Aengus a fháil freisin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chinn Aengus gan ach cúpla mias bheag a fháil, chomh maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Aengus i mbialann",
+   "pron": "",
+   "ko": "앵거스는 식당에 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

@@ -4063,6 +4063,67 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Táim faoi bhrú mór roimh dhul ag obair inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sceideal an-ghnóthach agam an tseachtain seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Inniu, beidh mé ag glaoch ar mo chliaint agus mé ag suí i gcruinniú freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ansin, beidh mé ag dul go dtí oifig eile roimh lón a bheith agam le mo bhainisteoir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an Aoine, beidh mé ag déanamh cur i láthair roimh obair go déanach sa tráthnóna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar maidin, ba mhaith liom mo sceideal a bheith níos éadroime.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní raibh sceideal éadrom agam le fada an lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Bhí Cormac faoi bhrú mór",
+   "pron": "",
+   "ko": "코르막은 큰 압박을 받았다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

@@ -4213,6 +4213,60 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá Aengus ag bialann lena chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is é seo an chéad uair acu sa bhialann seo, agus tá siad ag socrú cad a íosfaidh siad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá Aengus ag iarraidh trí mhias éagsúil a ordú ó tá sé ag iarraidh na míreanna nua ar an mbiachlár a thriail.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach má ordaíonn sé go leor bia, beidh air níos mó a íoc ná a chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níl an-ocras ar chara Aengus, mar sin ní ordaíonn cara Aengus ach cúpla mias bheag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mar sin, socraíonn Aengus gan ach cúpla mias bheag a fháil freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Aengus i mbialann",
+   "pron": "",
+   "ko": "앵거스는 식당에 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

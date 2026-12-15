@@ -4193,6 +4193,60 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí mé i mbialann le mo chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba é an chéad uair againn sa bhialann sin agus mar sin bhíomar ag socrú cad a íthimid.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag iarraidh trí mhias éagsúil a ordú ó bhí mé ag iarraidh triail a bhaint as na míreanna nua ar an mbiachlár.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach dá n-ordóinn a lán bia, bheadh orm níos mó a íoc ná mo chara.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní raibh an-ocras ar mo chara, mar sin níor ordaigh mo chara ach cúpla mias bheag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chinn mé gan ach cúpla mias bheag a fháil freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Aengus i mbialann",
+   "pron": "",
+   "ko": "앵거스는 식당에 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

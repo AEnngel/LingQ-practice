@@ -4455,6 +4455,95 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá Eithne ag iarraidh madra nua a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sí ag féachaint ar mhadraí i siopa peataí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cuireann sí roinnt ceisteanna ar chléireach an tsiopa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fiafraíonn sí, 'Cén cineál madra é an ceann is cairdiúla?'",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deir cléireach an tsiopa, 'An ceann sin'.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agus díríonn sé ar an madra is lú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fiafraíonn Eithne, 'Cé acu an madra is cliste?'",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Díríonn an cléireach ar an madra céanna arís.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ceapann Eithne gurb é an madra sin an ceann is fearr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cinneann sí é a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá súil aici go dtaitneoidh an madra nua lena peataí eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Ceannaíonn Eithne Madra Nua",
+   "pron": "",
+   "ko": "에트나는 새 개를 산다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

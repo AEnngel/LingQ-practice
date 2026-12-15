@@ -5134,6 +5134,88 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí Úna agus Dearbhla ina gcairde sular bhain siad céim amach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba mhaith leo féachaint ar scannáin agus éisteacht le ceol.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí an t-aisteoir is fearr le hÚna ard agus dathúil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí sé i go leor scannán, agus bhí an-tóir air.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí an-tóir ar an aisteoir is fearr le Dearbhla freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agus cheap Dearbhla gurbh é an t-aisteoir is dathúla é.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níor aontaigh Úna le Dearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Shíl sí go raibh an t-aisteoir is fearr léi níos dathúla ná an t-aisteoir Dhearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí Úna agus Dearbhla tar éis labhairt faoi seo gach lá ar scoil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí fonn orthu bualadh le duine cáiliúil lá amháin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Na hAisteoirí is Fearr le hÚna agus Dearbhla",
+   "pron": "",
+   "ko": "우나와 데르블라가 가장 좋아하는 배우들"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

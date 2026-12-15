@@ -4401,6 +4401,88 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí ceolchoirm ag an amhránaí is fearr le hAodán an mhí seo caite.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí Aodán ag iarraidh dul chuig an gceolchoirm.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bheadh air ticéad a cheannach ionas go bhféadfadh sé dul.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thosaigh sé ag cuardach ticéad ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach ní raibh ach cúpla ticéad fágtha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí go leor ticéad díolta cheana féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí an ticéad suíocháin ab fhearr fágtha ag Aodán beagnach roghnaithe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach bhí an suíochán beagán rófhada ón stáitse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chinn Aodán go raibh sé maith go leor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chinn sé triail a bhaint as arís an chéad uair eile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "An t-Amhránaí is Fearr le hAodán",
+   "pron": "",
+   "ko": "아단이 가장 좋아하는 가수"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

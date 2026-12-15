@@ -9686,6 +9686,186 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Breandán ag féachaint ar a sceideal scoile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad atá Breandán a bhreathnú air?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá Breandán ag breathnú ar a sceideal scoile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá a ranganna go léir nócha nóiméad ar fad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá fhad atá a ranganna ar fad?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá a chuid ranganna go léir nócha nóiméad ar fad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Níl mórán ama saor ag Breandán um thráthnóna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad ama saor atá ag Breandán um thráthnóna?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níl mórán ama saor ag Breandán um thráthnóna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Níl aon ranganna ag Breandán ar an deireadh seachtaine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfuil aon ranganna ag Breandán ar an deireadh seachtaine?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní bhíonn ranganna ar bith ag Breandán ar an deireadh seachtaine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí a sceideal an-ghnóthach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé chomh gnóthach a bhí a sceideal?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí a sceideal an-ghnóthach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí laethanta seachtaine uile Bhreandáin lán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad de laethanta seachtaine Bhreandáin a bhí lán?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí laethanta seachtaine uile Bhreandáin lán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ní raibh aon am saor ag Breandán ar an Luan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad am saor a bhí ag Breandán ar an Luan?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ní raibh aon am saor ag Breandán ar an Luan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí beagán ama ag Breandán a chairde a fheiceáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An raibh am ar bith ag Breandán a chairde a fheiceáil?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí, bhí beagán ama ag Breandán a chairde a fheiceáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Brandán ag Breathnú ar a Sceideal",
+   "pron": "",
+   "ko": "브란단은 자기 시간표를 보고 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

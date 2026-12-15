@@ -12288,6 +12288,193 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Bhí Úna agus Dearbhla ina gcairde sular bhain siad céim amach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cá fhad a bhí Úna agus Dearbhla ina gcairde?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí siad ina gcairde sular bhain siad céim amach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ba mhaith leo féachaint ar scannáin agus éisteacht le ceol.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a thaitin leo a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Thaitin leo féachaint ar scannáin agus éisteacht le ceol.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí an t-aisteoir is fearr le hÚna ard agus dathúil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén chuma a bhí ar an aisteoir is fearr le hÚna?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí an t-aisteoir is fearr léi ard agus dathúil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí an-tóir ar an aisteoir is fearr le hÚna toisc go raibh sé i go leor scannán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé chomh coitianta is a bhí an t-aisteoir is fearr le hÚna?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí an-tóir air.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí sé i go leor scannán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ceapann Dearbhla gurb é an t-aisteoir is fearr léi an ceann is dathúla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé hé an t-aisteoir is dathúla dar le Dearbhla?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ceapann Dearbhla gurb é an t-aisteoir is fearr léi an duine is dathúla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Coinneoidh Úna ag smaoineamh go bhfuil an t-aisteoir is fearr léi níos dathúla ná an ceann is fearr le Dearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén t-aisteoir a choinneoidh Úna ag smaoineamh atá níos dathúla ná an t-aisteoir is fearr le Dearbhla?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Coinneoidh Úna ag smaoineamh go bhfuil an t-aisteoir is fearr léi níos dathúla ná an t-aisteoir is fearr le Dearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Labhraíonn Úna agus Dearbhla faoi na haisteoirí is fearr leo gach lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé chomh minic a labhraíonn Úna agus Dearbhla faoi na haisteoirí is fearr leo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Labhraíonn siad faoi na haisteoirí is fearr leo gach lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bíonn siad i gcónaí ag iarraidh bualadh le duine cáiliúil lá amháin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a bhíonn siad i gcónaí a iarraidh a dhéanamh lá amháin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bíonn siad i gcónaí ag iarraidh bualadh le duine cáiliúil lá amháin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Na hAisteoirí is Fearr le hÚna agus Dearbhla",
+   "pron": "",
+   "ko": "우나와 데르블라가 가장 좋아하는 배우들"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

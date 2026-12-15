@@ -5136,6 +5136,74 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá Cóilín ag fánaíocht sna sléibhte le trí lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí air stopadh chun breathnú ar a léarscáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba cheart go raibh sé ag dul siar, ach ní aithníonn sé faic ar an léarscáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dá mbeadh sé ag dul siar, ba cheart go mbeadh sé tagtha go loch faoi láthair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is dóigh leis gurbh fhéidir go raibh sé ag dul ó thuaidh ina ionad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba mhaith leis léarscáil a ghutháin a úsáid lena sheiceáil, ach dúirt an bróisiúr fánaíochta nach mbeadh comhartha ar bith sna sléibhte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Socraíonn Cóilín campa a bhunú don oíche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "B'fhéidir má fhaigheann sé roinnt codlata, beidh sé in ann é a dhéanamh amach amárach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Chuaigh Coilín ag fánaíocht",
+   "pron": "",
+   "ko": "킬린은 하이킹을 갔다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

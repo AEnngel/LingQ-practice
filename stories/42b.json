@@ -4500,6 +4500,95 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí mo dheirfiúr ag iarraidh madra nua a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí sí ag féachaint ar mhadraí i siopa peataí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chuir sí roinnt ceisteanna ar chléireach an tsiopa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'fhiafraigh sí de, 'Cén cineál madra an ceann is cairdiúla?'",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dúirt cléireach an tsiopa, 'An ceann sin'.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agus dhírigh sé ar an madra is lú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'fhiafraigh mo dheirfiúr, 'Cén madra is cliste?'",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Luaigh an cléireach an madra céanna arís.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Shíl mo dheirfiúr gurbh é an madra sin an ceann ab fhearr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chinn sí é a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí súil aici gur mhaith lena peataí eile an madra nua.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Ceannaíonn Eithne Madra Nua",
+   "pron": "",
+   "ko": "에트나는 새 개를 산다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

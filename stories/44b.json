@@ -4721,6 +4721,81 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí cónaí orm i m'aonar in árasán beag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí orm an obair tí ar fad a dhéanamh liom féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach d'oibrigh mé go leor, mar sin ní raibh am agam glanadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí m'éadaí agus mo mhiasa i gcónaí salach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag iarraidh fáil gléasta le haghaidh oibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach ní raibh aon stocaí glana agam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní raibh ach beagán ama agam sular thosaigh an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Thuig mé dá rachainn chuig siopa roimh obair, go bhféadfainn roinnt stocaí nua a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ina áit sin, bheartaigh mé mo chuid éadaí a ní tar éis na hoibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Cónaíonn Maolra ina Aonar",
+   "pron": "",
+   "ko": "멜라는 혼자 산다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

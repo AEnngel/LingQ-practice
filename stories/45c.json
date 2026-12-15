@@ -12741,6 +12741,186 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá Cóilín ag fánaíocht sna sléibhte le trí lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé chomh fada is atá Cóilín ag fánaíocht?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá Cóilín ag fánaíocht sna sléibhte le trí lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Bhí air stopadh chun breathnú ar a léarscáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth go raibh air stopadh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Bhí air stopadh chun breathnú ar a léarscáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ba cheart go raibh sé ag dul siar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén treo ar cheart dó a bheith ag dul?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ba cheart go raibh sé ag dul siar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Dá mbeadh sé ag dul siar, ba cheart go mbeadh sé tagtha go loch faoi láthair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad ba cheart a bheith tarlaithe dá mbeadh sé ag dul siar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Ba cheart go dtiocfadh sé go loch dá mbeadh sé ag dul siar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Cheap sé gurbh fhéidir go raibh sé ag dul ó thuaidh ina ionad sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén treo a raibh sé ag dul, dar leis?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Shíl sé gurbh fhéidir go raibh sé ag dul ó thuaidh ina ionad sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Ba mhaith leis a léarscáil gutháin a úsáid lena sheiceáil, ach dúirt an bróisiúr fánaíochta nach mbeadh comhartha ar bith sna sléibhte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén fáth nach raibh sé in ann léarscáil a ghutháin a úsáid?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Toisc go raibh sé ráite sa bhróisiúr fánaíochta nach mbeadh comhartha ar bith ann.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Chinn sé campa a bhunú don oíche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cad a chinn sé a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Chinn sé campa a bhunú don oíche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "B'fhéidir dá bhfaigheadh sé roinnt codlata, go mbeadh sé in ann é a dhéanamh amach amárach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Dá bhféadfadh sé codladh beag a fháil, cathain a bheadh sé in ann é a dhéanamh amach?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Dá bhféadfadh sé roinnt codlata a fháil, bheadh sé in ann é a dhéanamh amach amárach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Chuaigh Coilín ag fánaíocht",
+   "pron": "",
+   "ko": "킬린은 하이킹을 갔다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

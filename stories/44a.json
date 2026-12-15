@@ -5039,6 +5039,88 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Cónaíonn Maolra ina aonar in árasán beag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Caithfidh sé an obair tí ar fad a dhéanamh leis féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach oibríonn sé go leor, mar sin ní bhíonn am aige glanadh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bíonn a éadaí agus a mhiasa salach i gcónaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé ag iarraidh fáil gléasta le haghaidh oibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach níl aon stocaí glana aige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níl ach beagán ama aige sula dtosaíonn an obair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'fhéadfadh sé iarracht a dhéanamh iad a ní.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuigeann sé má théann sé chuig siopa roimh obair, go bhféadfadh sé roinnt stocaí nua a cheannach.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ina áit sin, socraíonn sé triail a bhaint as a chuid éadaí go léir a ní tar éis na hoibre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Cónaíonn Maolra ina Aonar",
+   "pron": "",
+   "ko": "멜라는 혼자 산다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

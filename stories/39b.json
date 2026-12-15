@@ -4978,6 +4978,88 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Beidh ceolchoirm ag an amhránaí is fearr liom an mhí seo chugainn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá mo chara ag iarraidh dul chuig an gceolchoirm.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Beidh mé ag ceannach ticéid amárach ionas gur féidir liom dul go dtí an cheolchoirm, freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cuardóidh mé ticéad ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach táim cinnte nach mbeidh ach cúpla ticéad fágtha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Beidh go leor ticéad ar díol cheana féin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Amárach, roghnóidh mé an ticéad suíocháin is fearr atá fágtha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is dócha go mbeidh an suíochán beagán rófhada ón stáitse.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach is dóigh liom go mbeidh sé maith go leor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Beidh mé díreach sásta ticéad a fháil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "An t-Amhránaí is Fearr le hAodán",
+   "pron": "",
+   "ko": "아단이 가장 좋아하는 가수"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

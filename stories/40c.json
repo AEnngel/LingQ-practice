@@ -10700,6 +10700,186 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "첫째",
+     "o": "Tá go leor daoine ina teaghlach ag Siún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfuil teaghlach mór ag Siún?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá, tá go leor daoine ina teaghlach aici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá deartháir amháin ag Siún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé mhéad deartháir atá ag Siún?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá deartháir amháin aici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá deartháir Shiún níos sine ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé atá níos sine, Siún nó a deartháir?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá deartháir Shiún níos sine ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá deartháir Shiún níos glóraí ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén duine is glóraí, Siún nó a deartháir?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá deartháir Shiún níos glóraí ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá deirfiúr Shiún níos óige ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé atá níos óige, Siún nó a deirfiúr?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá deirfiúr Shiún níos óige ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá deirfiúr Shiún níos cairdiúla ná Siún, mar sin is maith léi labhairt le daoine níos mó ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cén duine is mó a thaitin a bheith ag caint le daoine, Siún nó a deirfiúr?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Tá deirfiúr Shiún níos cairdiúla ná Siún, mar sin is mó is fearr léi labhairt le daoine ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Tá go leor col ceathracha ag Siún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "An bhfuil cúpla col ceathrar ag Siún?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Níl, tá go leor col ceathracha ag Siún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "첫째",
+     "o": "Cónaíonn deartháir agus deirfiúr Shiún níos gaire ná a col ceathracha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "질문",
+     "o": "Cé a chónaíonn níos gaire, col ceathracha Shiún, nó a deartháir agus deirfiúr?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "답",
+     "o": "Cónaíonn deartháir agus deirfiúr Shiún níos gaire ná a col ceathracha.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Teaghlach Mór ag Siún",
+   "pron": "",
+   "ko": "슌은 대가족이 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

@@ -5182,6 +5182,67 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí mé ag fánaíocht sna sléibhte ar feadh trí lá nuair a bhí orm stopadh chun breathnú ar mo léarscáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba cheart dom a bheith ag dul siar, ach níor aithin mé faic ar an léarscáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dá mbeinn ag dul siar, ba cheart go mbeinn tagtha go loch faoin am sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Shíl mé gurbh fhéidir go raibh mé ag dul ó thuaidh ina ionad sin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ba mhaith liom mo léarscáil gutháin a úsáid lena sheiceáil, ach dúirt an bróisiúr fánaíochta nach mbeadh comhartha ar bith sna sléibhte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chinn mé campa a bhunú don oíche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cheap mé dá mbeadh roinnt codlata agam, go mbeinn in ann é a dhéanamh amach an lá dár gcionn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Chuaigh Coilín ag fánaíocht",
+   "pron": "",
+   "ko": "킬린은 하이킹을 갔다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

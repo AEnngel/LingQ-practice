@@ -4304,6 +4304,67 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá Breandán ag féachaint ar a sceideal don scoil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sceideal an-ghnóthach aige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá a chuid ranganna go léir nócha nóiméad ar fad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agus tá laethanta na seachtaine go léir lán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní bhíonn mórán ama saor aige um thráthnóna, agus ní bhíonn am saor aige ar an Luan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní bhíonn ranganna ar bith aige ar an deireadh seachtaine, áfach, mar sin ba chóir go mbeadh beagán ama aige chun a chairde a fheiceáil ansin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cé go bhfuil beagán ama fós aige dó féin, beidh an chuid is mó dá chuid ama chun staidéar a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Brandán ag Breathnú ar a Sceideal",
+   "pron": "",
+   "ko": "브란단은 자기 시간표를 보고 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

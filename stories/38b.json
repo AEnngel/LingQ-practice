@@ -5064,6 +5064,88 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Is cairde ón scoil mé féin agus Dearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is maith linn féachaint ar scannáin agus éisteacht le ceol.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá an t-aisteoir is fearr liom ard agus dathúil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé i go leor scannán, agus tá an-tóir air.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá an-tóir ar an aisteoir is fearr le Dearbhla freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Agus is dóigh léi gurb é an t-aisteoir is dathúla é.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní aontaím le Dearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leanfaidh mé ag smaoineamh go bhfuil an t-aisteoir is fearr liom níos dathúla ná an t-aisteoir Dhearbhla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leanfaimid ag caint faoi seo gach lá ar scoil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bímid i gcónaí ag iarraidh bualadh le duine cáiliúil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Na hAisteoirí is Fearr le hÚna agus Dearbhla",
+   "pron": "",
+   "ko": "우나와 데르블라가 가장 좋아하는 배우들"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

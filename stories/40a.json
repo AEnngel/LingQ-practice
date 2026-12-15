@@ -4518,6 +4518,81 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá go leor daoine ina teaghlach ag Siún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá deartháir, deirfiúr, agus a lán col ceathracha aici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá deartháir Shiún níos sine ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé níos glóraí agus níos greannmhaire ná Siún freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá deirfiúr Shiún níos óige ná í.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá deirfiúr Shiún níos ísle freisin agus is maith léi caint níos mó le daoine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is maith le deirfiúr Shiún labhairt le daoine níos mó ná Siún.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cé go bhfuil go leor col ceathracha ag Siún, níl aithne mhaith aici orthu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá cónaí orthu níos faide ar shiúl ná a deartháir agus a deirfiúr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Teaghlach Mór ag Siún",
+   "pron": "",
+   "ko": "슌은 대가족이 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

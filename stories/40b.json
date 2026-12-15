@@ -4501,6 +4501,81 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tá go leor daoine i mo theaghlach agam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá deartháir, deirfiúr agus col ceathracha agam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá mo dheartháir níos sine ná mé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá sé níos glóraí agus níos greannmhaire ná mise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá mo dheirfiúr níos óige ná mise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá mo dheirfiúr níos ísle agus tá sí níos cairdiúla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Is maith le mo dheirfiúr a bheith ag caint le daoine níos mó ná mise.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cé go bhfuil go leor col ceathracha níos sine agam, níl aithne mhaith agam orthu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá cónaí orthu níos faide ar shiúl ná mo dheartháir agus mo dheirfiúr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Tá Teaghlach Mór ag Siún",
+   "pron": "",
+   "ko": "슌은 대가족이 있다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",

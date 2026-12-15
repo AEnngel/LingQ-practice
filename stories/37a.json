@@ -4183,6 +4183,67 @@
    ]
   },
   {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bhí Cormac faoi bhrú mór sular tháinig sé ag obair inniu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí sceideal an-ghnóthach aige an tseachtain seo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an Luan, bhí air glaoch ar go leor cliant roimh dhul chuig cruinniú.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ansin, bhí air dul go dtí oifig eile roimh lón a fháil lena bhainisteoir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar an Aoine, bhí air cur i láthair a dhéanamh roimh oibriú go déanach sa tráthnóna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar maidin, áfach, tá sceideal Chormaic níos éadroime.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Níl sceideal éadrom aige le fada an lá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ],
+   "title": "Bhí Cormac faoi bhrú mór",
+   "pron": "",
+   "ko": "코르막은 큰 압박을 받았다"
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",
