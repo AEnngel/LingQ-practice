@@ -3,7 +3,7 @@
  "num": 28,
  "kind": "b",
  "title": "새로운 나라에 가는 서현이 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 한국어·독일어·스페인어·이탈리아어·아이슬란드어·아일랜드어·라틴어·중국어·광둥어·일본어·헝가리어 — 영국 영어 공식 제목 「Stella in a New Country」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·아이슬란드어·폴란드어·아일랜드어·라틴어·아프리칸스어·중국어·광둥어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Stella in a New Country」",
  "langs": [
   {
    "no": 1,
@@ -86,6 +86,95 @@
    "title": "새로운 나라에 가는 서현이",
    "pron": "새로운 나라에 가는 서현이",
    "ko": "새로운 나라에 가는 서현이"
+  },
+  {
+   "no": 2,
+   "code": "en",
+   "name": "영어 (영국식 RP)",
+   "native": "English · British RP",
+   "tts": "en-GB",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Here is the same story told in a different way.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I was visiting a new country.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I had to plan a trip around the new country.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I wanted to travel around the country by train.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "First, I was going to go to a big city.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Then, I was going to visit some famous places in the city.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "After that, I was going to travel around the country by car.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I was going to take many pictures.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I wanted to show my pictures to my friends.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "After my trip, I was going to show each of my pictures online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I hoped the internet connection would be good.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "code": "de",
@@ -799,6 +888,512 @@
    ]
   },
   {
+   "no": 6,
+   "code": "pt",
+   "name": "포르투갈어 (유럽식)",
+   "native": "Português",
+   "tts": "pt-PT",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Eu estava a visitar um novo país.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu tive que planear a minha viagem pelo novo país.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu queria viajar pelo país de comboio.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Primeiro, eu ia para uma cidade grande.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois, ia visitar alguns lugares famosos da cidade.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois disso, ia para o campo de carro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lá, eu ia tirar muitas fotografias.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu queria mostrar as minhas fotografias às minhas amigas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Depois da minha viagem, eu ia mostrar todas as minhas fotografias online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eu esperava que a conexão à internet fosse boa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "code": "fr",
+   "name": "프랑스어",
+   "native": "Français",
+   "tts": "fr-FR",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Voici la même histoire, depuis le point de vue de Laura.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'allais visiter un nouveau pays.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je devais prévoir mon voyage à travers le pays.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Je voulais voyager à travers ce pays en train.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "D'abord, j'allais aller dans une grande ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Puis, j'allais visiter quelques endroits célèbres dans la ville.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Après cela, j'allais aller à la campagne en voiture.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Là-bas, j'allais prendre beaucoup de photos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'avais envie de montrer les photos à mes amis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Après mon voyage j'allais montrer chacune de mes photos en ligne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "J'espérais que la connexion internet serait bonne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "code": "nl",
+   "name": "네덜란드어",
+   "native": "Nederlands",
+   "tts": "nl-NL",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Ik bezocht een nieuw land.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik moest mijn reis in dit nieuwe land plannen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik wilde met de trein door het land reizen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eerst ging ik naar een grote stad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Toen bezocht ik een aantal beroemde plekken binnen de stad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarna ging ik met de auto naar het platteland.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daar ging ik veel foto's maken.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik wilde deze foto's aan mijn vrienden laten zien.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik zette na mijn reis al mijn foto's online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ik hoopte dat de internetverbinding goed zou zijn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "code": "no",
+   "name": "노르웨이어",
+   "native": "Norsk bokmål",
+   "tts": "nb-NO",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Her er den samme historien fortalt på en annen måte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg besøkte et nytt land.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg måtte planlegge turen til det nye landet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville reise til landet med tog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Først skulle jeg dra til en stor by.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deretter skulle jeg besøke noen kjente steder i byen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Etter det skulle jeg reise rundt på landsbygda med bil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg skulle ta mange bilder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg ville vise bildene mine til vennene mine.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Etter turen skulle jeg vise hvert av bildene mine på nettet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg håpet at internettforbindelsen ville være god.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "code": "da",
+   "name": "덴마크어",
+   "native": "Dansk",
+   "tts": "da-DK",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Jeg var ifærd med at besøge et nyt land.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg blev nødt til at planlægge en tur i landet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg havde lyst til at rejse rundt i landet med tog.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Først tog jeg til en storby.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Derefter, skulle jeg besøge nogle kendte steder i byen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bagefter, Skulle jeg rejse til landet med bil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Der skulle jeg tage mange billeder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg havde lyst til at vise mine billeder til mine venner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Efter min rejse, ville jeg vise alle mine billeder på internettet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jeg håbede at internet forbindelsen ville være god.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "code": "sv",
+   "name": "스웨덴어",
+   "native": "Svenska",
+   "tts": "sv-SE",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Jag besökte ett nytt land.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jag behövde planera en resa runt i det nya landet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jag ville resa runt i landet på tåg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Först skulle jag åka till en stor stad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sen skulle jag besöka några kända platser i staden.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Efter det skulle jag åka ut på landet med bil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Där skulle jag ta många bilder.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jag ville visa mina bilder för mina vänner.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Efter mina resa, skulle jag visa alla mina bilder på nätet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jag hoppades att internet uppkopplingen skulle vara bra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 12,
    "code": "is",
    "name": "아이슬란드어",
@@ -881,6 +1476,95 @@
     {
      "lb": "",
      "o": "Ég var að vona að nettengingin yrði góð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "code": "pl",
+   "name": "폴란드어",
+   "native": "Polski",
+   "tts": "pl-PL",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "To jest ta sama historia opowiedziana przez Sonię w czasie przeszłym.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Wyjeżdżałam za granicę, do kraju, w którym jeszcze nie byłam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Musiałam zaplanować swoją wycieczkę po kraju.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chciałam podróżować dookoła kraju pociągiem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pierw miałam zamiar pojechać do dużego miasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Następnie chciałam odwiedzić słynne miejsca i zabytki w mieście.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potem zamierzałam pojechać samochodem na wieś.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "I zrobić tam wiele zdjęć.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chciałam pokazać zdjęcia moim przyjaciołom.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Po powrocie, miałam zamiar zamieścić wszystkie zdjęcia w internecie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miałam nadzieję, że będę miała dobre połączenie internetowe.",
      "p": "—",
      "k": "—",
      "w": []
@@ -1279,6 +1963,95 @@
    "ko": "스텔라는 새 나라에 있다"
   },
   {
+   "no": 17,
+   "code": "af",
+   "name": "아프리칸스어",
+   "native": "Afrikaans",
+   "tts": "af-ZA",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Hier is dieselfde storie, op ‘n ander manier vertel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek het ‘n nuwe land besoek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek moes my reis deur die land beplan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek wou per trein deur die land reis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek sou eers na ‘n groot stad toe gaan.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dan sou ek ‘n paar bekende plekke in die stad besoek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Daarna sou ek per kar deur die platteland reis.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek sou baie foto's neem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek wou my vriende my foto's wys.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Na my reis sou ek elk van my foto's aanlyn wys.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ek het gehoop dat die internet-konneksie sou goed wees.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 18,
    "code": "zh",
    "name": "중국어 보통화",
@@ -1429,6 +2202,266 @@
     {
      "lb": "",
      "o": "嗰 時 我 希望 互聯網 嘅 連接 會 好好 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "code": "ru",
+   "name": "러시아어",
+   "native": "Русский",
+   "tts": "ru-RU",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Теперь та же история, рассказанная от другого лица.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я собиралась посетить новую страну.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я должна была спланировать поездку по новой стране.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я хотела путешествовать по стране на поезде.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Сначала я собиралась поехать в большой город.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Затем я собиралась посетить некоторые знаменитые места в городе.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "После этого я собиралась поехать за город на машине.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Там я собиралась сделать много фотографий.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я хотела показать фотографии своим друзьям.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "После поездки я собиралась загрузить свои фотографии в интернет.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я надеялась, что скорость интернета будет хорошей.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "code": "uk",
+   "name": "우크라이나어",
+   "native": "Українська",
+   "tts": "uk-UA",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Б) Я відвідувала нову країну.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я повинна була спланувати подорож новою країною.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Мені хотілося подорожувати по країні поїздом.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Спершу я збиралася поїхати до великого міста.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Потім я планувала відвідати деякі визначні місця в місті.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Після цього я мала намір поїхати за місто на автомобілі.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Там я збиралася зробити багато світлин.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Мені хотілося показати свої світлини друзям.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Після подорожі, я мала намір показати кожну зі своїх світлин он-лайн.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Я сподівалася, що інтернет-зв'язок буде гарним.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "code": "el",
+   "name": "그리스어",
+   "native": "Ελληνικά",
+   "tts": "el-GR",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Τώρα η Αρετή θα διηγηθεί την ιστορία της:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "B) Επισκεπτόμουν μια καινούρια χώρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Έπρεπε να σχεδιάσω ένα ταξίδι στην καινούρια χώρα.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήθελα να ταξιδέψω στη χώρα με τραίνο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Πρώτα, επρόκειτο να πάω σε μια μεγάλη πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μετά,επρόκειτο να επισκεφθώ μερικά φημισμένα μέρη στην πόλη.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μετά από αυτό,επρόκειτο να πάω στην επαρχία με αυτοκίνητο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Εκεί,επρόκειτο να βγάλω πολλές φωτογραφίες.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήθελα να δείξω τις φωτογραφίες μου στους φίλους μου.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Μετά το ταξίδι μου, επρόκειτο να ανεβάσω κάθε μία από τις φωτογραφίες μου στο διαδίκτυο.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ήλπιζα ότι η σύνδεση στο διαδίκτυο θα ήταν καλή.",
      "p": "—",
      "k": "—",
      "w": []
