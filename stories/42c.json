@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "c",
  "title": "새 강아지 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -2610,6 +2610,186 @@
    "title": "Erikas neuer Hund",
    "pron": "에리[강]카스 노이[강]어 훙트",
    "ko": "에리카의 새 강아지"
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Erika va a comprar un nuevo perro",
+   "pron": "",
+   "ko": "에리카는 새 개를 사러 간다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Erika quiere comprar un nuevo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué quiere comprar Erika?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika quiere comprar un nuevo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El empleado de la tienda dice que el perro más pequeño es el más amigable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuál es el perro más amigable?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El empleado de la tienda dice que el perro más pequeño es el más amigable.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika piensa que el perro más pequeño, amigable e inteligente es el mejor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuál cree Erika que es la mejor?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika cree que el perro más pequeño, más amigable y más inteligente es el mejor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Erika espera que a sus otras mascotas les guste el nuevo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué espera Erika?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella espera que a sus otras mascotas les guste el nuevo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Estaba mirando perros en una tienda de mascotas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Dónde estaba mirando a los perros?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella estaba mirando perros en una tienda de mascotas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella le preguntó al empleado de la tienda: \"¿Qué tipo de perro es el más amigable?\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué le preguntó al empleado de la tienda?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella le preguntó al empleado de la tienda: \"¿Qué tipo de perro es el más amigable?\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El perro más pequeño también es el más inteligente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuál es el más inteligente?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El perro más pequeño también es el más inteligente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La hermana decidió comprar el que más le gustaba.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué perro decidió comprar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella decidió comprar el que más le gustaba.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

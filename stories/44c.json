@@ -3,7 +3,7 @@
  "num": 44,
  "kind": "c",
  "title": "상준이는 혼자 삽니다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
  "langs": [
   {
    "no": 1,
@@ -2425,6 +2425,193 @@
        "가다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Martín vive solo en un apartamento",
+   "pron": "",
+   "ko": "마르틴은 아파트에서 혼자 산다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Martín vive solo en un pequeño apartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Vive Martín con alguien?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Martín no vive con nadie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vive solo en un pequeño apartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín nunca tiene tiempo para limpiar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Tiene Martín alguna vez tiempo para limpiar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Martín nunca tiene tiempo para limpiar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín está tratando de vestirse para el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué está tratando de hacer Martín?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín está tratando de vestirse para el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín solo tiene un poco de tiempo antes de que comience el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuánto tiempo tiene Martín antes de que comience el trabajo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín solo tiene un poco de tiempo antes de que comience el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín tenía que hacer todo el trabajo de la casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuánto trabajo doméstico tenía que hacer Martín?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín tenía que hacer todo el trabajo de la casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La ropa y los platos de Martín siempre estaban sucios.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué estaba siempre sucio?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La ropa y los platos de Martín siempre estaban sucios.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín no tenía calcetines limpios para usar en el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué no tenía Martín?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martin no tenía calcetines limpios para ponerse para el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín pensó en ir a la tienda antes de comenzar el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuándo pensó Martín en ir a la tienda?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Martín pensó en ir a la tienda antes de comenzar el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 37,
  "kind": "a",
  "title": "지원이의 스케줄 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "subtitle": "3인칭 본문 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adam's Schedule」",
  "langs": [
   {
    "no": 1,
@@ -1027,6 +1027,67 @@
    "title": "Adams Zeitplan",
    "pron": "아담스 차이트플란",
    "ko": "아담의 일정표"
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Andrés había tenido un horario muy ocupado",
+   "pron": "",
+   "ko": "안드레스는 아주 바쁜 일정이 있었다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Adán había estado sintiéndose muy estresado antes de venir a trabajar hoy.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Había tenido un horario muy ocupado esta semana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El lunes había tenido que llamar a muchos clientes antes de ir a una reunión.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Luego, había tenido que ir a otra oficina antes de almorzar con su jefe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El viernes tuvo que hacer una presentación, antes de trabajar hasta tarde por la noche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esta mañana, sin embargo, el horario de Adán es más ligero.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No ha tenido un horario ligero en mucho tiempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

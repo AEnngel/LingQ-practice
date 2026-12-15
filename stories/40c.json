@@ -3,7 +3,7 @@
  "num": 40,
  "kind": "c",
  "title": "지수는 가족이 많아요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Familia magna Sharon」 (파밀리아[강] 마그나[강] 스하론[강]) · 지수는 가족이 많아요 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sharon Has a Big Family」",
  "langs": [
   {
    "no": 1,
@@ -2439,6 +2439,186 @@
    "title": "Sharons Familie",
    "pron": "섀런스[강] f파밀리[강]에",
    "ko": "샤론의 가족"
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Sharon y su familia",
+   "pron": "",
+   "ko": "샤론과 그녀의 가족",
+   "sents": [
+    {
+     "lb": "",
+     "o": "¿Tiene Sharon una gran familia?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sí, Sharon tiene muchas personas en su familia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharon tiene un hermano.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuántos hermanos tiene Sharon?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella tiene un hermano.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El hermano de Sharon es mayor que ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Quién es mayor, Sharon o su hermano?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El hermano de Sharon es mayor que ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El hermano de Sharon es más ruidoso que ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué persona es más ruidosa, Sharon o su hermano?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El hermano de Sharon es más ruidoso que ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La hermana de Sharon es más joven que ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Quién es más joven, Sharon o su hermana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La hermana de Sharon es más joven que ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La hermana de Sharon es más extrovertida que Sharon, por lo que le gusta hablar con más gente que a ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿A qué persona le gusta más hablar con la gente, a Sharon o a su hermana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La hermana de Sharon es más extrovertida que Sharon, por lo que le gusta hablar con la gente más que a ella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sharon tiene muchos primos mayores.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Tiene Sharon pocos primos?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Sharon tiene muchos primos mayores.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El hermano y la hermana de Sharon viven más cerca que sus primos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Quién vive más cerca, los primos de Sharon o su hermano y hermana?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El hermano y la hermana de Sharon viven más cerca que sus primos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Y esa fue la historia de Sharon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

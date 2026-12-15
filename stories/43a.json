@@ -3,7 +3,7 @@
  "num": 43,
  "kind": "a",
  "title": "주영이의 일정 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
+ "subtitle": "3인칭 본문 — 「Benedictus et tabula dierum」 (베네디크투스[강] 에트 타불라[강] 디에룸[강]) · 주영이의 일정 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Ben and His Schedule」",
  "langs": [
   {
    "no": 1,
@@ -1049,6 +1049,67 @@
        "그의, ~이다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Benjamín está mirando su horario",
+   "pron": "",
+   "ko": "베냐민은 자기 시간표를 보고 있다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Benjamín está mirando su horario para la escuela.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Él tiene un horario muy ocupado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Todas sus clases duran noventa minutos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Y todos sus días de la semana están llenos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No tiene mucho tiempo libre por las tardes, y no tiene tiempo libre los lunes.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sin embargo, no tiene clases los fines de semana, entonces debería tener un poco de tiempo para ver a sus amigos entonces.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aunque todavía tiene un poco de tiempo para sí mismo, la mayor parte de su tiempo será para estudiar.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

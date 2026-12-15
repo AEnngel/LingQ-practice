@@ -3,7 +3,7 @@
  "num": 37,
  "kind": "b",
  "title": "지원이의 스케줄 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adam's Schedule」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula dierum Adae」 (타불라[강] 디에룸[강] 아데[강]) · 지원이의 스케줄 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Adam's Schedule」",
  "langs": [
   {
    "no": 1,
@@ -1007,6 +1007,67 @@
    "title": "Adams Zeitplan",
    "pron": "아담스 차이트플란",
    "ko": "아담의 일정표"
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Andrés había tenido un horario muy ocupado",
+   "pron": "",
+   "ko": "안드레스는 아주 바쁜 일정이 있었다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Me estoy sintiendo muy estresado antes de ir a trabajar hoy.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tendré un horario muy ocupado esta semana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoy llamaré a muchos clientes mientras también asistiré a una reunión.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Entonces, iré a otra oficina antes de almorzar con mi jefe.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El viernes haré una presentación antes de trabajar hasta tarde por la noche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esta mañana desearía que mi horario fuera más ligero.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No he tenido un horario ligero en mucho tiempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

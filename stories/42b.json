@@ -3,7 +3,7 @@
  "num": 42,
  "kind": "b",
  "title": "새 강아지 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Familia canem novum accipit」 (파밀리아[강] 카넴[강] 노붐[강] 아키피트[강]) · 새 강아지 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Dog」",
  "langs": [
   {
    "no": 1,
@@ -1058,6 +1058,95 @@
    "title": "Der neue Hund meiner Schwester",
    "pron": "데어 노이[강]어 훙트 마이[강]너 슈베스[강]터",
    "ko": "내 여동생의 새 강아지"
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Erika va a comprar un nuevo perro",
+   "pron": "",
+   "ko": "에리카는 새 개를 사러 간다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mi hermana quería comprar un nuevo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella estaba mirando perros en una tienda de mascotas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella hizo algunas preguntas al empleado de la tienda.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella preguntó: \"¿Qué tipo de perro es el más amable?\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El empleado de la tienda dijo: \"Ese\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Y señaló al perro más pequeño.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi hermana preguntó: \"¿Qué perro es el más inteligente?\"",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "El empleado volvió a señalar al mismo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi hermana pensó que ese perro era el mejor.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ella decidió comprarlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esperaba que a sus otras mascotas les gustaría el nuevo perro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 5,

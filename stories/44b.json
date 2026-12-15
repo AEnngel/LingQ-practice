@@ -3,7 +3,7 @@
  "num": 44,
  "kind": "b",
  "title": "상준이는 혼자 삽니다 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Martinus solus habitat」 (마르티누스[강] 솔루스[강] 하비타트[강]) · 상준이는 혼자 삽니다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Martin Lives Alone」",
  "langs": [
   {
    "no": 1,
@@ -1096,6 +1096,81 @@
        "빨다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": "Martín vive solo en un apartamento",
+   "pron": "",
+   "ko": "마르틴은 아파트에서 혼자 산다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Yo vivía solo en un pequeño apartamento.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenía que hacer todo el trabajo de la casa solo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pero trabajaba mucho, así que nunca tenía tiempo de limpiar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi ropa y los platos siempre estaban sucios.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hoy estaba tratando de vestirme para el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pero no tenía calcetines limpios.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Solo tuve un poco de tiempo antes de que comenzara el trabajo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Me di cuenta de que, si iba a una tienda antes del trabajo, podría comprar unos calcetines nuevos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En cambio, decidí intentar lavar mi ropa después del trabajo hoy.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
