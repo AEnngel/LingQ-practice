@@ -3,7 +3,7 @@
  "num": 30,
  "kind": "b",
  "title": "재영이가 토요일에 하는 일 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「James on Saturdays」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Iacobus diebus Saturni」 (야코부스[강] 디에부스[강] 사투르니[강]) · 재영이가 토요일에 하는 일 × 한국어·독일어·스페인어·이탈리아어·아이슬란드어·아일랜드어·라틴어·중국어·광둥어·일본어·헝가리어 — 영국 영어 공식 제목 「James on Saturdays」",
  "langs": [
   {
    "no": 1,
@@ -733,6 +733,355 @@
    ]
   },
   {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "He estado levantándome temprano los sábados.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Normalmente, miro afuera para ver el clima.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A menudo, he estado viendo que el clima es agradable y soleado.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cuando es así, normalmente decido ir a la playa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La playa está a una hora en coche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cada vez que me voy, primero busco mi traje de baño.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pero cada vez es difícil encontrar mi traje de baño.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Por lo general, finalmente lo encuentro en mi armario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A veces, cuando estoy listo para partir, ¡el clima se ha vuelto nublado!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Entonces, espero ir a la playa al día siguiente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Questa è la stessa storia raccontata da James.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi alzavo presto i sabati.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di solito guardavo fuori per controllare il tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Spesso vedevo che il tempo era bello e soleggiato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando è così, solitamente decido di andare in spiaggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La spiaggia è a circa un'ora di auto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ogni volta che parto, prima cerco il mio costume da bagno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma ogni volta è difficile trovare il mio costume da bagno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di solito finalmente, lo trovo nel mio guardaroba.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A volte, nel momento in cui sono pronto a partire, il tempo si è rannuvolato.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allora, spero di andare in spiaggia il giorno successivo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "(Jóhann segir söguna)",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég hef verið að vakna snemma á laugardögum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yfirleitt lít ég út til að gá til veðurs.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oft hef ég séð að veðrið er gott og sólríkt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þegar svo er, ákveð ég yfirleitt að fara á ströndina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ströndin er í um klukkutíma akstursfjarlægð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Í hvert skipti sem ég fer, leita ég fyrst að sundskýlunni minni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En í hvert skipti er erfitt að finna sundskýluna mína.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Yfirleitt finn ég hana loks í skápnum mínum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stundum, þegar ég er tilbúinn að fara, er orðið skýjað!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þá vonast ég til að ég geti farið á ströndina næsta dag.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Seo é an scéal céanna á insint ar bhealach difriúil:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bím dúisithe go luath ar an Satharn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De ghnáth, féachaim taobh amuigh chun an aimsir a sheiceáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Go minic, bím tar éis a fheiceáil go bhfuil an aimsir go deas agus grianmhar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nuair a bhíonn sí, de ghnáth socraím dul go dtí an trá.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tá an trá thart ar uair an chloig i bhfad i gcarr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gach uair a fhágaim, lorgaím mo chulaith shnámha ar dtús.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach bíonn sé deacair teacht ar mo chulaith shnámha gach uile uair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De ghnáth, faighim faoi dheireadh í i mo chófra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uaireanta, faoin am a bhfuil mé réidh le fágáil, tá an aimsir éirithe scamallach!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ansin bíonn súil agam dul go dtí an trá an lá dár gcionn.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",
@@ -1028,6 +1377,341 @@
    "title": "Iacobus diebus Saturni",
    "pron": "야코부스 디에부스 사투르니",
    "ko": "야코부스의 토요일"
+  },
+  {
+   "no": 18,
+   "code": "zh",
+   "name": "중국어 보통화",
+   "native": "普通话",
+   "tts": "zh-CN",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "用 不同 的 方式 讲述 同 一个 故事 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "在 星期六 我 一直 都 起 得 很 早 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "通常 ， 我 会 向 外面 看 一看 ， 查看 一下 天气 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 常常 都 会 看到 阳光 充裕 的 好 天气 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "当 确实 是 好 天气 的 时候 ，我 通常 会 决定 去 海滩 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "到 海滩 约 一个 小时 的 车程 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "每次 我 要 离开 时 ，我 首先 要 去 找 我 的 泳衣 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但 每 一 次 ，找 我 的 泳衣 都 是 一件 困难 的 事 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "通常 我 最终 都 会 在 我 的 衣柜 找到 它 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "有时 ，当 我 在 准备 离开 的时候 ，天气 却 变得 乌云 密布 了 ！",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然后 我 便 希望 可以 第二天 再 去 海滩 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "b) 喺 星期六 我 一直 都 好 早 起身 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "通常 ，我 會 望下 出面 ，睇下 天氣 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 成日 都 會 睇到 陽光 充沛 嘅 好天氣 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "當 天氣 好好 嗰陣時 ，我 通常 會 決定 去 海灘 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "去 海灘 嘅 車程 大約 一個 鐘 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "每次 當 我 要 走 嘅 時候 ，我 首先 去 搵 我 件 泳衣 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係 每次 ，搵 我 件 泳衣 係 一件 好 困難 嘅 事 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "通常 最終 都 會 喺 我 嘅 衣櫃 搵 到 佢 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "有時 ，當 我 準備 離開 嘅 時候 ，天氣 又 變得 烏雲 密布 ！",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "噉 我 就 會 希望 第二日 再 去 海灘 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "code": "ja",
+   "name": "일본어",
+   "native": "日本語",
+   "tts": "ja-JP",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B ) 私 は 土曜日 には いつも 早く 起きていました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "たいてい 私 は 天気 を チェックする ため 外 を 見ます 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "よく 私 は 天気 が 良くて 日 が 照っている の を 見ました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "そんな とき 、私 は たいてい ビーチ に 行こう と 決めます 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "ビーチ は 車 で 1 時間 ぐらい です 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 が 出る 時 は 毎回 、最初に 水着 を 探します 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "しかし 毎回 水着 を 見つける のは 難しい です 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "たいてい 私 は タンス の 中 で 見つけます 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "時々 、私 が 出る 準備 が 出来る とき に は 、天気 は 曇ってきました ！",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "その とき 私 は 次の 日 に ビーチ に 行く こと を 願います 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Szombatonként korán keltem.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Általában kinézek, hogy megnézzem milyen az idő.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gyakran azt láttam, hogy az idő szép és napos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Amikor ilyen, akkor általában úgy döntök, hogy elmegyek a tengerpartra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A tengerpart körülbelül egy órányira van autóval.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Minden alkalommal, amikor megyek, először megkeresem a fürdőnadrágomat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De minden alkalommal nagyon nehéz megtalálni a fürdőnadrágomat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Általában végül a szekrényemben találom meg azt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néha, amikor már éppen indulásra kész vagyok, az idő felhőssé válik!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ilyenkor azt remélem, hogy a következő nap megyek el a tengerpartra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   }
  ]
 }

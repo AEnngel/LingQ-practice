@@ -3,7 +3,7 @@
  "num": 29,
  "kind": "c",
  "title": "준기와 요리 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Layne and Cooking」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 한국어·독일어·스페인어·이탈리아어·아이슬란드어·아일랜드어·라틴어·중국어·광둥어·일본어·헝가리어 — 영국 영어 공식 제목 「Layne and Cooking」",
  "langs": [
   {
    "no": 1,
@@ -1479,6 +1479,922 @@
    ]
   },
   {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Uno: Laine aprenderá a cocinar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué aprenderá Laine?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Laine aprenderá a cocinar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dos: Laine aprenderá una nueva receta de internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Dónde aprenderá Laine una nueva receta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aprenderá una nueva receta de internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tres: Intentará hacer pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué intentará hacer?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Intentará hacer pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cuatro: Laine comprará muchas verduras.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué comprará Laine?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Laine comprará muchas verduras.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cinco: Laine comprará champiñones, pimientos y tomates.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué tipo de verduras comprará Laine?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Comprará champiñones, pimientos y tomates.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Seis: Compró los fideos de pasta esta mañana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuándo compró los fideos de pasta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Compró los fideos de pasta esta mañana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Siete: Tenía muchos fideos de pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Cuántos fideos de pasta tenía?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenía muchos fideos de pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ocho: Tenía que hacer la salsa de pasta después.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Qué tenía que hacer después?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenía que hacer la salsa de pasta después.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nueve: Olvidó cómo hacer la salsa para pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Puede él recordar cómo hacer la salsa para pasta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, olvidó cómo hacerla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Diez: Iba a mirar la receta en línea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "¿Dónde iba a mirar la receta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Iba a mirar la receta en línea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ecco alcune domande.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Puoi provare a rispondere o semplicemente ascoltare le risposte.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A) Layne imparerà a cucinare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa imparerà Layne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Layne imparerà a cucinare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Due: Layne imparerà una nuova ricetta da internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Layne, dove imparerà la nuova ricetta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Imparerà la nuova ricetta da internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tre: Proverà a cucinare la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa proverà a cucinare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Proverà a cucinare la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quattro: Layne comprerà molte verdure.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa comprerà Layne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Layne comprerà molte verdure.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cinque: Layne comprerà funghi, peperoni e pomodori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Che tipo di verdure comprerà Layne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Comprerà funghi, peperoni e pomodori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "B) Sei: Ha comprato gli spaghetti questa mattina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando ha comprato gli spaghetti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha comprato gli spaghetti questa mattina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sette: Ha cucinato molti spaghetti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanta pasta ha cucinato?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha cucinato molti spaghetti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Otto: Poi ha dovuto fare il sugo per la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Poi, cosa ha dovuto fare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Poi ha dovuto fare il sugo per la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nove: Ha dimenticato come fare il sugo per la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Si è ricordato come fare il sugo per la pasta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No si è dimenticato come farlo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dieci: Avrebbe guardato la ricetta su internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove avrebbe guardato la ricetta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe guardato la ricetta su internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Spurningar:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "1) Leifur er að fara að læra að elda.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað er Leifur að fara að læra?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leifur er að fara að læra að elda.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Leifur er að fara að læra nýja uppskrift af netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvaðan er Leifur að fara að læra nýja uppskrift?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann er að fara að læra hana af netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Hann er að fara að búa til pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað er hann að fara að búa til?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann er að fara að búa til pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Leifur er að fara að kaupa mikið grænmeti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað er Leifur að fara að kaupa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Leifur er að fara að kaupa mikið grænmeti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Leifur er að fara að kaupa sveppi, paprikur og tómata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvernig grænmeti er Leifur að fara að kaupa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann er að fara að kaupa sveppi, paprikur og tómata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Hann keypti pastaskrúfurnar þennan morgun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvenær keypti hann pastaskrúfurnar?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann keypti pastaskrúfurnar þennan morgun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Hann var með fullt af pastaskrúfum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hve mikið af pastaskrúfum var hann með?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann var með helling af pastaskrúfum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Þá þurfti hann að búa til pastasósuna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvað þurfti hann þá að gera?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann þurfti að búa til pasta sósuna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "9) Hann gleymdi hvernig á að búa til pasta sósuna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Getur hann munað hvernig á að búa til pasta sósu?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nei hann gleymdi hvernig á að búa hana til.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "10) Hann var að fara að skoða uppskriftina á netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hvar ætlaði hann að skoða uppskriftina?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hann var að fara að skoða uppskriftina á netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ceisteanna:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A haon: Foghlaimeoidh Liam conas cócaireacht a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cad a fhoghlaimeoidh Liam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Foghlaimeoidh Liam conas cócaireacht a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A dó: Foghlaimeoidh Liam oideas nua ón idirlíon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cá bhfaighidh Liam oideas nua?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Foghlaimeoidh sé oideas nua ón idirlíon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A trí: Déanfaidh sé iarracht pasta a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cad a dhéanfaidh sé iarracht a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Déanfaidh sé iarracht pasta a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A ceathair: Ceannóidh Liam go leor glasraí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cad a cheannóidh Liam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ceannóidh Liam go leor glasraí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A cúig: Ceannóidh Liam beacáin, piobair agus trátaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cén cineál glasraí a cheannóidh Liam?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ceannóidh sé beacáin, piobair, agus trátaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A sé: Cheannaigh sé na núdail pasta ar maidin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cathain a cheannaigh sé na núdail pasta?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cheannaigh sé na núdail pasta ar maidin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A seacht: Bhí go leor núdal pasta aige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cé mhéad núdal pasta a bhí aige?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí go leor núdal pasta aige.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A hocht: Bhí air an t-anlann pasta a dhéanamh ansin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cad a bhí le déanamh aige ansin?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí air anlann pasta a dhéanamh ansin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A naoi: Rinne sé dearmad ar conas an t-anlann pasta a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "An cuimhin leis conas anlann pasta a dhéanamh?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ní cuimhin, rinne sé dearmad conas é a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A deich: Bhí sé chun breathnú ar an oideas ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cá raibh sé chun breathnú ar an oideas?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí sé chun breathnú ar an oideas ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",
@@ -2130,6 +3046,915 @@
    "title": "Lazarus et coquinare",
    "pron": "라자루스 에트 코퀴나레",
    "ko": "라자루스와 요리하기"
+  },
+  {
+   "no": 18,
+   "code": "zh",
+   "name": "중국어 보통화",
+   "native": "普通话",
+   "tts": "zh-CN",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "问题 ：",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "一 :雷恩 将要 去 学习 如何 做饭 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雷恩 将要 去 学 什么 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雷恩 将要 去 学习 如何 做饭 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "二 :雷恩 将要 从 网 上 学习 一个 新的 食谱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雷恩 要 从 哪里 学习 新的 食谱 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 将要 从 网 上 学习 一个 新的 食谱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "三 :他 要 去 尝试 去 做 意大利面 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 要 去 尝试 去 做 什么 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 要 去 尝试 去 做 意大利面 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "四 :雷恩 将要 去 买 很多 蔬菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雷恩 将要 去 去 买 什么 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雷恩 将要 去 买 很多 蔬菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "五 :雷恩 将要 去 买 蘑菇 ，胡椒 和 番茄 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "雷恩 要 去 买 什么 蔬菜 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 将要 去 买 蘑菇 ，胡椒 和 番茄 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "六 :他 今天 早上 买 了 意大利面 的 面条 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 什么 时候 买 了 意大利面 的 面条 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 今天 早上 买 了 意大利面 的 面条 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "七 :他 那时 有 很多 意大利面 的 面条 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 那时 有 多少 意大利面 的 面条 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 那时 有 很多 意大利面 的 面条 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "八 :之后 他 必须 去 做 意大利 面酱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "之后 ，他 必须 要 去 做 什么 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "之后 他 必须 去 做 意大利面酱",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "九 :他 那时 忘了 如何 做 意大利 面酱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "那时 ，他 能 记得 如何 制作 意大利 面酱 吗 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "不 ，那时 他 忘了 怎么 做 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "十 :他 那时 打算 要 去 上网 查看 食谱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "那时 ，他 打算 去 哪里 查看 食谱 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "他 那时 打算 要 去 网 上 查看 食谱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "問題 ：",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "1)家康 要 去 學 點樣 煮飯 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家康 要 去 學 乜嘢 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家康 要 去 學 點樣 煮飯 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2)家康 要 喺 互聯網 學 一個 新 食譜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家康 要 喺 邊度 學 新 食譜 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家康 要 喺 互聯網 學 一個 新 食譜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3)佢 會 去 試 下 整 意大利 粉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 會 去 試 下 整 乜嘢 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 會 去 試 下 整 意大利 粉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4)佢 要 去 買 好多 蔬菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 要 去 買 乜嘢 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 要 去 買 好多 蔬菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5)家康 要 去 買 蘑菇 ，胡椒 同 番茄 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家康 要 去 買 乜嘢 蔬菜 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "家康 要 去 買 蘑菇 ，胡椒 同 番茄 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6)佢 今朝 買 咗 意大利 粉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 幾時 買 咗 意大利 粉 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 今朝 買 咗 意大利 粉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7)佢 嗰 時 有 好多 意大利 面 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 嗰 時 有 幾多 意大利 面 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 嗰 時 有 好多 意大利 面 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8)然後 佢 要 去 整 意大利 面醬 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然後 佢 要 去 整 乜嘢 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然後 佢 要 去 整 意大利 面醬 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "9)佢 嗰 陣 時 唔 記得 咗 點樣 整 意大利 面醬 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "嗰 陣 時 ，佢 係 咪 記得 點樣 整 意大利 面醬 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "唔 係 ，佢 唔 記得 咗 點樣 整 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "10)佢 嗰 陣 時 諗 住 去 網上 睇 下個 食譜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "嗰 陣 時 ﹐佢 諗 住 去 邊度 睇 個 食譜 ？",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "佢 嗰 時 諗 住 去 網上 睇 下個 食譜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "code": "ja",
+   "name": "일본어",
+   "native": "日本語",
+   "tts": "ja-JP",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "質問 :",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A )一 :レイン は 料理 の 仕方 を 学ぶ つもりです 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "レイン は 何 を 学びますか ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "レイン は 料理 の 仕方 を 学ぶ つもりです 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "二 :レイン は インターネット から 新しい レシピ を 学ぶ つもりです 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "レイン は どこで 新しい レシピ を 学びますか ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は インターネット から 新しい レシピ を 学ぶ つもりです 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "三 :彼 は パスタ を 作って みます 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は 何 を 作って みます か ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は パスタ を 作って みます 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "四 :レイン は たくさん の 野菜 を 買います 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "レイン は 何 を 買いますか ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "レイン は たくさんの 野菜 を 買います 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "五 :レイン は マッシュルーム 、ピーマン 、そして トマト を いくつか 買います 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "レイン は 何 の 野菜 を 買いますか ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は マッシュルーム 、ピーマン 、そして トマト を 買います 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "b ) 六 : 彼 は 今朝 パスタ の 麺 を 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は いつ パスタ の 麺 を 買いました か ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は 今朝 パスタ の 麺 を 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "七 :彼 は 大量 の パスタ 麺 を 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は どのぐらい パスタ を 買いました か ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は 大量 の パスタ 麺 を 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "八 :彼 は 次 に パスタ の ソース を 買う 必要 が ありました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は 次 に 何 を する 必要 が ありました か ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は 次 に パスタ の ソース を 買う 必要 が ありました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "九 :彼 は パスタ ソース の 作り方 を 忘れました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は パスタ ソース の 作り方 を 覚えて います か ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "いいえ 、彼 は その 作り方 を 忘れました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "十 :彼 は オンライン の レシピ を 見る 予定でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は どこ で その レシピ を 見る 予定でしたか ?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "彼 は オンライン の レシピ を 見る 予定でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "1) Attila meg fog tanulni főzni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit fog Attila megtanulni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attila meg fog tanulni főzni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "2) Attila meg fog tanulni egy új receptet az internetről.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Honnan fog Attila megtanulni egy új receptet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attila meg fog tanulni egy új receptet az internetről.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "3) Attila meg fog próbálni tésztát készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit fog megpróbálni készíteni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attila meg fog próbálni tésztát készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "4) Attila sok zöldséget fog venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit fog venni Attila?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attila sok zöldséget fog venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "5) Attila gombát, paprikát és paradicsomot fog venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Milyen fajta zöldségeket fog Attila venni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attila gombát, paprikát és paradicsomot fog venni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "6) Attila ma reggel megvette a tésztákat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mikor vette meg a tésztákat?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attila ma reggel vette meg a tésztákat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "7) Attilának sok tésztája volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mennyi tésztája volt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Attilának sok tésztája volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "8) Azután Attilának el kellett készítenie a tésztaszószt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit kellett azután elkészítenie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azután Attilának el kellett készítenie a tésztaszószt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "9) Attila elfelejtette, hogy hogyan kell tésztaszószt készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Emlékezett rá, hogy hogyan kell tésztaszószt készíteni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem, Attila elfelejtette,hogy hogyan kell készíteni azt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "10) Meg akarta nézni a receptet online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hol akarta megnézni a receptet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meg akarta nézni a receptet online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   }
  ]
 }

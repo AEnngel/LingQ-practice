@@ -3,7 +3,7 @@
  "num": 29,
  "kind": "b",
  "title": "준기와 요리 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Layne and Cooking」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Lazarus et coquinare」 (라자루스[강] 에트 코크위나레[강]) · 준기와 요리 × 한국어·독일어·스페인어·이탈리아어·아이슬란드어·아일랜드어·라틴어·중국어·광둥어·일본어·헝가리어 — 영국 영어 공식 제목 「Layne and Cooking」",
  "langs": [
   {
    "no": 1,
@@ -588,6 +588,355 @@
    ]
   },
   {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Yo estaba aprendiendo a cocinar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Estaba aprendiendo una nueva receta de internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Estaba tratando de hacer pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Compré muchas verduras para la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Compré algunos champiñones, pimientos y tomates.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "También compré muchos fideos de pasta esta mañana.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenía una bolsa entera de fideos de pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Entonces, tuve que hacer la salsa de pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pero olvidé cómo hacer la salsa para pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Iba a ver la receta en línea nuevamente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Questa è la stessa storia raccontata da Layne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stavo imparando a cucinare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stavo imparando una nuova ricetta su internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stavo provando a cucinare la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho comprato diverse verdure per la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho comprato un po' di funghi, dei peperoni, e alcuni pomodori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho comprato anche molti spaghetti questa mattina.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho cucinato un'intera confezione di spaghetti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Poi ho dovuto fare il sugo per la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma ho dimenticato come fare il sugo per la pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrei guardato di nuovo la ricetta su internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "(Leifur segir söguna)",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var að læra að elda.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var að læra nýja uppskrift af netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var að reyna að elda pasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég keypti mikið grænmeti fyrir pastað.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég keypti sveppi, paprikur og nokkra tómata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég keypti líka mikið af pastaskrúfum þennan morgun.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var með einn heilan poka af pastaskrúfum.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Svo þurfti ég að búa til pasta sósu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "En ég gleymdi hvernig á að búa til pasta sósu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var að fara að skoða uppskriftina á netinu aftur.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Seo é an scéal céanna á insint ar bhealach difriúil:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag foghlaim conas cócaireacht a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag foghlaim oideas nua ón idirlíon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag iarraidh pasta a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cheannaigh mé go leor glasraí don phasta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cheannaigh mé roinnt beacáin, roinnt piobair, agus roinnt trátaí.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cheannaigh mé go leor núdal pasta ar maidin freisin.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mála iomlán amháin de núdal pasta agam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ansin, bhí orm an t-anlann pasta a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ach rinne mé dearmad ar conas an t-anlann pasta a dhéanamh.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhreathnaigh mé ar an oideas ar líne arís.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",
@@ -873,6 +1222,334 @@
    "title": "Lazarus et coquinare",
    "pron": "라자루스 에트 코퀴나레",
    "ko": "라자루스와 요리하기"
+  },
+  {
+   "no": 18,
+   "code": "zh",
+   "name": "중국어 보통화",
+   "native": "普通话",
+   "tts": "zh-CN",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "用 不同 的 方式 讲述 同 一个 故事 .",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "那时 我 正在 学习 如何 做饭 .",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 那时 正在 网上 学习 一个 新的 食谱 .",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 那时 正 尝试着 去 做 意大利面 .",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 买好 了 用来 做 意大利面 的 蔬菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 买 了 一些 蘑菇 ，一些 胡椒 和 一些 番茄 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "今天 早上 我 也 买 了 很多 意大利面 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 有 了 一整袋 意大利面 然后 ，我 必须 要 去 做 意大利面酱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但 我 忘了 如何 做 意大利 面 酱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "于是 我 再次 上网 查看 了 食谱 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) 嗰時 我 學 緊 點樣 煮飯 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 嗰 時 喺 互聯網 學 一個 新 食譜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 嗰 時 試 緊 整 意大利 粉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 買 咗 用 嚟 整 意大利 粉 嘅 蔬菜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 買 咗 一 啲 蘑菇 ，一 啲 胡椒 同 一 啲 番茄 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "今朝 ，我 仲 買 咗 好多 意大利 粉 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 有 一 大 袋 意大利 面 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然後 ，我 要 整 意大利 面醬 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "但係 我 唔 記得 咗 點樣 整 意大利 面醬 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "所以 我 再 去 網上 睇 下個 食譜 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "code": "ja",
+   "name": "일본어",
+   "native": "日本語",
+   "tts": "ja-JP",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B )私 は 料理 の 仕方 を 学びました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は インターネット から 新しい レシピ を 学びました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は パスタ を 作って みました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は パスタ 用 に たくさん の 野菜 を 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は マッシュルーム 、ピーマン 、そして トマト を いくつか 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は また 今朝 パスタ の 麺 を 大量 に 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は 一つ の カバン 全部 に 入れる ぐらい の パスタ 麺 を 買いました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "次 に 、私 は パスタ の ソース を 買う 必要 が ありました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "しかし 私 は パスタ ソース の 作り方 を 忘れました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は もう一度 オンライン の レシピ を 見る 予定でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Megtanultam főzni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Megtanultam egy új receptet az internetről.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Megpróbáltam tésztát készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sok zöldséget vettem a tésztához.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vettem néhány gombát, néhány paprikát és néhány paradicsomot.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma reggel vettem sokféle tésztát is.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egy egész zsáknyi tésztám volt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azután el kellett készítenem a tésztaszószt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "De elfelejtettem, hogy hogyan kell készíteni a tésztaszószt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Újra meg akartam nézni a receptet online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   }
  ]
 }

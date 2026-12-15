@@ -3,7 +3,7 @@
  "num": 28,
  "kind": "b",
  "title": "새로운 나라에 가는 서현이 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 라틴어·한국어·독일어 — 영국 영어 공식 제목 「Stella in a New Country」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Stella in terra nova」 (스텔라[강] 인 테라[강] 노바[강]) · 새로운 나라에 가는 서현이 × 한국어·독일어·스페인어·이탈리아어·아이슬란드어·아일랜드어·라틴어·중국어·광둥어·일본어·헝가리어 — 영국 영어 공식 제목 「Stella in a New Country」",
  "langs": [
   {
    "no": 1,
@@ -628,6 +628,355 @@
    ]
   },
   {
+   "no": 4,
+   "code": "es",
+   "name": "스페인어 (유럽식)",
+   "native": "Español",
+   "tts": "es-ES",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Estaba visitando un nuevo país.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tenía que planear un viaje por el nuevo país.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quería viajar por el país en tren.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Primero, iba a ir a una gran ciudad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Entonces, iba a visitar algunos lugares famosos de la ciudad.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Después de eso, iba a ir al campo en automóvil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allí, iba a tomar muchas fotos.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quería mostrar mis fotos a mis amigas.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Después de mi viaje, iba a mostrar cada una de mis fotos en línea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esperaba que la conexión a internet fuera buena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Questa è la stessa storia, raccontata da Stella.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Stavo per visitare un nuovo paese.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho dovuto pianificare il viaggio intorno al paese.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Volevo viaggiare intorno al paese in treno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Per prima cosa, sarei andata in una grande città.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Poi avrei visitato alcuni luoghi famosi in città.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dopo di ciò, sarei andata in campagna in auto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Là, avrei scattato molte fotografie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrei voluto mostrare le mie fotografie agli amici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dopo il mio viaggio, avrei mostrato ogni mia foto online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Speravo che la connessione internet sarebbe stata buona.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "code": "is",
+   "name": "아이슬란드어",
+   "native": "Íslenska",
+   "tts": "is-IS",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "(Stella segir söguna)",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var að heimsækja nýtt land.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég þurfti að skipuleggja ferðina um nýja landið.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mig langaði að ferðast um landið með lest.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fyrst var ég að fara í stórborg.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Svo var ég að fara að heimsækja nokkra fræga staði í borginni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eftir það var ég að fara út á land á bíl.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Þar var ég að fara að taka margar myndir.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mig langaði að sýna vinum mínum myndirnar.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Eftir ferðina var ég að fara að sýna hverja einustu mynd mína á netinu.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ég var að vona að nettengingin yrði góð.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "code": "ga",
+   "name": "아일랜드어",
+   "native": "Gaeilge",
+   "tts": "ga-IE",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "Seo é an scéal céanna á insint ar bhealach difriúil:",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ar cuairt chuig tír nua.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí orm turas a phleanáil timpeall na tíre nua.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag iarraidh taisteal timpeall na tíre ar an traein.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ar dtús, bhí mé chun dul go dtí cathair mhór.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ansin, bhí mé chun cuairt a thabhairt ar roinnt áiteanna cáiliúla sa chathair.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tar éis sin, bhí mé chun taisteal timpeall na tíre i gcarr.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé chun go leor pictiúr a thógáil.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí mé ag iarraidh mo chuid pictiúr a thaispeáint do mo chairde.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tar éis mo thurais, bhí mé chun gach ceann de mo chuid pictiúr a thaispeáint ar líne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Bhí súil agam go mbeadh an nasc idirlín go maith.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
    "no": 16,
    "code": "la",
    "name": "고전 라틴어",
@@ -928,6 +1277,327 @@
    "title": "Stella in terra nova",
    "pron": "스텔라 인 테라 노바",
    "ko": "스텔라는 새 나라에 있다"
+  },
+  {
+   "no": 18,
+   "code": "zh",
+   "name": "중국어 보통화",
+   "native": "普通话",
+   "tts": "zh-CN",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "用 不同 的 方式 讲述 同一个 故事 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 那时 正在 一个 新的 国家 旅游 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 当时 必须 要 安排 好 在 这个 新 国家 周游 的 行程 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 想 乘 火车 去 周游 这个 国家 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "首先 ，我 打算 要 先 去 一个 大 城市 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然后 ，我 打算 去 参观 城里 的 一些 着名 的 地方 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "那 之后 ，我 打算 开车 去 那 个 国家 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "当时 在 那里 ，我 打算 要 拍 很多 照片 ，因为 我 想 向 我 的 朋友们 展示 我 的 照片 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "在 旅行 结束 之后 ， 我 将 在 网 上 展示 我 的 每一张 照片 ， 那时 我 希望 互联网 连接 会 很 好 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "code": "yue",
+   "name": "광둥어",
+   "native": "粵語",
+   "tts": "zh-HK",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "b ) 我 嗰 時 去 緊 一個 新 嘅 國家 旅行 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 當時 必須 安排 好 喺 呢 個 國家 周遊 嘅 行程 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "我 想 坐火車 去 周遊 呢 個 國家 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "首先 ， 我 諗 住 先 去 一個 大城市 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "然後 ， 我 諗住 去 參觀 城市 裡面 一啲 著名 嘅 地方 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "之後 ，我 諗 住 揸 車 去 嗰 個 國家 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "當時 喺 嗰 度 ，我 諗 住 會 影 好多 相 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "因為 我 想 俾 我 嘅 朋友 睇 下 我 啲 相 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "喺 旅行 結束 之後 ，我 會 喺 網上 擺 我 每 一張 相 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "嗰 時 我 希望 互聯網 嘅 連接 會 好好 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "code": "ja",
+   "name": "일본어",
+   "native": "日本語",
+   "tts": "ja-JP",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B ) 私 は 新しい 国 を 訪れました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は 新しい 国 の 周り の 旅行 を 計画する 必要 が ありました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は 電車 で その 国 の 周り を 旅行したかった のです 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "最初 、 私 は 大きな 都市 に 行く 予定 でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "次 に 私 は その 都市 の 有名 な 場所 を いくつか 訪れる 予定 でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "その後 、 私 は 車 で その 国 に 行く 予定 でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "そこで 、 私 は たくさん 写真 を 撮る 予定 でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は 友達 に 写真 を 見せたかった のです 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "旅行 の 後 、 私 は オンライン に それぞれ の 写真 を 載せたかった の でした 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "私 は インターネット 通信 が 良いこと を 願っていました 。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": null,
+   "pron": null,
+   "ko": null,
+   "sents": [
+    {
+     "lb": "",
+     "o": "B) Egy új országba utaztam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meg kellett terveznem az új ország körbeutazását.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vonattal akartam körbeutazni az országot.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Először egy nagyvárosba akartam menni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azután meg akartam látogatni néhány híres helyet a városban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az után vidékre akartam menni autóval.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ott sok képet akartam készíteni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Meg akartam mutatni a képeimet a barátaimnak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az utazás után minden egyes képemet meg akartam mutatni online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Reméltem, hogy az internetkapcsolat jó lesz.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   }
  ]
 }
