@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "b",
  "title": "외식을 즐기는 용식이와 은주 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -2382,6 +2382,109 @@
        "이웃들"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Sam e Betty",
+   "pron": "",
+   "ko": "샘과 베티",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ci piaceva uscire con gli amici a cena fuori quando vivevamo nella grande città.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ci piaceva bere un bicchiere o due di vino con le pietanze quando mangiavamo fuori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Per questo motivo abbiamo dovuto pensare a come tornare a casa dopo cena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Solitamente guidavamo la nostra macchina al ristorante, o a casa dei nostri amici, perché era troppo costoso prendere un taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Decidevamo sempre in anticipo chi avrebbe guidato al ritorno a casa, poiché la persona che guidava non poteva bere vino.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A volte sapevamo che sarebbe stato difficile rifiutare di bere con gli altri invitati, ad esempio se gli amici stavano festeggiando un evento come un compleanno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In quei casi, dovevamo prendere altri accordi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una soluzione era andare insieme ad altri amici che abitavano lì vicino, uno dei quali avrebbe dovuto essere d'accordo di non bere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho trovato utile avere amici che non bevono affatto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Persone come loro erano sempre designati alla guida.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La situazione migliore era quando la cena era a pochi passi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sfortunatamente, quello non accadeva spesso nelle grandi città.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Così ci siamo trasferiti in una città più piccolo per passare più tempo con i nostri vicini.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "a",
  "title": "종이책 아니면 전자책 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "3인칭 본문 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -2260,6 +2260,109 @@
        "~할 수 있다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Mary e il e-book",
+   "pron": "",
+   "ko": "메리와 전자책",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mary leggeva solo libri cartacei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Per gran parte della sua vita l'idea di un libro elettronico proprio non esisteva.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tutti i materiali da leggere erano stampati su carta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuttavia, ora ci sono altri modi per leggere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Negli ultimi anni, sempre più persone hanno iniziato a leggere libri su dispositivi mobili.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le persone possono leggere sui loro cellulari, i loro tablet, o su lettori di e-book come Kindle, se vogliono.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mary preferisce la convenienza di leggere su dispositivi mobili, perché ha sempre il suo materiale da leggere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Trova gli e-books maneggevoli quando viaggia, dato che portare i libri nel suo bagaglio può essere sconveniente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È anche in grado di ordinare I libri che vuole, senza preavviso, via internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Suo marito George tuttavia, preferisce tenere tra le mani un libro tradizionale.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lo trova semplicemente più confortevole e piacevole come lettura.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A George piace anche passare il tempo nelle librerie e nelle biblioteche, solo per vedere quali libri sono disponibili.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "George tende ad acquistare I libri, ma Mary prende semplicemente nota dei nomi di libri interessanti, in modo che possa ordinare la versione e-book online per leggerla con il suo dispositivo portatile.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 50,
  "kind": "c",
  "title": "대학 시간표 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University Schedule」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University Schedule」",
  "langs": [
   {
    "no": 1,
@@ -2126,6 +2126,186 @@
    "title": null,
    "pron": null,
    "ko": null
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Marty organizza il suo programma",
+   "pron": "",
+   "ko": "마르티는 자기 일정을 짠다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Marty sta organizzando il suo programma universitario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa sta organizzando Marty?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Marty sta organizzando il suo programma universitario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vuole laurearsi alla fine di quest'anno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando vuole laurearsi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vuole laurearsi alla fine di quest'anno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pertanto deve scegliere un appropriato numero di lezioni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quante lezioni deve scegliere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Deve scegliere un appropriato numero di lezioni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una lezione che ha scelto è sociologia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qual è una lezione che ha scelto?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una lezione che ha scelto è sociologia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli studenti si stanno per laureare in scienze umane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa stanno facendo gli studenti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli studenti si stanno per laureare in Scienze Umane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli studenti devono seguire sociologia per soddisfare i requisiti di laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Perché gli studenti devono fare sociologia?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli studenti devono fare sociologia per soddisfare i requisiti di laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non sono sicuri del perché sia necessario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli studenti capiscono perché sia necessario?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, Non sono sicuri del perché sia necessario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sperano che la lezione di sociologia non sia noiosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vogliono che la lezione di sociologia sia noiosa?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, loro sperano che la lezione di sociologia non sia noiosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

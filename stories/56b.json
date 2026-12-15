@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "b",
  "title": "영업부장 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -1711,6 +1711,81 @@
        "~할 수 있었다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Margaret e suo lavoro",
+   "pron": "",
+   "ko": "마거릿과 그녀의 일",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Ero direttrice marketing per una società manifatturiera, alcuni anni fa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ero convinta che fosse il momento per la nostra compagnia di espandersi all'estero da quando la domanda dei prodotti della nostra azienda stava crescendo nei mercati esteri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non solo le esportazioni stavano crescendo, ma c'erano eccellenti fornitori di ricambi in alcuni paesi esteri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pertanto, l'espansione all'estero avrebbe potuto aumentare la quota di mercato e ridurre i costi allo stesso tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ogni movimento all'estero avrebbe richiesto un'accurata pianificazione.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Poiché le condizioni in ogni paese straniero erano differenti, sapevo, che avrei avuto bisogno di trovare persone con esperienza locale ad aiutarmi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho visitato i maggiori mercati esteri importanti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non volevo commettere un mossa sbagliata e quindi ho chiesto consiglio ai miei client esteri esistenti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi ci sarebbe voluto del tempo per fare le ricerche necessarie per assicurarmi che la nuova pianificazione di espansione fosse completata con successo.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

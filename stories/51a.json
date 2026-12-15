@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "a",
  "title": "새 휴대폰 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -1089,6 +1089,67 @@
    "title": null,
    "pron": null,
    "ko": null
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Un lettore Mp3",
+   "pron": "",
+   "ko": "MP3 플레이어",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kevin sta cercando un nuovo lettore mp3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha guardato in diversi negozi nella zona in cui vive, eppure non è stato in grado di trovarne uno conveniente.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Allora Kevin decise di cercare online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Anche se non si fida molto dello shopping online, sperava che i prodotti online potessero essere più convenienti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dopo aver cercato e fatto scorrere per poche ore, Kevin ha trovato un lettore mp3 che gli piaceva.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era circa la metà del prezzo degli altri, così lo comprò.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Spera che durerà per molto tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

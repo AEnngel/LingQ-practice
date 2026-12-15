@@ -3,7 +3,7 @@
  "num": 59,
  "kind": "c",
  "title": "종이책 아니면 전자책 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Mary Likes to Read」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Maria libros legere amat」 (마리아[강] 리브로스[강] 레게레[강] 아마트[강]) · 종이책 아니면 전자책 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Mary Likes to Read」",
  "langs": [
   {
    "no": 1,
@@ -3119,6 +3119,186 @@
        "적어 두기"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Mary e il e-book",
+   "pron": "",
+   "ko": "메리와 전자책",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Per gran parte della sua vita, l'idea di un libro elettronico non esisteva nemmeno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quale idea non esisteva nemmeno per gran parte della sua vita?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Per gran parte della sua vita, l'idea di un libro elettronico non esisteva nemmeno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Negli ultimi anni, sempre più persone hanno iniziato a leggere i libri su dispositive portatili.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le persone, quando hanno iniziato a leggere i libri su dispositive portatili?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le persone hanno iniziato a leggere i libri sui dispositivi portatili negli ultimi anni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Trova che gli e-books siano più maneggevoli quando viaggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando, Mary trova più maneggevoli gli e-books?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Trova che gli e-book siano più maneggevoli quando viaggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "è anche in grado di ordinare qualsiasi libro lei voglia, senza preavviso, via internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa è in grado di ordinare senza preavviso?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E' in grado di ordinare qualsiasi libro lei voglia senza preavviso via internet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mio marito George, tuttavia, preferisce i libri cartacei tradizionali.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Suo marito George preferisce gli e-books o i tradizionali libri cartacei?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Lui preferisce i libri cartacei tradizionali.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "George trascorre troppo tempo nelle librerie e nelle biblioteche, solo per vedere quali libri sono disponibili.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quanto tempo trascorre George, nelle librerie e nelle biblioteche?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Trascorre troppo tempo nelle librerie e nelle biblioteche.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potrebbe acquistare un libro nel negozio dopo averlo cercato online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando potrebbe acquistare un libro George?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Potrebbe acquistare un libro nel negozio dopo averlo cercato online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuttavia, io preferisco annotarmi i titoli dei libri interessanti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa preferisco fare nelle librerie e biblioteche?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Io preferisco annotarmi i titoli dei libri interessanti.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

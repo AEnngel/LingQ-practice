@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "a",
  "title": "영업부장 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "3인칭 본문 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -1661,6 +1661,81 @@
        "~할 수 있다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Margaret e suo lavoro",
+   "pron": "",
+   "ko": "마거릿과 그녀의 일",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Margaret è responsabile marketing in un'azienda manifatturiera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È convinta che ora sia il momento migliore per la sua azienda di espandersi sul mercato estero, poiché la domanda dei prodotti della sua azienda, nei mercati esteri, sta crescendo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non solo le esportazioni crescono, ma ci sono fornitori di ricambi eccellenti in alcuni paesi stranieri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quindi, espandersi all'estero potrebbe aumentare la quota di mercato e ridurre i costi allo stesso tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ogni movimento all'estero richiederà un'attenta pianificazione.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dal momento che le condizioni in ogni paese straniero sono diverse, avrà certamente bisogno di trovare persone con competenze locali ad aiutarla.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margaret ha visitato la maggior parte dei mercati esteri importanti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non vuole fare alcuna mossa sbagliata e decide quindi di chiedere consiglio ai suoi attuali client stranieri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le ci vorrà del tempo per fare ricerche necessarie per assicurarsi che il nuovo piano di espansione sia completato con successo.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

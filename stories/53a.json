@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "a",
  "title": "레슬링 대회 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "3인칭 본문 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -1157,6 +1157,88 @@
        "(경기에) 나서다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Kendra e la competizione di wrestling",
+   "pron": "",
+   "ko": "켄드라와 레슬링 대회",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Kendra è in una squadra di wrestling da circa quindici anni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oggi, il suo coach le ha detto che c'è una competizione in arrivo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Vuole che lei competa in una classe di peso inferiore.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di conseguenza, Kendra dovrà cambiare la sua dieta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dovrà inoltre iniziare ad andare più spesso in palestra.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kendra ha sempre amato il wrestling.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuttavia, sta diventando più difficile man mano che si invecchia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non ha più così tanto tempo come una volta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E non perde peso facilmente come una volta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ciò nonostante Kendra troverà un modo per competere.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

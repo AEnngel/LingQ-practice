@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "c",
  "title": "교통 체증에 갇힌 철수 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -3464,6 +3464,186 @@
        "~이다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Bill e il car pooling",
+   "pron": "",
+   "ko": "빌과 카풀",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Bill odia essere bloccato nel traffico, soprattutto durante il trasferimento da e per il lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quando odia di più il traffico, Bill?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Odia essere bloccato nel traffico, soprattutto durante il trasferimento da e per il lavoro",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensa che un modo per ridurre il traffico sarebbe quello di condividere una macchina con qualcun altro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In quale modo Bill pensa che si possa diminuire il traffico?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensa che un modo per ridurre il traffico sarebbe quello di condividere una macchina con qualcun altro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Condividere una macchina con qualcun altro potrebbe significare meno macchine sulla strada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Condividere una macchina con qualcun altro potrebbe significare più o meno macchine sulla strada?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Condividere una macchina con qualcun altro potrebbe significare meno macchine sulla strada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il carpooling iniziò alcuni decenni prima.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il carpooling iniziò l'anno scorso?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, il carpooling iniziò alcuni decenni prima.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ero anche un po' preoccupato di quanto sarebbe stato sicuro se avessi viaggiato in macchine guidate da sconosciuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Come mi sarei sentito circa il viaggiare in macchine guidate da sconosciuti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era un po' preoccupato di quanto sarebbe stato sicuro se avessi viaggiato in macchine guidate da sconosciuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In alcune città, c'erano già corsie speciali per il carpooling sull'autostrada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa avevano già alcune città?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In alcune città, c'erano già corsie speciali per il carpooling sull'autostrada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Solo macchine con 2, 3 o più persone potrebbero viaggiare in quelle corsie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quante persone possono essere sulle auto che viaggiano in quelle corsie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le macchine che viaggiano in quelle corsie devono avere 2,3 o più persone.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Negli ultimi anni il carpooling è cresciuto, perché il traffico ha continuato a peggiorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Perché il carpooling è cresciuto negli ultimi anni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È cresciuto, perché il traffico ha continuato a peggiorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

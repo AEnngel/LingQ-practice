@@ -3,7 +3,7 @@
  "num": 50,
  "kind": "b",
  "title": "대학 시간표 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University Schedule」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Tabula universitatis」 (타불라[강] 우니베르시타티스[강]) · 대학 시간표 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「University Schedule」",
  "langs": [
   {
    "no": 1,
@@ -1037,6 +1037,74 @@
    "title": null,
    "pron": null,
    "ko": null
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Marty organizza il suo programma",
+   "pron": "",
+   "ko": "마르티는 자기 일정을 짠다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Gli studenti stanno organizzando il loro programma universitario.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Intendono laurearsi alla fine di questo anno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pertanto devono scegliere un appropriato numero di lezioni per poter soddisfare i requisiti per la loro laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una lezione che hanno scelto è sociologia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli studenti si stanno per laureare in scienze umane.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tuttavia, anche se sociologia è una materia scientifica gli studenti devono seguirla per soddisfare i requisiti per la laurea.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non sono sicuri del perché sia necessaria.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sperano che sociologia non sia troppo noiosa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

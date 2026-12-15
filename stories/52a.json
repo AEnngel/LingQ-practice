@@ -3,7 +3,7 @@
  "num": 52,
  "kind": "a",
  "title": "손녀의 아이 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
+ "subtitle": "3인칭 본문 — 「Infans neptis meae」 (인판스[강] 네프티스[강] 메에[강]) · 손녀의 아이 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「My Granddaughter's Baby」",
  "langs": [
   {
    "no": 1,
@@ -1114,6 +1114,67 @@
        "바꾸다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Una donna che è diventata nonna",
+   "pron": "",
+   "ko": "할머니가 된 한 여자",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Mia nipote ha appena avuto un bambino!",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Oggi ha portato il suo bambino a casa nostra così abbiamo potuto incontrarlo per la prima volta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avevo dimenticato quanto piccoli potessero essere i bambini",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Aveva piccole dita delle mani e dei piedi, e non ha pianto molto durante la visita.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Abbiamo fatto a turno per prenderlo e tenerlo in braccio, e una volta ho anche aiutato a cambiargli il pannolino.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In quel momento mi sono sentita felice di essere una donna più anziana con bambini cresciuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non mi manca per nulla cambiare il pannolino di mia figlia.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

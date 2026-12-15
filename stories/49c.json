@@ -3,7 +3,7 @@
  "num": 49,
  "kind": "c",
  "title": "잠을 자고 싶어요 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
  "langs": [
   {
    "no": 1,
@@ -2564,6 +2564,186 @@
        "적어 내려가다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Un ragazzo e sua insonnia",
+   "pron": "",
+   "ko": "한 청년과 그의 불면증",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sto cercando di andare a dormire da due ore.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Da quanto tempo stai cercando di andare a dormire?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sto cercando di andare a dormire da due ore.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non sono stato in grado di chiudere gli occhi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa non sei stato in grado di fare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Non sono stato in grado di chiudere gli occhi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sto pensando a oggi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A cosa stai pensando?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sto pensando a oggi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Continuo a domandarmi se ho fatto un buon lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa continui a domandarti?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Continuo a domandarmi se ho fatto un buon lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ti stai domandando se potrai andare d'accordo con i tuoi colleghi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Con chi ti stai chiedendo circa di andare d'accordo?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ti stai domandando se potrai andare d'accordo con i tuoi colleghi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il reclutatore ha detto che eri molto qualificato per il lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Chi ha detto che eri molto qualificato?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il reclutatore ha detto che eri molto qualificato per il lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ti sembra che il primo giorno avrebbe dovuto essere più facile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Come pensi che avrebbe dovuto essere il primo giorno?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ti sembra che il primo giorno avrebbe dovuto essere più facile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hai pensato di dover scrivere alcuni di questi sentimenti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa hai pensato di dover fare?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hai pensato di dover scrivere alcuni di questi sentimenti.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

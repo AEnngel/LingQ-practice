@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "b",
  "title": "새 휴대폰 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -1172,6 +1172,67 @@
    "title": null,
    "pron": null,
    "ko": null
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Un lettore Mp3",
+   "pron": "",
+   "ko": "MP3 플레이어",
+   "sents": [
+    {
+     "lb": "",
+     "o": "I miei figli stanno cercando un nuovo lettore mp3.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hanno guardato in diversi negozi nella zona in cui viviamo, ma nonostante ciò non sono stati in grado di trovarne uno economico.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hanno deciso di cercare online.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Anche se non si fidano molto dello shopping online, speravo che nei negozi online sarebbe stato molto più accessibile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dopo aver cercato e fatto scorrere per poche ore, hanno trovato un lettore mp3 che gli piaceva.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era circa la metà del prezzo degli altri, così lo comprarono.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Spero che durerà per molto tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
   },
   {
    "no": 6,

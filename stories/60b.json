@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "b",
  "title": "비가 올지도 모르겠다 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -2149,6 +2149,95 @@
        "결정들"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Anna e la sua avversione alla pioggia",
+   "pron": "",
+   "ko": "안나와 그녀의 비 혐오",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Anne ha pensato che sarebbe piovuto lo scorso lunedì, perché c'erano delle nuvole scure nel cielo, anche se non iniziò a piovere, pensò che sarebbe stato meglio prendere il suo ombrello con se, dato che il giorno precedente si era bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era vero che lei spesso decideva di non prendere l'ombrello, o semplicemente dimenticava di prenderne uno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Inoltre, lei esitava spesso a portare l'ombrello con sé, quando avrebbe dovuto portarne uno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ciò capitava perché sapeva che spesso avrebbe lasciato il suo ombrello da qualche parte, quando ne portava uno con sé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In ogni caso, ad Anne sembrava che ogni volta che non prendeva il suo ombrello, sarebbe piovuto e si sarebbe bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'altro giorno, per esempio, pensò che non sarebbe piovuto nonostante le previsioni avessero detto che c'era un 20% di probabilità di pioggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Uscì di casa senza ombrello, sperando per il meglio.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma, cosa volete, piovve e si bagnò.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensò che avrebbe dovuto essere più attenta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarebbe stata più attenta sul prendere l'ombrello, e più attenta sul ricordarsi di portarlo a casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La vita è piena di decisioni difficili.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "b",
  "title": "교통 체증에 갇힌 철수 · 1인칭 본문",
- "subtitle": "1인칭으로 다시 쓴 이야기 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "1인칭으로 다시 쓴 이야기 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -1917,6 +1917,88 @@
        "아꼈다, 보호했다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Bill e il car pooling",
+   "pron": "",
+   "ko": "빌과 카풀",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Odiavo essere bloccato nel traffico, specialmente all'andata e al ritorno da lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensavo che un modo per ridurre il traffico fosse quello di condividere una macchina con qualcun altro, poi chè quello significherebbe meno macchine sulla strada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il carpooling iniziò qualche decina di anni prima, ma molte persone lo hanno rifiutato, soprattutto perché amavano la loro privacy durante la guida.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ero anche un po' preoccupato di quanto sarebbe stato sicuro se avessi viaggiato in macchine guidate da sconosciuti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In alcune città, c'erano già delle corsie speciali per il carpooling sull'autostrada.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Solo macchine con 2,3 o più persone potevano viaggiare in quelle corsie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi piace questa tendenza.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il carpooling mi aiuta ad arrivare a lavoro più rapidamente, ma mi ha richiesto di cambiare alcune abitudini.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Negli ultimi anni il carpooling è cresciuto, perché il traffico ha continuato a peggiorare.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il carpooling ha fatto risparmiare ai pendolari come me, tempo e denaro, ma forse anche più importante, è stato positivo per l'ambiente.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

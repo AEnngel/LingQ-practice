@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "a",
  "title": "비가 올지도 모르겠다 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "3인칭 본문 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -2122,6 +2122,102 @@
        "결정들"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Anna e la sua avversione alla pioggia",
+   "pron": "",
+   "ko": "안나와 그녀의 비 혐오",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Penso che oggi potrebbe piovere, perché ci sono nuvole scure nel cielo, anche se non iniziasse a piovere, farei meglio a prendere il mio ombrello con me dato che ieri mi sono bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A volte decido di non prendere l'ombrello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A volte semplicemente dimentico di prenderne uno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Spesso esito a prendere l'ombrello con me, quando dovrei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Questo perché so che spesso dimentico il mio ombrello da qualche parte quando lo porto con me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In ogni caso, mi sembra che ogni volta che non prendo l'ombrello, piova e finisco per essere bagnata fradicia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ieri, ad esempio, ho pensato che non sarebbe piovuto, anche se le previsioni hanno detto che c'era un 20% di probabilità di pioggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sono uscita di casa senza ombrello, sperando per il meglio.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma cosa vuoi, ha piovuto e io mi sono inzuppata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dovrò essere più attenta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho bisogno di essere più attenta circa il prendere un ombrello, e più attenta a ricordarmi di riportarlo a casa.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La vita è piena di decisioni difficili.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

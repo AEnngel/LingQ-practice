@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "c",
  "title": "비가 올지도 모르겠다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -3339,6 +3339,186 @@
        "가져가기"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Anna e la sua avversione alla pioggia",
+   "pron": "",
+   "ko": "안나와 그녀의 비 혐오",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Penso che oggi potrebbe piovere, perché ci sono nuvole scure nel cielo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Perché penso che potrebbe piovere?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tu pensi che potrebbe piovere perché ci sono nuvole scure nel cielo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Farei meglio a portare l'ombrello con me, dato che ieri mi sono bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Perché farei meglio a portare il mio ombrello?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Faresti meglio a portare l'ombrello con te perchè ieri ti sei bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esito spesso a portare l'ombrello con me quando dovrei.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sono sempre sicura di portare l'ombrello con me?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, a volte esiti a portare l'ombrello con te.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Questo perché so che spesso dimentico il mio ombrello da qualche parte quando ne prendo uno con me.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa faccio spesso con il mio ombrello?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Spesso lo dimentichi da qualche parte quando ne prendi uno con te.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In ogni caso, ad Anne sembrava che ogni volta che non prendeva l'ombrello sarebbe piovuto e si sarebbe bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa sarebbe successo ad Anne quando sarebbe piovuto?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sarebbe piovuto e si sarebbe bagnata.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'altro giorno, per esempio, pensò che non sarebbe piovuto nonostante le previsioni avessero detto che c'era un 20% di probabilità di pioggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Quale percentuale di probabilità di pioggia hanno dato le previsioni?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Le previsioni avevano detto che c'era un 20% di probabilità di pioggia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Pensò che avrebbe dovuto essere più attenta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa avrebbe dovuto essere Anne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe dovuto essere più attenta.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe dovuto essere più attenta sul prendere l'ombrello.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Su cosa avrebbe dovuto essere più attenta Anne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Avrebbe dovuto essere più attenta sul prendere l'ombrello.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

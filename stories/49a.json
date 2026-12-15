@@ -3,7 +3,7 @@
  "num": 49,
  "kind": "a",
  "title": "잠을 자고 싶어요 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
+ "subtitle": "3인칭 본문 — 「Dormire conatur」 (도르미레[강] 코나투르[강]) · 잠을 자고 싶어요 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·광둥어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Trying To Go to Sleep」",
  "langs": [
   {
    "no": 1,
@@ -1222,6 +1222,88 @@
        "자다"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Un ragazzo e sua insonnia",
+   "pron": "",
+   "ko": "한 청년과 그의 불면증",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Sto cercando di andare a dormire da due ore.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma non sono stato in grado di chiudere gli occhi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sto pensando a oggi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Era il mio primo giorno del mio nuovo lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Continuo a domandarmi se ho fatto un buon lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi sto chiedendo se posso andare d'accordo con i miei colleghi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Il reclutatore ha detto che ero molto qualificato per il lavoro.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se è vero, penso che il primo giorno sarebbe dovuto essere più facile.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Penso che forse dovrei scrivere alcuni di questi sentimenti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Se lo faccio, forse sarò in grado di prendere sonno.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

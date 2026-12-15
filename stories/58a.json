@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "a",
  "title": "외식을 즐기는 용식이와 은주 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "3인칭 본문 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -2164,6 +2164,102 @@
        "경우"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Sam e Betty",
+   "pron": "",
+   "ko": "샘과 베티",
+   "sents": [
+    {
+     "lb": "",
+     "o": "A Sam e Betty piace uscire a cena con gli amici.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gli piace bere un bicchiere o due di vino con le loro pietanze quando mangiano fuori.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Per quel motivo, è importante per loro pensare a come tornare a casa dopo la cena.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di solito guidano la loro auto per andare al ristorante, o a casa dei loro amici, perché è troppo costoso prendere un taxi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di solito decidono in anticipo chi guiderà per il ritorno a casa, poiché la persona che guida non può bere vino.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A volte, sanno che sarà difficile rifiutarsi di bere con gli altri invitati, ad esempio se gli amici stanno festeggiando un evento come un compleanno.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "In quei casi, devono prendere altri accordi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Una soluzione sarebbe quella di andare insieme ad amici che vivono lì vicino, uno dei quali dovrà essere d'accordo di non bere.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È sempre utile avere amici che semplicemente non bevono affatto.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Persone come loro sono sempre designate alla guida.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "La migliore situazione è quando la cena è a pochi passi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sfortunatamente non succede quasi mai nelle grandi città.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },

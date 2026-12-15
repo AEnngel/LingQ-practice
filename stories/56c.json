@@ -3,7 +3,7 @@
  "num": 56,
  "kind": "c",
  "title": "영업부장 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Margarita consilium mercatorium capit」 (마르가리타[강] 콘실리움[강] 메르카토리움[강] 카피트[강]) · 영업부장 × 한국어·영어(RP)·독일어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Margaret Makes a Business Decision」",
  "langs": [
   {
    "no": 1,
@@ -2909,6 +2909,186 @@
        "가졌다 (haben의 과거)"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "code": "it",
+   "name": "이탈리아어",
+   "native": "Italiano",
+   "tts": "it-IT",
+   "title": "Margaret e suo lavoro",
+   "pron": "",
+   "ko": "마거릿과 그녀의 일",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Margaret è la responsabile marketing per un'azienda manifatturiera.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Qualè il lavoro di Margaret?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Margaret è la responsabile marketing per un'azienda manifatturiera",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "E' convinta che ora sia il momento migliore per la sua azienda di espandersi all'estero.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di cosa è convinta Margaret?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "È convinta che ora sia il momento migliore per la sua azienda di espandersi all'estero",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ci sono eccellenti fornitori di ricambi in alcuni paesi stranieri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Dove si trovano gli eccellenti fornitori di ricambi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ci sono eccellenti fornitori di ricambi in alcuni paesi stranieri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'espansione all'estero potrebbe aumentare la quota di mercato e ridurre i costi allo stesso tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa potrebbe fare l'espansione all'estero?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "L'espansione all'estero potrebbe aumentare la quota di mercato e ridurre i costi allo stesso tempo.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sapevo che avrei avuto bisogno di persone con esperienza locale ad aiutarmi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Di chi sapevo che avrei avuto bisogno di trovare per aiutarmi?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sapevo che avrei avuto bisogno di persone con esperienza locale ad aiutarmi.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho visitato la maggior parte dei più importanti mercati esteri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho visitato tutti I importanti mercati esteri?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, ho visitato la maggior parte dei più importanti mercati esteri.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho deciso di chiedere consiglio ai miei client esteri già esistenti.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Cosa ho chiesto ai miei esistenti client esteri?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ho chiesto loro consiglio.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi ci sarebbe voluto un po' di tempo per fare le ricerche necessarie.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ci sarebbe volute poco tempo per fare le ricerche necessarie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "No, mi ci sarebbe voluto un po' di tempo per fare le ricerche necessarie.",
+     "p": "—",
+     "k": "—",
+     "w": []
     }
    ]
   },
