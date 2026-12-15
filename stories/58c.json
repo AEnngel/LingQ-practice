@@ -3,7 +3,7 @@
  "num": 58,
  "kind": "c",
  "title": "외식을 즐기는 용식이와 은주 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Samuel et Betta exire gaudent」 (사무엘[강] 에트 베타[강] 엑시레[강] 가우덴트[강]) · 외식을 즐기는 용식이와 은주 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Sam And Betty Enjoy Going Out」",
  "langs": [
   {
    "no": 1,
@@ -20648,6 +20648,186 @@
     {
      "lb": "",
      "o": "そのような人々はいつも専用のドライバーのように需要がありました。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Csaba és Zita",
+   "pron": "—",
+   "ko": "차버와 지터",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Csaba és Zita szeretnek meginni egy vagy két pohár bort az ételhez, mikor étteremben esznek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hány pohár bort szeretnek meginni az ételhez, mikor étteremben esznek?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Szeretnek meginni egy vagy két pohár bort az ételhez, mikor étteremben esznek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ezért fontos nekik, hogy átgondolják, hogyan fognak hazaérni a vacsora után.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit fontos, hogy átgondoljon Csaba és Zita?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Fontos nekik, hogy átgondolják, hogyan fognak hazaérni a vacsora után.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Általában kocsival mennek az étterembe, vagy a barátaikhoz, mert túl drága taxival menni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miért nem mennek taxival?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mert túl drága taxival menni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Általában idő előtt eldöntik, hogy ki fog vezetni hazafelé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit döntenek el idő előtt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Általában idő előtt eldöntik, hogy ki fog vezetni hazafelé.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néha tudtuk, hogy nehéz lesz megtagadni az ivást a többi vendéggel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt gondoltuk, könnyű vagy nehéz lesz megtagadni az ivást a többi vendéggel?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Tudtuk, hogy nehéz lesz megtagadni az ivást a többi vendéggel.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ez esetben, tovább kellett intézkedjünk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit kellett tegyünk ez esetben?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ez esetben, tovább kellett intézkedjünk.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hasznosnak találtam az olyan barátokat, akik egyszerűen egyáltalán nem ittak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Milyen barátokat találtam hasznosnak?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hasznosnak találtam az olyan barátokat, akik egyszerűen egyáltalán nem ittak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az ilyen emberek mindig kapósak voltak mint kijelölt sofőrök.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mire voltak kapósak az ilyen emberek?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az ilyen emberek mindig kapósak voltak mint kijelölt sofőrök.",
      "p": "—",
      "k": "—",
      "w": []

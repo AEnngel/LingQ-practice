@@ -3,7 +3,7 @@
  "num": 57,
  "kind": "c",
  "title": "교통 체증에 갇힌 철수 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Bill In Traffic」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Gulielmus in magna turba viarum」 (굴리엘무스[강] 인 마그나[강] 투르바[강] 비아룸[강]) · 교통 체증에 갇힌 철수 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Bill In Traffic」",
  "langs": [
   {
    "no": 1,
@@ -21074,6 +21074,186 @@
     {
      "lb": "",
      "o": "増えたのは交通量がますます悪化していたからです。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Tibor utálja a forgalmat",
+   "pron": "—",
+   "ko": "티보르는 교통 체증을 싫어한다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Tibor utálja a forgalmat, ha dugó van, különösen, mikor ingázik a munkába és vissza.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mikor utálja Tibor a forgalmat?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Különösen akkor utálja a forgalmat, mikor ingázik a munkába és vissza.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy gondolja, úgy lehet lecsökkenteni a forgalmat, hogy megosztjuk az autót valaki mással.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit gondol Tibor, hogyan lehet lecsökkenteni a forgalmat?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy gondolja, úgy lehet lecsökkenteni a forgalmat, hogy megosztjuk az autót valaki mással.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha megosztjuk az autót valaki mással, az kevesebb autót jelentene az utakon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha megosztjuk az autót valaki mással, az több, vagy kevesebb autót jelentene az utakon?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha megosztjuk az autót valaki mással, az kevesebb autót jelentene az utakon.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A telekocsi először néhány évtizeddel ezelőtt indult.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A telekocsi tavaly indult?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem, a telekocsi először néhány évtizeddel ezelőtt indult.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Én is egy kicsit amiatt aggódtam, hogy milyen biztonságos lenne, ha idegenek által vezetett autóban utaznék.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit éreztem azzal kapcsolatban, hogy idegenek által vezetett autóban utaznék?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egy kicsit amiatt aggódtam, hogy milyen biztonságos lenne, ha idegenek által vezetett autóban utaznék.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néhány városban már volt külön telekocsi sáv az autópályán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi volt néhány városban?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néhány városban már volt külön telekocsi sáv az autópályán.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Csak olyan autók mehetnek ebben a sávban, melyekben kettő, három vagy több ember utazott.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hány embernek kell lenni az autókban, melyek ebben a sávban mennek?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kettő, három, vagy több embernek kell lenni az autókban, melyek ebben a sávban mennek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az utóbbi néhány évben a telekocsizás azért növekedett, mert a forgalom egyszerűen egyre rosszabb lett.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miért növekedett a telekocsizás az utóbbi néhány évben?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azért növekedett, mert a forgalom egyszerűen egyre rosszabb lett.",
      "p": "—",
      "k": "—",
      "w": []

@@ -3,7 +3,7 @@
  "num": 60,
  "kind": "c",
  "title": "비가 올지도 모르겠다 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Anna umbellam ferre debet」 (안나[강] 움벨람[강] 페레[강] 데베트[강]) · 비가 올지도 모르겠다 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Anne Should Take an Umbrella」",
  "langs": [
   {
    "no": 1,
@@ -20636,6 +20636,186 @@
     {
      "lb": "",
      "o": "彼女は傘を持っていくことにもっと気をつけなければと思いました。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Azt gondolom, hogy ma eshet az eső",
+   "pron": "—",
+   "ko": "오늘 비가 올 것 같다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Azt gondolom, hogy ma eshet az eső, mert sötét felhők vannak az égen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miért gondolom, hogy eshet az eső?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt gondolod, hogy eshet az eső, mert sötét felhők vannak az égen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jobb, ha elviszem magammal az esernyőmet, mivel tegnap teljesen eláztam.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miért jobb, ha elviszem magammal az esernyőmet?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Jobb, ha elviszed magaddal az esernyődet, mivel tegnap teljesen eláztál.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gyakran tétovázom, hogy vigyek-e magammal esernyőt, mikor kéne.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mindig biztos vagyok benne, hogy vigyek-e magammal esernyőt?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nem, gyakran tétovázol, hogy vigyél-e magaddal esernyőt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ez azért van, mert tudom hogy gyakran otthagyom valahol az esernyőmet, mikor tényleg elviszek magammal egyet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit csinálok gyakran az esernyőmmel?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Gyakran otthagyod valahol az esernyődet, mikor tényleg elviszel magaddal egyet.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mindenesetre, úgy tűnt Lillának, hogy bármikor amikor nem vinné el az esernyőjét esne az eső, és végül elázna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mi történne Lillával, ha esne?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Esne, és végül elázna.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az egyik nap, például, azt hitte nem fog esni az eső, annak ellenére, hogy az időjárás-jelentésben azt mondták, hogy húsz százalék esély volt az esőre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit mondtak az időjárás-jelentésben, hány százalék esély volt az esőre?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Az időjárás-jelentésben azt mondták, hogy húsz százalék esély volt az esőre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt gondolta magában, hogy kénytelen lesz figyelmesebb lenni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mire lesz kénytelen Lilla?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Kénytelen lesz figyelmesebb lenni.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Figyelmesebbnek kell lennie, hogy vigyen magával esernyőt.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miben kell Lillának figyelmesebbnek lennie?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Figyelmesebbnek kell lennie, hogy vigyen magával esernyőt.",
      "p": "—",
      "k": "—",
      "w": []

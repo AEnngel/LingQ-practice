@@ -3,7 +3,7 @@
  "num": 55,
  "kind": "a",
  "title": "새로운 집 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「A New Home」",
+ "subtitle": "3인칭 본문 — 「Domus nova」 (도무스[강] 노바[강]) · 새로운 집 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「A New Home」",
  "langs": [
   {
    "no": 1,
@@ -11641,6 +11641,88 @@
     {
      "lb": "",
      "o": "彼らはそこで質素な生活を送り、よりよい家族生活を楽しめると感じました。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Enikő és Csanád",
+   "pron": "—",
+   "ko": "에니커와 차나드",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Enikő és Csanád új házat szeretne venni mert a két gyerekük egyre idősebb lesz.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sajnos nehezebb új házat venni, mert a lakhatás költségei gyorsabban növekedtek, mint az emberek keresete.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hogy vehessenek egy új házat, már évek óta spórolnak.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ha egy családi házat akarnának venni a várostól messze kéne élniük.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ez mind a kettejüknek azt jelentené, hogy hosszú órákat ingáznának a munkahelyükre.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Néztek lakásokat, de vagy túl kicsik voltak, vagy olyan környéken, ami nekik nem tetszett.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Rájöttek, hogy annak ellenére, hogy mind a ketten dolgoznak és nem költenek meggondolatlanul, még így sem tudják megengedni maguknak azt a házat, amit szeretnének.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Egy bizonyos ponton elgondolkodtak rajta, hogy házat bérelnének, viszont tényleg úgy érezték, hogy szeretnének saját házat.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Végül úgy döntöttek, hogy egy kisebb városba költöznek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Úgy érezték, hogy ott egyszerűbb életet tudnak élni, illetve, hogy ott a családi élet is élvezetesebb lehet.",
      "p": "—",
      "k": "—",
      "w": []

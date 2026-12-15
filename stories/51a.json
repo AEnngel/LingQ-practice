@@ -3,7 +3,7 @@
  "num": 51,
  "kind": "a",
  "title": "새 휴대폰 · 3인칭 본문",
- "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「New phone」",
+ "subtitle": "3인칭 본문 — 「Telephonium novum」 (텔레포니움[강] 노붐[강]) · 새 휴대폰 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·노르웨이어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·아프리칸스어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「New phone」",
  "langs": [
   {
    "no": 1,
@@ -6973,6 +6973,67 @@
     {
      "lb": "",
      "o": "彼はそれが長く持続することを願います。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Boldizsár új mp3 lejátszót keres",
+   "pron": "—",
+   "ko": "볼디자르는 새 MP3 플레이어를 찾는다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Boldizsár új mp3 lejátszót keres.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Sok boltban megnézte a környéken, ahol él, de még nem sikerült semmi megfizethetőt találnia.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Így hát, Boldizsár úgy döntött, hogy helyette megnézi az interneten.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Noha nem nagyon bízik az internetes vásárlásban, remélte, hogy a termékek az interneten megfizethetőbbek lesznek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Miután néhány órán keresztül keresgélt és böngészte a weboldalakat, Boldizsár talált egy mp3 lejátszót, ami tetszett neki.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Körülbelül a többi árának a felébe került, így megvette.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Reméli, hogy sokáig kitart.",
      "p": "—",
      "k": "—",
      "w": []

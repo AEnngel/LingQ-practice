@@ -3,7 +3,7 @@
  "num": 53,
  "kind": "c",
  "title": "레슬링 대회 · 질문과 대답",
- "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어 — 영국 영어 공식 제목 「Wrestling Competition」",
+ "subtitle": "진술 · 질문 · 답으로 되묻는 판 — 「Certamen luctae」 (케르타멘[강] 루크테[강]) · 레슬링 대회 × 한국어·영어(RP)·독일어·스페인어·이탈리아어·포르투갈어·프랑스어·네덜란드어·덴마크어·스웨덴어·폴란드어·아일랜드어·라틴어·북경어·러시아어·우크라이나어·그리스어·일본어·헝가리어 — 영국 영어 공식 제목 「Wrestling Competition」",
  "langs": [
   {
    "no": 1,
@@ -16196,6 +16196,186 @@
     {
      "lb": "",
      "o": "はい、にもかかわらずケンドラと友達は試合に臨む方法を見つけるでしょう。",
+     "p": "—",
+     "k": "—",
+     "w": []
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "code": "hu",
+   "name": "헝가리어",
+   "native": "Magyar",
+   "tts": "hu-HU",
+   "title": "Csenge körülbelül tizenöt éve birkózik csapatban",
+   "pron": "—",
+   "ko": "첸게는 약 15년째 팀에서 레슬링을 한다",
+   "sents": [
+    {
+     "lb": "",
+     "o": "Csenge körülbelül tizenöt éve bírkózik csapatban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mióta bírkózik Csenge csapatban?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Csenge körülbelül tizenöt éve bírkózik csapatban.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ma az edzője azt mondta neki, hogy hamarosan jön egy verseny.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mikor jön verseny?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hamarosan jön egy verseny.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt akarja, hogy alacsonyabb súlycsoportban versenyezzen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Hogyan akarja, hogy versenyezzen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azt akarja, hogy alacsonyabb súlycsoportban versenyezzen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Következésképpen, Csengének étrendet kell váltania.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mit kell csinálnia Csengének következésképpen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Csengének étrendet kell váltania.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A lányok mindig imádták a bírkózást.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "A lányok mindig imádták a bírkózást?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Igen, a lányok mindig imádták a bírkózást.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mióta idősebb lettek, egyre nehezebb nekik.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Mióta egyre nehezebb nekik?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Azóta egyre nehezebb nekik, mióta idősebbek lettek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Nincs olyan sok idejük, mint régen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Több idejük volt régen?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Igen, nincs olyan sok idejük, mint régen.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Ennek ellenére, Csenge és a barátnője meg fogják találni a módját, hogy versenyezhessenek.",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Csenge és a barátnője meg fogják találni a módját, hogy versenyezhessenek?",
+     "p": "—",
+     "k": "—",
+     "w": []
+    },
+    {
+     "lb": "",
+     "o": "Igen, ennek ellenére, Csenge és a barátnője meg fogják találni a módját, hogy versenyezhessenek.",
      "p": "—",
      "k": "—",
      "w": []
