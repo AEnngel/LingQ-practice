@@ -13318,84 +13318,77 @@
    "sents": [
     {
      "lb": "",
-     "o": "Azt gondolom, hogy ma eshet az eső, mert sötét felhők vannak az égen.",
+     "o": "Lilla azt gondolta, hogy hétfőn esni fog az eső, mert sötét felhők voltak az égen.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Még ha nem is esik az eső, jobb, ha elviszem magammal az esernyőmet, mivel tegnap teljesen eláztam.",
+     "o": "Még ha nem is esett az eső, azt gondolta, jobb, ha elviszi magával az esernyőjét, mivel az előző nap teljesen elázott.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Néha úgy döntök, hogy nem viszek magammal esernyőt.",
+     "o": "Igaz volt, hogy gyakran úgy döntött, hogy nem visz magával esernyőt, vagy néha egyszerűen elfelejtett vinni magával egyet.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Néha egyszerűen elfelejtek vinni magammal egyet.",
+     "o": "Továbbá, gyakran tétovázott, hogy vigyen-e magával esernyőt, mikor kellett volna vigyen.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Gyakran tétovázom, hogy vigyek-e magammal esernyőt, mikor kéne.",
+     "o": "Ez azért volt, mert tudta, hogy gyakran otthagyta valahol az esernyőjét, mikor tényleg elvitt magával egyet.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Ez azért van, mert tudom hogy gyakran otthagyom valahol az esernyőmet, mikor tényleg elviszek magammal egyet.",
+     "o": "Mindenesetre, úgy tűnt Lillának, hogy bármikor amikor nem vinné el az esernyőjét esne az eső, és végül elázna.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Mindenesetre, úgy tűnik nekem, hogy bármikor amikor nem viszem el az esernyőmet esik az eső és végül elázom.",
+     "o": "Az egyik nap, például, azt hitte nem fog esni az eső, annak ellenére, hogy az időjárás-jelentésben azt mondták, hogy húsz százalék esély volt az esőre.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Tegnap, például, azt hittem nem fog esni az eső, annak ellenére, hogy az időjárás-jelentésben azt mondták, hogy húsz százalék esély van az esőre.",
+     "o": "Esernyő nélkül indult el otthonról, remélve a legjobbakat.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Esernyő nélkül indultam el otthonról, remélve a legjobbakat.",
+     "o": "És micsoda meglepetés, esett és bőrig ázott.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "És micsoda meglepetés, esett és bőrig áztam.",
+     "o": "Azt gondolta magában, hogy kénytelen lesz figyelmesebb lenni.",
      "p": "—",
      "k": "—",
      "w": []
     },
     {
      "lb": "",
-     "o": "Kénytelen leszek figyelmesebb lenni.",
-     "p": "—",
-     "k": "—",
-     "w": []
-    },
-    {
-     "lb": "",
-     "o": "Figyelmesebbnek kell lennem, hogy vigyek magammal esernyőt, és hogy emlékezzek hazavinni azt.",
+     "o": "Figyelmesebbnek kell lennie, hogy vigyen magával esernyőt, és hogy emlékezzen hazavinni azt.",
      "p": "—",
      "k": "—",
      "w": []
