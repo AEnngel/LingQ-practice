@@ -86,6 +86,10 @@
   .tr{font-size:.98rem;line-height:1.55}
   .pron{font-size:.85rem;color:#0f766e;margin-top:3px;word-break:keep-all}
   .pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  /* 피치·성조 태그 — 구동사·미니스토리와 같은 초록 배지 */
+  .tag-tone{display:inline-block;color:#059669;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:6px;
+    padding:0 4px;margin:0 1px;font-size:.78em;font-weight:800;line-height:1.55;letter-spacing:-.01em;
+    vertical-align:1px;white-space:nowrap}
   .ph{font-size:.8rem;color:#9a3412;margin-top:2px;font-style:italic;word-break:break-word}
   .trans{font-size:.86rem;color:#57534e;margin-top:3px}
   .trans.en2{font-size:.9rem}
@@ -360,8 +364,13 @@
     }
     return out + base.slice(prev);
   }
+  /* 피치(일본어)·성조(중국어·광둥어) 태그 — verbs/assets/site.js 와 같은 정규식 */
+  var TONE_TAG = '(?:높평|올림|낮꺾|내림|경성|높상|중평|낮내|낮상|낮평|평판|첫높|중높|끝높)';
+  var TAG_TONE_RE = new RegExp('\\[(' + TONE_TAG + '(?:·' + TONE_TAG + ')*)\\]', 'g');
   function pronHTML(s) {
-    return escPron(String(s == null ? '' : s)).replace(/[^\s<>\[\]&()（）]*(?:\[(?:강·장|[강장])\][^\s<>\[\]&()（）]*)+/g, stressToken);
+    return escPron(String(s == null ? '' : s))
+      .replace(/[^\s<>\[\]&()（）]*(?:\[(?:강·장|[강장])\][^\s<>\[\]&()（）]*)+/g, stressToken)
+      .replace(TAG_TONE_RE, '<span class="tag-tone">[$1]</span>');
   }
   function escPron(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
