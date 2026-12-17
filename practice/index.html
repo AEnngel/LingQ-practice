@@ -739,16 +739,24 @@ function storiesFor(code){
    3. 음원 (MP3) — 사이트와 같은 FNV-1a 해시
    ════════════════════════════════════════════════════════════ */
 var audioIdx=null, plusBase='https://aenngel.github.io/LingQ-PRactice_Plus/audio/';
+/* LQ-file — 본 저장소 밖 추가 음원 저장소 (audio/index.json 의 lq 목록).
+   lq_base 가 열리지 않으면 같은 파일을 lq_mirror(jsDelivr)에서 한 번 더 시도한다. */
+var lqBase='https://aenngel.github.io/LQ-file/audio/';
+var lqMirror='https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/audio/';
 function loadAudioIdx(){
   return fetchJSON('../audio/index.json').then(function(j){
     if(!j||!j.hashes) return;
     if(j.plus_base) plusBase=j.plus_base;
-    var h={},p={},i,c,arr;
+    if(j.lq_base) lqBase=j.lq_base;
+    if(j.lq_mirror) lqMirror=j.lq_mirror;
+    var h={},p={},l={},i,c,arr;
     for(c in j.hashes){ if(!j.hashes.hasOwnProperty(c)) continue; arr=j.hashes[c]||[]; var set={};
       for(i=0;i<arr.length;i++) set[arr[i]]=1; h[c]=set; }
     if(j.plus) for(c in j.plus){ if(!j.plus.hasOwnProperty(c)) continue; arr=j.plus[c]||[]; var ps={};
       for(i=0;i<arr.length;i++) ps[arr[i]]=1; p[c]=ps; }
-    audioIdx={h:h,p:p};
+    if(j.lq) for(c in j.lq){ if(!j.lq.hasOwnProperty(c)) continue; arr=j.lq[c]||[]; var ls={};
+      for(i=0;i<arr.length;i++) ls[arr[i]]=1; l[c]=ls; }
+    audioIdx={h:h,p:p,l:l};
   });
 }
 function fnv1a(str){
@@ -780,6 +788,8 @@ function audioUrlFor(text,code){
   if(set&&set[h]) return '../audio/'+code+'/'+h+'.mp3';
   var ps=audioIdx.p[code];
   if(ps&&ps[h]) return plusBase+code+'/'+h+'.mp3';
+  var ls=audioIdx.l&&audioIdx.l[code];
+  if(ls&&ls[h]) return lqBase+code+'/'+h+'.mp3';
   return null;
 }
 
@@ -799,14 +809,26 @@ function getPlayer(){
 document.addEventListener('touchstart',function(){ var a=getPlayer(); try{ a.load(); }catch(e){} },{once:true,passive:true});
 function stopAudio(){ playerToken++; if(player){ try{ player.pause(); }catch(e){} } }
 function playUrl(url,rate,onEnd,onErr){
+  playUrl0(url,rate,onEnd,onErr,true);
+}
+function playUrl0(url,rate,onEnd,onErr,allowMirror){
   if(!url){ if(onErr) onErr(); return; }
   var a=getPlayer(); var tok=++playerToken;
+  var fail=function(){
+    if(tok!==playerToken) return;
+    /* LQ-file Pages 음원이 열리지 않으면 같은 파일을 미러(jsDelivr)에서 한 번 더 */
+    if(allowMirror && lqMirror && lqMirror!==lqBase && url.indexOf(lqBase)===0){
+      playUrl0(lqMirror+url.slice(lqBase.length), rate, onEnd, onErr, false);
+      return;
+    }
+    if(onErr) onErr();
+  };
   try{ a.pause(); }catch(e){}
   a.src=url; a.playbackRate=(rate&&rate>0)?Math.min(1.6,Math.max(0.5,rate)):1; a.currentTime=0;
   a.onended=function(){ if(tok===playerToken&&onEnd) onEnd(); };
-  a.onerror=function(){ if(tok===playerToken&&onErr) onErr(); };
+  a.onerror=fail;
   var pr=a.play();
-  if(pr&&pr.catch) pr.catch(function(){ if(tok===playerToken&&onErr) onErr(); });
+  if(pr&&pr.catch) pr.catch(fail);
 }
 function playTimes(url,rate,times,onDone){
   var n=0;
