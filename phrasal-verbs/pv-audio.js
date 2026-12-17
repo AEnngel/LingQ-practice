@@ -70,10 +70,18 @@
   }
 
   function clearBtn(btn) { if (btn) btn.classList.remove('playing'); }
+  /* 앞 버튼에 남은 재생 표시까지 지운다(다른 버튼을 눌러 끊었을 때) */
+  function clearAll() {
+    clearBtn(curBtn);
+    try {
+      const on = document.querySelectorAll('.say.playing');
+      for (let i = 0; i < on.length; i++) on[i].classList.remove('playing');
+    } catch (e) { }
+  }
 
   function stop() {
     tok++;
-    clearBtn(curBtn);
+    clearAll();
     curBtn = null;
     if (el) { try { el.pause(); } catch (e) { } try { el.currentTime = 0; } catch (e) { } }
   }
@@ -105,7 +113,7 @@
   function play(text, code, btn, onMiss) {
     if (!el) return false;
     const my = ++tok;
-    if (curBtn) clearBtn(curBtn);
+    clearAll();
     if (man) {
       const src = srcFor(text, code);
       if (!src) return false;
