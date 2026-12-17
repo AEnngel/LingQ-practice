@@ -1168,6 +1168,11 @@ var AUDIO_CODES = { is: 1, ga: 1, cy: 1, af: 1, la: 1, sco: 1, shet: 1, ork: 1, 
 var audioIndex = null;
 var audioPlus = null;
 var plusBase = 'https://aenngel.github.io/LingQ-PRactice_Plus/audio/';
+/* LQ-file — 본 저장소 밖(audio/index.json 의 lq 목록)에 두는 추가 음원 저장소.
+   lq_base 가 열리지 않을 때(404 등)를 대비해 lq_mirror(jsDelivr)를 한 번 더 시도한다. */
+var audioLq = null;
+var lqBase = 'https://aenngel.github.io/LQ-file/audio/';
+var lqMirror = 'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/audio/';
 var audioEl = null;
 var audioCount = 0;
 function normSpeechText(t) {
@@ -1210,6 +1215,18 @@ function loadAudioIndex() {
           audioCount += parr.length;
         }
       }
+      audioLq = {};
+      if (j.lq_base) lqBase = j.lq_base;
+      if (j.lq_mirror) lqMirror = j.lq_mirror;
+      if (j.lq) {
+        for (var lcode in j.lq) {
+          if (!j.lq.hasOwnProperty(lcode)) continue;
+          var lset = {}, larr = j.lq[lcode] || [];
+          for (var li = 0; li < larr.length; li++) lset[larr[li]] = 1;
+          audioLq[lcode] = lset;
+          audioCount += larr.length;
+        }
+      }
       refreshVoiceStatus();
     })
     .catch(function () {});
@@ -1221,7 +1238,15 @@ function audioUrlFor(text, lang) {
   if (set && set[h]) return 'audio/' + lang.code + '/' + h + '.mp3';
   var pset = audioPlus ? audioPlus[lang.code] : null;
   if (pset && pset[h]) return plusBase + lang.code + '/' + h + '.mp3';
+  var lqset = audioLq ? audioLq[lang.code] : null;
+  if (lqset && lqset[h]) return lqBase + lang.code + '/' + h + '.mp3';
   return null;
+}
+/* lq_base 음원이 열리지 않으면 같은 파일을 lq_mirror 에서 한 번 더 시도한다 */
+function audioMirrorUrl(url) {
+  if (!url || !lqMirror || lqMirror === lqBase) return null;
+  if (url.indexOf(lqBase) !== 0) return null;
+  return lqMirror + url.slice(lqBase.length);
 }
 /* ---------- iOS Safari에서도 소리가 나게 ----------
    · body에 붙여 둔 <audio> 하나를 계속 쓴다. (iOS는 문서 밖에서 만든 new Audio()의 재생을
@@ -1501,12 +1526,23 @@ function speakText(text, lang, rate, statusElId, onEnd) {
   if (url) {
     if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) {} }
     setVoiceStatus('♪ 녹음 음원(mp3) 재생', lang, statusId);
-    playAudioUrl(url, Math.min(2.0, Math.max(0.5, mult)), function () {
+    var playRate = Math.min(2.0, Math.max(0.5, mult));
+    var toSynth = function () {
+      if (myToken !== speakToken) return;
+      speakSynth(text, lang, mult, statusId, onEnd, myToken);
+    };
+    playAudioUrl(url, playRate, function () {
       if (myToken !== speakToken) return;
       if (onEnd) onEnd();
     }, function () {
       if (myToken !== speakToken) return;
-      speakSynth(text, lang, mult, statusId, onEnd, myToken);
+      /* LQ-file Pages 음원이 열리지 않으면 같은 파일을 미러(jsDelivr)에서 한 번 더 */
+      var alt = audioMirrorUrl(url);
+      if (!alt) { toSynth(); return; }
+      playAudioUrl(alt, playRate, function () {
+        if (myToken !== speakToken) return;
+        if (onEnd) onEnd();
+      }, toSynth);
     });
     return true;
   }
