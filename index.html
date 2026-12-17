@@ -1168,11 +1168,14 @@ var AUDIO_CODES = { is: 1, ga: 1, cy: 1, af: 1, la: 1, sco: 1, shet: 1, ork: 1, 
 var audioIndex = null;
 var audioPlus = null;
 var plusBase = 'https://aenngel.github.io/LingQ-PRactice_Plus/audio/';
-/* LQ-file — 본 저장소 밖(audio/index.json 의 lq 목록)에 두는 추가 음원 저장소.
-   lq_base 가 열리지 않을 때(404 등)를 대비해 lq_mirror(jsDelivr)를 한 번 더 시도한다. */
+/* LQ-file — 본 저장소 밖(audio/index.json 의 lq·hashes_base 목록)에 두는 음원 저장소.
+   base 가 열리지 않을 때(404·403 등)를 대비해 mirror(jsDelivr)를 한 번 더 시도한다.
+   hashes_base — 원래 이 저장소 audio/<언어>/ 에 두던 음원. 2026-12-18에 LQ-file lqp-audio/ 로 옮겼다. */
 var audioLq = null;
-var lqBase = 'https://aenngel.github.io/LQ-file/audio/';
+var lqBase = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/audio/';
 var lqMirror = 'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/audio/';
+var audioLocalBase = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/lqp-audio/';
+var audioLocalMirror = 'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/lqp-audio/';
 var audioEl = null;
 var audioCount = 0;
 function normSpeechText(t) {
@@ -1196,6 +1199,8 @@ function loadAudioIndex() {
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
       if (!j || !j.hashes) return;
+      if (j.hashes_base) audioLocalBase = j.hashes_base;
+      if (j.hashes_mirror) audioLocalMirror = j.hashes_mirror;
       audioIndex = {};
       for (var code in j.hashes) {
         if (!j.hashes.hasOwnProperty(code)) continue;
@@ -1235,18 +1240,23 @@ function audioUrlFor(text, lang) {
   if (!lang || !AUDIO_CODES[lang.code] || !audioIndex) return null;
   var set = audioIndex[lang.code];
   var h = fnv1a(normSpeechText(buildNaturalSpeechText(text, lang.code)));
-  if (set && set[h]) return 'audio/' + lang.code + '/' + h + '.mp3';
+  if (set && set[h]) return audioLocalBase + lang.code + '/' + h + '.mp3';
   var pset = audioPlus ? audioPlus[lang.code] : null;
   if (pset && pset[h]) return plusBase + lang.code + '/' + h + '.mp3';
   var lqset = audioLq ? audioLq[lang.code] : null;
   if (lqset && lqset[h]) return lqBase + lang.code + '/' + h + '.mp3';
   return null;
 }
-/* lq_base 음원이 열리지 않으면 같은 파일을 lq_mirror 에서 한 번 더 시도한다 */
+/* base 가 열리지 않으면 같은 파일을 mirror 에서 한 번 더 시도한다 */
 function audioMirrorUrl(url) {
-  if (!url || !lqMirror || lqMirror === lqBase) return null;
-  if (url.indexOf(lqBase) !== 0) return null;
-  return lqMirror + url.slice(lqBase.length);
+  if (!url) return null;
+  var pairs = [[audioLocalBase, audioLocalMirror], [lqBase, lqMirror]];
+  for (var i = 0; i < pairs.length; i++) {
+    var b = pairs[i][0], m = pairs[i][1];
+    if (!b || !m || m === b) continue;
+    if (url.indexOf(b) === 0) return m + url.slice(b.length);
+  }
+  return null;
 }
 /* ---------- iOS Safari에서도 소리가 나게 ----------
    · body에 붙여 둔 <audio> 하나를 계속 쓴다. (iOS는 문서 밖에서 만든 new Audio()의 재생을

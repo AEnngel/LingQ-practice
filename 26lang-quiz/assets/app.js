@@ -53,6 +53,12 @@ const CODE_FALLBACK = {
    기기에 그 언어 음성(TTS)이 없어도 audio/<폴더>/<텍스트해시>.mp3 로 소리가 난다. */
 const AUDIO_DIR = { 'ga-IE': 'ga', 'cy': 'cy', 'gd': 'gd', 'sco': 'sco' };
 
+/* 음원 MP3 는 2026-12-18에 LQ-file 저장소(lqp-quiz-audio/<폴더>/<해시>.mp3)로 옴겼다.
+   어떤 문장에 음원이 있는지를 적은 audio/<폴더>/index.json 목록은 이 저장소에 그대로 둔다.
+   base 가 막히면(403·404) 같은 파일을 미러(jsDelivr)에서 한 번 더 시도한다. */
+const AUDIO_BASE = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/lqp-quiz-audio/';
+const AUDIO_MIRROR = 'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/lqp-quiz-audio/';
+
 /* 앱에 실어 둔 음성 파일 — audio/<폴더>/index.json 목록에 있는 텍스트는 MP3 로 먼저 재생한다.
    파일 이름이 텍스트의 해시라서 같은 문장은 어느 화면에서든 같은 파일을 쓴다.
    (해시는 lang-quiz-build/audio_gen/gen_audio.py 의 hash_text() 와 같은 FNV-1a 32비트 / UTF-8) */
@@ -135,9 +141,21 @@ const AUDIO = (() => {
     const rate = Math.min(2, Math.max(0.5, Number(SET.rate) || 1));
     try {
       el.pause();
-      el.src = 'audio/' + d + '/' + key + '.mp3' + v;
+      let tried = false;
+      const srcOf = alt => (alt ? AUDIO_MIRROR : AUDIO_BASE) + d + '/' + key + '.mp3' + v;
+      const fail = () => { finish(t); if (onFail) onFail(); };
       el.onended = () => finish(t);
-      el.onerror = () => { finish(t); if (onFail) onFail(); };
+      el.onerror = () => {
+        if (!tried && AUDIO_MIRROR) {
+          tried = true;
+          el.src = srcOf(true);
+          const pr2 = el.play();
+          if (pr2 && typeof pr2.catch === 'function') pr2.catch(() => { if (t === tok) fail(); });
+          return;
+        }
+        fail();
+      };
+      el.src = srcOf(false);
       el.onloadedmetadata = () => { if (t === tok) applyRate(rate); };
       el.oncanplay = () => { if (t === tok) applyRate(rate); };
       const pr = el.play();

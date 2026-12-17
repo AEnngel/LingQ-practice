@@ -141,13 +141,22 @@ async def main():
         return 1 if stats['fail'] else 0
 
     # audio/index.json — 언어별 사용 가능한 해시 전체를 다시 훑어 기록
-    index = {'generated': datetime.now().strftime('%Y-%m-%d'),
-             'voices': {c: v[0] for c, v in VOICES.items()}, 'hashes': {}}
+    #   기존 파일에 적힌 다른 항목(lq·hashes_base 등)은 지우지 않고 그대로 둔다.
+    idx_path = os.path.join(AUDIO_DIR, 'index.json')
+    index = {}
+    try:
+        with open(idx_path, encoding='utf-8') as f:
+            index = json.load(f)
+    except Exception:
+        index = {}
+    index['generated'] = datetime.now().strftime('%Y-%m-%d')
+    index['voices'] = {c: v[0] for c, v in VOICES.items()}
+    index['hashes'] = {}
     for code in VOICES:
         d = os.path.join(AUDIO_DIR, code)
         hashes = sorted(f[:-4] for f in os.listdir(d) if f.endswith('.mp3')) if os.path.isdir(d) else []
         index['hashes'][code] = hashes
-    with open(os.path.join(AUDIO_DIR, 'index.json'), 'w', encoding='utf-8') as f:
+    with open(idx_path, 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, separators=(',', ':'))
     total = sum(len(v) for v in index['hashes'].values())
     size = sum(os.path.getsize(os.path.join(AUDIO_DIR, c, h + '.mp3'))
