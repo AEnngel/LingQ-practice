@@ -283,7 +283,7 @@ const MP3 = (() => {
     if (curEl) { curEl.classList.remove('playing'); curEl = null; }
     if (el) { try { el.pause(); } catch (e) { } try { el.currentTime = 0; } catch (e) { } }
   }
-  function start(src, btn, onFail) {
+  function start(src, btn, onFail, onEnd) {
     const t = ++tok;
     if (curEl) curEl.classList.remove('playing');
     curEl = btn || null;
@@ -293,7 +293,7 @@ const MP3 = (() => {
       try { el.currentTime = 0; } catch (e) { }
       el.src = src;
       el.playbackRate = clampi(Number(store.get('rate', 1)) || 1, 0.5, 2);
-      el.onended = () => { if (t === tok) { if (curEl) curEl.classList.remove('playing'); curEl = null; } };
+      el.onended = () => { if (t === tok) { if (curEl) curEl.classList.remove('playing'); curEl = null; if (onEnd) onEnd(); } };
       el.onerror = () => { if (t !== tok) return; if (curEl) curEl.classList.remove('playing'); if (onFail) onFail(); };
       const pr = el.play();
       if (pr && pr.catch) pr.catch(() => { if (t !== tok) return; if (curEl) curEl.classList.remove('playing'); if (onFail) onFail(); });
@@ -319,8 +319,33 @@ const MP3 = (() => {
     if (!src) return false;
     return start(src, btn, onFail);
   }
+  /* 여러 문장을 mp3 로 차례로 재생한다(동사 변화의 시제 묶음 🔊). 하나라도 mp3 가 없으면 false — TTS 로 넘긴다. */
+  function playSeq(texts, code, btn, onFail) {
+    if (!el) return false;
+    if (!man) {
+      const t = ++tok;
+      if (btn) btn.classList.add('playing');
+      ensure().then(() => {
+        if (t !== tok) return;
+        if (!playSeq(texts, code, btn, onFail)) { if (btn) btn.classList.remove('playing'); if (onFail) onFail(); }
+      });
+      return true;
+    }
+    const srcs = [];
+    for (let i = 0; i < texts.length; i++) {
+      const s = srcFor(texts[i], code);
+      if (!s) return false;
+      srcs.push(s);
+    }
+    const step = () => {
+      if (!srcs.length) { if (curEl) curEl.classList.remove('playing'); curEl = null; return; }
+      start(srcs.shift(), btn, onFail, step);
+    };
+    step();
+    return true;
+  }
   if (el) ensure();   /* 스크립트를 읽자마자 목록을 받아 둔다 — 첫 탭부터 mp3가 나가게 */
-  return { prefetch, play, stop, has };
+  return { prefetch, play, playSeq, stop, has };
 })();
 
 function clampi(v, a, b) { return Math.min(b, Math.max(a, v)); }
@@ -444,6 +469,16 @@ const TTS = (() => {
     MP3.prefetch(aLang);
     return speakNow(t, lang, btn);
   }
+  /* 여러 문장을 차례로 읽는다 — 모두 mp3 가 있으면 mp3 를 잇달아, 아니면 붙여서 TTS 로 읽는다. */
+  function sayList(texts, code, btn, audioCode) {
+    const arr = (texts || []).map(x => String(x == null ? '' : x).replace(/\s+/g, ' ').trim()).filter(Boolean);
+    if (!arr.length) return false;
+    const lang = code || 'en-GB';
+    const aLang = audioCode || lang;
+    if (curEl && curEl === btn) { stop(); return true; }
+    if (MP3.playSeq && MP3.playSeq(arr, aLang, btn, () => speakNow(arr.join(', '), lang, btn))) return true;
+    return say(arr.join(', '), lang, btn, aLang);
+  }
   /* 음성이 하나도 없을 때를 대비해 후보를 세 단계로 둔다:
      고른 음성 → 음성 객체 없이 언어 코드만 → 언어 코드도 비운 기본 음성 */
   function speakNow(text, lang, btn) {
@@ -548,7 +583,7 @@ const TTS = (() => {
     setTimeout(refresh, 450);
   }
   return {
-    supported, say, stop, inApp, blockedMsg: BLOCKED, wake,
+    supported, say, sayList, stop, inApp, blockedMsg: BLOCKED, wake,
     whenReady: cb => { if (ready) cb(); else waiting.push(cb); }
   };
 })();

@@ -120,6 +120,10 @@ function selectVerb(i, keepList) {
 function sayBtn(text, code, audioCode) {
   return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}"${audioCode ? ` data-audio="${esc(audioCode)}"` : ''} aria-label="듣기" title="듣기">🔊</button>`;
 }
+/* 시제 묶음 🔊 — 7인칭 문장을 mp3 로 차례로 읽는다(없으면 TTS) */
+function saySeqBtn(texts, code, audioCode) {
+  return `<button class="say" type="button" data-seq="${esc(JSON.stringify(texts))}" data-code="${code}"${audioCode ? ` data-audio="${esc(audioCode)}"` : ''} aria-label="듣기" title="듣기">🔊</button>`;
+}
 function cell(nat, pron, cls) {
   return `<div class="nat${cls ? ' ' + cls : ''}">${esc(nat)}</div>` + (pron ? `<div class="pron">${stressHtml(pron)}</div>` : '');
 }
@@ -155,7 +159,7 @@ function renderCard(d) {
     body = `<div class="tenses">` + TONE.map((tn, t) => {
       const rows = d.rows.filter(r => r[0] === t);
       return `<section class="tense">
-        <h2><span class="tt">${tn}</span>${sayBtn(rows.map(r => r[2][lang - 1][0]).join(', '), code, audioOf(lang))}</h2>
+        <h2><span class="tt">${tn}</span>${saySeqBtn(rows.map(r => r[2][lang - 1][0]), code, audioOf(lang))}</h2>
         ${rows.map(r => `<div class="trow">
           <div class="who">${MINI[r[1]]}</div>
           <div>${cell(r[2][lang - 1][0], r[2][lang - 1][1], lang === 1 ? 'ko' : '')}${(lang === 25 || lang === 26) && (lang === 25 ? r[3] : r[4]) ? `<div class="py">${esc(lang === 25 ? r[3] : r[4])}</div>` : ''}</div>
@@ -188,6 +192,11 @@ function renderCard(d) {
   const box = $('#vcard');
   box.dataset.view = state.view;
   box.innerHTML = head + body;
+  box.querySelectorAll('[data-seq]').forEach(b => b.addEventListener('click', () => {
+    let list = [];
+    try { list = JSON.parse(b.getAttribute('data-seq')) || []; } catch (e) { list = []; }
+    if (list.length && TTS.sayList) TTS.sayList(list, b.getAttribute('data-code'), b, b.getAttribute('data-audio'));
+  }));
   box.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => {
     const i = parseInt(b.getAttribute('data-go'), 10);
     if (i) selectVerb(i);
