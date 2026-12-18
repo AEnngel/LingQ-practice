@@ -167,6 +167,14 @@ const PLUS_AUDIO_BASE = 'https://aenngel.github.io/LingQ-PRactice_Plus/audio/';
 /* 옛 26lang-quiz 쪽 음원(ga·cy)도 함께 본다 — 루트에 없을 때만 */
 const QUIZ_AUDIO_DIR = { 'ga': 'ga', 'cy': 'cy' };
 const QUIZ_AUDIO_BASE = '../26lang-quiz/audio/';
+/* 동사 변화(verbs/) 음원 — AEnngel/LQ-file 의 verbs-audio/<언어>/<해시>.mp3.
+   GitHub Pages → raw → jsDelivr 순으로 index.json({"hashes":{...}}) 을 찾는다. verbs/ 화면에서만 읽는다. */
+const VERBS_AUDIO_BASES = [
+  'https://aenngel.github.io/LQ-file/verbs-audio/',
+  'https://raw.githubusercontent.com/AEnngel/LQ-file/main/verbs-audio/',
+  'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/verbs-audio/'
+];
+const VERBS_AUDIO_ON = (typeof location !== 'undefined') && /\/verbs(\/|$)/.test(location.pathname || '');
 const LANG_CODE_FALLBACK = {
   'la': ['it-IT', 'es-ES'], 'sco': ['en-GB'], 'zh-HK': ['yue', 'zh-CN'], 'pt-PT': ['pt-BR', 'es-ES'],
   'nb-NO': ['no-NO', 'da-DK'], 'ga-IE': ['en-IE', 'en-GB'], 'cy': ['en-GB'], 'cy-GB': ['en-GB'],
@@ -200,13 +208,31 @@ function hashText(s) {
 const baseCode = c => String(c || '').toLowerCase().split('-')[0];
 const MP3 = (() => {
   let man = null, loading = null, plusMan = null, plusBase = PLUS_AUDIO_BASE;
+  let vMan = null, vLoading = null, vBase = VERBS_AUDIO_BASES[0];
   const quizMan = {};
   const el = (typeof Audio === 'function') ? new Audio() : null;
   let tok = 0, curEl = null;
   const CODE_DIR = { nb: 'no', no: 'no' };
   function dirFor(code) { const b = baseCode(code); return CODE_DIR[b] || b; }
+  function loadVerbs(i) {
+    if (i >= VERBS_AUDIO_BASES.length) { vMan = {}; return Promise.resolve(); }
+    return fetch(VERBS_AUDIO_BASES[i] + 'index.json', { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : null)
+      .then(j => {
+        if (!j || !j.hashes) return loadVerbs(i + 1);
+        vBase = VERBS_AUDIO_BASES[i];
+        vMan = {};
+        for (const c in j.hashes) { if (j.hashes.hasOwnProperty(c)) vMan[c] = new Set(j.hashes[c] || []); }
+      })
+      .catch(() => loadVerbs(i + 1));
+  }
+  function ensureVerbs() {
+    if (!VERBS_AUDIO_ON || vMan) return Promise.resolve();
+    if (!vLoading) vLoading = loadVerbs(0);
+    return vLoading;
+  }
   function ensure() {
-    if (man) return Promise.resolve();
+    if (man && (!VERBS_AUDIO_ON || vMan)) return Promise.resolve();
     if (loading) return loading;
     loading = fetch(AUDIO_BASE + 'index.json', { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : null)
@@ -217,7 +243,8 @@ const MP3 = (() => {
         if (j && j.hashes) for (const c in j.hashes) { if (j.hashes.hasOwnProperty(c)) man[c] = new Set(j.hashes[c] || []); }
         if (j && j.plus) for (const c in j.plus) { if (j.plus.hasOwnProperty(c)) plusMan[c] = new Set(j.plus[c] || []); }
       })
-      .catch(() => { man = {}; plusMan = {}; });
+      .catch(() => { man = {}; plusMan = {}; })
+      .then(() => ensureVerbs());
     return loading;
   }
   function quizHas(dir, key) {
@@ -235,6 +262,10 @@ const MP3 = (() => {
   function srcFor(text, code) {
     if (!text) return null;
     const dir = dirFor(code), key = hashText(audioNorm(text, baseCode(code)));
+    if (vMan) {
+      const vset = vMan[dir];
+      if (vset && vset.has(key)) return vBase + dir + '/' + key + '.mp3';
+    }
     if (man) {
       const set = man[dir];
       if (set && set.has(key)) return AUDIO_BASE + dir + '/' + key + '.mp3';

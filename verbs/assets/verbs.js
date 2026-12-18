@@ -9,6 +9,8 @@ let META = null;
 
 function langOf(no) { return META.langs.find(l => l.no === no); }
 function codeOf(no) { const l = langOf(no); return l ? l.tts : 'en-GB'; }
+/* mp3 음원 폴더용 언어 코드 — 3번 코크니와 26번 광둥어는 TTS 코드(en-GB·zh-HK)와 음원 폴더가 다르다 */
+function audioOf(no) { return no === 3 ? 'cockney' : (no === 26 ? 'yue' : codeOf(no)); }
 
 /* ------------------------------------------------------------------ URL 해시 */
 function readHash() {
@@ -115,8 +117,8 @@ function selectVerb(i, keepList) {
 }
 
 /* ------------------------------------------------------------------ 그리기 */
-function sayBtn(text, code) {
-  return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}" aria-label="듣기" title="듣기">🔊</button>`;
+function sayBtn(text, code, audioCode) {
+  return `<button class="say" type="button" data-say="${esc(text)}" data-code="${code}"${audioCode ? ` data-audio="${esc(audioCode)}"` : ''} aria-label="듣기" title="듣기">🔊</button>`;
 }
 function cell(nat, pron, cls) {
   return `<div class="nat${cls ? ' ' + cls : ''}">${esc(nat)}</div>` + (pron ? `<div class="pron">${stressHtml(pron)}</div>` : '');
@@ -153,11 +155,11 @@ function renderCard(d) {
     body = `<div class="tenses">` + TONE.map((tn, t) => {
       const rows = d.rows.filter(r => r[0] === t);
       return `<section class="tense">
-        <h2><span class="tt">${tn}</span>${sayBtn(rows.map(r => r[2][lang - 1][0]).join(', '), code)}</h2>
+        <h2><span class="tt">${tn}</span>${sayBtn(rows.map(r => r[2][lang - 1][0]).join(', '), code, audioOf(lang))}</h2>
         ${rows.map(r => `<div class="trow">
           <div class="who">${MINI[r[1]]}</div>
           <div>${cell(r[2][lang - 1][0], r[2][lang - 1][1], lang === 1 ? 'ko' : '')}${(lang === 25 || lang === 26) && (lang === 25 ? r[3] : r[4]) ? `<div class="py">${esc(lang === 25 ? r[3] : r[4])}</div>` : ''}</div>
-          ${sayBtn(r[2][lang - 1][0], code)}
+          ${sayBtn(r[2][lang - 1][0], code, audioOf(lang))}
         </div>`).join('')}
       </section>`;
     }).join('') + `</div>` +
@@ -176,7 +178,7 @@ function renderCard(d) {
             const r = d.rows.find(x => x[0] === t && x[1] === p);
             const c = r[2][l.no - 1];
             const tone = (l.no === 25 || l.no === 26) ? `<div class="py">${esc(l.no === 25 ? r[3] : r[4])}</div>` : '';
-            return `<td><div class="nrow"><span class="n">${esc(c[0])}</span>${sayBtn(c[0], codeOf(l.no))}</div>${c[1] ? `<div class="p">${stressHtml(c[1])}</div>` : ''}${tone}</td>`;
+            return `<td><div class="nrow"><span class="n">${esc(c[0])}</span>${sayBtn(c[0], codeOf(l.no), audioOf(l.no))}</div>${c[1] ? `<div class="p">${stressHtml(c[1])}</div>` : ''}${tone}</td>`;
           }).join('');
           return `<tr><td class="lg"><span class="no">${l.no}</span>${esc(l.label)}</td>${cells}</tr>`;
         }).join('')}</tbody>
