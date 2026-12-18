@@ -7,7 +7,9 @@ let DATA = null;
 function langOf(no) { return DATA.langs.find(l => l.no === no); }
 function codeOf(no) { const l = langOf(no); return l ? l.tts : 'en-GB'; }
 /* mp3 음원 폴더용 코드 — 셔틀랜드·오크니는 화면 TTS 코드(sco)와 음원 폴더(shet·ork)가 다르다 */
-function audioCodeOf(no) { const l = langOf(no); if (!l) return 'en-GB'; return (l.code === 'shet' || l.code === 'ork') ? l.code : l.tts; }
+/* mp3 음원 폴더 코드 — pv.json 은 코크니·광둥어에 code 가 없어 폴더 이름을 따로 잇는다 */
+const AUDIO_DIR = { 3: 'cockney', 26: 'yue' };
+function audioCodeOf(no) { const l = langOf(no); if (!l) return 'en-GB'; if (AUDIO_DIR[l.no]) return AUDIO_DIR[l.no]; return l.code || l.tts; }
 function itemOf(i) { return DATA.items.find(x => x.i === i); }
 
 function readHash() {

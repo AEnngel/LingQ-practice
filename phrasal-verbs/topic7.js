@@ -7,7 +7,7 @@ let DATA = null;
 function langOf(no) { return DATA.langs.find(l => l.no === no); }
 function codeOf(no) { const l = langOf(no); return l ? l.tts : 'en-GB'; }
 /* mp3 음원 폴더용 언어 코드 — 셔틀랜드·오크니는 화면 TTS 코드(en-GB)와 음원 코드가 다르다 */
-function audioCodeOf(no) { const l = langOf(no); if (!l) return 'en-GB'; return (l.code === 'shet' || l.code === 'ork') ? l.code : l.tts; }
+function audioCodeOf(no) { const l = langOf(no); if (!l) return 'en-GB'; return l.code || l.tts; }
 function verbOf(i) { return DATA.verbs.find(x => x.i === i); }
 function toneLine(arr) { const v = (arr || [])[state.lang - 1]; return v ? `<div class="py">${esc(v)}</div>` : ''; }
 
