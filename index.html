@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>LingQ 미니 스토리 연습장 v23 — 1a~60c · 180편 · 31개 언어 · 🎤 따라 말하기</title>
+<title>LingQ 미니 스토리 연습장 v24 — 1a~60c · 180편 · 31개 언어 · 🎤 따라 말하기</title>
 <style>
   :root {
     --bg: #f8fafc;
@@ -213,6 +213,20 @@
   .star-item .acts { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
   .star-item .acts button { padding: 5px 10px; font-size: 0.8rem; }
   .empty { color: var(--muted); font-size: 0.9rem; padding: 18px; text-align: center; }
+  /* ----- 카드 학습 질문·답변 연습 모드 ----- */
+  .qa-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 0 0 8px; }
+  .qa-bar .qa-lbl { font-size: 0.75rem; font-weight: 700; color: var(--muted); margin-right: 2px; }
+  .qa-bar button { padding: 4px 10px; font-size: 0.79rem; border-radius: 999px; }
+  .qa-bar button.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 700; }
+  .qa-box { border: 1px dashed #93c5fd; background: #f8fbff; border-radius: 12px; padding: 9px 11px; margin: 0 0 10px; cursor: pointer; }
+  .qa-box.revealed { border-style: solid; background: #eff6ff; }
+  .qa-box .qa-label { font-size: 0.75rem; font-weight: 800; color: #1d4ed8; margin-bottom: 3px; }
+  .qa-box .qa-chip { display: inline-block; font-size: 0.71rem; font-weight: 800; color: #1e40af; background: #dbeafe; border-radius: 999px; padding: 1px 8px; margin-right: 4px; }
+  .qa-box .qa-tap { font-size: 0.71rem; font-weight: 700; color: #64748b; margin-left: 3px; }
+  .qa-box .qa-text { font-size: 1.05rem; font-weight: 700; line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+  .qa-box .qa-ko { font-size: 0.84rem; color: #475569; margin: 2px 0 5px; }
+  .qa-box .qa-body.hidden-blur { filter: blur(5px); }
+  .qa-box.revealed .qa-body.hidden-blur { filter: none; user-select: auto; }
   .hidden { display: none !important; }
   .loading { padding: 30px; text-align: center; color: var(--muted); font-size: 0.95rem; }
   .errmark { color: #b91c1c; font-weight: 700; }
@@ -312,7 +326,7 @@
 <header>
   <div class="header-inner">
     <div class="title-row">
-      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v23</span> <span class="range">1a~60c · 180편</span></h1>
+      <h1>🌐 LingQ 미니 스토리 연습장 <span class="ver">v24</span> <span class="range">1a~60c · 180편</span></h1>
       <div class="tabs">
         <button class="tab-btn active" data-mode="card">카드 학습</button>
         <button class="tab-btn" data-mode="quiz">퀴즈</button>
@@ -363,6 +377,7 @@
         <button id="toggle-tbl" class="btn-toggle" onclick="toggleHide('tbl')">단어표 가리기</button>
       </div>
     </div>
+    <div class="qa-bar hidden" id="qa-bar"></div>
     <div class="pill-list" id="sent-pills"></div>
     <div class="card" id="card-body"><div class="loading">회차 데이터를 불러오는 중…</div></div>
     <div id="speak-result"></div>
@@ -433,6 +448,7 @@
    - v15: 단어 테스트 — 회차·언어의 words로 뜻 4지선다·단어 듣기·오답은 ★ 복습함+다시 풀기
    - v17: 중국어·광둥어 카드에 알파벳 성조 표기(한어병음·월병음) 줄 추가, '보충' 표시를 글자에서 배지로
    - v18: 회차 제목을 고른 언어로 — 드롭다운·상단 제목이 언어별 원어 제목으로 바뀌고, 발음·한국어 뜻 병기
+   - v24: 카드 학습에 질문·답변 연습 모드 추가 — 질문과 답 회차에서 「전체 보기 / 질문만 / 답변만」을 고르고, 가려진 반대쪽은 눌러서 확인
    - ★ 복습함(localStorage)
    - 중국어 간체·번체 병기 + 성조 범례
    ========================================================= */
@@ -446,6 +462,7 @@ var STORY = null;
 var storyId = '';
 var curLangCode = 'en';
 var curSentIdx = 0;
+var qaMode = 'all';           /* 카드 학습 질문·답변 연습 모드: 'all' 전체 보기 | 'q' 질문만 | 'a' 답변만 */
 var cmpSentIdx = 0;
 var speed = 1;
 var hideState = { pron: false, ko: false, tbl: false };
@@ -616,6 +633,81 @@ function curLang() {
 }
 function ordinal(i) { return ORDINALS[i] || (i + 1) + '번째'; }
 
+/* ---------- 카드 학습 질문·답변 연습 모드 ---------- */
+function langHasQa(lang) {
+  if (!lang || !lang.sents) return false;
+  for (var i = 0; i < lang.sents.length; i++) { var lb = lang.sents[i].lb; if (lb === '질문' || lb === '답') return true; }
+  return false;
+}
+function qaIndices() {
+  var lang = curLang();
+  if (!lang || !lang.sents) return [];
+  var out = [], i;
+  if (qaMode !== 'all' && langHasQa(lang)) {
+    var want = (qaMode === 'q') ? '질문' : '답';
+    for (i = 0; i < lang.sents.length; i++) if (lang.sents[i].lb === want) out.push(i);
+    if (out.length) return out;
+  }
+  for (i = 0; i < lang.sents.length; i++) out.push(i);
+  return out;
+}
+function qaPos(idx) {
+  var a = qaIndices();
+  for (var i = 0; i < a.length; i++) if (a[i] === idx) return i;
+  return -1;
+}
+function setQaMode(m) {
+  qaMode = (m === 'q' || m === 'a') ? m : 'all';
+  stopAll();
+  asrAbort();
+  var list = qaIndices();
+  if (list.length && list.indexOf(curSentIdx) === -1) curSentIdx = list[0];
+  renderCard();
+}
+function qaBarHtml(lang) {
+  if (!langHasQa(lang)) return '';
+  function b(m, t) { return '<button type="button" class="' + (qaMode === m ? 'active' : '') + '" onclick="setQaMode(\'' + m + '\')">' + t + '</button>'; }
+  return '<span class="qa-lbl">질문 · 답변 연습</span>' + b('all', '전체 보기') + b('q', '질문만') + b('a', '답변만');
+}
+/* 질문만 → 이 질문에 대한 답(들), 답변만 → 이 답에 대한 질문 */
+function qaPairInfo(lang, idx) {
+  var sents = lang.sents, i;
+  if (qaMode === 'q') {
+    var answers = [];
+    for (i = idx + 1; i < sents.length && sents[i].lb === '답'; i++) answers.push(sents[i]);
+    return answers.length ? { label: '답변', hint: '직접 말해 본 뒤 눌러서 확인', items: answers } : null;
+  }
+  if (qaMode === 'a') {
+    for (i = idx - 1; i >= 0; i--) {
+      if (sents[i].lb === '질문') return { label: '질문', hint: '직접 질문해 본 뒤 눌러서 확인', items: [sents[i]] };
+      if (sents[i].lb === '답') continue;
+      break;
+    }
+  }
+  return null;
+}
+function qaPairHtml(info) {
+  if (!info) return '';
+  var h = '<div class="qa-box" onclick="this.classList.toggle(\'revealed\')">' +
+    '<div class="qa-label"><span class="qa-chip">' + esc(info.label) + '</span>' + esc(info.hint) +
+    ' <span class="qa-tap">눌러서 보기</span></div>' +
+    '<div class="qa-body hidden-blur">';
+  for (var i = 0; i < info.items.length; i++) {
+    h += '<div class="qa-text">' + esc(info.items[i].o) + '</div>';
+    if (info.items[i].k) h += '<div class="qa-ko">' + esc(info.items[i].k) + '</div>';
+  }
+  return h + '</div></div>';
+}
+function cardCounterText(lang) {
+  if (!lang || !lang.sents) return '';
+  var qp = qaPos(curSentIdx);
+  if (qaMode !== 'all' && langHasQa(lang) && qp !== -1) {
+    return ordinal(qp) + ' (' + (qp + 1) + ' / ' + qaIndices().length + ')' +
+      (qaMode === 'q' ? ' · 질문만' : ' · 답변만');
+  }
+  return ordinal(curSentIdx) + ' (' + (curSentIdx + 1) + ' / ' + lang.sents.length + ')';
+}
+
 /* ---------- 화면 모드 ---------- */
 function setMode(mode, btn) {
   var btns = document.querySelectorAll('.tab-btn');
@@ -719,6 +811,7 @@ function applyStory(data, wantLang, sentIdx) {
   document.getElementById('story-select').value = data.id;
   var codes = data.langs.map(function (l) { return l.code; });
   curLangCode = (wantLang && codes.indexOf(wantLang) !== -1) ? wantLang : (codes.indexOf('en') !== -1 ? 'en' : codes[0]);
+  if (qaMode !== 'all' && !langHasQa(byCode(curLangCode))) qaMode = 'all';
   initSelects();
   buildStorySelect();
   renderStoryTitle();
@@ -776,6 +869,7 @@ function selectLang(code) {
   asrAbort();
   curLangCode = code;
   curSentIdx = 0;
+  if (qaMode !== 'all' && !langHasQa(byCode(code))) qaMode = 'all';
   buildStorySelect();
   renderStoryTitle();
   renderCard();
@@ -833,16 +927,24 @@ function renderCard() {
   if (curSentIdx >= lang.sents.length) curSentIdx = 0;
   var s = lang.sents[curSentIdx];
 
+  var qaBarEl = document.getElementById('qa-bar');
+  if (qaBarEl) {
+    var qb = qaBarHtml(lang);
+    qaBarEl.innerHTML = qb;
+    qaBarEl.classList.toggle('hidden', !qb);
+  }
+  var qaList = qaIndices();
   var pills = '';
-  for (var i = 0; i < lang.sents.length; i++) {
+  for (var pi = 0; pi < qaList.length; pi++) {
+    var i = qaList[pi];
     var cls = 'pill' + (i === curSentIdx ? ' active' : '') + (seq.active && i === seq.idx ? ' playing' : '');
-    pills += '<button class="' + cls + '" onclick="setSent(' + i + ')">' + ordinal(i) + '</button>';
+    pills += '<button class="' + cls + '" onclick="setSent(' + i + ')">' + ordinal(pi) + '</button>';
   }
   document.getElementById('sent-pills').innerHTML = pills;
   var ap = document.querySelector('#sent-pills .pill.active');
   if (ap && ap.scrollIntoView) { try { ap.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {} }
   document.getElementById('sent-counter').textContent =
-    ordinal(curSentIdx) + ' (' + (curSentIdx + 1) + ' / ' + lang.sents.length + ')' +
+    cardCounterText(lang) +
     (seq.active ? (seq.mode === 'playpart' ? ' · ▶ 이번 편 이어 듣기' : (seq.mode === 'playcourse' ? ' · ▶ 전체 회차 이어 듣기' : ' · ▶ 연속 재생 중')) : '');
 
   var isKo = lang.code === 'ko';
@@ -892,6 +994,8 @@ function renderCard() {
       '</div>'
     : '';
 
+  var qaPair = qaPairHtml(qaPairInfo(lang, curSentIdx));
+
   document.getElementById('card-body').innerHTML =
     '<div class="card-top">' +
       '<span>' + esc(STORY.id) + ' · ' + esc(lang.name) + ' (' + esc(lang.native) + ')</span>' +
@@ -905,6 +1009,7 @@ function renderCard() {
       '</span></div>' +
     trad +
     pyBox +
+    qaPair +
     (isKo ? '' :
       '<div class="box">' +
         '<div class="box-label">순수 한글 발음 — 끊어읽기/강세 (클릭 시 표시/숨김)</div>' +
@@ -935,12 +1040,16 @@ function setSent(i) {
   renderCard();
 }
 function prevSent() {
-  var len = curLang().sents.length;
-  setSent((curSentIdx - 1 + len) % len);
+  var list = qaIndices();
+  var p = list.indexOf(curSentIdx);
+  p = (p <= 0) ? (list.length - 1) : (p - 1);
+  setSent(list[p]);
 }
 function nextSent() {
-  var len = curLang().sents.length;
-  setSent((curSentIdx + 1) % len);
+  var list = qaIndices();
+  var p = list.indexOf(curSentIdx);
+  p = (p === -1 || p >= list.length - 1) ? 0 : (p + 1);
+  setSent(list[p]);
 }
 
 /* ---------- 이어 듣기 (전체 / 이번 편 a→b→c / 전체 회차 → 23a) ---------- */
@@ -1150,7 +1259,7 @@ function stopAll() {
   speakToken++;
   updateSeqButtons();
   var counter = document.getElementById('sent-counter');
-  if (counter && STORY && curLang()) counter.textContent = ordinal(curSentIdx) + ' (' + (curSentIdx + 1) + ' / ' + curLang().sents.length + ')';
+  if (counter && STORY && curLang()) counter.textContent = cardCounterText(curLang());
 }
 
 /* ---------- 배속 ---------- */
