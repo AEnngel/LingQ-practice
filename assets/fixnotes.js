@@ -23,6 +23,7 @@
     if (/\/us-sports-quiz\//.test(p)) return '미국 스포츠 퀴즈';
     if (/\/parliament\//.test(p)) return '의회 하이라이트';
     if (/\/odyssey\//.test(p)) return '오디세이 읽기';
+    if (/\/adverbs-b1\//.test(p)) return 'B1 부사 30';
     return '미니스토리';
   })();
 
