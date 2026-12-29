@@ -5,7 +5,7 @@ GitHub 언어 목록을 기준으로 만든 주한 대사관 목록에서, 존�
 - 제외: 그리스, 남아프리카공화국, 일본
 - 중국 대사관 대신 상하이 공식 계정과 주한 타이베이 대표부(대만)를 확인합니다.
 - 매일 오전에 확인하고, 새로운 오퍼가 나오면 이 파일에 추가합니다.
-- 마지막 업데이트: 2026-12-28
+- 마지막 업데이트: 2026-12-29
 
 ## 스웨덴 Work in Sweden 확인 결과
 
@@ -17,6 +17,8 @@ GitHub 언어 목록을 기준으로 만든 주한 대사관 목록에서, 존�
 
 | 날짜 | 마감날짜 | 업무 | 나라 | 오퍼 | 링크 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 확인 | 미확인 | 생명과학 실험 연구 | 스웨덴(웁살라 근무) | Randstad Scientist (생명과학 실험실, PCR·PEA, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/scientist-31893468/ |
+| 2026-12-29 확인 | 미확인 | 바이오인포매틱스·종양 진단 연구 | 스웨덴(웁살라 근무) | Randstad Bioinformatician, Data Scientist (종양·분자진단, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/bioinformatician-data-scientist-31892552/ |
 | 2026-12-23 | 미확인 | Medical Science Liaison | 덴마크(한국 근무) | ICON(노보노디스크 전담) Medical Science Liaison (한국 재택) | https://careers.Iconplc.Com/job/south-korea/medical-science-liaison/3784/48017113408 |
 | 2026-12-21 | 미확인(채용 시 마감) | 임상시험 운영 행정지원 | 미국(한국 근무) | 존슨앤존슨 Innovative Medicine Associate Administrative Assistant, Global Clinical Operations (서울, 1년 계약) | https://www.linkedin.com/jobs/view/innovative-medicine-associate-administrative-assistant-at-johnson-johnson-innovative-medicine-4505143828 |
 | 2026-12-28 확인 | 2027-01-10 | 신약 연구 | 스웨덴(룬드 근무) | Camurus Research Scientist (제형개발, 룬드) | https://jobs.workinsweden.com/jobs/research-scientist-31881483/ |
@@ -41,6 +43,8 @@ GitHub 언어 목록을 기준으로 만든 주한 대사관 목록에서, 존�
 
 | 날짜 | 마감날짜 | 업무 | 나라 | 오퍼 | 링크 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 확인 | 미확인 | 생명과학 실험 연구 | 스웨덴(웁살라 근무) | Randstad Scientist (생명과학 실험실, PCR·PEA, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/scientist-31893468/ |
+| 2026-12-29 확인 | 미확인 | 바이오인포매틱스·종양 진단 연구 | 스웨덴(웁살라 근무) | Randstad Bioinformatician, Data Scientist (종양·분자진단, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/bioinformatician-data-scientist-31892552/ |
 | 2026-12-23 | 미확인 | Medical Science Liaison | 덴마크(한국 근무) | ICON(노보노디스크 전담) Medical Science Liaison (한국 재택) | https://careers.Iconplc.Com/job/south-korea/medical-science-liaison/3784/48017113408 |
 | 2026-12-21 | 미확인(채용 시 마감) | 임상시험 운영 행정지원 | 미국(한국 근무) | 존슨앤존슨 Innovative Medicine Associate Administrative Assistant, Global Clinical Operations (서울, 1년 계약) | https://www.linkedin.com/jobs/view/innovative-medicine-associate-administrative-assistant-at-johnson-johnson-innovative-medicine-4505143828 |
 | 2026-12-28 확인 | 2027-01-10 | 신약 연구 | 스웨덴(룬드 근무) | Camurus Research Scientist (제형개발, 룬드) | https://jobs.workinsweden.com/jobs/research-scientist-31881483/ |
@@ -76,11 +80,15 @@ GitHub 언어 목록을 기준으로 만든 주한 대사관 목록에서, 존�
 | 미확인 | 2026-12-16 | Medical Science Liaison | 미국(한국 근무) | 일라이릴리 Oncology MSL (1yr contract, 서울) | https://www.yoinka.com/jobs/49e63979-5a92-445d-af01-a8953431a73c |
 | 미확인 | 2026-11-04 | 외부혁신·신약개발 파이프라인 | 미국(한국 근무) | 존슨앤존슨 Innovative Medicine Director, Search & Evaluate Asia Pacific (서울) | https://www.linkedin.com/jobs/view/director-search-evaluate-asia-pacific-at-johnson-johnson-innovative-medicine-4486845896 |
 | 미확인(사전공고) | 2026-12-21 확인 | 치료제 전달 바이오 연구 | 영국·한국 공동 | UKRI/MRC–NRF UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain | https://www.ukri.org/opportunity/uk-korea-collaboration-engineering-biology-for-precision-therapeutic-delivery-to-the-brain/ |
+| 미확인 | 2026-12-29 확인 | 생명과학 실험 연구 | 스웨덴(웁살라 근무) | Randstad Scientist (생명과학 실험실, PCR·PEA, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/scientist-31893468/ |
+| 미확인 | 2026-12-29 확인 | 바이오인포매틱스·종양 진단 연구 | 스웨덴(웁살라 근무) | Randstad Bioinformatician, Data Scientist (종양·분자진단, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/bioinformatician-data-scientist-31892552/ |
 
 ## 업무별
 
 | 업무 | 날짜 | 마감날짜 | 나라 | 오퍼 | 링크 |
 | --- | --- | --- | --- | --- | --- |
+| 생명과학 실험 연구 | 2026-12-29 확인 | 미확인 | 스웨덴(웁살라 근무) | Randstad Scientist (생명과학 실험실, PCR·PEA, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/scientist-31893468/ |
+| 바이오인포매틱스·종양 진단 연구 | 2026-12-29 확인 | 미확인 | 스웨덴(웁살라 근무) | Randstad Bioinformatician, Data Scientist (종양·분자진단, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/bioinformatician-data-scientist-31892552/ |
 | Medical Science Liaison | 2026-12-23 | 미확인 | 덴마크(한국 근무) | ICON(노보노디스크 전담) Medical Science Liaison (한국 재택) | https://careers.Iconplc.Com/job/south-korea/medical-science-liaison/3784/48017113408 |
 | 임상시험 운영 행정지원 | 2026-12-21 | 미확인(채용 시 마감) | 미국(한국 근무) | 존슨앤존슨 Innovative Medicine Associate Administrative Assistant, Global Clinical Operations (서울, 1년 계약) | https://www.linkedin.com/jobs/view/innovative-medicine-associate-administrative-assistant-at-johnson-johnson-innovative-medicine-4505143828 |
 | 신약 연구 | 2026-12-28 확인 | 2027-01-10 | 스웨덴(룬드 근무) | Camurus Research Scientist (제형개발, 룬드) | https://jobs.workinsweden.com/jobs/research-scientist-31881483/ |
@@ -101,6 +109,8 @@ GitHub 언어 목록을 기준으로 만든 주한 대사관 목록에서, 존�
 
 | 나라 | 날짜 | 마감날짜 | 업무 | 오퍼 | 링크 |
 | --- | --- | --- | --- | --- | --- |
+| 스웨덴(웁살라 근무) | 2026-12-29 확인 | 미확인 | 생명과학 실험 연구 | Randstad Scientist (생명과학 실험실, PCR·PEA, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/scientist-31893468/ |
+| 스웨덴(웁살라 근무) | 2026-12-29 확인 | 미확인 | 바이오인포매틱스·종양 진단 연구 | Randstad Bioinformatician, Data Scientist (종양·분자진단, 웁살라, 6개월) | https://jobs.workinsweden.com/jobs/bioinformatician-data-scientist-31892552/ |
 | 덴마크(한국 근무) | 2026-12-23 | 미확인 | Medical Science Liaison | ICON(노보노디스크 전담) Medical Science Liaison (한국 재택) | https://careers.Iconplc.Com/job/south-korea/medical-science-liaison/3784/48017113408 |
 | 미국(한국 근무) | 2026-12-21 | 미확인(채용 시 마감) | 임상시험 운영 행정지원 | 존슨앤존슨 Innovative Medicine Associate Administrative Assistant, Global Clinical Operations (서울, 1년 계약) | https://www.linkedin.com/jobs/view/innovative-medicine-associate-administrative-assistant-at-johnson-johnson-innovative-medicine-4505143828 |
 | 스웨덴(룬드 근무) | 2026-12-28 확인 | 2027-01-10 | 신약 연구 | Camurus Research Scientist (제형개발, 룬드) | https://jobs.workinsweden.com/jobs/research-scientist-31881483/ |
