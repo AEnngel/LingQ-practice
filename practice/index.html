@@ -745,12 +745,18 @@ var audioIdx=null, plusBase='https://aenngel.github.io/LingQ-PRactice_Plus/audio
    lq_base 가 열리지 않으면 같은 파일을 lq_mirror(jsDelivr)에서 한 번 더 시도한다. */
 var lqBase='https://aenngel.github.io/LQ-file/audio/';
 var lqMirror='https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/audio/';
+/* hashes — 원래 이 저장소 audio/<언어>/ 에 두던 음원. 2026-12-18에 LQ-file lqp-audio/ 로 옮겼다.
+   hashes_base 가 열리지 않으면 같은 파일을 hashes_mirror(jsDelivr)에서 한 번 더 시도한다. */
+var audioLocalBase='https://raw.githubusercontent.com/AEnngel/LQ-file/main/lqp-audio/';
+var audioLocalMirror='https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/lqp-audio/';
 function loadAudioIdx(){
   return fetchJSON('../audio/index.json').then(function(j){
     if(!j||!j.hashes) return;
     if(j.plus_base) plusBase=j.plus_base;
     if(j.lq_base) lqBase=j.lq_base;
     if(j.lq_mirror) lqMirror=j.lq_mirror;
+    if(j.hashes_base) audioLocalBase=j.hashes_base;
+    if(j.hashes_mirror) audioLocalMirror=j.hashes_mirror;
     var h={},p={},l={},i,c,arr;
     for(c in j.hashes){ if(!j.hashes.hasOwnProperty(c)) continue; arr=j.hashes[c]||[]; var set={};
       for(i=0;i<arr.length;i++) set[arr[i]]=1; h[c]=set; }
@@ -787,7 +793,7 @@ function audioUrlFor(text,code){
   if(!audioIdx||!AUDIO_CODES[code]||!text) return null;
   var h=fnv1a(normSpeech(buildSpeechText(text,code)));
   var set=audioIdx.h[code];
-  if(set&&set[h]) return '../audio/'+code+'/'+h+'.mp3';
+  if(set&&set[h]) return audioLocalBase+code+'/'+h+'.mp3';
   var ps=audioIdx.p[code];
   if(ps&&ps[h]) return plusBase+code+'/'+h+'.mp3';
   var ls=audioIdx.l&&audioIdx.l[code];
@@ -818,9 +824,12 @@ function playUrl0(url,rate,onEnd,onErr,allowMirror){
   var a=getPlayer(); var tok=++playerToken;
   var fail=function(){
     if(tok!==playerToken) return;
-    /* LQ-file Pages 음원이 열리지 않으면 같은 파일을 미러(jsDelivr)에서 한 번 더 */
-    if(allowMirror && lqMirror && lqMirror!==lqBase && url.indexOf(lqBase)===0){
-      playUrl0(lqMirror+url.slice(lqBase.length), rate, onEnd, onErr, false);
+    /* LQ-file 음원이 열리지 않으면 같은 파일을 미러(jsDelivr)에서 한 번 더 */
+    var mir=null;
+    if(audioLocalMirror && audioLocalMirror!==audioLocalBase && url.indexOf(audioLocalBase)===0) mir=audioLocalMirror+url.slice(audioLocalBase.length);
+    else if(lqMirror && lqMirror!==lqBase && url.indexOf(lqBase)===0) mir=lqMirror+url.slice(lqBase.length);
+    if(allowMirror && mir){
+      playUrl0(mir, rate, onEnd, onErr, false);
       return;
     }
     if(onErr) onErr();
