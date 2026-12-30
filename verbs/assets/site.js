@@ -163,7 +163,7 @@ function toast(msg, ms) {
    2호(LingQ-PRactice_Plus)로 옮긴 음원은 index.json 의 "plus"/"plus_base" 를 본다(1호 index.html audioUrlFor 와 같은 순서). */
 const AUDIO_BASE = '../audio/';
 /* 2호 저장소 audio/ 기본 주소 — index.json 의 plus_base 가 있으면 그 값으로 덮어쓴다 */
-const PLUS_AUDIO_BASE = 'https://aenngel.github.io/LingQ-PRactice_Plus/audio/';
+const PLUS_AUDIO_BASE = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/audio/';
 /* 옛 26lang-quiz 쪽 음원(ga·cy)도 함께 본다 — 루트에 없을 때만 */
 const QUIZ_AUDIO_DIR = { 'ga': 'ga', 'cy': 'cy' };
 const QUIZ_AUDIO_BASE = '../26lang-quiz/audio/';
