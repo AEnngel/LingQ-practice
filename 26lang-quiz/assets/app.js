@@ -955,7 +955,7 @@ function fmtSize(b) {
 function splitPron(pron) {
   if (!pron) return { base: '', tone: '' };
   let m = pron.match(/^(.*?)\s*\(([^()]*)\)\s*$/);
-  if (m && /[\u0100-\u01ff]/.test(m[2])) return { base: m[1], tone: m[2] };
+  if (m && /[\u00c0-\u01ff]/.test(m[2])) return { base: m[1], tone: m[2] };
   const parts = pron.split(/\s+·\s+/);
   if (parts.length === 2 && /[¹²³⁴⁵⁶]/.test(parts[1])) return { base: parts[0], tone: parts[1] };
   return { base: pron, tone: '' };
