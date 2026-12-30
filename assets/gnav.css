@@ -124,3 +124,8 @@ nav.gnav.gnav-11 a.gnav-drama{position:static;grid-column:3;grid-row:4;width:aut
 
 /* ── 📚 B1 부사 30개 추가 — 항목이 12개인 화면(드라마 포함 13) — 3칸 × 4줄을 꽉 채운다 */
 nav.gnav.gnav-12 > a:nth-child(10):not(.gnav-drama){grid-column:auto}
+
+/* ── 📘 고급 영단어 37개 추가 — 항목이 13개인 화면(드라마 포함 14) —
+   4줄은 3칸씩, 마지막 5번째 줄은 새 항목 하나가 3칸을 꽉 채운다 */
+nav.gnav.gnav-13 > a:nth-child(10):not(.gnav-drama){grid-column:auto}
+nav.gnav.gnav-13 > a:nth-child(13):not(.gnav-drama){grid-column:1 / 4}
