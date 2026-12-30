@@ -133,9 +133,10 @@
     <ol class="list" id="list-adv"></ol>
   </section>
 
-  <p class="foot">고급 영단어 37개 · 정적 페이지(자동 업데이트 없음) · 목록 출처: X @ingiIizdiIim (Oxford 5000 C1 25개) · X @hermionyyye (고급스럽게 들리는 영단어 12개 · PT.6) · 음성: 기기 영국식 영어(en-GB) TTS</p>
+  <p class="foot">고급 영단어 37개 · 정적 페이지(자동 업데이트 없음) · 목록 출처: X @ingiIizdiIim (Oxford 5000 C1 25개) · X @hermionyyye (고급스럽게 들리는 영단어 12개 · PT.6) · 음성: 영국식 RP 여성 MP3(en-GB-SoniaNeural · Edge TTS) jsDelivr CDN · 실패 시 기기 en-GB TTS</p>
 </main>
 
+<audio id="aw-audio" preload="auto" playsinline webkit-playsinline style="position:fixed;left:-10px;top:-10px;width:1px;height:1px;opacity:0;pointer-events:none"></audio>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -171,7 +172,7 @@
   ];
   var ADVANCED = [
     [1,'exquisite','익스[강]퀴짓','매우 아름다운, 정교한','She wore an exquisite silk dress to the party.','그녀는 파티에 매우 아름다운 실크 드레스를 입고 갔다.'],
-    [2,'fortuitous','f포-[강]튜이투스','우연히 생긴, 뜻밖의 행운인','Their meeting at the café was purely fortuitous.','카페에서의 그들의 만남은 순전히 우연이었다.'],
+    [2,'fortuitous','f포-[강]튜-이투스','우연히 생긴, 뜻밖의 행운인','Their meeting at the café was purely fortuitous.','카페에서의 그들의 만남은 순전히 우연이었다.'],
     [3,'gregarious','그리[강]게어리어스','사교적인, 어울리기 좋아하는','My sister is gregarious and makes friends easily.','내 여동생은 사교적이라 쉽게 친구를 사귄다.'],
     [4,'imminent','[강]이미넌트','임박한, 곧 닥칠','Dark clouds warned us that a storm was imminent.','먹구름은 폭풍이 임박했음을 알려 주었다.'],
     [5,'inadvertent','인어드[강]v버-턴트','의도치 않은, 부주의한','An inadvertent mistake in the report caused confusion.','보고서에 있는 의도치 않은 실수 때문에 혼란이 생겼다.'],
@@ -248,15 +249,20 @@
     tabAdv.setAttribute('aria-selected', ox ? 'false' : 'true');
     secOx.hidden = !ox;
     secAdv.hidden = ox;
-    if (supported){ try { synth.cancel(); } catch (e) { } setPlaying(null); }
+    stopAudio();
   }
   tabOx.addEventListener('click', function(){ selectTab('oxford'); });
   tabAdv.addEventListener('click', function(){ selectTab('adv'); });
 
-  /* ---------------------------------------------------------------- 발음 듣기 (en-GB) */
+  /* ---------------------------------------------------------------- 발음 듣기
+     jsDelivr CDN MP3(영국식 RP 여성 음성, en-GB-SoniaNeural) → 실패 시 raw.githubusercontent 미러
+     → 그래도 실패하면 기기 영국식 영어(en-GB) TTS(speechSynthesis)로 읽는다. */
+  var AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/advanced-words/audio/';
+  var AUDIO_MIRROR = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/advanced-words/audio/';
+  var audioEl = document.getElementById('aw-audio');
   var synth = window.speechSynthesis;
   var supported = !!synth && typeof SpeechSynthesisUtterance === 'function';
-  var voices = [], curBtn = null, toastTimer = 0;
+  var voices = [], curBtn = null, toastTimer = 0, playToken = 0;
   var toastEl = document.getElementById('toast');
   function toast(msg, ms){
     if (!toastEl) return;
@@ -308,26 +314,76 @@
     curBtn = btn || null;
     if (curBtn) curBtn.classList.add('playing');
   }
-  function say(text, kind, btn){
+  /* 01-abolish.mp3 · 01-abolish-ex.mp3 — 페이지 데이터 순서(Oxford 25 + 고급 12 = 37)의 전역 번호 */
+  function audioName(gi, kind){
+    var w = ALL[gi];
+    if (!w) return '';
+    var g = gi + 1;
+    return (g < 10 ? '0' : '') + g + '-' + w[1] + (kind === 'ex' ? '-ex' : '') + '.mp3';
+  }
+  function audioUrl(gi, kind, mirror){
+    return (mirror ? AUDIO_MIRROR : AUDIO_BASE) + audioName(gi, kind);
+  }
+  function clearAudio(){
+    var a = audioEl;
+    if (!a) return;
+    try { a.onended = null; a.onerror = null; } catch (e) { }
+    try { a.pause(); } catch (e) { }
+    try { a.removeAttribute('src'); a.load(); } catch (e) { }
+  }
+  function stopAudio(){
+    playToken++;
+    clearAudio();
+    if (supported){ try { synth.cancel(); } catch (e) { } }
+    setPlaying(null);
+  }
+  function isPlayingNow(){
+    if (audioEl && audioEl.src && !audioEl.paused && !audioEl.ended) return true;
+    return !!(supported && (synth.speaking || synth.pending));
+  }
+  function speakTTS(text, kind, btn, token){
     if (!supported){ toast('이 브라우저에서는 발음 듣기를 지원하지 않아요.'); return; }
-    if (curBtn === btn && (synth.speaking || synth.pending)){
-      try { synth.cancel(); } catch (e) { }
-      setPlaying(null);
-      return;
-    }
     try { synth.cancel(); } catch (e) { }
     var u = new SpeechSynthesisUtterance(text);
     var v = pickVoice();
     if (v){ u.voice = v; u.lang = v.lang || 'en-GB'; } else { u.lang = 'en-GB'; }
     u.rate = (kind === 'word') ? 0.9 : 1.0;
     u.pitch = 1;
-    u.onstart = function(){ setPlaying(btn); };
-    u.onend = function(){ if (curBtn === btn) setPlaying(null); };
-    u.onerror = function(){ if (curBtn === btn) setPlaying(null); };
+    u.onstart = function(){ if (token === playToken) setPlaying(btn); };
+    u.onend = function(){ if (token === playToken && curBtn === btn) setPlaying(null); };
+    u.onerror = function(){ if (token === playToken && curBtn === btn) setPlaying(null); };
     setPlaying(btn);
     setTimeout(function(){
+      if (token !== playToken) return;
       try { synth.speak(u); } catch (e) { setPlaying(null); toast('소리를 재생하지 못했어요. 화면을 한 번 더 눌러 보세요.'); }
     }, 60);
+  }
+  function playMp3(url, gi, kind, text, btn, token, mirror){
+    var a = audioEl;
+    if (!a){ speakTTS(text, kind, btn, token); return; }
+    a.onended = function(){
+      if (token !== playToken) return;
+      clearAudio();
+      setPlaying(null);
+    };
+    a.onerror = function(){
+      if (token !== playToken) return;
+      clearAudio();
+      if (!mirror){
+        playMp3(audioUrl(gi, kind, true), gi, kind, text, btn, token, true);
+      } else {
+        setPlaying(null);
+        toast('음원을 불러오지 못해 기기 음성으로 읽어요.');
+        speakTTS(text, kind, btn, token);
+      }
+    };
+    try { a.pause(); } catch (e) { }
+    try { a.currentTime = 0; } catch (e) { }
+    a.src = url;
+    var p = null;
+    try { p = a.play(); } catch (e) { p = null; }
+    if (p && p.then) p.then(function(){ if (token === playToken) setPlaying(btn); }).catch(function(){ /* onerror가 이어서 처리 */ });
+    setPlaying(btn);
   }
   document.addEventListener('click', function(e){
     var b = e.target && e.target.closest ? e.target.closest('button[data-kind]') : null;
@@ -336,7 +392,15 @@
     var kind = b.getAttribute('data-kind');
     var w = ALL[i];
     if (!w) return;
-    say(kind === 'word' ? w[1] : w[4], kind, b);
+    /* 재생 중 같은 버튼을 다시 누르면 정지 */
+    if (curBtn === b && isPlayingNow()){
+      stopAudio();
+      return;
+    }
+    stopAudio();
+    var token = playToken;
+    var text = kind === 'word' ? w[1] : w[4];
+    playMp3(audioUrl(i, kind, false), i, kind, text, b, token, false);
   });
   /* 첫 터치에서 음성 엔진 깨우기(안드로이드·삼성 인터넷에서 첫 발화가 묻히는 경우 대비) */
   var woken = false;
@@ -346,7 +410,7 @@
     try { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.rate = 2; synth.speak(u); } catch (e) { }
   }
   document.addEventListener('pointerdown', wake, { once: true, passive: true });
-  document.addEventListener('visibilitychange', function(){ if (document.hidden && supported){ try { synth.cancel(); } catch (e) { } setPlaying(null); } });
+  document.addEventListener('visibilitychange', function(){ if (document.hidden) stopAudio(); });
 })();
 </script>
 <script src="../assets/fixnotes.js?v=5"></script>
