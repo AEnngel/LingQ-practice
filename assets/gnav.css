@@ -129,3 +129,8 @@ nav.gnav.gnav-12 > a:nth-child(10):not(.gnav-drama){grid-column:auto}
    4줄은 3칸씩, 마지막 5번째 줄은 새 항목 하나가 3칸을 꽉 채운다 */
 nav.gnav.gnav-13 > a:nth-child(10):not(.gnav-drama){grid-column:auto}
 nav.gnav.gnav-13 > a:nth-child(13):not(.gnav-drama){grid-column:1 / 4}
+
+/* ── 📐 추가 공부(영문법 19규칙 · 라틴어 6개 격) 추가 — 항목이 14개인 화면(드라마 포함 15) —
+   5번째 줄은 새 항목 두 개가 나란히 채운다: [📘 고급 단어] [📐 추가 공부(2칸)] */
+nav.gnav.gnav-14 > a:nth-child(10):not(.gnav-drama){grid-column:auto}
+nav.gnav.gnav-14 > a:nth-child(14):not(.gnav-drama){grid-column:2 / 4}

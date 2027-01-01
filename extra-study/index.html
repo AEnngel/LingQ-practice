@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>추가 공부 — 영문법 19규칙 · 라틴어 6개 격(퀴즈) | 30개 언어 학습</title>
+<meta name="description" content="추가 공부 — 영문법 19규칙(LESS vs. FEWER, WHO vs. WHOM, OXFORD COMMA …) 영국식 RP 한글 발음·예문·듣기 + 라틴어 6개 격(puella) 한눈에 보기·미니 퀴즈·독학 로드맵.">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📐</text></svg>">
+<link rel="stylesheet" href="../assets/gnav.css?v=9">
+<style>
+  :root{
+    --bg:#f5f3ee; --card:#ffffff; --ink:#1d2330; --ink2:#5b6473; --ink3:#8b93a1;
+    --line:#e4e0d8; --accent:#1f4f8b; --accent-soft:#e7eefb;
+    --shadow:0 1px 2px rgba(20,30,50,.05),0 6px 18px rgba(20,30,50,.05);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+  body{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+  button{font:inherit;color:inherit;cursor:pointer}
+  .top{position:sticky;top:var(--gnav-h,40px);z-index:40;background:rgba(255,255,255,.96);
+    border-bottom:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .hin{max-width:760px;margin:0 auto;padding:9px 14px 8px}
+  h1{margin:0;font-size:1.04rem;font-weight:800;letter-spacing:-.01em;color:var(--accent)}
+  .sub{margin:2px 0 0;font-size:.74rem;color:var(--ink2);line-height:1.45}
+  main{max-width:760px;margin:12px auto 0;padding:0 12px}
+  .legend{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;
+    margin-bottom:10px;font-size:.78rem;color:var(--ink2);line-height:1.6}
+  .legend b{color:var(--ink)}
+  .tabs{display:flex;gap:8px;margin-bottom:10px}
+  .tab{flex:1 1 0;min-width:0;border:1px solid var(--line);background:#fff;border-radius:12px;
+    padding:9px 4px 8px;font-size:.86rem;font-weight:800;color:var(--ink);line-height:1.3;
+    box-shadow:var(--shadow);text-align:center}
+  .tab .tl{display:block;font-size:.82rem;font-weight:800;white-space:nowrap;letter-spacing:-.03em}
+  .tab .tn{display:block;font-size:.72rem;font-weight:700;color:var(--ink2);margin-top:2px;letter-spacing:-.02em}
+  .tab[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .tab[aria-selected="true"] .tn{color:#dbe8fb}
+  .tab:active{filter:brightness(.96)}
+  .sec[hidden]{display:none}
+  .list{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:11px 13px 12px;box-shadow:var(--shadow)}
+  .crow{display:flex;align-items:center;gap:8px}
+  .num{flex:none;min-width:24px;font-size:.76rem;font-weight:800;color:var(--accent);
+    background:var(--accent-soft);border-radius:7px;padding:2px 5px;text-align:center;
+    font-variant-numeric:tabular-nums}
+  .en{flex:1 1 auto;min-width:0;font-size:1.08rem;font-weight:800;letter-spacing:-.01em;
+    word-break:break-word;line-height:1.25}
+  .ko{margin-top:4px;font-size:.94rem;color:var(--ink);font-weight:700;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}
+  .desc{margin:6px 0 0;font-size:.87rem;color:var(--ink2);line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+  .note{margin:7px 0 0;padding:7px 9px;background:#fff8e6;border:1px solid #f1dfb0;border-radius:9px;
+    font-size:.81rem;color:#6b4e12;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+  .ex{margin-top:8px;padding:8px 10px;background:#faf9f6;border:1px solid var(--line);border-radius:10px}
+  .ex-en{display:flex;align-items:flex-start;gap:6px;font-size:.95rem;font-weight:600;
+    color:var(--ink);line-height:1.45}
+  .ex-en .tx{flex:1 1 auto;min-width:0;word-break:break-word}
+  .say-mini{flex:none;border:1px solid var(--line);background:#fff;border-radius:8px;
+    padding:1px 7px;font-size:.84rem;line-height:1.4}
+  .say-mini.playing{background:#fde68a;border-color:#f59e0b;color:#78350f}
+  .ex .pron{margin:3px 0 0;font-size:.96rem;font-weight:600;color:#1d4ed8;line-height:1.45;
+    word-break:break-word}
+  .pron-stress{color:#7c3aed;font-weight:800;text-decoration:underline;
+    text-decoration-thickness:2px;text-underline-offset:3px}
+  .ex-ko{margin:3px 0 0;font-size:.85rem;color:var(--ink2);line-height:1.45;
+    word-break:keep-all;overflow-wrap:anywhere}
+  .mark{flex:none;font-size:.7rem;font-weight:800;border-radius:6px;padding:1px 6px;line-height:1.55;white-space:nowrap}
+  .mark.ok{background:#dcfce7;color:#166534}
+  .mark.no{background:#fee2e2;color:#991b1b}
+  .mark.tag{background:var(--accent-soft);color:var(--accent)}
+  .src{margin:0 0 9px;padding:8px 11px;background:#fff;border:1px dashed var(--line);border-radius:10px;
+    font-size:.76rem;color:var(--ink2);line-height:1.55}
+  .src b{color:var(--ink)}
+  .src a{color:var(--accent);text-decoration:none;font-weight:700}
+  .h2{margin:16px 2px 8px;font-size:.94rem;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+  .h2:first-child{margin-top:0}
+  .casegrid{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .case .crow{gap:7px}
+  .cname{font-size:1.04rem;font-weight:800;letter-spacing:-.01em}
+  .role{font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);
+    border-radius:999px;padding:2px 8px;line-height:1.5;white-space:nowrap}
+  .latrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:5px}
+  .lat{font-size:1.14rem;font-weight:800;letter-spacing:.01em;color:var(--ink)}
+  .lpron{font-size:1.0rem;font-weight:600;color:#1d4ed8}
+  .lko{margin-top:2px;font-size:.9rem;font-weight:700;color:var(--ink)}
+  .lat .long{color:#7c3aed;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .qlist{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+  .q{padding-top:10px;border-top:1px solid var(--line)}
+  .q:first-child{padding-top:0;border-top:0}
+  .qt{margin:0 0 7px;font-size:.92rem;font-weight:700;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+  .opts{display:grid;gap:6px}
+  .opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#faf9f6;
+    border-radius:10px;padding:8px 11px;font-size:.89rem;font-weight:600;line-height:1.45;color:var(--ink)}
+  .opt:active{filter:brightness(.96)}
+  .opt.right{background:#dcfce7;border-color:#86efac;color:#14532d;font-weight:800}
+  .opt.wrong{background:#fee2e2;border-color:#fca5a5;color:#7f1d1d}
+  .opt.dim{opacity:.55}
+  .fb{margin:7px 0 0;padding:7px 10px;border-radius:9px;font-size:.84rem;line-height:1.5;
+    background:var(--accent-soft);color:#17365f;word-break:keep-all;overflow-wrap:anywhere}
+  .fb[hidden]{display:none}
+  table.map{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.82rem;line-height:1.45}
+  table.map th,table.map td{border:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top;
+    word-break:keep-all;overflow-wrap:anywhere}
+  table.map th{background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.78rem}
+  table.map td.stg{font-weight:800;color:var(--ink);white-space:nowrap}
+  table.map td.hrs{font-weight:700;color:var(--ink2)}
+  .links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .links li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;box-shadow:var(--shadow)}
+  .links a{color:var(--accent);font-weight:800;text-decoration:none;font-size:.92rem;word-break:break-all}
+  .links p{margin:3px 0 0;font-size:.8rem;color:var(--ink2);line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+  .foot{max-width:760px;margin:16px auto 0;padding:0 4px;font-size:.72rem;color:var(--ink3);line-height:1.6}
+  .toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);
+    max-width:min(92vw,420px);background:#1b2a4a;color:#fff;padding:9px 13px;border-radius:10px;
+    font-size:.8rem;font-weight:600;line-height:1.45;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9999}
+  .toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<nav class="gnav gnav-14" aria-label="학습 도구 이동">
+  <a href="../"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
+  <a href="../26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
+  <a href="../verbs/"><span class="gi">🔤</span><span class="gt">동사 변화</span></a>
+  <a href="../phrasal-verbs/"><span class="gi">🧩</span><span class="gt">구동사</span></a>
+  <a href="../rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
+  <a href="../adverbs-b1/"><span class="gi">📚</span><span class="gt">부사 30</span></a>
+  <a href="https://aenngel.github.io/LingQ-PRactice_Plus/us-sports-quiz/"><span class="gi">🏈</span><span class="gt">미국 스포츠</span></a>
+  <a href="../odyssey/"><span class="gi">📜</span><span class="gt">오디세이</span></a>
+  <a href="https://aenngel.github.io/LingQ-PRactice_Plus/parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="https://aenngel.github.io/LingQ-PRactice_Plus/video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+  <a href="https://aenngel.github.io/LingQ-PRactice_Plus/typing/"><span class="gi">⌨️</span><span class="gt">영어 타자</span></a>
+  <a href="../practice/"><span class="gi">🎯</span><span class="gt">연습장</span></a>
+  <a href="../advanced-words/"><span class="gi">📘</span><span class="gt">고급 단어</span></a>
+  <a href="../extra-study/" aria-current="page"><span class="gi">📐</span><span class="gt">추가 공부</span></a>
+  <a class="gnav-drama" href="https://aenngel.github.io/-Inside-Actor/drama/" title="3호 · 드라마 대본"><span class="gi">🎭</span><span class="gt">드라마</span></a>
+</nav>
+<script>
+(function(){
+  var n=document.querySelector('.gnav'); if(!n) return;
+  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
+  set();
+  window.addEventListener('resize', set);
+  window.addEventListener('orientationchange', set);
+  window.addEventListener('load', set);
+  if (window.visualViewport) { window.visualViewport.addEventListener('resize', set); }
+})();
+</script>
+
+<header class="top">
+  <div class="hin">
+    <h1>📐 추가 공부</h1>
+    <p class="sub">영문법 19규칙 · 라틴어 6개 격 &amp; 미니 퀴즈 · 영국식 RP 발음 · 🔊 예문 듣기</p>
+  </div>
+</header>
+
+<main>
+  <div class="tabs" role="tablist" aria-label="추가 공부 선택">
+    <button class="tab" type="button" role="tab" id="tab-grammar" aria-selected="true" aria-controls="sec-grammar"><span class="tl">📐 영문법 19규칙</span><span class="tn">19개 · 영국식 RP</span></button>
+    <button class="tab" type="button" role="tab" id="tab-latin" aria-selected="false" aria-controls="sec-latin"><span class="tl">🏛️ 라틴어 6개 격</span><span class="tn">puella · 퀴즈 3문제</span></button>
+  </div>
+
+  <!-- ================= 영문법 19규칙 ================= -->
+  <section class="sec" id="sec-grammar" role="tabpanel" aria-labelledby="tab-grammar">
+    <div class="legend">
+      <b>발음 표기</b> — 100% 한글, 영국식 RP. <span class="pron-stress">보라색 굵은 밑줄</span>은 강세 음절 1글자, 음절 뒤 <b>-</b>는 장음, <b>v</b>·<b>f</b>는 영어 v·f 소리예요. 예문 옆 <b>🔊</b>를 누르면 기기 영국식 영어(en-GB) 음성으로 읽어 줘요.
+    </div>
+    <p class="src">출처 · 사진 <b>“25 GRAMMAR RULES They Never Taught You in School”</b> 1~19번 (AI 오타 교정: smoll→small, SINQULAR→singular, 3↓→3+, Whoseø→Whose, (HOST) 삭제)</p>
+    <ol class="list" id="grammar-list"></ol>
+  </section>
+
+  <!-- ================= 라틴어 6개 격 ================= -->
+  <section class="sec" id="sec-latin" role="tabpanel" aria-labelledby="tab-latin" hidden>
+    <div class="legend">
+      <b>라틴어는 단어 끝이 ‘조사’ 역할</b>을 해요. 한국어의 ‘이/가 · 의 · 에게 · 을/를 · 로/와 · 야’가 단어 끝에 붙는다고 생각하면 쉬워요. 발음은 고전식 기준, 100% 순수 한글이고 음절 뒤 <b>-</b>는 길게 끄는 소리예요.
+    </div>
+
+    <h2 class="h2">🏛️ 라틴어 6개 격 — puella (소녀)</h2>
+    <ol class="casegrid" id="case-list"></ol>
+    <p class="src" style="margin-top:9px">같은 모양, 다른 역할 — <b>puellae</b>는 속격(의)과 여격(에게) 둘 다, <b>puella</b>는 주격과 호격 둘 다예요. <b>puellā</b>는 끝의 a를 길게 끄는 순간 탈격이 돼요.</p>
+
+    <h2 class="h2">💬 핵심 예문 — 어순이 뒤집혀도 뜻이 똑같아요</h2>
+    <div class="card">
+      <div class="ex" style="margin-top:0">
+        <div class="ex-en"><span class="tx" lang="la">Puella rosam amat.</span></div>
+        <div class="pron" lang="ko">푸엘라 로삼 아맛</div>
+        <p class="ex-ko">소녀가 장미를 사랑한다.</p>
+      </div>
+      <div class="ex">
+        <div class="ex-en"><span class="tx" lang="la">Rosam puella amat.</span></div>
+        <div class="pron" lang="ko">로삼 푸엘라 아맛</div>
+        <p class="ex-ko">장미를 소녀가 사랑한다. — 어순이 바뀌어도 뜻은 완전히 똑같아요!</p>
+      </div>
+      <p class="desc"><b>puella</b>(-a) = 소녀가(주인공) · <b>rosam</b>(-am) = 장미를(목적어) · <b>amat</b> = 사랑한다. 어순이 아니라 <b>단어 끝</b>이 누가 주인공이고 누가 목적어인지 정해 줘요.</p>
+    </div>
+
+    <h2 class="h2">🧩 미니 퀴즈 3문제 — 보기를 누르면 바로 정답·해설</h2>
+    <div class="card">
+      <ol class="qlist" id="quiz-list"></ol>
+    </div>
+
+    <h2 class="h2">🗣️ 고전식 발음 4표현</h2>
+    <ol class="list" id="phrase-list"></ol>
+    <p class="src" style="margin-top:9px">고전식 발음 — <b>c</b>는 ‘ㅋ’, <b>v</b>는 ‘ㅇ’(워), <b>ae</b>는 ‘아이’로 읽어요. (videt 위데트 · puellae 푸엘라이 · salvē 살웨-)</p>
+
+    <h2 class="h2">🗺️ 라틴어 독학 4단계 로드맵</h2>
+    <div class="card" style="padding:10px 10px 11px">
+      <table class="map">
+        <colgroup><col style="width:15%"><col style="width:23%"><col style="width:62%"></colgroup>
+        <thead><tr><th>단계</th><th>기간 · 시간</th><th>무엇을 하나</th></tr></thead>
+        <tbody id="roadmap-body"></tbody>
+      </table>
+      <p class="src" style="margin:9px 0 0">출처 · <a href="https://koranshobo.com/study-map/la" target="_blank" rel="noopener"><b>香蘭書房</b> 「라틴어 상급 완전 맵」</a> — 라틴어는 미국 FSI 구분에 없어서 유럽 고전어 교육 과정과 CEFR B1 독해 수준을 기준으로 잡은 시간이에요. 하루 학습 시간(30·45·60·90분)을 넣으면 걸리는 개월 수를 계산해 줘요.</p>
+    </div>
+
+    <h2 class="h2">🔗 무료 원전 사이트 2곳</h2>
+    <ul class="links">
+      <li><a href="https://dcc.dickinson.edu/" target="_blank" rel="noopener">Dickinson College Commentaries ↗</a>
+        <p>카이사르·키케로 등 원전에 단어 풀이와 주석을 붙인 무료 교재 · 자주 쓰는 핵심 1000단어 목록도 여기 있어요.</p></li>
+      <li><a href="https://www.perseus.tufts.edu/" target="_blank" rel="noopener">Perseus Digital Library ↗</a>
+        <p>원전 원문과 단어 형태 분석·사전 검색을 무료로 — 내가 읽은 문장을 스스로 확인할 때 좋아요.</p></li>
+    </ul>
+  </section>
+
+  <p class="foot">추가 공부 · 영문법 19규칙(사진 원문 1~19번 · 오타 교정 · 영국식 RP 한글 발음) · 라틴어 6개 격(puella · 고전식 발음 · 미니 퀴즈) · 로드맵 출처: 香蘭書房 koranshobo.com/study-map/la · 🔊 예문 듣기: 기기 영국식 영어(en-GB) TTS</p>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ================================================================ 영문법 19규칙
+     번호, 제목, 한 줄 뜻, 쉬운 설명, 보충 메모, 예문[[영어, 발음([강]·-·v/f), 뜻, 표시]] */
+  var RULES = [
+    {n:1, t:'LESS vs. FEWER', k:'셀 수 있으면 fewer, 셀 수 없으면 less',
+     d:'물·공기·시간처럼 모양 없이 양으로만 재는 것에는 less, 병·사과·사람처럼 하나씩 셀 수 있는 것에는 fewer를 써요.',
+     ex:[['Less water.','[강]레스 [강]워-터','물을 더 적게',''],
+         ['Fewer bottles.','[강]f뷰-어 [강]보틀즈','병을 더 적게','']]},
+    {n:2, t:'WHO vs. WHOM', k:'하는 쪽(주어)이면 who, 받는 쪽(목적어)이면 whom',
+     d:'‘누가’ 하고 직접 무언가를 하는 쪽에는 who, ‘누구를·누구에게’처럼 뒤에서 받는 쪽에는 whom을 써요. 일상 회화에서는 whom 자리에 who를 쓰기도 해요.',
+     ex:[['Who is calling?','후 이즈 [강]코-링','누가 전화하고 있어요?',''],
+         ['To whom are you speaking?','투 [강]훔- 아 유 [강]스피-킹','누구에게 말하는 거예요?','']]},
+    {n:3, t:'OXFORD COMMA (옥스퍼드 콤마)', k:'나열할 때 마지막 and 앞에도 쉼표 하나',
+     d:'A, B, and C처럼 and 앞에 쉼표를 찍으면 ‘A·B·C 세 가지를 나열했다’는 뜻이 분명해져요. 쉼표가 없으면 마지막 두 개가 앞의 것을 설명하는 말처럼 읽혀서 엉뚱한 뜻이 돼요.',
+     ex:[['I love my parents, Lady Gaga, and God.','아이 러v 마이 [강]페어런츠, [강]레이디 [강]가-가, 앤 [강]고드','나는 부모님, 레이디 가가, 그리고 하느님을 사랑해요. (세 가지를 나열)','✓'],
+         ['I love my parents, Lady Gaga and God.','아이 러v 마이 [강]페어런츠, [강]레이디 [강]가-가 앤 [강]고드','쉼표가 없으면 ‘부모님이 곧 레이디 가가와 하느님’이라는 뜻으로도 읽혀요.','✗']]},
+    {n:4, t:"'THAT' vs. ', WHICH'", k:'꼭 필요한 정보면 that, 덧붙이는 설명이면 , which',
+     d:'앞의 명사가 ‘어느 것인지’ 콕 집어 주는 정보면 that을 쓰고, 이미 정해진 것에 ‘참고로 한마디’를 덧붙일 때는 쉼표를 찍고 which를 써요. 쉼표가 있으면 덜어 내도 문장이 되는 덤이에요.',
+     ex:[['The book that I borrowed was great.','더 북 댓 아이 [강]보로우드 워즈 [강]그레이트','내가 빌린 그 책은 아주 좋았어. (여러 책 중 ‘내가 빌린’ 책이라고 콕 집어 줌)',''],
+         ['The book, which I borrowed, was great.','더 북, 위치 아이 [강]보로우드, 워즈 [강]그레이트','그 책은 아주 좋았어 — 참고로 그건 내가 빌린 책이야. (덧붙이는 설명)','']]},
+    {n:5, t:'MAY vs. MIGHT', k:'may는 ‘그럴 수 있어’, might는 ‘어쩌면 그럴지도’',
+     d:'둘 다 ‘~일 수도 있어’라는 가능성이지만, might가 확신이 더 낮아요. ‘그럴 수 있다’(may)보다 ‘글쎄, 그럴 수도’(might)에 가까워요.',
+     ex:[['You may be right.','유 메이 비 [강]라이트','네 말이 맞을 수도 있어.',''],
+         ['It might rain tomorrow.','잇 마이트 [강]레인 투[강]모로우','내일 비가 올지도 몰라. (확신은 더 낮게)','']]},
+    {n:6, t:'SPLIT INFINITIVE (to + 부사 + 동사)', k:'to와 동사 사이에 부사를 넣어도 돼요',
+     d:'to(동사 원형 앞의 ‘~하다’)와 동사 사이에 quickly 같은 부사가 끼어드는 형태예요. 오늘날에는 아주 자연스러운 영어예요.',
+     note:'⚠️ 옛날 문법책은 ‘to quickly run’을 틀렸다고 가르쳤어요. 하지만 현대 영어에서는 자연스럽고, 뜻이 더 분명할 때도 있어요. 시험·격식 있는 글에서는 ‘to run quickly’가 안전해요.',
+     ex:[['to run quickly','투 런 [강]퀵클리','빠르게 달리다 (전통적인 형태)',''],
+         ['to quickly run','투 [강]퀵클리 런','빠르게 달리다 (요즘 자연스러운 형태)','']]},
+    {n:7, t:'SINCE vs. BECAUSE', k:'since는 ‘~ 이후로’(시간), because는 ‘~ 때문에’(이유)',
+     d:'기본은 시간이면 since, 이유면 because예요.',
+     note:'💬 보충 — 실제 말과 글에서는 since도 because처럼 이유를 말할 때 써요. 헷갈리면 because가 언제나 안전해요.',
+     ex:[['I have lived here since 2020.','아이 해v 리v드 히어 신스 투[강]웬티 투[강]웬티','나는 2020년부터 여기 살았어. (시간)',''],
+         ['I stayed home because it was raining.','아이 스테이드 호움 비[강]코즈 잇 워즈 [강]레이닝','비가 와서 집에 있었어. (이유)','']]},
+    {n:8, t:"'THAN' vs. 'THEN'", k:'비교는 than(댄), 순서·시간은 then(덴)',
+     d:'‘~보다’ 하고 둘을 견줄 때는 than, ‘그다음에·그때’처럼 순서나 시간을 말할 때는 then이에요. 철자 e 하나 차이!',
+     ex:[['She is taller than me.','시 이즈 [강]토-러 댄 미-','그녀가 나보다 키가 커.',''],
+         ['First we ate, then we left.','f퍼-스트 위 엣, 덴 위 레f트','우리는 먼저 먹었고, 그다음에 나갔어.','']]},
+    {n:9, t:'i.e. vs. e.g.', k:'i.e.는 ‘즉’, e.g.는 ‘예를 들어’',
+     d:'i.e.는 라틴어 id est(그것은, 즉) — 앞에서 한 말을 바꿔서 다시 말해요. e.g.는 exempli gratiā(예를 들어) — 여러 개 중 몇 가지만 예로 들어요.',
+     ex:[['She is a polyglot, i.e. she speaks many languages.','시 이즈 어 [강]폴리그롯, 아이 이- 시 스피-크스 [강]메니 [강]랭귀지즈','그녀는 여러 언어를 하는 사람, 즉 많은 언어를 말해요.','i.e.'],
+         ['I like citrus fruits, e.g. oranges and lemons.','아이 라이크 [강]시트러스 f루-츠, 이- 지- [강]오린지즈 앤 [강]레먼즈','나는 감귤류를 좋아해요 — 예를 들어 오렌지, 레몬처럼요.','e.g.']]},
+    {n:10, t:"DOUBLE NEGATIVES DON'T MAKE A POSITIVE", k:'표준 영어에서는 부정어를 두 번 쓰면 틀린 말이 돼요',
+     d:'‘부정 × 부정 = 긍정’이 되는 건 수학 이야기! 표준 영어에서 ‘I don’t have no money’는 비문으로 들리거나 ‘정말 하나도 없다’는 강조로 들려요. 부정어는 한 번만 쓰고 any를 넣어요.',
+     ex:[["I don't have no money.",'아이 도운트 해v 노우 [강]머니','틀린 문장 — 부정어를 두 번 썼어요.','✗'],
+         ["I don't have any money.",'아이 도운트 해v [강]에니 [강]머니','나는 돈이 없어.','✓']]},
+    {n:11, t:'AFFECT vs. EFFECT', k:'affect는 ‘영향을 주다’(동사), effect는 ‘효과’(명사)',
+     d:'a로 시작하는 affect가 동사(영향을 주다), e로 시작하는 effect가 명사(효과·결과)예요. ‘영향을 주다’는 동작, ‘효과’는 그 결과예요.',
+     ex:[['The weather affects my mood.','더 [강]웨더 어[강]f펙츠 마이 무-드','날씨가 내 기분에 영향을 줘.',''],
+         ['The medicine had a good effect.','더 [강]메드신 해드 어 굿 이[강]f펙트','그 약은 좋은 효과가 있었어.','']]},
+    {n:12, t:'ADJECTIVE ORDER (형용사 순서)', k:'의견 → 크기 → 나이 → 색 → 출신 → 재질 → 용도 → 명사',
+     d:'형용사가 여러 개 붙으면 순서가 정해져 있어요. Opinion(의견) · Size(크기) · Age(나이) · Colour(색) · Origin(출신) · Material(재질) · Purpose(용도) → 명사 순서!',
+     ex:[['A lovely small old red Italian wooden coffee table.','어 [강]러v블리 스몰 오울드 레드 이[강]탤리언 [강]우든 [강]코f피 [강]테이블','사랑스럽고(의견) 작고(크기) 오래된(나이) 빨간(색) 이탈리아산(출신) 나무(재질) 커피(용도) 테이블','']]},
+    {n:13, t:'BETWEEN vs. AMONG', k:'둘 사이면 between, 셋 이상이면 among',
+     d:'둘 사이의 관계에는 between, 셋 이상 여럿 사이(또는 여럿 중)에는 among을 써요.',
+     ex:[['This is a secret between you and me.','디스 이즈 어 [강]시-크릿 비[강]트윈- 유 앤 미-','이건 너와 나, 우리 둘 사이의 비밀이야.',''],
+         ['She was sitting among her friends.','시 워즈 [강]시팅 어[강]몽 허- f렌즈','그녀는 친구들 사이에 앉아 있었어.','']]},
+    {n:14, t:'FARTHER vs. FURTHER', k:'눈에 보이는 거리는 farther, ‘더 나아가’는 further',
+     d:'걸어서 가는 거리처럼 잴 수 있는 거리에는 farther, ‘더 논의하다·더 생각하다’처럼 눈에 안 보이는 정도에는 further를 써요.',
+     ex:[['He ran farther than anyone else.','히 랜 f파-더 댄 [강]에니원 엘스','그는 누구보다 더 멀리 달렸다.',''],
+         ["Let's discuss this further tomorrow.",'렛츠 디[강]스커스 디스 f퍼-더 투[강]모로우','이건 내일 더 이야기하자.','']]},
+    {n:15, t:'LAY vs. LIE', k:'lay는 ‘~을 내려놓다’, lie는 ‘눕다’',
+     d:'뒤에 ‘무엇을’이 붙으면 lay(내려놓다), 스스로 눕는 것이면 lie예요.',
+     note:'⚠️ 더 헷갈리는 건 과거형 — lay(놓다)는 laid, lie(눕다)는 lay로 변해요. lay-laid-laid / lie-lay-lain.',
+     ex:[['Please lay the book on the table.','플리-즈 레이 더 북 온 더 [강]테이블','책을 테이블 위에 놓아 주세요.',''],
+         ['I need to lie down for a while.','아이 니-드 투 라이 다운 f포- 러 와일','나 잠깐 누워 있어야 해.','']]},
+    {n:16, t:'COULD HAVE — not COULD OF', k:'‘~했을 수 있었’은 could have, could of는 잘못된 철자',
+     d:'‘could’ve’(쿠더v)라고 줄여 말하면 ‘of’처럼 들려서 could of로 적기 쉬워요. 하지만 들리는 대로 적은 틀린 철자예요. 항상 could have 또는 could’ve로 써요.',
+     ex:[['I could have gone.','아이 쿠드 해v [강]곤','나 갈 수도 있었는데. (못 가서 아쉬움)','✓'],
+         ['I could of gone.','아이 쿠드 오v [강]곤','잘못된 철자 — 이렇게 쓰면 안 돼요.','✗']]},
+    {n:17, t:'COLLECTIVE NOUNS (UK vs US)', k:'미국은 The team is, 영국은 The team are',
+     d:'팀·가족처럼 여러 사람을 한 묶음으로 부르는 말이에요. 미국식은 팀을 하나로 보고 is, 영국식은 ‘팀 안의 사람들’을 떠올려 are를 써요.',
+     ex:[['The team is winning. (US)','더 [강]팀 이즈 [강]위닝','그 팀이 이기고 있어. (미국식)','US'],
+         ['The team are winning. (UK)','더 [강]팀 아- [강]위닝','그 팀이 이기고 있어. (영국식)','UK']]},
+    {n:18, t:"'WHO'S' vs. 'WHOSE'", k:"who's = who is / who has, whose = ‘누구의’",
+     d:'아포스트로피(’)가 있으면 who is 또는 who has를 줄인 말, 없으면 ‘누구의 ~’라는 소유 뜻이에요.',
+     ex:[["Who's coming to dinner?",'후즈 [강]커밍 투 [강]디너','저녁에 누가 와요? (Who is)',''],
+         ['Whose bag is this?','후즈 [강]배그 이즈 디스','이거 누구 가방이에요? (누구의)','']]},
+    {n:19, t:'FEWER THAN vs. LESS THAN', k:'셀 수 있는 수량 앞에는 fewer than',
+     d:'사람 수·개수처럼 하나씩 셀 수 있는 것 앞에는 fewer than을 써요 — fewer than 10 people. 물·시간·돈처럼 양으로 재는 것에는 less than을 써요.',
+     ex:[['Fewer than 10 people came.','[강]f뷰-어 댄 텐 [강]피-플 케임','10명도 안 되는 사람이 왔어.',''],
+         ['It took less than an hour.','잇 툭 레스 댄 언 [강]아워','한 시간도 안 걸렸어. (시간은 양으로 재니 less)','']]}
+  ];
+
+  /* ================================================================ 라틴어 6개 격 */
+  var CASES = [
+    {n:1, name:'주격', role:'~이/가 · ~은/는', form:'puella', pron:'푸엘라', ko:'소녀가'},
+    {n:2, name:'속격', role:'~의', form:'puellae', pron:'푸엘라이', ko:'소녀의'},
+    {n:3, name:'여격', role:'~에게', form:'puellae', pron:'푸엘라이', ko:'소녀에게'},
+    {n:4, name:'대격', role:'~을/를', form:'puellam', pron:'푸엘람', ko:'소녀를'},
+    {n:5, name:'탈격', role:'~로 · ~에서 · ~와', form:'puellā', pron:'푸엘라-', ko:'소녀와, 소녀 덕분에'},
+    {n:6, name:'호격', role:'~야! · ~여!', form:'puella', pron:'푸엘라', ko:'소녀야!'}
+  ];
+
+  var QUIZ = [
+    {q:'Q1. Puellam (푸엘람)은 어떤 뜻이에요?',
+     opts:['소녀가 (주격)','소녀를 (대격)','소녀의 (속격)','소녀에게 (여격)'], a:1,
+     why:'정답 ② 소녀를 (대격 -am) — 주격 puella에 -m이 붙으면 ‘~을/를’이 돼요.'},
+    {q:'Q2. Puella rosam videt. (푸엘라 로삼 위데트) — videt은 ‘본다’. 누가 누구를 볼까요?',
+     opts:['소녀가 장미를 본다','장미가 소녀를 본다','소녀가 소녀를 본다'], a:0,
+     why:'정답 ① 소녀가 장미를 본다 — -a로 끝난 puella가 주인공(소녀가), -am으로 끝난 rosam이 목적어(장미를)예요.'},
+    {q:'Q3. puellā (푸엘라-)처럼 끝의 a를 길게 끌면 어떤 뜻이 될까요?',
+     opts:['소녀가 (주격)','소녀를 (대격)','~로 / ~와 / ~에서 (탈격)'], a:2,
+     why:'정답 ③ ~로 / ~와 / ~에서 (탈격) — 끝의 a를 길게 끄는 순간 탈격이 돼요. 소녀와, 소녀 덕분에, 소녀로서처럼 ‘~와/로/에서’ 느낌이에요.'}
+  ];
+
+  var PHRASES = [
+    ['salvē','살웨-','안녕하세요!'],
+    ['grātiās tibi agō','그라-티아-스 티비 아고-','고맙습니다'],
+    ['puella','푸엘라','소녀 (주격 — 소녀가)'],
+    ['puellam','푸엘람','소녀를 (대격)']
+  ];
+
+  var ROADMAP = [
+    ['0단계','1~2주','입문 준비 — 발음(고전식)·장음·강세 규칙, 6격과 동사 인칭 어미 틀 잡기'],
+    ['1단계','누적 약 200시간','기초 문법 1바퀴 — 명사 5변화·형용사·대명사·동사 4활용 직설법'],
+    ['2단계','누적 약 450시간','모든 변화·활용 마무리 + 접속법·분사·탈격절대구·AcI·동명형용사, 핵심 1000단어'],
+    ['3단계','누적 약 850시간','원전 정독 자립 — 카이사르 『갈리아 전기』·키케로 산문을 사전 들고 읽기 (CEFR B1 독해 수준)']
+  ];
+
+  /* ---------------------------------------------------------------- 도우미 */
+  function esc(s){
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  /* 발음 강세 — [강] 표시를 보라색 굵은 밑줄 1글자(또는 v·f 묶음)로 바꾼다. 사이트 다른 화면과 같은 규칙. */
+  function unitLen(s, i){
+    var c = s.charAt(i);
+    if ((c === 'v' || c === 'f') && /[가-힣]/.test(s.charAt(i + 1))) return 2;
+    if (/[가-힣]/.test(c)) return 1;
+    return 0;
+  }
+  function renderPron(s){
+    var out = '', i = 0, pending = false;
+    while (i < s.length){
+      if (s.substr(i, 3) === '[강]'){ pending = true; i += 3; continue; }
+      var n = unitLen(s, i);
+      if (pending && n > 0){
+        out += '<span class="pron-stress">' + esc(s.substr(i, n)) + '</span>';
+        i += n; pending = false; continue;
+      }
+      out += esc(s.charAt(i)); i += 1;
+    }
+    return out;
+  }
+  /* 라틴어 장음 표시 — 끝의 ā 같은 장음 글자를 보라색 굵은 밑줄로 */
+  function renderLatin(s){
+    return esc(s).replace(/[āēīōū]/g, function(c){ return '<span class="long">' + c + '</span>'; });
+  }
+
+  /* ---------------------------------------------------------------- 영문법 카드 그리기 */
+  var glist = document.getElementById('grammar-list');
+  var SPEAK = [];   /* [ruleIndex, exIndex] — 🔊 버튼 순서 */
+  var html = '';
+  for (var i = 0; i < RULES.length; i++){
+    var r = RULES[i];
+    var no = (r.n < 10 ? '0' : '') + r.n;
+    html += '<li class="card" id="g' + r.n + '">' +
+      '<div class="crow"><span class="num">' + no + '</span>' +
+        '<span class="en" lang="en-GB">' + esc(r.t) + '</span></div>' +
+      '<div class="ko">' + esc(r.k) + '</div>' +
+      '<p class="desc">' + esc(r.d) + '</p>' +
+      (r.note ? '<p class="note">' + esc(r.note) + '</p>' : '');
+    for (var j = 0; j < r.ex.length; j++){
+      var e = r.ex[j], si = SPEAK.length;
+      SPEAK.push([i, j]);
+      var cls = (e[3] === '✓') ? 'ok' : (e[3] === '✗' ? 'no' : 'tag');
+      html += '<div class="ex">' +
+        '<div class="ex-en"><span class="tx" lang="en-GB">' + esc(e[0]) + '</span>' +
+          (e[3] ? '<span class="mark ' + cls + '">' + esc(e[3]) + '</span>' : '') +
+          '<button class="say-mini" type="button" data-si="' + si + '" aria-label="예문 듣기">🔊</button></div>' +
+        '<div class="pron" lang="ko">' + renderPron(e[1]) + '</div>' +
+        '<p class="ex-ko">' + esc(e[2]) + '</p>' +
+      '</div>';
+    }
+    html += '</li>';
+  }
+  glist.innerHTML = html;
+
+  /* ---------------------------------------------------------------- 라틴어 6개 격 그리기 */
+  var clist = document.getElementById('case-list');
+  html = '';
+  for (var c = 0; c < CASES.length; c++){
+    var k = CASES[c];
+    html += '<li class="card case">' +
+      '<div class="crow"><span class="num">' + k.n + '</span>' +
+        '<span class="cname">' + esc(k.name) + '</span>' +
+        '<span class="role">' + esc(k.role) + '</span></div>' +
+      '<div class="latrow"><span class="lat" lang="la">' + renderLatin(k.form) + '</span>' +
+        '<span class="lpron" lang="ko">' + esc(k.pron) + '</span></div>' +
+      '<div class="lko">' + esc(k.ko) + '</div>' +
+    '</li>';
+  }
+  clist.innerHTML = html;
+
+  /* ---------------------------------------------------------------- 고전식 발음 4표현 */
+  var plist = document.getElementById('phrase-list');
+  html = '';
+  for (var p = 0; p < PHRASES.length; p++){
+    var ph = PHRASES[p];
+    html += '<li class="card">' +
+      '<div class="latrow" style="margin-top:0"><span class="lat" lang="la">' + renderLatin(ph[0]) + '</span>' +
+        '<span class="lpron" lang="ko">' + esc(ph[1]) + '</span></div>' +
+      '<div class="lko">' + esc(ph[2]) + '</div>' +
+    '</li>';
+  }
+  plist.innerHTML = html;
+
+  /* ---------------------------------------------------------------- 로드맵 표 */
+  var rbody = document.getElementById('roadmap-body');
+  html = '';
+  for (var m = 0; m < ROADMAP.length; m++){
+    html += '<tr><td class="stg">' + esc(ROADMAP[m][0]) + '</td>' +
+      '<td class="hrs">' + esc(ROADMAP[m][1]) + '</td>' +
+      '<td>' + esc(ROADMAP[m][2]) + '</td></tr>';
+  }
+  rbody.innerHTML = html;
+
+  /* ---------------------------------------------------------------- 미니 퀴즈 (누르면 바로 정답·해설) */
+  var qlist = document.getElementById('quiz-list');
+  var CIRCLED = ['①','②','③','④','⑤'];
+  html = '';
+  for (var qi = 0; qi < QUIZ.length; qi++){
+    var q = QUIZ[qi];
+    html += '<li class="q" data-q="' + qi + '">' +
+      '<p class="qt">' + esc(q.q) + '</p><div class="opts">';
+    for (var oi = 0; oi < q.opts.length; oi++){
+      html += '<button class="opt" type="button" data-q="' + qi + '" data-o="' + oi + '">' +
+        CIRCLED[oi] + ' ' + esc(q.opts[oi]) + '</button>';
+    }
+    html += '</div><p class="fb" hidden></p></li>';
+  }
+  qlist.innerHTML = html;
+
+  qlist.addEventListener('click', function(ev){
+    var b = ev.target && ev.target.closest ? ev.target.closest('button.opt') : null;
+    if (!b) return;
+    var qi = parseInt(b.getAttribute('data-q'), 10), oi = parseInt(b.getAttribute('data-o'), 10);
+    var q = QUIZ[qi];
+    if (!q) return;
+    var li = qlist.querySelector('li.q[data-q="' + qi + '"]');
+    var btns = li.querySelectorAll('button.opt');
+    for (var x = 0; x < btns.length; x++){
+      btns[x].classList.remove('wrong', 'dim');
+      if (parseInt(btns[x].getAttribute('data-o'), 10) === q.a) btns[x].classList.add('right');
+      else if (parseInt(btns[x].getAttribute('data-o'), 10) === oi) btns[x].classList.add('wrong');
+      else btns[x].classList.add('dim');
+    }
+    var fb = li.querySelector('.fb');
+    fb.hidden = false;
+    fb.textContent = (oi === q.a ? '⭕ 맞았어요! ' : '❌ 아쉬워요 — ') + q.why;
+  });
+
+  /* ---------------------------------------------------------------- 탭 전환 */
+  var tabs = [document.getElementById('tab-grammar'), document.getElementById('tab-latin')];
+  var secs = [document.getElementById('sec-grammar'), document.getElementById('sec-latin')];
+  function selectTab(which){
+    for (var t = 0; t < tabs.length; t++){
+      var on = (t === which);
+      tabs[t].setAttribute('aria-selected', on ? 'true' : 'false');
+      secs[t].hidden = !on;
+    }
+    stopSpeak();
+    try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) { window.scrollTo(0, 0); }
+  }
+  tabs[0].addEventListener('click', function(){ selectTab(0); });
+  tabs[1].addEventListener('click', function(){ selectTab(1); });
+
+  /* ---------------------------------------------------------------- 예문 듣기 (기기 en-GB TTS) */
+  var synth = window.speechSynthesis;
+  var supported = !!synth && typeof SpeechSynthesisUtterance === 'function';
+  var voices = [], curBtn = null, toastTimer = 0;
+  var toastEl = document.getElementById('toast');
+  function toast(msg, ms){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, ms || 3000);
+  }
+  function refreshVoices(){
+    if (!supported) return;
+    try { voices = synth.getVoices() || []; } catch (e) { voices = []; }
+  }
+  if (supported){
+    refreshVoices();
+    try { synth.addEventListener('voiceschanged', refreshVoices); } catch (e) { synth.onvoiceschanged = refreshVoices; }
+    var tries = 0;
+    var iv = setInterval(function(){ refreshVoices(); if (voices.length || ++tries >= 12) clearInterval(iv); }, 350);
+  }
+  var GOOD = ['enhanced','premium','siri','natural','neural','online','google','daniel','kate','serena','arthur','martha'];
+  var BAD = ['compact','eloquence','espeak','pico'];
+  var ROBOT = ['sandy','shelley','eddy','flo','grandma','grandpa','reed','rocko','albert','bad news',
+    'bahh','bells','boing','bubbles','cellos','good news','jester','organ','superstar','trinoids',
+    'whisper','wobble','zarvox','fred','junior','ralph','kathy','karen'];
+  function vscore(name){
+    var s = String(name || '').toLowerCase(), sc = 0, ii;
+    for (ii = 0; ii < ROBOT.length; ii++) if (s.indexOf(ROBOT[ii]) !== -1) sc -= 100;
+    for (ii = 0; ii < GOOD.length; ii++) if (s.indexOf(GOOD[ii]) !== -1) sc += 10;
+    for (ii = 0; ii < BAD.length; ii++) if (s.indexOf(BAD[ii]) !== -1) sc -= 30;
+    return sc;
+  }
+  function pickVoice(){
+    refreshVoices();
+    var best = null, bestScore = -1e9, bestExact = false, ii;
+    for (ii = 0; ii < voices.length; ii++){
+      var v = voices[ii], l = String(v.lang || '').toLowerCase().replace('_', '-');
+      if (l.indexOf('en') !== 0) continue;
+      var exact = (l === 'en-gb' || l.indexOf('en-gb-') === 0);
+      var sc = vscore(v.name);
+      if (exact){
+        if (!bestExact || sc > bestScore){ best = v; bestScore = sc; bestExact = true; }
+      } else if (!bestExact && sc > bestScore){
+        best = v; bestScore = sc;
+      }
+    }
+    return best;
+  }
+  function setPlaying(btn){
+    if (curBtn) curBtn.classList.remove('playing');
+    curBtn = btn || null;
+    if (curBtn) curBtn.classList.add('playing');
+  }
+  function stopSpeak(){
+    if (supported){ try { synth.cancel(); } catch (e) { } }
+    setPlaying(null);
+  }
+  function speak(text, btn){
+    if (!supported){ toast('이 브라우저에서는 발음 듣기를 지원하지 않아요.'); return; }
+    if (curBtn === btn && (synth.speaking || synth.pending)){ stopSpeak(); return; }
+    stopSpeak();
+    var u = new SpeechSynthesisUtterance(text);
+    var v = pickVoice();
+    if (v){ u.voice = v; u.lang = v.lang || 'en-GB'; } else { u.lang = 'en-GB'; }
+    u.rate = 0.95; u.pitch = 1;
+    u.onstart = function(){ setPlaying(btn); };
+    u.onend = function(){ if (curBtn === btn) setPlaying(null); };
+    u.onerror = function(){ if (curBtn === btn) setPlaying(null); };
+    setPlaying(btn);
+    setTimeout(function(){
+      try { synth.speak(u); } catch (e) { setPlaying(null); toast('소리를 재생하지 못했어요. 화면을 한 번 더 눌러 보세요.'); }
+    }, 60);
+  }
+  document.addEventListener('click', function(ev){
+    var b = ev.target && ev.target.closest ? ev.target.closest('button.say-mini') : null;
+    if (!b) return;
+    var si = parseInt(b.getAttribute('data-si'), 10);
+    var pair = SPEAK[si];
+    if (!pair) return;
+    speak(RULES[pair[0]].ex[pair[1]][0], b);
+  });
+  /* 첫 터치에서 음성 엔진 깨우기 */
+  var woken = false;
+  function wake(){
+    if (woken || !supported) return;
+    woken = true;
+    try { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.rate = 2; synth.speak(u); } catch (e) { }
+  }
+  document.addEventListener('pointerdown', wake, { once: true, passive: true });
+  document.addEventListener('visibilitychange', function(){ if (document.hidden) stopSpeak(); });
+})();
+</script>
+<script src="../assets/fixnotes.js?v=5"></script>
+</body>
+</html>

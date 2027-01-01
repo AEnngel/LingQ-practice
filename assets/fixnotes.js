@@ -25,6 +25,7 @@
     if (/\/odyssey\//.test(p)) return '오디세이 읽기';
     if (/\/adverbs-b1\//.test(p)) return 'B1 부사 30';
     if (/\/advanced-words\//.test(p)) return '고급 영단어 37';
+    if (/\/extra-study\//.test(p)) return '추가 공부';
     return '미니스토리';
   })();
 
